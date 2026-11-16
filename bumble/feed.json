@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-11-16T06:58:24+00:00",
+ "generated_at": "2026-11-16T16:49:35+00:00",
  "count": 6,
  "categories": {
   "equities": 4,
@@ -10,20 +10,20 @@
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "SBC",
+   "tkr": "NCT",
    "cls": "watch",
-   "pct": "+38%",
+   "pct": "+40%",
    "pdir": "up",
    "category": "equities",
    "date": "November 16, 2026",
    "ts": "2026-11-16T23:58",
    "time": "today",
-   "head": "Top gainer: +38% to $7.35",
+   "head": "Top gainer: +40% to $8.70",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "SBC \u00b7 +38% to $7.35",
+    "title": "NCT \u00b7 +40% to $8.70",
     "sub": "top gainer \u00b7 November 16, 2026",
     "sections": [
      {
@@ -57,77 +57,25 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "25f3908f29b3de554e5c"
+   "id": "61e7102378e301456ebe"
   },
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "BKHA",
+   "tkr": "AVAZ",
    "cls": "watch",
-   "pct": "+36%",
-   "pdir": "up",
-   "category": "equities",
-   "date": "November 16, 2026",
-   "ts": "2026-11-16T23:58",
-   "time": "today",
-   "head": "Top gainer: +36% to $7.30",
-   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
-   "evi": "unusual activity \u00b7 unconfirmed",
-   "detail": {
-    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "BKHA \u00b7 +36% to $7.30",
-    "sub": "top gainer \u00b7 November 16, 2026",
-    "sections": [
-     {
-      "h": "Read",
-      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
-     }
-    ],
-    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
-   },
-   "fit": {
-    "with": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
-    ],
-    "against": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "na": [
-     "apac",
-     "ballast",
-     "bands",
-     "bargain",
-     "barrel"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "ca1e224162d5c0d77a0d"
-  },
-  {
-   "sender": "TAPE",
-   "chip": "TAPE",
-   "tkr": "ZYN",
-   "cls": "watch",
-   "pct": "-46%",
+   "pct": "-29%",
    "pdir": "dn",
    "category": "equities",
    "date": "November 16, 2026",
    "ts": "2026-11-16T23:57",
    "time": "today",
-   "head": "Top decliner: -46% to $9.13",
+   "head": "Top decliner: -29% to $6.99",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "ZYN \u00b7 -46% to $9.13",
+    "title": "AVAZ \u00b7 -29% to $6.99",
     "sub": "top decliner \u00b7 November 16, 2026",
     "sections": [
      {
@@ -161,59 +109,7 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "9bf657fafef759faf170"
-  },
-  {
-   "sender": "TAPE",
-   "chip": "TAPE",
-   "tkr": "RMIX",
-   "cls": "watch",
-   "pct": "-37%",
-   "pdir": "dn",
-   "category": "equities",
-   "date": "November 16, 2026",
-   "ts": "2026-11-16T23:57",
-   "time": "today",
-   "head": "Top decliner: -37% to $5.08",
-   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
-   "evi": "unusual activity \u00b7 unconfirmed",
-   "detail": {
-    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "RMIX \u00b7 -37% to $5.08",
-    "sub": "top decliner \u00b7 November 16, 2026",
-    "sections": [
-     {
-      "h": "Read",
-      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
-     }
-    ],
-    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
-   },
-   "fit": {
-    "with": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "against": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
-    ],
-    "na": [
-     "apac",
-     "ballast",
-     "bands",
-     "bargain",
-     "barrel"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "0a51af85517bf4ff3e70"
+   "id": "7428b2355aefe152bf1d"
   },
   {
    "sender": "FED",
@@ -231,7 +127,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
     "observed_at": "2026-11-13T21:15:00+00:00",
-    "retrieved_at": "2026-11-16T07:05:04+00:00"
+    "retrieved_at": "2026-11-16T16:56:40+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
@@ -266,6 +162,106 @@
    "id": "a59792ef2817130cbce4"
   },
   {
+   "sender": "EDGAR",
+   "chip": "EDGAR \u00b7 13D/A",
+   "tkr": "TMSOF",
+   "cls": "buy",
+   "category": "equities",
+   "date": "November 13, 2026",
+   "ts": "2026-11-13",
+   "time": "11-13",
+   "head": "Woodbridge CO LTD adds to a stake (accumulation)",
+   "note": "13D signals intent to influence: a board push, capital return, or a sale. Announcement pop, then board-dependent.",
+   "evi": "activist \u00b7 real pop, fades",
+   "detail": {
+    "kicker": "EDGAR \u00b7 SC 13D \u00b7 ACTIVIST",
+    "title": "TMSOF \u00b7 Woodbridge CO LTD",
+    "sub": "THOMSON REUTERS CORP /CAN/ \u00b7 amendment (accumulation) \u00b7 2026-11-13",
+    "sections": [
+     {
+      "h": "Read",
+      "p": "A 13D (not a passive 13G) puts an activist on the register with stated intent. Typical playbook: cost cuts, capital return, a strategic review, or a sale."
+     }
+    ],
+    "pri": "Potential outcome: initial pop, then path-dependent on the board's response; the documented activist premium fades without a catalyst."
+   },
+   "fit": {
+    "with": [
+     "benchmark",
+     "blackstone",
+     "broad",
+     "bigbrother",
+     "blue"
+    ],
+    "against": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
+    ],
+    "na": [
+     "apac",
+     "ballast",
+     "bands",
+     "bargain",
+     "barrel"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "35bed7eefc528c95f5e1"
+  },
+  {
+   "sender": "EDGAR",
+   "chip": "EDGAR \u00b7 13D/A",
+   "tkr": "MKL",
+   "cls": "buy",
+   "category": "equities",
+   "date": "November 13, 2026",
+   "ts": "2026-11-13",
+   "time": "11-13",
+   "head": "MARKEL GROUP INC. adds to a stake (accumulation)",
+   "note": "13D signals intent to influence: a board push, capital return, or a sale. Announcement pop, then board-dependent.",
+   "evi": "activist \u00b7 real pop, fades",
+   "detail": {
+    "kicker": "EDGAR \u00b7 SC 13D \u00b7 ACTIVIST",
+    "title": "MKL \u00b7 MARKEL GROUP INC.",
+    "sub": "MARKEL GROUP INC. \u00b7 amendment (accumulation) \u00b7 2026-11-13",
+    "sections": [
+     {
+      "h": "Read",
+      "p": "A 13D (not a passive 13G) puts an activist on the register with stated intent. Typical playbook: cost cuts, capital return, a strategic review, or a sale."
+     }
+    ],
+    "pri": "Potential outcome: initial pop, then path-dependent on the board's response; the documented activist premium fades without a catalyst."
+   },
+   "fit": {
+    "with": [
+     "benchmark",
+     "blackstone",
+     "broad",
+     "bigbrother",
+     "blue"
+    ],
+    "against": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
+    ],
+    "na": [
+     "apac",
+     "ballast",
+     "bands",
+     "bargain",
+     "barrel"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "a1598fcd18b95568208b"
+  },
+  {
    "sender": "FED",
    "chip": "POLICY \u00b7 FED",
    "tkr": "FED",
@@ -281,7 +277,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
     "observed_at": "2026-11-12T18:30:00+00:00",
-    "retrieved_at": "2026-11-16T07:05:04+00:00"
+    "retrieved_at": "2026-11-16T16:56:40+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
