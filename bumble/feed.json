@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-11-17T02:54:16+00:00",
+ "generated_at": "2026-11-17T08:42:39+00:00",
  "count": 6,
  "categories": {
   "equities": 4,
@@ -170,46 +170,46 @@
   {
    "sender": "EDGAR",
    "chip": "EDGAR \u00b7 4",
-   "tkr": "CON",
-   "cls": "sell",
+   "tkr": "HAWK",
+   "cls": "buy",
    "category": "equities",
    "date": "November 16, 2026",
    "ts": "2026-11-16",
    "time": "11-16",
-   "head": "4 insiders sold $5,286,438 open-market",
-   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
+   "head": "4 insiders bought $59,525 open-market incl. the CFO",
+   "note": "Cluster buys skew bullish; strongest when the CFO or CEO leads.",
    "evi": "insider cluster \u00b7 modest documented edge",
    "detail": {
     "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
-    "title": "CON \u00b7 4 insiders sell $5,286,438",
-    "sub": "Concentra Group Holdings Parent, Inc.  (CIK 0002014596) \u00b7 open-market P/S \u00b7 filed 2026-11-16",
+    "title": "HAWK \u00b7 4 insiders buy $59,525",
+    "sub": "HawkEye 360, Inc.  (CIK 0001750704) \u00b7 open-market P/S \u00b7 filed 2026-11-16",
     "sections": [
      {
       "h": "Who",
       "list": [
-       "Newton William Keith (Dir) $2,942,778",
-       "Conser Jonathan P. (See Remarks) $782,160",
-       "Devasia Thomas A. (See Remarks) $780,977",
-       "Gilbert Greg M. (See Remarks) $780,523"
+       "Serafini John Sheldon (Dir/President and CEO) $24,620",
+       "Probert Todd (Chief Operating Officer) $14,963",
+       "Searle Craig Chih-Meng (Chief Financial Officer) $10,001",
+       "Fox Alex J (Pres, HawkEye 360 Int'l) $9,941"
       ]
      }
     ],
-    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
+    "pri": "Potential outcome: mild positive drift; size as a tilt, not a thesis. Confirm the buys continue."
    },
    "fit": {
     "with": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "against": [
      "boom",
      "broad",
      "bull",
      "benchmark",
      "blackstone"
+    ],
+    "against": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
     ],
     "na": [
      "apac",
@@ -218,9 +218,9 @@
      "bargain",
      "barrel"
     ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "cc07dccc0be39d9c6026"
+   "id": "2dcae7a1c8f4aaed8bad"
   },
   {
    "sender": "FED",
@@ -238,7 +238,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
     "observed_at": "2026-11-13T21:15:00+00:00",
-    "retrieved_at": "2026-11-17T02:55:10+00:00"
+    "retrieved_at": "2026-11-17T08:43:52+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
@@ -288,7 +288,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
     "observed_at": "2026-11-12T18:30:00+00:00",
-    "retrieved_at": "2026-11-17T02:55:10+00:00"
+    "retrieved_at": "2026-11-17T08:43:52+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
