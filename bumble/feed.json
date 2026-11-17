@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-11-16T18:28:26+00:00",
+ "generated_at": "2026-11-17T00:35:48+00:00",
  "count": 6,
  "categories": {
   "equities": 4,
@@ -12,19 +12,19 @@
    "chip": "TAPE",
    "tkr": "NCT",
    "cls": "watch",
-   "pct": "+37%",
+   "pct": "+44%",
    "pdir": "up",
    "category": "equities",
-   "date": "November 16, 2026",
-   "ts": "2026-11-16T23:58",
+   "date": "November 17, 2026",
+   "ts": "2026-11-17T23:58",
    "time": "today",
-   "head": "Top gainer: +37% to $8.52",
+   "head": "Top gainer: +44% to $8.96",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "NCT \u00b7 +37% to $8.52",
-    "sub": "top gainer \u00b7 November 16, 2026",
+    "title": "NCT \u00b7 +44% to $8.96",
+    "sub": "top gainer \u00b7 November 17, 2026",
     "sections": [
      {
       "h": "Read",
@@ -57,7 +57,115 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "a7d55df88ca7ac1355c2"
+   "id": "69529c69f4144b1aa756"
+  },
+  {
+   "sender": "TAPE",
+   "chip": "TAPE",
+   "tkr": "BGIN",
+   "cls": "watch",
+   "pct": "+35%",
+   "pdir": "up",
+   "category": "equities",
+   "date": "November 17, 2026",
+   "ts": "2026-11-17T23:58",
+   "time": "today",
+   "head": "Top gainer: +35% to $5.24",
+   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
+   "evi": "unusual activity \u00b7 unconfirmed",
+   "detail": {
+    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
+    "title": "BGIN \u00b7 +35% to $5.24",
+    "sub": "top gainer \u00b7 November 17, 2026",
+    "sections": [
+     {
+      "h": "Read",
+      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
+     }
+    ],
+    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
+   },
+   "fit": {
+    "with": [
+     "boom",
+     "broad",
+     "bull",
+     "benchmark",
+     "blackstone"
+    ],
+    "against": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
+    ],
+    "na": [
+     "apac",
+     "ballast",
+     "bands",
+     "bargain",
+     "barrel"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "28686f838027eb8717a6"
+  },
+  {
+   "sender": "EDGAR",
+   "chip": "EDGAR \u00b7 4",
+   "tkr": "ADIG",
+   "cls": "buy",
+   "category": "equities",
+   "date": "November 16, 2026",
+   "ts": "2026-11-16",
+   "time": "11-16",
+   "head": "5 insiders bought $325,603 open-market incl. the CFO",
+   "note": "Cluster buys skew bullish; strongest when the CFO or CEO leads.",
+   "evi": "insider cluster \u00b7 modest documented edge",
+   "detail": {
+    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
+    "title": "ADIG \u00b7 5 insiders buy $325,603",
+    "sub": "ADI GLOBAL DISTRIBUTION INC.  (CIK 0002105139) \u00b7 open-market P/S \u00b7 filed 2026-11-16",
+    "sections": [
+     {
+      "h": "Who",
+      "list": [
+       "Aarnes Robert B (Dir/President and CEO) $100,025",
+       "Carlet Michael (Executive VP, CFO) $99,896",
+       "Copeland Alicia Crispin (Executive VP and COO) $50,550",
+       "Lane Jeannine J (Exec. VP, GC, Corp. Sec. & CCO) $50,052",
+       "Cardazzi Marco (Executive VP and CMO) $25,080"
+      ]
+     }
+    ],
+    "pri": "Potential outcome: mild positive drift; size as a tilt, not a thesis. Confirm the buys continue."
+   },
+   "fit": {
+    "with": [
+     "boom",
+     "broad",
+     "bull",
+     "benchmark",
+     "blackstone"
+    ],
+    "against": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
+    ],
+    "na": [
+     "apac",
+     "ballast",
+     "bands",
+     "bargain",
+     "barrel"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "2e10face25297d0349fc"
   },
   {
    "sender": "FED",
@@ -75,7 +183,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
     "observed_at": "2026-11-13T21:15:00+00:00",
-    "retrieved_at": "2026-11-16T18:30:01+00:00"
+    "retrieved_at": "2026-11-17T00:38:02+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
@@ -160,106 +268,6 @@
    "id": "35bed7eefc528c95f5e1"
   },
   {
-   "sender": "EDGAR",
-   "chip": "EDGAR \u00b7 13D/A",
-   "tkr": "MKL",
-   "cls": "buy",
-   "category": "equities",
-   "date": "November 13, 2026",
-   "ts": "2026-11-13",
-   "time": "11-13",
-   "head": "MARKEL GROUP INC. adds to a stake (accumulation)",
-   "note": "13D signals intent to influence: a board push, capital return, or a sale. Announcement pop, then board-dependent.",
-   "evi": "activist \u00b7 real pop, fades",
-   "detail": {
-    "kicker": "EDGAR \u00b7 SC 13D \u00b7 ACTIVIST",
-    "title": "MKL \u00b7 MARKEL GROUP INC.",
-    "sub": "MARKEL GROUP INC. \u00b7 amendment (accumulation) \u00b7 2026-11-13",
-    "sections": [
-     {
-      "h": "Read",
-      "p": "A 13D (not a passive 13G) puts an activist on the register with stated intent. Typical playbook: cost cuts, capital return, a strategic review, or a sale."
-     }
-    ],
-    "pri": "Potential outcome: initial pop, then path-dependent on the board's response; the documented activist premium fades without a catalyst."
-   },
-   "fit": {
-    "with": [
-     "benchmark",
-     "blackstone",
-     "broad",
-     "bigbrother",
-     "blue"
-    ],
-    "against": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "na": [
-     "apac",
-     "ballast",
-     "bands",
-     "bargain",
-     "barrel"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "a1598fcd18b95568208b"
-  },
-  {
-   "sender": "EDGAR",
-   "chip": "EDGAR \u00b7 13D/A",
-   "tkr": "FMCQF",
-   "cls": "buy",
-   "category": "equities",
-   "date": "November 13, 2026",
-   "ts": "2026-11-13",
-   "time": "11-13",
-   "head": "Fresenius SE & Co. KGaA adds to a stake (accumulation)",
-   "note": "13D signals intent to influence: a board push, capital return, or a sale. Announcement pop, then board-dependent.",
-   "evi": "activist \u00b7 real pop, fades",
-   "detail": {
-    "kicker": "EDGAR \u00b7 SC 13D \u00b7 ACTIVIST",
-    "title": "FMCQF \u00b7 Fresenius SE & Co. KGaA",
-    "sub": "Fresenius Medical Care AG \u00b7 amendment (accumulation) \u00b7 2026-11-13",
-    "sections": [
-     {
-      "h": "Read",
-      "p": "A 13D (not a passive 13G) puts an activist on the register with stated intent. Typical playbook: cost cuts, capital return, a strategic review, or a sale."
-     }
-    ],
-    "pri": "Potential outcome: initial pop, then path-dependent on the board's response; the documented activist premium fades without a catalyst."
-   },
-   "fit": {
-    "with": [
-     "benchmark",
-     "blackstone",
-     "broad",
-     "bigbrother",
-     "blue"
-    ],
-    "against": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "na": [
-     "apac",
-     "ballast",
-     "bands",
-     "bargain",
-     "barrel"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "eee276a57562f49b4d80"
-  },
-  {
    "sender": "FED",
    "chip": "POLICY \u00b7 FED",
    "tkr": "FED",
@@ -275,7 +283,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
     "observed_at": "2026-11-12T18:30:00+00:00",
-    "retrieved_at": "2026-11-16T18:30:01+00:00"
+    "retrieved_at": "2026-11-17T00:38:02+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
