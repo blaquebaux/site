@@ -2,6 +2,63 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-11-18-morning",
+      "kind": "morning",
+      "status": "archived-unverified",
+      "title": "Nvidia Guidance Reopens the AI Trade; Financing Test Remains",
+      "summary": "Nvidia's above-consensus revenue outlook lifted U.S. technology futures after Tuesday's selloff, but the Fed's rate path and AI infrastructure financing remain unresolved. Verification pending: source-attributed premarket observations, not live quotes.",
+      "published_at": "2026-11-18T08:04:50-05:00",
+      "observed_at": "2026-11-18T06:47:00-05:00",
+      "edition_date": "2026-11-18",
+      "reviewed_by": "BLAQUE BAUX research desk; source verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What changed: observed",
+          "paragraphs": [
+            "At 6:47 a.m. ET, Reuters reported Nasdaq 100 futures up 0.90%, S&P 500 futures up 0.41%, and Dow futures up 0.11%. These are premarket futures, not cash-index returns.",
+            "Nvidia forecast fourth-quarter revenue of $130 billion, plus or minus 3%, versus an LSEG-compiled analyst estimate of $125.25 billion. Its shares rose 2.7% premarket. AMD gained 1.9%, Broadcom 2.2%, Micron 2.7%, CoreWeave 4.4%, and Nebius 6.4% in the same Reuters report.",
+            "Reuters reported that markets were nearly fully pricing a 25-basis-point December Federal Reserve increase; October FOMC minutes are due later Wednesday. Anthropic's IPO pricing is also expected later Wednesday, with a proposed valuation as high as $1.4 trillion.",
+            "Contemporaneous, synchronized Treasury yields, corporate credit spreads, CDS, VIX and commodity quotes were not independently verified at the 6:47 a.m. futures snapshot; no figures are inferred."
+          ]
+        },
+        {
+          "heading": "What mattered: interpretation",
+          "paragraphs": [
+            "The key reversal from Tuesday afternoon is stronger Nvidia guidance and a broad premarket recovery among chipmakers and data-center operators. It improves evidence for near-term equipment demand but does not establish stronger cash conversion or lower refinancing premiums at leveraged customers.",
+            "Anthropic's pricing will test equity investors' willingness to finance AI applications, a different question from whether infrastructure borrowers can service debt. Fed minutes may alter the discount-rate backdrop even if AI revenue expectations remain resilient."
+          ]
+        },
+        {
+          "heading": "What we are watching",
+          "list": [
+            "Whether the futures rebound survives the cash open and extends beyond AI-linked shares.",
+            "October FOMC minutes, Treasury yields and investment-grade/high-yield spreads; distinguish benchmark-rate relief from issuer-specific credit relief.",
+            "Anthropic IPO pricing, demand and valuation; compare investor appetite with cash-flow and financing obligations.",
+            "Nvidia's order visibility, geographic exposure, customer concentration and suppliers' financing commitments.",
+            "Oil, dollar and inflation expectations if fresh synchronized quotes become available."
+          ]
+        },
+        {
+          "heading": "Where we see things going",
+          "paragraphs": [
+            "If Nvidia's forecast is corroborated by customer spending and credit spreads stay contained, selective stabilization becomes more plausible. If higher rates or borrower premiums overwhelm demand growth, infrastructure operators may lag cash-generative suppliers. Neither conditional scenario justifies a numerical probability from this snapshot."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: Stronger chip guidance helps the revenue side of the AI equation; the financing side still requires proof from borrower spreads, utilization and cash conversion.",
+      "sources": [
+        {
+          "label": "Reuters, November 18: Nasdaq futures rise as Nvidia forecast eases AI concerns",
+          "url": "https://www.reuters.com/business/nasdaq-futures-jump-nvidia-forecast-lifts-ai-trade-ahead-anthropic-pricing-2026-11-18/"
+        },
+        {
+          "label": "Reuters, November 18: Global stocks and Anthropic IPO context",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-11-18/"
+        }
+      ]
+    },
+    {
       "id": "2026-11-17-afternoon",
       "kind": "afternoon",
       "status": "archived-unverified",
