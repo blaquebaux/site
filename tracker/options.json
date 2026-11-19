@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-18T21:53:58.115Z",
+  "updatedAt": "2026-11-19T03:20:42.044Z",
   "providerOrder": [
     "Nasdaq",
     "Yahoo Finance"
@@ -7,30 +7,12 @@
   "chains": [
     {
       "symbol": "SPY",
-      "underlyingPrice": 730.25,
+      "underlyingPrice": 732.2,
       "source": "Nasdaq",
       "expirations": [
         {
           "date": "2026-11-18",
           "calls": [
-            {
-              "strike": 717,
-              "lastPrice": 12.76,
-              "bid": 13.01,
-              "ask": 13.17,
-              "volume": 1439,
-              "openInterest": 67,
-              "inTheMoney": true
-            },
-            {
-              "strike": 718,
-              "lastPrice": 12.16,
-              "bid": 12.01,
-              "ask": 12.17,
-              "volume": 1918,
-              "openInterest": 37,
-              "inTheMoney": true
-            },
             {
               "strike": 719,
               "lastPrice": 11.51,
@@ -146,7 +128,7 @@
               "ask": 0.08,
               "volume": 376208,
               "openInterest": 2550,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 732,
@@ -155,7 +137,7 @@
               "ask": 0.02,
               "volume": 416109,
               "openInterest": 3978,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 733,
@@ -264,27 +246,27 @@
               "volume": 101966,
               "openInterest": 12645,
               "inTheMoney": false
+            },
+            {
+              "strike": 745,
+              "lastPrice": 0.01,
+              "bid": null,
+              "ask": 0.01,
+              "volume": 59601,
+              "openInterest": 9477,
+              "inTheMoney": false
+            },
+            {
+              "strike": 746,
+              "lastPrice": 0.01,
+              "bid": null,
+              "ask": 0.01,
+              "volume": 35425,
+              "openInterest": 4403,
+              "inTheMoney": false
             }
           ],
           "puts": [
-            {
-              "strike": 717,
-              "lastPrice": 0.01,
-              "bid": null,
-              "ask": 0.01,
-              "volume": 38003,
-              "openInterest": 2304,
-              "inTheMoney": false
-            },
-            {
-              "strike": 718,
-              "lastPrice": 0.01,
-              "bid": null,
-              "ask": 0.01,
-              "volume": 74522,
-              "openInterest": 9701,
-              "inTheMoney": false
-            },
             {
               "strike": 719,
               "lastPrice": 0.01,
@@ -400,7 +382,7 @@
               "ask": 0.97,
               "volume": 389510,
               "openInterest": 5041,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 732,
@@ -409,7 +391,7 @@
               "ask": 1.91,
               "volume": 308630,
               "openInterest": 3282,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 733,
@@ -518,30 +500,30 @@
               "volume": 1985,
               "openInterest": 1540,
               "inTheMoney": true
+            },
+            {
+              "strike": 745,
+              "lastPrice": 14.55,
+              "bid": 14.84,
+              "ask": 14.95,
+              "volume": 2295,
+              "openInterest": 1730,
+              "inTheMoney": true
+            },
+            {
+              "strike": 746,
+              "lastPrice": 15.81,
+              "bid": 15.84,
+              "ask": 15.99,
+              "volume": 1381,
+              "openInterest": 811,
+              "inTheMoney": true
             }
           ]
         },
         {
           "date": "2026-11-19",
           "calls": [
-            {
-              "strike": 717,
-              "lastPrice": 14,
-              "bid": 13.81,
-              "ask": 13.91,
-              "volume": 73,
-              "openInterest": 14,
-              "inTheMoney": true
-            },
-            {
-              "strike": 718,
-              "lastPrice": 12.92,
-              "bid": 12.92,
-              "ask": 13.02,
-              "volume": 106,
-              "openInterest": 57,
-              "inTheMoney": true
-            },
             {
               "strike": 719,
               "lastPrice": 12.05,
@@ -657,7 +639,7 @@
               "ask": 3.76,
               "volume": 33237,
               "openInterest": 762,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 732,
@@ -666,7 +648,7 @@
               "ask": 3.27,
               "volume": 27634,
               "openInterest": 890,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 733,
@@ -775,27 +757,27 @@
               "volume": 12671,
               "openInterest": 819,
               "inTheMoney": false
+            },
+            {
+              "strike": 745,
+              "lastPrice": 0.22,
+              "bid": 0.22,
+              "ask": 0.23,
+              "volume": 20432,
+              "openInterest": 3750,
+              "inTheMoney": false
+            },
+            {
+              "strike": 746,
+              "lastPrice": 0.18,
+              "bid": 0.17,
+              "ask": 0.18,
+              "volume": 10289,
+              "openInterest": 557,
+              "inTheMoney": false
             }
           ],
           "puts": [
-            {
-              "strike": 717,
-              "lastPrice": 0.61,
-              "bid": 0.61,
-              "ask": 0.63,
-              "volume": 8968,
-              "openInterest": 2598,
-              "inTheMoney": false
-            },
-            {
-              "strike": 718,
-              "lastPrice": 0.72,
-              "bid": 0.72,
-              "ask": 0.73,
-              "volume": 10824,
-              "openInterest": 1259,
-              "inTheMoney": false
-            },
             {
               "strike": 719,
               "lastPrice": 0.85,
@@ -911,7 +893,7 @@
               "ask": 4.52,
               "volume": 33362,
               "openInterest": 1434,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 732,
@@ -920,7 +902,7 @@
               "ask": 5.05,
               "volume": 27198,
               "openInterest": 885,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 733,
@@ -1029,30 +1011,30 @@
               "volume": 367,
               "openInterest": 1228,
               "inTheMoney": true
+            },
+            {
+              "strike": 745,
+              "lastPrice": 14.98,
+              "bid": 14.76,
+              "ask": 15.57,
+              "volume": 339,
+              "openInterest": 1435,
+              "inTheMoney": true
+            },
+            {
+              "strike": 746,
+              "lastPrice": 16.11,
+              "bid": 15.73,
+              "ask": 16.1,
+              "volume": 304,
+              "openInterest": 413,
+              "inTheMoney": true
             }
           ]
         },
         {
           "date": "2026-11-20",
           "calls": [
-            {
-              "strike": 717,
-              "lastPrice": 15.21,
-              "bid": 15.17,
-              "ask": 15.37,
-              "volume": 35,
-              "openInterest": 340,
-              "inTheMoney": true
-            },
-            {
-              "strike": 718,
-              "lastPrice": 17.83,
-              "bid": 14.34,
-              "ask": 14.54,
-              "volume": 11,
-              "openInterest": 85,
-              "inTheMoney": true
-            },
             {
               "strike": 719,
               "lastPrice": 14.15,
@@ -1168,7 +1150,7 @@
               "ask": 5.44,
               "volume": 8862,
               "openInterest": 1542,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 732,
@@ -1177,7 +1159,7 @@
               "ask": 4.93,
               "volume": 13010,
               "openInterest": 2204,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 733,
@@ -1286,27 +1268,27 @@
               "volume": 3867,
               "openInterest": 1986,
               "inTheMoney": false
+            },
+            {
+              "strike": 745,
+              "lastPrice": 0.84,
+              "bid": 0.83,
+              "ask": 0.86,
+              "volume": 14110,
+              "openInterest": 10472,
+              "inTheMoney": false
+            },
+            {
+              "strike": 746,
+              "lastPrice": 0.7,
+              "bid": 0.7,
+              "ask": 0.72,
+              "volume": 5414,
+              "openInterest": 1988,
+              "inTheMoney": false
             }
           ],
           "puts": [
-            {
-              "strike": 717,
-              "lastPrice": 1.77,
-              "bid": 1.72,
-              "ask": 1.76,
-              "volume": 7323,
-              "openInterest": 5253,
-              "inTheMoney": false
-            },
-            {
-              "strike": 718,
-              "lastPrice": 1.94,
-              "bid": 1.89,
-              "ask": 1.92,
-              "volume": 26427,
-              "openInterest": 35198,
-              "inTheMoney": false
-            },
             {
               "strike": 719,
               "lastPrice": 2.08,
@@ -1422,7 +1404,7 @@
               "ask": 5.94,
               "volume": 7015,
               "openInterest": 5513,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 732,
@@ -1431,7 +1413,7 @@
               "ask": 6.43,
               "volume": 7589,
               "openInterest": 17081,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 733,
@@ -1540,6 +1522,24 @@
               "volume": 290,
               "openInterest": 4598,
               "inTheMoney": true
+            },
+            {
+              "strike": 745,
+              "lastPrice": 15.67,
+              "bid": 15.38,
+              "ask": 15.52,
+              "volume": 9034,
+              "openInterest": 31421,
+              "inTheMoney": true
+            },
+            {
+              "strike": 746,
+              "lastPrice": 16.24,
+              "bid": 16.23,
+              "ask": 16.45,
+              "volume": 461,
+              "openInterest": 2630,
+              "inTheMoney": true
             }
           ]
         }
@@ -1547,12 +1547,39 @@
     },
     {
       "symbol": "QQQ",
-      "underlyingPrice": 659.51,
+      "underlyingPrice": 656.95,
       "source": "Nasdaq",
       "expirations": [
         {
           "date": "2026-11-18",
           "calls": [
+            {
+              "strike": 643,
+              "lastPrice": 16.53,
+              "bid": 14.16,
+              "ask": 18.31,
+              "volume": 378,
+              "openInterest": 100,
+              "inTheMoney": true
+            },
+            {
+              "strike": 644,
+              "lastPrice": 15.32,
+              "bid": 13.08,
+              "ask": 16.99,
+              "volume": 313,
+              "openInterest": 167,
+              "inTheMoney": true
+            },
+            {
+              "strike": 645,
+              "lastPrice": 15.02,
+              "bid": 12.22,
+              "ask": 16.28,
+              "volume": 871,
+              "openInterest": 136,
+              "inTheMoney": true
+            },
             {
               "strike": 646,
               "lastPrice": 14.39,
@@ -1659,7 +1686,7 @@
               "ask": 2.96,
               "volume": 90832,
               "openInterest": 1336,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 658,
@@ -1668,7 +1695,7 @@
               "ask": 1.9,
               "volume": 163571,
               "openInterest": 1222,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 659,
@@ -1677,7 +1704,7 @@
               "ask": 0.83,
               "volume": 216765,
               "openInterest": 1045,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 660,
@@ -1777,36 +1804,36 @@
               "volume": 116836,
               "openInterest": 7307,
               "inTheMoney": false
-            },
-            {
-              "strike": 671,
-              "lastPrice": 0.01,
-              "bid": null,
-              "ask": 0.01,
-              "volume": 45967,
-              "openInterest": 1835,
-              "inTheMoney": false
-            },
-            {
-              "strike": 672,
-              "lastPrice": 0.01,
-              "bid": null,
-              "ask": 0.01,
-              "volume": 19362,
-              "openInterest": 2042,
-              "inTheMoney": false
-            },
-            {
-              "strike": 673,
-              "lastPrice": 0.01,
-              "bid": null,
-              "ask": 0.01,
-              "volume": 21590,
-              "openInterest": 1225,
-              "inTheMoney": false
             }
           ],
           "puts": [
+            {
+              "strike": 643,
+              "lastPrice": 0.01,
+              "bid": null,
+              "ask": 0.01,
+              "volume": 27693,
+              "openInterest": 511,
+              "inTheMoney": false
+            },
+            {
+              "strike": 644,
+              "lastPrice": 0.01,
+              "bid": null,
+              "ask": 0.01,
+              "volume": 38177,
+              "openInterest": 736,
+              "inTheMoney": false
+            },
+            {
+              "strike": 645,
+              "lastPrice": 0.01,
+              "bid": null,
+              "ask": 0.01,
+              "volume": 67230,
+              "openInterest": 3235,
+              "inTheMoney": false
+            },
             {
               "strike": 646,
               "lastPrice": 0.01,
@@ -1913,7 +1940,7 @@
               "ask": 0.05,
               "volume": 229221,
               "openInterest": 1151,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 658,
@@ -1922,7 +1949,7 @@
               "ask": 0.08,
               "volume": 247731,
               "openInterest": 681,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 659,
@@ -1931,7 +1958,7 @@
               "ask": 0.26,
               "volume": 192241,
               "openInterest": 915,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 660,
@@ -2031,39 +2058,39 @@
               "volume": 2832,
               "openInterest": 1535,
               "inTheMoney": true
-            },
-            {
-              "strike": 671,
-              "lastPrice": 11.15,
-              "bid": 10.03,
-              "ask": 13.94,
-              "volume": 997,
-              "openInterest": 269,
-              "inTheMoney": true
-            },
-            {
-              "strike": 672,
-              "lastPrice": 13.27,
-              "bid": 10.89,
-              "ask": 14.94,
-              "volume": 438,
-              "openInterest": 246,
-              "inTheMoney": true
-            },
-            {
-              "strike": 673,
-              "lastPrice": 14.07,
-              "bid": 11.99,
-              "ask": 15.94,
-              "volume": 302,
-              "openInterest": 237,
-              "inTheMoney": true
             }
           ]
         },
         {
           "date": "2026-11-19",
           "calls": [
+            {
+              "strike": 643,
+              "lastPrice": 17.36,
+              "bid": 17.8,
+              "ask": 18.06,
+              "volume": 19,
+              "openInterest": 17,
+              "inTheMoney": true
+            },
+            {
+              "strike": 644,
+              "lastPrice": 18.61,
+              "bid": 16.92,
+              "ask": 17.22,
+              "volume": 47,
+              "openInterest": 25,
+              "inTheMoney": true
+            },
+            {
+              "strike": 645,
+              "lastPrice": 15.91,
+              "bid": 16.08,
+              "ask": 16.36,
+              "volume": 128,
+              "openInterest": 66,
+              "inTheMoney": true
+            },
             {
               "strike": 646,
               "lastPrice": 15.45,
@@ -2170,7 +2197,7 @@
               "ask": 7.62,
               "volume": 10333,
               "openInterest": 313,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 658,
@@ -2179,7 +2206,7 @@
               "ask": 7.03,
               "volume": 14352,
               "openInterest": 167,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 659,
@@ -2188,7 +2215,7 @@
               "ask": 6.46,
               "volume": 18035,
               "openInterest": 293,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 660,
@@ -2288,36 +2315,36 @@
               "volume": 18641,
               "openInterest": 1413,
               "inTheMoney": false
-            },
-            {
-              "strike": 671,
-              "lastPrice": 1.77,
-              "bid": 1.68,
-              "ask": 1.76,
-              "volume": 4217,
-              "openInterest": 749,
-              "inTheMoney": false
-            },
-            {
-              "strike": 672,
-              "lastPrice": 1.48,
-              "bid": 1.46,
-              "ask": 1.52,
-              "volume": 5495,
-              "openInterest": 430,
-              "inTheMoney": false
-            },
-            {
-              "strike": 673,
-              "lastPrice": 1.31,
-              "bid": 1.28,
-              "ask": 1.33,
-              "volume": 4075,
-              "openInterest": 172,
-              "inTheMoney": false
             }
           ],
           "puts": [
+            {
+              "strike": 643,
+              "lastPrice": 1.35,
+              "bid": 1.27,
+              "ask": 1.32,
+              "volume": 3504,
+              "openInterest": 478,
+              "inTheMoney": false
+            },
+            {
+              "strike": 644,
+              "lastPrice": 1.5,
+              "bid": 1.41,
+              "ask": 1.47,
+              "volume": 2986,
+              "openInterest": 718,
+              "inTheMoney": false
+            },
+            {
+              "strike": 645,
+              "lastPrice": 1.59,
+              "bid": 1.59,
+              "ask": 1.63,
+              "volume": 11757,
+              "openInterest": 1613,
+              "inTheMoney": false
+            },
             {
               "strike": 646,
               "lastPrice": 1.77,
@@ -2424,7 +2451,7 @@
               "ask": 4.93,
               "volume": 14340,
               "openInterest": 348,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 658,
@@ -2433,7 +2460,7 @@
               "ask": 5.35,
               "volume": 15640,
               "openInterest": 404,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 659,
@@ -2442,7 +2469,7 @@
               "ask": 5.83,
               "volume": 15130,
               "openInterest": 417,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 660,
@@ -2542,39 +2569,39 @@
               "volume": 1050,
               "openInterest": 918,
               "inTheMoney": true
-            },
-            {
-              "strike": 671,
-              "lastPrice": 13.08,
-              "bid": 12.92,
-              "ask": 13.22,
-              "volume": 156,
-              "openInterest": 457,
-              "inTheMoney": true
-            },
-            {
-              "strike": 672,
-              "lastPrice": 14.79,
-              "bid": 13.71,
-              "ask": 14.01,
-              "volume": 44,
-              "openInterest": 243,
-              "inTheMoney": true
-            },
-            {
-              "strike": 673,
-              "lastPrice": 14.86,
-              "bid": 14.53,
-              "ask": 14.82,
-              "volume": 119,
-              "openInterest": 349,
-              "inTheMoney": true
             }
           ]
         },
         {
           "date": "2026-11-20",
           "calls": [
+            {
+              "strike": 643,
+              "lastPrice": 19.71,
+              "bid": 19.71,
+              "ask": 20.37,
+              "volume": 16,
+              "openInterest": 83,
+              "inTheMoney": true
+            },
+            {
+              "strike": 644,
+              "lastPrice": 20,
+              "bid": 18.92,
+              "ask": 19.57,
+              "volume": 14,
+              "openInterest": 162,
+              "inTheMoney": true
+            },
+            {
+              "strike": 645,
+              "lastPrice": 18.28,
+              "bid": 18.14,
+              "ask": 18.79,
+              "volume": 452,
+              "openInterest": 1337,
+              "inTheMoney": true
+            },
             {
               "strike": 646,
               "lastPrice": 16.96,
@@ -2681,7 +2708,7 @@
               "ask": 10.16,
               "volume": 3504,
               "openInterest": 330,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 658,
@@ -2690,7 +2717,7 @@
               "ask": 9.58,
               "volume": 3601,
               "openInterest": 635,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 659,
@@ -2699,7 +2726,7 @@
               "ask": 8.95,
               "volume": 4115,
               "openInterest": 594,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 660,
@@ -2799,36 +2826,36 @@
               "volume": 19379,
               "openInterest": 22574,
               "inTheMoney": false
-            },
-            {
-              "strike": 671,
-              "lastPrice": 3.71,
-              "bid": 3.65,
-              "ask": 3.76,
-              "volume": 1186,
-              "openInterest": 1970,
-              "inTheMoney": false
-            },
-            {
-              "strike": 672,
-              "lastPrice": 3.4,
-              "bid": 3.34,
-              "ask": 3.44,
-              "volume": 1171,
-              "openInterest": 1429,
-              "inTheMoney": false
-            },
-            {
-              "strike": 673,
-              "lastPrice": 3.14,
-              "bid": 3.06,
-              "ask": 3.16,
-              "volume": 1612,
-              "openInterest": 1820,
-              "inTheMoney": false
             }
           ],
           "puts": [
+            {
+              "strike": 643,
+              "lastPrice": 3.22,
+              "bid": 3.04,
+              "ask": 3.1,
+              "volume": 2330,
+              "openInterest": 678,
+              "inTheMoney": false
+            },
+            {
+              "strike": 644,
+              "lastPrice": 3.32,
+              "bid": 3.24,
+              "ask": 3.31,
+              "volume": 1101,
+              "openInterest": 1014,
+              "inTheMoney": false
+            },
+            {
+              "strike": 645,
+              "lastPrice": 3.5,
+              "bid": 3.43,
+              "ask": 3.53,
+              "volume": 11026,
+              "openInterest": 13281,
+              "inTheMoney": false
+            },
             {
               "strike": 646,
               "lastPrice": 3.74,
@@ -2935,7 +2962,7 @@
               "ask": 7.18,
               "volume": 4373,
               "openInterest": 804,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 658,
@@ -2944,7 +2971,7 @@
               "ask": 7.6,
               "volume": 5781,
               "openInterest": 2753,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 659,
@@ -2953,7 +2980,7 @@
               "ask": 8.15,
               "volume": 4043,
               "openInterest": 928,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 660,
@@ -3053,33 +3080,6 @@
               "volume": 3092,
               "openInterest": 30827,
               "inTheMoney": true
-            },
-            {
-              "strike": 671,
-              "lastPrice": 14.33,
-              "bid": 14.45,
-              "ask": 15.13,
-              "volume": 46,
-              "openInterest": 1204,
-              "inTheMoney": true
-            },
-            {
-              "strike": 672,
-              "lastPrice": 15,
-              "bid": 15.4,
-              "ask": 15.93,
-              "volume": 100,
-              "openInterest": 1997,
-              "inTheMoney": true
-            },
-            {
-              "strike": 673,
-              "lastPrice": 16.38,
-              "bid": 15.93,
-              "ask": 16.66,
-              "volume": 87,
-              "openInterest": 2930,
-              "inTheMoney": true
             }
           ]
         }
@@ -3087,12 +3087,21 @@
     },
     {
       "symbol": "IWM",
-      "underlyingPrice": 270.11,
+      "underlyingPrice": 268.97,
       "source": "Nasdaq",
       "expirations": [
         {
           "date": "2026-11-18",
           "calls": [
+            {
+              "strike": 255,
+              "lastPrice": 18.74,
+              "bid": 14.61,
+              "ask": 15.38,
+              "volume": null,
+              "openInterest": 10,
+              "inTheMoney": true
+            },
             {
               "strike": 257.5,
               "lastPrice": 11.97,
@@ -3208,7 +3217,7 @@
               "ask": 1,
               "volume": 15617,
               "openInterest": 1310,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 270,
@@ -3217,7 +3226,7 @@
               "ask": 0.14,
               "volume": 65448,
               "openInterest": 920,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 271,
@@ -3335,18 +3344,18 @@
               "volume": 14,
               "openInterest": 740,
               "inTheMoney": false
-            },
-            {
-              "strike": 284,
-              "lastPrice": 0.01,
-              "bid": null,
-              "ask": 0.01,
-              "volume": 17,
-              "openInterest": 1592,
-              "inTheMoney": false
             }
           ],
           "puts": [
+            {
+              "strike": 255,
+              "lastPrice": 0.01,
+              "bid": null,
+              "ask": 0.01,
+              "volume": 508,
+              "openInterest": 1036,
+              "inTheMoney": false
+            },
             {
               "strike": 257.5,
               "lastPrice": 0.01,
@@ -3462,7 +3471,7 @@
               "ask": 0.01,
               "volume": 114534,
               "openInterest": 1297,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 270,
@@ -3471,7 +3480,7 @@
               "ask": 0.17,
               "volume": 117063,
               "openInterest": 1360,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 271,
@@ -3589,21 +3598,21 @@
               "volume": 7,
               "openInterest": 3,
               "inTheMoney": true
-            },
-            {
-              "strike": 284,
-              "lastPrice": 12.23,
-              "bid": 13.62,
-              "ask": 14.24,
-              "volume": 27,
-              "openInterest": null,
-              "inTheMoney": true
             }
           ]
         },
         {
           "date": "2026-11-19",
           "calls": [
+            {
+              "strike": 255,
+              "lastPrice": 18.12,
+              "bid": 14.58,
+              "ask": 15.43,
+              "volume": null,
+              "openInterest": 4,
+              "inTheMoney": true
+            },
             {
               "strike": 257.5,
               "lastPrice": 12.77,
@@ -3719,7 +3728,7 @@
               "ask": 2.2,
               "volume": 1917,
               "openInterest": 242,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 270,
@@ -3728,7 +3737,7 @@
               "ask": 1.62,
               "volume": 4098,
               "openInterest": 358,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 271,
@@ -3846,18 +3855,18 @@
               "volume": 58,
               "openInterest": 1027,
               "inTheMoney": false
-            },
-            {
-              "strike": 284,
-              "lastPrice": 0.01,
-              "bid": null,
-              "ask": 0.01,
-              "volume": 61,
-              "openInterest": 1815,
-              "inTheMoney": false
             }
           ],
           "puts": [
+            {
+              "strike": 255,
+              "lastPrice": 0.03,
+              "bid": 0.02,
+              "ask": 0.03,
+              "volume": 1950,
+              "openInterest": 1142,
+              "inTheMoney": false
+            },
             {
               "strike": 257.5,
               "lastPrice": 0.03,
@@ -3973,7 +3982,7 @@
               "ask": 1.21,
               "volume": 5865,
               "openInterest": 501,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 270,
@@ -3982,7 +3991,7 @@
               "ask": 1.63,
               "volume": 8861,
               "openInterest": 2956,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 271,
@@ -4100,21 +4109,30 @@
               "volume": null,
               "openInterest": null,
               "inTheMoney": true
-            },
-            {
-              "strike": 284,
-              "lastPrice": 8.48,
-              "bid": 13.63,
-              "ask": 14.38,
-              "volume": null,
-              "openInterest": 1,
-              "inTheMoney": true
             }
           ]
         },
         {
           "date": "2026-11-20",
           "calls": [
+            {
+              "strike": 255,
+              "lastPrice": 15.71,
+              "bid": 14.76,
+              "ask": 15.59,
+              "volume": 2,
+              "openInterest": 142,
+              "inTheMoney": true
+            },
+            {
+              "strike": 256,
+              "lastPrice": 18.74,
+              "bid": 14.03,
+              "ask": 14.61,
+              "volume": null,
+              "openInterest": 181,
+              "inTheMoney": true
+            },
             {
               "strike": 257,
               "lastPrice": 12.24,
@@ -4230,7 +4248,7 @@
               "ask": 2.83,
               "volume": 1517,
               "openInterest": 1779,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 270,
@@ -4239,7 +4257,7 @@
               "ask": 2.25,
               "volume": 4051,
               "openInterest": 5541,
-              "inTheMoney": true
+              "inTheMoney": false
             },
             {
               "strike": 271,
@@ -4348,27 +4366,27 @@
               "volume": 954,
               "openInterest": 7138,
               "inTheMoney": false
-            },
-            {
-              "strike": 283,
-              "lastPrice": 0.01,
-              "bid": 0.01,
-              "ask": 0.02,
-              "volume": 246,
-              "openInterest": 13930,
-              "inTheMoney": false
-            },
-            {
-              "strike": 284,
-              "lastPrice": 0.01,
-              "bid": 0.01,
-              "ask": 0.02,
-              "volume": 228,
-              "openInterest": 9497,
-              "inTheMoney": false
             }
           ],
           "puts": [
+            {
+              "strike": 255,
+              "lastPrice": 0.11,
+              "bid": 0.1,
+              "ask": 0.11,
+              "volume": 2388,
+              "openInterest": 34008,
+              "inTheMoney": false
+            },
+            {
+              "strike": 256,
+              "lastPrice": 0.13,
+              "bid": 0.11,
+              "ask": 0.13,
+              "volume": 814,
+              "openInterest": 5111,
+              "inTheMoney": false
+            },
             {
               "strike": 257,
               "lastPrice": 0.15,
@@ -4484,7 +4502,7 @@
               "ask": 1.77,
               "volume": 3459,
               "openInterest": 31157,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 270,
@@ -4493,7 +4511,7 @@
               "ask": 2.19,
               "volume": 20225,
               "openInterest": 104586,
-              "inTheMoney": false
+              "inTheMoney": true
             },
             {
               "strike": 271,
@@ -4601,24 +4619,6 @@
               "ask": 12.15,
               "volume": 59,
               "openInterest": 901,
-              "inTheMoney": true
-            },
-            {
-              "strike": 283,
-              "lastPrice": 12.82,
-              "bid": 12.98,
-              "ask": 13.15,
-              "volume": 4,
-              "openInterest": 270,
-              "inTheMoney": true
-            },
-            {
-              "strike": 284,
-              "lastPrice": 15.3,
-              "bid": 13.61,
-              "ask": 14.35,
-              "volume": null,
-              "openInterest": 42,
               "inTheMoney": true
             }
           ]
