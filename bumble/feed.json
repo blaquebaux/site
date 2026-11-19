@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-11-19T14:35:24+00:00",
+ "generated_at": "2026-11-19T22:07:52+00:00",
  "count": 6,
  "categories": {
   "equities": 4,
@@ -10,20 +10,20 @@
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "RRGB",
+   "tkr": "SA",
    "cls": "watch",
-   "pct": "-24%",
+   "pct": "-29%",
    "pdir": "dn",
    "category": "equities",
    "date": "November 19, 2026",
    "ts": "2026-11-19T23:57",
    "time": "today",
-   "head": "Top decliner: -24% to $6.06",
+   "head": "Top decliner: -29% to $18.06",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "RRGB \u00b7 -24% to $6.06",
+    "title": "SA \u00b7 -29% to $18.06",
     "sub": "top decliner \u00b7 November 19, 2026",
     "sections": [
      {
@@ -57,85 +57,84 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "08d1dcd0105320dc3621"
+   "id": "b9ac2cef6cbdfcfd3be3"
   },
   {
-   "sender": "TAPE",
-   "chip": "TAPE",
-   "tkr": "LQDT",
+   "sender": "FED",
+   "chip": "POLICY \u00b7 FED",
+   "tkr": "FED",
+   "category": "policy",
    "cls": "watch",
-   "pct": "-21%",
-   "pdir": "dn",
-   "category": "equities",
    "date": "November 19, 2026",
-   "ts": "2026-11-19T23:57",
-   "time": "today",
-   "head": "Top decliner: -21% to $34.55",
-   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
-   "evi": "unusual activity \u00b7 unconfirmed",
+   "ts": "2026-11-19T16:00:00+00:00",
+   "time": "16:00 UTC",
+   "head": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+   "note": "Official Federal Reserve release; open the source for the complete statement.",
+   "evi": "verified official release \u00b7 no inferred market direction",
+   "provenance": {
+    "provider": "Board of Governors of the Federal Reserve System",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+    "observed_at": "2026-11-19T16:00:00+00:00",
+    "retrieved_at": "2026-11-19T22:09:48+00:00"
+   },
    "detail": {
-    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "LQDT \u00b7 -21% to $34.55",
-    "sub": "top decliner \u00b7 November 19, 2026",
+    "kicker": "FEDERAL RESERVE \u00b7 POLICY",
+    "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+    "sub": "2026-11-19T16:00:00+00:00",
     "sections": [
      {
-      "h": "Read",
-      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
+      "h": "Official source",
+      "p": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm"
      }
     ],
-    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
+    "pri": "Development only; market implications require separate sourced analysis."
    },
    "fit": {
     "with": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
+     "bonds"
     ],
     "against": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
+     "bands",
+     "bide",
+     "bunker"
     ],
     "na": [
      "apac",
-     "ballast",
-     "bands",
-     "bargain",
-     "barrel"
+     "backfill",
+     "backlash",
+     "backsliders",
+     "backwards"
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "913a7182466f22a942d4"
+   "id": "3a945f69de9969fa3276"
   },
   {
-   "sender": "TAPE",
-   "chip": "TAPE",
-   "tkr": "AXTQ",
-   "cls": "watch",
-   "pct": "-20%",
-   "pdir": "dn",
+   "sender": "EDGAR",
+   "chip": "EDGAR \u00b7 4",
+   "tkr": "INTA",
+   "cls": "sell",
    "category": "equities",
    "date": "November 19, 2026",
-   "ts": "2026-11-19T23:57",
-   "time": "today",
-   "head": "Top decliner: -20% to $40.94",
-   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
-   "evi": "unusual activity \u00b7 unconfirmed",
+   "ts": "2026-11-19",
+   "time": "11-19",
+   "head": "2 insiders sold $323,877 open-market",
+   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
+   "evi": "insider cluster \u00b7 modest documented edge",
    "detail": {
-    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "AXTQ \u00b7 -20% to $40.94",
-    "sub": "top decliner \u00b7 November 19, 2026",
+    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
+    "title": "INTA \u00b7 2 insiders sell $323,877",
+    "sub": "Intapp, Inc.  (CIK 0001565687) \u00b7 open-market P/S \u00b7 filed 2026-11-19",
     "sections": [
      {
-      "h": "Read",
-      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
+      "h": "Who",
+      "list": [
+       "Baxter Ralph (Dir) $212,651",
+       "Neble George R (Dir) $111,226"
+      ]
      }
     ],
-    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
+    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
    },
    "fit": {
     "with": [
@@ -161,7 +160,117 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "bc4cc1083dfd292084f7"
+   "id": "74ab6a17cc2290f543c3"
+  },
+  {
+   "sender": "EDGAR",
+   "chip": "EDGAR \u00b7 4",
+   "tkr": "BRZE",
+   "cls": "sell",
+   "category": "equities",
+   "date": "November 19, 2026",
+   "ts": "2026-11-19",
+   "time": "11-19",
+   "head": "4 insiders sold $4,302,700 open-market",
+   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
+   "evi": "insider cluster \u00b7 modest documented edge",
+   "detail": {
+    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
+    "title": "BRZE \u00b7 4 insiders sell $4,302,700",
+    "sub": "Braze, Inc.  (CIK 0001676238) \u00b7 open-market P/S \u00b7 filed 2026-11-19",
+    "sections": [
+     {
+      "h": "Who",
+      "list": [
+       "Magnuson William (Dir/Chief Executive Officer) $2,195,765",
+       "Malik Astha (Chief Business Officer) $1,275,764",
+       "McDonnell Edward M. (Chief Revenue Officer) $730,849",
+       "Malik Pankaj (Chief Accounting Officer) $100,323"
+      ]
+     }
+    ],
+    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
+   },
+   "fit": {
+    "with": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
+    ],
+    "against": [
+     "boom",
+     "broad",
+     "bull",
+     "benchmark",
+     "blackstone"
+    ],
+    "na": [
+     "apac",
+     "ballast",
+     "bands",
+     "bargain",
+     "barrel"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "e27bf3d5eec7b417fb09"
+  },
+  {
+   "sender": "EDGAR",
+   "chip": "EDGAR \u00b7 4",
+   "tkr": "FSLY",
+   "cls": "sell",
+   "category": "equities",
+   "date": "November 19, 2026",
+   "ts": "2026-11-19",
+   "time": "11-19",
+   "head": "4 insiders sold $3,280,497 open-market incl. the CFO",
+   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
+   "evi": "insider cluster \u00b7 modest documented edge",
+   "detail": {
+    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
+    "title": "FSLY \u00b7 4 insiders sell $3,280,497",
+    "sub": "Fastly, Inc.  (CIK 0001517413) \u00b7 open-market P/S \u00b7 filed 2026-11-19",
+    "sections": [
+     {
+      "h": "Who",
+      "list": [
+       "Bergman Artur (Dir/Chief Technology Officer) $1,233,450",
+       "Compton Charles Lacey III (Dir/CEO) $931,841",
+       "WONG RICHARD (CFO) $875,688",
+       "Lovett Scott R. (President, Go to Market) $239,517"
+      ]
+     }
+    ],
+    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
+   },
+   "fit": {
+    "with": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
+    ],
+    "against": [
+     "boom",
+     "broad",
+     "bull",
+     "benchmark",
+     "blackstone"
+    ],
+    "na": [
+     "apac",
+     "ballast",
+     "bands",
+     "bargain",
+     "barrel"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "d62f3487a9c47b1c5dae"
   },
   {
    "sender": "FED",
@@ -179,7 +288,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
     "observed_at": "2026-11-18T19:00:00+00:00",
-    "retrieved_at": "2026-11-19T14:37:46+00:00"
+    "retrieved_at": "2026-11-19T22:09:48+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
@@ -212,109 +321,6 @@
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
    "id": "2ec6f17c067b5486b091"
-  },
-  {
-   "sender": "EDGAR",
-   "chip": "EDGAR \u00b7 4",
-   "tkr": "PCTY",
-   "cls": "sell",
-   "category": "equities",
-   "date": "November 18, 2026",
-   "ts": "2026-11-18",
-   "time": "11-18",
-   "head": "2 insiders sold $6,721,668 open-market incl. the CFO",
-   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
-   "evi": "insider cluster \u00b7 modest documented edge",
-   "detail": {
-    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
-    "title": "PCTY \u00b7 2 insiders sell $6,721,668",
-    "sub": "Paylocity Holding Corp  (CIK 0001591698) \u00b7 open-market P/S \u00b7 filed 2026-11-18",
-    "sections": [
-     {
-      "h": "Who",
-      "list": [
-       "Sarowitz Steven I (Dir/10%) $3,970,992",
-       "Beauchamp Steven R (Dir/Executive Chairman) $2,750,676"
-      ]
-     }
-    ],
-    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
-   },
-   "fit": {
-    "with": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "against": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
-    ],
-    "na": [
-     "apac",
-     "ballast",
-     "bands",
-     "bargain",
-     "barrel"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "c6181f3a487e2f17c6e6"
-  },
-  {
-   "sender": "FED",
-   "chip": "POLICY \u00b7 FED",
-   "tkr": "FED",
-   "category": "policy",
-   "cls": "watch",
-   "date": "November 13, 2026",
-   "ts": "2026-11-13T21:15:00+00:00",
-   "time": "21:15 UTC",
-   "head": "Agencies extend comment period for proposed third-party risk management guidance",
-   "note": "Official Federal Reserve release; open the source for the complete statement.",
-   "evi": "verified official release \u00b7 no inferred market direction",
-   "provenance": {
-    "provider": "Board of Governors of the Federal Reserve System",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
-    "observed_at": "2026-11-13T21:15:00+00:00",
-    "retrieved_at": "2026-11-19T14:37:46+00:00"
-   },
-   "detail": {
-    "kicker": "FEDERAL RESERVE \u00b7 POLICY",
-    "title": "Agencies extend comment period for proposed third-party risk management guidance",
-    "sub": "2026-11-13T21:15:00+00:00",
-    "sections": [
-     {
-      "h": "Official source",
-      "p": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm"
-     }
-    ],
-    "pri": "Development only; market implications require separate sourced analysis."
-   },
-   "fit": {
-    "with": [
-     "bonds"
-    ],
-    "against": [
-     "bands",
-     "bide",
-     "bunker"
-    ],
-    "na": [
-     "apac",
-     "backfill",
-     "backlash",
-     "backsliders",
-     "backwards"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "a59792ef2817130cbce4"
   }
  ]
 }
