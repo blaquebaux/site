@@ -2,6 +2,80 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-11-19-afternoon",
+      "kind": "afternoon",
+      "status": "archived-unverified",
+      "title": "A Record AI IPO Cannot Hold Up the Broader Market",
+      "summary": "Anthropic's record Nasdaq debut opened 34% above its $83 IPO price but quickly surrendered much of that premium, while the S&P 500 fell 1.2% at a 1:43 p.m. ET snapshot. Softer regional factory demand and elevated input-price readings complicate the Fed outlook. Verification pending: source-attributed intraday snapshots, not closing prices or independently verified live quotations.",
+      "published_at": "2026-11-19T15:07:26.708-05:00",
+      "observed_at": "2026-11-19T13:43:00-05:00",
+      "edition_date": "2026-11-19",
+      "reviewed_by": "BLAQUE BAUX automated research desk; independent editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What changed: observed",
+          "paragraphs": [
+            "At 1:43 p.m. ET on Thursday, Associated Press reported the S&P 500 down about 1.2%, Dow down 1.5% and Nasdaq Composite down 1.3%, after early gains reversed. Approximately 85% of S&P 500 constituents were lower. These are intraday observations, not closing prices.",
+            "Anthropic's first Nasdaq session began at $111.50, 34% above its $83 IPO offer, before the stock retreated to $96.35, still approximately 16% above the offer, in the AP intraday report. Nvidia reversed a 4.7% opening gain to trade 1.4% lower, while cloud infrastructure operator CoreWeave reversed a 10.5% gain to a 4.3% decline. The IPO's strong primary-market demand did not sustain the broader AI equity rally.",
+            "The Philadelphia Fed's November manufacturing activity index fell to 6.3 from 20.9 in October; new orders slipped to -0.4 and the prices-paid diffusion index increased to 58.2 from 43.2. This is a regional survey, not a national inflation measure. Separately, initial unemployment claims rose to 203,000 for the week ended November 14, versus 197,000 expected in the Reuters survey.",
+            "The 10-year Treasury yield eased to about 5.05% from 5.07% Wednesday in the AP afternoon report. Reuters quoted Brent at $92.72 and December WTI at $84.34 a barrel at 1:11 p.m. ET as markets weighed Strait of Hormuz disruption reports against surplus forecasts; Reuters could not independently confirm claims that two tankers had struck mines. Separate Reuters currency reporting described the dollar as broadly steady after its recent rise.",
+            "Synchronized cash VIX, investment-grade and high-yield option-adjusted spreads, issuer CDS and real-time financing terms were not independently established. Verification pending: market snapshots are sourced at different times; independent editorial claim-by-claim approval has not been completed."
+          ]
+        },
+        {
+          "heading": "What mattered: interpretation",
+          "paragraphs": [
+            "The reversal since the morning pulse is a sharp distinction between the price investors will pay for scarce AI equity issuance and the price they will pay for the rest of the AI supply chain. Anthropic's debut validated substantial demand for its shares; it did not validate the profitability of downstream compute commitments or the credit quality of data-center counterparties.",
+            "Regional factory new orders weakened as reported input-price pressures intensified. Alongside still-low initial jobless claims, that mix gives policymakers no unambiguous signal to ease financing conditions. Lower Treasury yields during a broad equity retreat should not be mistaken for narrower corporate borrowing premiums. Supply-chain lenders and project developers remain the critical transmission points."
+          ]
+        },
+        {
+          "heading": "What we are watching",
+          "list": [
+            "Anthropic's remaining debut-session trading, opening-premium retention, volume and any spillover into Nvidia, memory suppliers, neoclouds and financing counterparties.",
+            "Cash VIX, market breadth, Treasury curve and actual investment-grade/high-yield credit spreads before diagnosing a broader funding shock.",
+            "Next week's U.S. PCE inflation release and further Federal Reserve guidance; distinguish market-implied December policy probabilities from an actual decision.",
+            "Manufacturing orders versus input prices; verify whether weakness extends beyond one regional survey and affects supplier margins.",
+            "Brent-WTI price behavior, independently confirmed Gulf shipping disruptions and data-center power or fuel costs."
+          ]
+        },
+        {
+          "heading": "Where we see things going",
+          "paragraphs": [
+            "If Anthropic retains a durable trading premium and borrowing spreads remain orderly, selective equity stabilization becomes more plausible. If selling broadens while credit premiums widen and manufacturers face weaker orders with higher inputs, financing-dependent AI infrastructure projects could face greater pressure. Current evidence supports conditional scenarios, not numeric market odds or a directional index target."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: A record AI equity raise can coexist with a market-wide selloff. The decisive test is whether primary-market enthusiasm converts into sustainable end-customer cash flow and affordable credit throughout the infrastructure chain.",
+      "sources": [
+        {
+          "label": "Associated Press, November 19: S&P 500, Nasdaq, Dow and Anthropic debut; market snapshot at 1:43 p.m. ET",
+          "url": "https://apnews.com/article/stocks-markets-ai-us-anthropic-206c84045137824feabe052a29ff6140"
+        },
+        {
+          "label": "Reuters, November 19: Anthropic opens at $111.50, then pares gains; financing commitments",
+          "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/"
+        },
+        {
+          "label": "Federal Reserve Bank of Philadelphia, November 19: Manufacturing Business Outlook Survey",
+          "url": "https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos-2026-11"
+        },
+        {
+          "label": "Reuters, November 19: Initial claims and labor-market context",
+          "url": "https://www.investing.com/news/economy-news/us-weekly-jobless-claims-increase-slightly-5039110"
+        },
+        {
+          "label": "Reuters, November 19: Brent and WTI intraday prices, Hormuz risks and oil surplus",
+          "url": "https://www.reuters.com/business/energy/oil-prices-steady-supply-surplus-softens-sentiment-though-gulf-war-supports-2026-11-19/"
+        },
+        {
+          "label": "Reuters, November 19: Broader risk-market decline, dollar and oil",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-11-19/"
+        }
+      ]
+    },
+    {
       "id": "2026-11-19-morning",
       "kind": "morning",
       "status": "archived-unverified",
