@@ -1,0 +1,68 @@
+{
+  "id": "2026-11-20-afternoon",
+  "kind": "afternoon",
+  "status": "archived-unverified",
+  "title": "Tech Rout Tests Correction Threshold as Fed Flags AI Financing Complexity",
+  "summary": "At 2:46 p.m. ET, the S&P 500 was down 2.8% and Nasdaq 4.2%; chip stocks led while government bonds rallied. New developments include Fed scrutiny of complex AI funding structures and lower household inflation expectations. Verification pending: sourced intraday observations are not closing prices or a synchronized live feed, and independent editorial approval remains outstanding.",
+  "published_at": "2026-11-20T15:23:49-05:00",
+  "observed_at": "2026-11-20T14:46:00-05:00",
+  "edition_date": "2026-11-20",
+  "reviewed_by": "BLAQUE BAUX automated research desk; source URLs examined November 20, 2026; independent editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What changed: observed",
+      "paragraphs": [
+        "At approximately 2:46 p.m. ET Friday, the Associated Press reported the S&P 500 down 2.8%, Nasdaq Composite down 4.2% and Dow down 1.1%. The S&P 500 was roughly 10% below its October 6 record, approaching a correction threshold; this was an intraday snapshot, not a closing confirmation.",
+        "The Philadelphia Semiconductor Index declined 9.2% in AP reporting. Nvidia fell 10.6%, AMD 12.6% and Broadcom 12.1%; Anthropic was down 9.3% at $88.14, still above its $83 IPO price. Europe's STOXX 600 closed down 2%, with its technology sector down 5.4%, confirming that the repricing was not confined to U.S. trading.",
+        "Federal Reserve Governor Lisa Cook said Friday that the Fed is examining increasingly complex and interconnected AI financing arrangements. Separately, the University of Michigan's final November consumer sentiment index rose to 51.5 from October's 48.0, while median year-ahead inflation expectations declined to 3.7% from 4.7%.",
+        "In AP's Friday afternoon report, the U.S. 10-year Treasury yield fell to 4.91% from 5.04% late Thursday and Brent crude was near $92.10, down 0.1%. Reuters separately reported that the dollar eased from a 19-month high and VIX reached its highest level since March. These measurements are from different reporting snapshots. Comparable contemporaneous investment-grade and high-yield spreads, issuer CDS and actual project refinancing terms were not established. Verification pending: linked reports were consulted but independent claim-by-claim editorial approval remains outstanding."
+      ]
+    },
+    {
+      "heading": "What mattered: interpretation",
+      "paragraphs": [
+        "The change from the morning pulse is the severity of the U.S. cash-session semiconductor decline and a policy signal on the financing architecture behind AI capital expenditure. Cook's remarks do not establish that any borrower is distressed; they strengthen the case for examining special-purpose vehicles, guarantees, collateral rights, counterparty concentration and cash-flow waterfalls rather than treating AI exposure as one equity trade.",
+        "The simultaneous Treasury rally and decline in household inflation expectations complicate a simple higher-rates explanation for the equity selloff. The stress appears more concentrated in valuations, expected returns and financing quality; falling government yields do not prove corporate credit access has improved. Despite broad index losses, AP reported gains in several nontechnology stocks."
+      ]
+    },
+    {
+      "heading": "What we are watching",
+      "list": [
+        "Friday's closing breadth, realized volatility and whether the S&P 500 actually closes at least 10% below its October 6 peak.",
+        "Investment-grade and high-yield option-adjusted spreads, AI-linked borrower funding costs, collateral terms and new-issue concessions; obtain synchronized credit data before declaring contagion.",
+        "Whether the latest consumer inflation-expectations improvement persists and changes the market's December Federal Reserve pricing; watch next week's PCE release.",
+        "Anthropic's post-IPO price discovery and orders, utilization and financing commitments across chip suppliers, data-center operators, power vendors and lenders."
+      ]
+    },
+    {
+      "heading": "Where we see things going",
+      "paragraphs": [
+        "If equity selling begins to narrow and corporate spreads remain contained, selective stabilization becomes more plausible, particularly outside the most capital-intensive AI exposures. If volatility remains high while financing premiums rise or project counterparties retrench, the risk of a wider deleveraging cycle increases. The observed equity drawdown is serious, but a system-wide credit event is not established and numeric scenario probabilities are not warranted."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: An equity correction is now testing the funding chain behind AI infrastructure. The key discriminator is whether market stress stays in valuations or travels through borrower spreads, collateral structures and counterparty cash flows.",
+  "sources": [
+    {
+      "label": "Associated Press, November 20, afternoon U.S. cash-market snapshot and sector moves",
+      "url": "https://apnews.com/article/stock-markets-anthropic-ai-chips-boom-c4c3f4878b12989347f8a930ed813dad"
+    },
+    {
+      "label": "Reuters, November 20, global equities, Treasury yields, dollar, VIX and commodities",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-20/"
+    },
+    {
+      "label": "Reuters, November 20, European shares closing session and semiconductor sector",
+      "url": "https://www.reuters.com/markets/europe/european-shares-head-steepest-weekly-drop-since-march-2026-11-20/"
+    },
+    {
+      "label": "Reuters, November 20, Federal Reserve Governor Cook on AI financing complexity",
+      "url": "https://www.reuters.com/business/feds-cook-says-central-bank-watching-ai-industry-financing-2026-11-20/"
+    },
+    {
+      "label": "University of Michigan Surveys of Consumers, final November 2026 sentiment and inflation expectations",
+      "url": "https://www.sca.isr.umich.edu/"
+    }
+  ]
+}
