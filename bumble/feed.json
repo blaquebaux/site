@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-11-20T03:07:47+00:00",
+ "generated_at": "2026-11-20T03:48:10+00:00",
  "count": 6,
  "categories": {
   "equities": 4,
@@ -75,7 +75,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
     "observed_at": "2026-11-19T16:00:00+00:00",
-    "retrieved_at": "2026-11-20T03:10:56+00:00"
+    "retrieved_at": "2026-11-20T03:50:28+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
@@ -111,45 +111,42 @@
   },
   {
    "sender": "EDGAR",
-   "chip": "EDGAR \u00b7 4",
-   "tkr": "INTA",
-   "cls": "sell",
+   "chip": "EDGAR \u00b7 13D",
+   "tkr": "REPX",
+   "cls": "buy",
    "category": "equities",
    "date": "November 19, 2026",
    "ts": "2026-11-19",
    "time": "11-19",
-   "head": "2 insiders sold $323,877 open-market",
-   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
-   "evi": "insider cluster \u00b7 modest documented edge",
+   "head": "Estate of Alvin Libin discloses a new stake (new activist)",
+   "note": "13D signals intent to influence: a board push, capital return, or a sale. Announcement pop, then board-dependent.",
+   "evi": "activist \u00b7 real pop, fades",
    "detail": {
-    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
-    "title": "INTA \u00b7 2 insiders sell $323,877",
-    "sub": "Intapp, Inc.  (CIK 0001565687) \u00b7 open-market P/S \u00b7 filed 2026-11-19",
+    "kicker": "EDGAR \u00b7 SC 13D \u00b7 ACTIVIST",
+    "title": "REPX \u00b7 Estate of Alvin Libin",
+    "sub": "Riley Exploration Permian, Inc. \u00b7 new Schedule 13D \u00b7 2026-11-19",
     "sections": [
      {
-      "h": "Who",
-      "list": [
-       "Baxter Ralph (Dir) $212,651",
-       "Neble George R (Dir) $111,226"
-      ]
+      "h": "Read",
+      "p": "A 13D (not a passive 13G) puts an activist on the register with stated intent. Typical playbook: cost cuts, capital return, a strategic review, or a sale."
      }
     ],
-    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
+    "pri": "Potential outcome: initial pop, then path-dependent on the board's response; the documented activist premium fades without a catalyst."
    },
    "fit": {
     "with": [
+     "benchmark",
+     "blackstone",
+     "broad",
+     "bigbrother",
+     "blue"
+    ],
+    "against": [
      "bleed",
      "bear",
      "bombs-away",
      "breach",
      "buttress"
-    ],
-    "against": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
     ],
     "na": [
      "apac",
@@ -158,54 +155,48 @@
      "bargain",
      "barrel"
     ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "74ab6a17cc2290f543c3"
+   "id": "2f2e1e59eb715a13ff29"
   },
   {
    "sender": "EDGAR",
-   "chip": "EDGAR \u00b7 4",
-   "tkr": "BRZE",
-   "cls": "sell",
+   "chip": "EDGAR \u00b7 13D",
+   "tkr": "BKD",
+   "cls": "buy",
    "category": "equities",
    "date": "November 19, 2026",
    "ts": "2026-11-19",
    "time": "11-19",
-   "head": "5 insiders sold $5,049,266 open-market",
-   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
-   "evi": "insider cluster \u00b7 modest documented edge",
+   "head": "CARRONADE CAPITAL MANAGEMENT, LP discloses a new stake (new activist)",
+   "note": "13D signals intent to influence: a board push, capital return, or a sale. Announcement pop, then board-dependent.",
+   "evi": "activist \u00b7 real pop, fades",
    "detail": {
-    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
-    "title": "BRZE \u00b7 5 insiders sell $5,049,266",
-    "sub": "Braze, Inc.  (CIK 0001676238) \u00b7 open-market P/S \u00b7 filed 2026-11-19",
+    "kicker": "EDGAR \u00b7 SC 13D \u00b7 ACTIVIST",
+    "title": "BKD \u00b7 CARRONADE CAPITAL MANAGEMENT, LP",
+    "sub": "Brookdale Senior Living Inc. \u00b7 new Schedule 13D \u00b7 2026-11-19",
     "sections": [
      {
-      "h": "Who",
-      "list": [
-       "Magnuson William (Dir/Chief Executive Officer) $2,195,765",
-       "Malik Astha (Chief Business Officer) $1,275,764",
-       "Hyman Jonathan (Chief Technology Officer) $746,566",
-       "McDonnell Edward M. (Chief Revenue Officer) $730,849",
-       "Malik Pankaj (Chief Accounting Officer) $100,323"
-      ]
+      "h": "Read",
+      "p": "A 13D (not a passive 13G) puts an activist on the register with stated intent. Typical playbook: cost cuts, capital return, a strategic review, or a sale."
      }
     ],
-    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
+    "pri": "Potential outcome: initial pop, then path-dependent on the board's response; the documented activist premium fades without a catalyst."
    },
    "fit": {
     "with": [
+     "benchmark",
+     "blackstone",
+     "broad",
+     "bigbrother",
+     "blue"
+    ],
+    "against": [
      "bleed",
      "bear",
      "bombs-away",
      "breach",
      "buttress"
-    ],
-    "against": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
     ],
     "na": [
      "apac",
@@ -214,53 +205,48 @@
      "bargain",
      "barrel"
     ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "1d69096be0ec89a05fc7"
+   "id": "77b03907363a85e8a3f7"
   },
   {
    "sender": "EDGAR",
-   "chip": "EDGAR \u00b7 4",
-   "tkr": "TEM",
-   "cls": "sell",
+   "chip": "EDGAR \u00b7 13D/A",
+   "tkr": "SDEV",
+   "cls": "buy",
    "category": "equities",
    "date": "November 19, 2026",
    "ts": "2026-11-19",
    "time": "11-19",
-   "head": "4 insiders sold $1,611,314 open-market incl. the CFO",
-   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
-   "evi": "insider cluster \u00b7 modest documented edge",
+   "head": "Framework Ventures IV L.P. adds to a stake (accumulation)",
+   "note": "13D signals intent to influence: a board push, capital return, or a sale. Announcement pop, then board-dependent.",
+   "evi": "activist \u00b7 real pop, fades",
    "detail": {
-    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
-    "title": "TEM \u00b7 4 insiders sell $1,611,314",
-    "sub": "Tempus AI, Inc.  (CIK 0001717115) \u00b7 open-market P/S \u00b7 filed 2026-11-19",
+    "kicker": "EDGAR \u00b7 SC 13D \u00b7 ACTIVIST",
+    "title": "SDEV \u00b7 Framework Ventures IV L.P.",
+    "sub": "Stablecoin Development Corp \u00b7 amendment (accumulation) \u00b7 2026-11-19",
     "sections": [
      {
-      "h": "Who",
-      "list": [
-       "Fukushima Ryan (CEO, Data) $645,720",
-       "Rogers James William (Chief Financial Officer) $446,088",
-       "Polovin Andrew (EVP, Chief Legal Officer) $422,460",
-       "Bartolucci Ryan M (Chief Accounting Officer) $97,045"
-      ]
+      "h": "Read",
+      "p": "A 13D (not a passive 13G) puts an activist on the register with stated intent. Typical playbook: cost cuts, capital return, a strategic review, or a sale."
      }
     ],
-    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
+    "pri": "Potential outcome: initial pop, then path-dependent on the board's response; the documented activist premium fades without a catalyst."
    },
    "fit": {
     "with": [
+     "benchmark",
+     "blackstone",
+     "broad",
+     "bigbrother",
+     "blue"
+    ],
+    "against": [
      "bleed",
      "bear",
      "bombs-away",
      "breach",
      "buttress"
-    ],
-    "against": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
     ],
     "na": [
      "apac",
@@ -269,9 +255,9 @@
      "bargain",
      "barrel"
     ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "d7ec6524defc727a0d8d"
+   "id": "8d4fed5c4f911df1ff4c"
   },
   {
    "sender": "FED",
@@ -289,7 +275,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
     "observed_at": "2026-11-18T19:00:00+00:00",
-    "retrieved_at": "2026-11-20T03:10:56+00:00"
+    "retrieved_at": "2026-11-20T03:50:28+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
