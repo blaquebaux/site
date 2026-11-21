@@ -2,6 +2,170 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-11-21-weekly",
+      "kind": "weekly",
+      "status": "archived-unverified",
+      "title": "Weekly Brief | AI Repricing Reaches Credit as Equities Enter Correction",
+      "summary": "November 16-20, 2026: The S&P 500 lost 8.6% and the Nasdaq 10% for the week as Nvidia's results and Anthropic's historic IPO failed to halt a technology selloff. Broad IG and HY credit spreads widened through Thursday even while Treasuries rallied Friday. Verification pending: data cutoffs differ and independent editorial approval is outstanding.",
+      "edition_date": "2026-11-21",
+      "published_at": "2026-11-21T08:35:06-05:00",
+      "observed_at": "2026-11-20T16:00:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; contemporary Reuters, Associated Press, FRED, BEA and University of Michigan sources examined; independent human claim-by-claim editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened | November 16-20, 2026",
+          "paragraphs": [
+            "U.S. equities: The S&P 500 lost 8.6% during the week, the Dow 8.0%, and the Nasdaq Composite 10.0%. Friday's declines were 3.7%, 1.9% and 5.3%, respectively. Both the S&P 500 and Dow closed more than 10% below their previous highs, confirming corrections; the Nasdaq finished negative for 2026. Friday's final S&P 500 close was approximately 6,910 and Nasdaq approximately 22,618. [Associated Press, November 20; Reuters, November 20]",
+            "AI equities and capital raising: Nvidia fell approximately 23% during the week and 14% Friday despite strong earnings and forward revenue guidance. Reuters reported that the SEC is examining possible Nvidia accounting issues; the existence of an investigation is not a finding of misconduct. Anthropic priced its historic IPO at $83 per share, initially raising $81.3 billion; an exercised overallotment option increased gross IPO proceeds to roughly $93.5 billion. Its shares then declined 9.1% Friday, demonstrating that equity fundraising success did not stabilize the sector. [Reuters, November 17-20]",
+            "Volatility and rates: The VIX rose roughly 33% to about 37 Friday, while the benchmark 10-year Treasury yield declined to approximately 4.93%. October Federal Reserve minutes signaled broad support for further tightening if inflation persists; Governor Lisa Cook argued Friday that rates were not restrictive enough. These are distinct observations: Friday's bond rally occurred despite expectations for a December rate increase. [Reuters, November 18 and 20]",
+            "Credit: FRED's latest displayed ICE BofA index observations, dated Thursday November 19, show U.S. investment-grade option-adjusted spreads rising from 0.89% on November 13 to 0.94% on November 19, a 5-basis-point widening; high-yield spreads rose from 3.23% to 3.52%, a 29-basis-point widening. Friday's corresponding published spread readings were not yet available at this review. These broad benchmarks are not issuer-specific CDS or AI project financing quotes. [Federal Reserve Bank of St. Louis / ICE BofA; daily observations through November 19]",
+            "Macro and cross-assets: October U.S. retail sales increased 0.2%, but the GDP-linked control group grew 0.6%, signaling more resilience beneath the headline. Final November Michigan consumer sentiment improved to 51.5 from 48.0 in October; one-year inflation expectations declined to 3.7% from 4.7%. Reuters reported Friday's dollar index near 103.90, Brent near $92.61 per barrel and spot gold near $3,520 per ounce; those are separate late-session snapshots, not synchronized closing marks. Global technology shares also faced sustained selling. [Reuters, November 17 and 20; University of Michigan]"
+          ]
+        },
+        {
+          "heading": "What Mattered | Interpretation",
+          "paragraphs": [
+            "The week's pivotal development was the movement from an AI equity valuation correction toward observable, though still moderate, corporate credit repricing. High-yield spreads widened substantially more than investment-grade spreads in the last published through-Thursday data. That divergence merits investigation into refinancing exposure, collateral quality and lender concentration, but it does not establish a systemic default cycle.",
+            "The contrast between Nvidia's strong sales outlook and the semiconductor selloff, plus Anthropic's record IPO and subsequent share reversal, shows why reported supplier revenue and equity issuance alone cannot validate end-to-end economics. Follow the contracts: chip vendor to cloud customer, data-center developer, power supplier, special-purpose financing vehicle, guarantor and lender. Test utilization and cash collections at each link rather than inferring resilience from headline capex commitments.",
+            "A Treasury rally coupled with wider published corporate spreads is not a contradiction. Investors can seek safety in sovereign bonds while demanding more compensation for corporate default and liquidity risk. Meanwhile, resilient underlying retail spending and softer household inflation expectations leave monetary-policy outcomes data-dependent rather than one-directional. Energy and currency volatility remain secondary transmission risks."
+          ]
+        },
+        {
+          "heading": "What We're Watching | November 23-27 and beyond",
+          "list": [
+            "Wednesday, November 25 at 8:30 a.m. ET: BEA's October Personal Income and Outlays report, including PCE inflation, and the second estimate of third-quarter GDP and corporate profits. Compare disinflation progress with demand and margins; do not treat the releases as already known.",
+            "Monday's updated ICE BofA investment-grade and high-yield spread readings, especially the missing Friday session, together with issuer-specific CDS, primary-market concessions and AI infrastructure financing terms. Determine whether credit weakness followed the Friday equity selloff.",
+            "Nvidia's disclosed accounting-investigation developments, management commentary and customer-financing changes; distinguish reported regulatory inquiries from substantiated findings.",
+            "Dell Technologies and Analog Devices results, AI order quality, backlog conversion and customer cash payments; track whether effects propagate to networking, servers, construction, utilities and lenders.",
+            "Consumer-confidence data and Black Friday spending during the Thanksgiving-shortened week; monitor the dollar, Treasury curve, VIX and Gulf shipping/oil exposure for cross-asset confirmation."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "Central assessment: elevated volatility and sharply differentiated equity performance are more defensible near-term expectations than a clean market-wide rebound or an imminent credit crisis. The S&P 500's confirmed correction and the measured through-Thursday spread widening warrant caution, but do not by themselves imply cascading defaults.",
+            "Constructive path: softer core PCE inflation, stabilized corporate spreads, sustained consumer activity and confirmed AI customer cash generation would raise the likelihood of selective stabilization. Lower financing benchmarks would help only if lenders maintain access and premiums do not rise more quickly.",
+            "Adverse path: persistent inflation that reinforces further rate increases, additional spread widening and weaker AI customer commitments would increase the probability of delayed projects and second-round pressure on infrastructure suppliers, lessors and creditors. Both paths remain conditional; no numerical forecast is justified by current evidence.",
+            "Verification pending: source-attributed facts and cross-asset snapshots were checked where available, but independent human editorial approval is outstanding. Final U.S. cash-equity observation cutoff is Friday, November 20, 2026 at 4:00 p.m. EST. Credit observations stop on Thursday, November 19; other markets have different closing times."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: The repricing has reached credit, not just share prices. Through November 19, high-yield spreads widened 29 basis points week to date while Treasury yields later declined. The next test is whether contractual AI demand generates cash sufficient to support the debt, guarantees and counterparties financing its buildout.",
+      "verification_note": "Verification pending: archived-unverified. Sources were checked against published reporting and official series where available, but no independent human approval has occurred. Market-equity cutoff: November 20, 2026, 4:00 p.m. EST. ICE BofA/FRED credit cutoff: November 19, 2026 close. Reuters currency, commodity and rates observations were made at separate times. No synchronized issuer CDS or project-specific credit pricing was established.",
+      "social_teaser": "AI's worst week was not only an equity story. The Nasdaq lost 10%, and high-yield credit spreads had already widened 29 basis points by Thursday. Who carries the funding risk behind the buildout? Read the BLAQUE BAUX Weekly Brief: https://www.blaquebaux.com/bumble/#brief/2026-11-21-weekly",
+      "tables": [
+        {
+          "title": "Completed week and latest available market readings",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Observation date"
+          ],
+          "rows": [
+            [
+              "S&P 500",
+              "-8.6% week; -3.7% Friday",
+              "Nov 20 close"
+            ],
+            [
+              "Dow Jones Industrial Average",
+              "-8.0% week; -1.9% Friday",
+              "Nov 20 close"
+            ],
+            [
+              "Nasdaq Composite",
+              "-10.0% week; -5.3% Friday",
+              "Nov 20 close"
+            ],
+            [
+              "VIX",
+              "approximately 37; +33% Friday",
+              "Nov 20"
+            ],
+            [
+              "10-year U.S. Treasury",
+              "approximately 4.93%",
+              "Nov 20"
+            ],
+            [
+              "IG credit OAS",
+              "0.94%, vs. 0.89% Nov 13",
+              "Nov 19"
+            ],
+            [
+              "HY credit OAS",
+              "3.52%, vs. 3.23% Nov 13",
+              "Nov 19"
+            ],
+            [
+              "Brent crude",
+              "approximately $92.61 per barrel",
+              "Nov 20 late session"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Associated Press, November 20, final weekly and Friday U.S. index returns",
+          "url": "https://www.washingtonpost.com/business/2026/11/20/wall-street-stocks-dow-nasdaq/b0d74256-e529-11f1-a99e-b3e3805c6b8b_story.html"
+        },
+        {
+          "label": "Reuters, November 20, U.S. closing market, Nvidia, Anthropic, breadth and VIX",
+          "url": "https://www.reuters.com/legal/transactional/wall-st-futures-slip-anthropic-debut-fails-reassure-ai-investors-2026-11-20/"
+        },
+        {
+          "label": "Reuters, November 20, cross-asset Treasury, FX, metals, oil and world stocks",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-20/"
+        },
+        {
+          "label": "Reuters, November 20, reported SEC review of Nvidia accounting; no finding",
+          "url": "https://www.reuters.com/world/us-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-2026-11-20/"
+        },
+        {
+          "label": "Reuters, November 20, Anthropic greenshoe and revised IPO gross proceeds",
+          "url": "https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20/"
+        },
+        {
+          "label": "Reuters, November 18, Nvidia earnings and guidance response",
+          "url": "https://www.reuters.com/business/ai-stocks-rally-nvidia-outlook-calms-demand-fears-2026-11-18/"
+        },
+        {
+          "label": "Reuters, November 17, October U.S. retail sales and control group",
+          "url": "https://www.reuters.com/world/us/us-retail-sales-increase-moderately-october-2026-11-17/"
+        },
+        {
+          "label": "Reuters, November 18, October Federal Reserve minutes",
+          "url": "https://www.reuters.com/business/fed-policymakers-focused-inflation-risks-october-with-some-seeing-need-bigger-2026-11-18/"
+        },
+        {
+          "label": "Reuters, November 20, Federal Reserve Governor Cook on inflation and rates",
+          "url": "https://www.reuters.com/business/feds-cook-says-rate-hikes-needed-lower-high-inflation-2026-11-20/"
+        },
+        {
+          "label": "Federal Reserve Bank of St. Louis FRED: ICE BofA U.S. Corporate Index OAS, daily",
+          "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+        },
+        {
+          "label": "Federal Reserve Bank of St. Louis FRED: ICE BofA U.S. High Yield Index OAS, daily",
+          "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+        },
+        {
+          "label": "University of Michigan Surveys of Consumers, November final sentiment",
+          "url": "https://www.sca.isr.umich.edu/"
+        },
+        {
+          "label": "Bureau of Economic Analysis, November 25 GDP and personal income / PCE release calendar",
+          "url": "https://www.bea.gov/news/schedule/"
+        },
+        {
+          "label": "Reuters, November 20, holiday-shortened week ahead and retailer / technology events",
+          "url": "https://www.reuters.com/business/wall-st-week-ahead-black-friday-brings-consumer-spending-into-focus-ai-rocked-2026-11-20/"
+        }
+      ]
+    },
+    {
       "id": "2026-11-20-afternoon",
       "kind": "afternoon",
       "status": "archived-unverified",
