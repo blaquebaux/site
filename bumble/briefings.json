@@ -2,6 +2,152 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-11-23-afternoon",
+      "kind": "afternoon",
+      "status": "archived-unverified",
+      "edition_date": "2026-11-23",
+      "title": "Market Pulse | Nvidia Leadership Reversal Accelerates Rally; Credit Awaits Confirmation",
+      "summary": "Nvidia's reinstatement of Jensen Huang accelerated the premarket rebound into a broad cash-session rally. Friday's newly released credit data reveal additional spread widening, while November business activity slowed without contracting. Verification pending.",
+      "published_at": "2026-11-23T15:03:35-05:00",
+      "observed_at": "2026-11-23T14:11:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; source-linked review of company announcements, AP, Reuters, S&P Global, FRED and BEA; independent human editorial review pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened | Observed Facts",
+          "paragraphs": [
+            "Nvidia announced the unanimous reinstatement of Jensen Huang as CEO, president and board director. AP's 2:11 p.m. ET report placed the S&P 500 up 4.9%, Nasdaq Composite up 6.6% and Dow up 3.2%; Nvidia gained 30.8% and CoreWeave 21%. Oracle rose 11.6%. These are intraday observations, not closing returns. [Nvidia; AP, November 23]",
+            "Credit: Monday's FRED update for Friday, November 20, shows the ICE BofA high-yield spread widened a further 24 basis points from Thursday and investment-grade spread widened 4 basis points. Monday closing credit readings and a synchronized cash VIX were not established. [FRED, November 23 update]",
+            "Rates and commodities: AP reported a 10-year Treasury yield of 4.93%, versus 4.92% Friday, and Brent down 3% to $89.86 per barrel. Reuters separately reported the dollar index at a 19-month high near 104.47 and nearly 98% market-implied odds of a December quarter-point Fed hike. The observations are not synchronized. [AP; Reuters, November 23]",
+            "November flash U.S. composite PMI fell to 54.6 from 55.9, with output and order growth moderating. S&P Global reported easing but still elevated input and selling-price inflation. [S&P Global, November 23]",
+            "Oracle's November 20 statement says financing for its OpenAI contract is secured, including vendor financing. Its November 2 offering announcement priced $10 billion of senior notes with coupons of 7.00% to 8.65%. The funding assurance is management's statement, not independent verification of project profitability. [Oracle, November 20 and November 2]"
+          ]
+        },
+        {
+          "heading": "What Mattered | Interpretation",
+          "paragraphs": [
+            "The new catalyst since the morning pulse is Nvidia's leadership reversal, which suggests a repricing of key-person risk across the AI supply chain. The magnitude of the rally illustrates how concentrated exposure to a single supplier can transmit shocks to cloud providers, power equipment and construction businesses.",
+            "Oracle's disclosure is a useful issuer-level financing signal. Yet secured capital and profitable deployment are different tests; the announced coupons illustrate why utilization and customer collections matter. Friday's additional credit widening predates today's rebound, so it cannot establish Monday's credit direction."
+          ]
+        },
+        {
+          "heading": "What We're Watching",
+          "list": [
+            "Monday's closing breadth, cash VIX and the next published corporate spread readings; whether equity gains hold after the initial catalyst.",
+            "Oracle's actual cash conversion, debt-service coverage and customer commitments; Nvidia's governance and compliance disclosures.",
+            "November 25 at 8:30 a.m. ET: October PCE inflation, personal spending, revised third-quarter GDP and corporate profits."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "The probability of near-term stabilization has improved with the cash-session rally. Durable recovery is more plausible if borrower spreads retrace Friday's widening and customer demand supports the cost of committed capital. A renewed spread increase or firmer inflation would favor a more fragile rebound. No precise probability or index target is warranted."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: Leadership continuity and available project funding can relieve immediate risk premiums; neither guarantees adequate returns on capital. Watch the price of debt and cash conversion, not just the equity rebound.",
+      "verification_note": "Verification pending; archived-unverified. AP equity observation at 2:11 p.m. EST on November 23, 2026; other intraday cross-asset snapshots are not synchronized. Credit changes reflect Friday closing data released Monday. No Monday closing credit spread or synchronized cash VIX was established. Independent human editorial verification pending.",
+      "tables": [
+        {
+          "title": "November 23 afternoon market snapshot",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Cutoff"
+          ],
+          "rows": [
+            [
+              "S&P 500",
+              "+4.9%",
+              "Nov 23, 2:11 p.m. ET, AP"
+            ],
+            [
+              "Nasdaq Composite",
+              "+6.6%",
+              "Nov 23, 2:11 p.m. ET, AP"
+            ],
+            [
+              "Dow",
+              "+3.2%",
+              "Nov 23, 2:11 p.m. ET, AP"
+            ],
+            [
+              "Nvidia",
+              "+30.8%",
+              "Nov 23, AP afternoon report"
+            ],
+            [
+              "10-year Treasury",
+              "4.93%",
+              "Nov 23, AP afternoon report"
+            ],
+            [
+              "Brent",
+              "$89.86/bbl; -3%",
+              "Nov 23, AP afternoon report"
+            ],
+            [
+              "High-yield OAS change",
+              "+24 bp",
+              "Nov 20 vs Nov 19, FRED Monday release"
+            ],
+            [
+              "Investment-grade OAS change",
+              "+4 bp",
+              "Nov 20 vs Nov 19, FRED Monday release"
+            ],
+            [
+              "Composite PMI",
+              "54.6 vs 55.9",
+              "Nov flash vs Oct, S&P Global"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "AP, November 23, 2:11 p.m. equity snapshot and afternoon cross-asset report",
+          "url": "https://apnews.com/article/stocks-markets-rates-technology-ai-anthropic-49ba1beba78fa4ed2bd5898029f79c91"
+        },
+        {
+          "label": "Nvidia, November 23, board reinstatement announcement",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx"
+        },
+        {
+          "label": "Reuters, November 23, U.S. equities and December Fed pricing",
+          "url": "https://www.reuters.com/business/wall-street-futures-rebound-after-rough-week-ai-linked-shares-2026-11-23/"
+        },
+        {
+          "label": "Reuters, November 23, global markets and dollar",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-22/"
+        },
+        {
+          "label": "FRED, ICE BofA U.S. high-yield OAS, November 20 observation",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "FRED, ICE BofA U.S. corporate OAS, November 20 observation",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "S&P Global, November flash U.S. PMI",
+          "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/11/us-flash-pmi-indicates-still-elevated-but-cooling-business-activity-growth-and-price-pressures"
+        },
+        {
+          "label": "Oracle, November 20, OpenAI contract financing statement",
+          "url": "https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/"
+        },
+        {
+          "label": "Oracle, November 2, priced equity and senior note offerings",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Pricing-of-20-Billion-of-Common-Stock-and-Senior-Notes/default.aspx?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "label": "BEA, November 25 economic release calendar",
+          "url": "https://www.bea.gov/news/schedule"
+        }
+      ]
+    },
+    {
       "id": "2026-11-23-morning",
       "kind": "morning",
       "status": "archived-unverified",
