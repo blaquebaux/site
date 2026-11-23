@@ -2,6 +2,139 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-11-23-morning",
+      "kind": "morning",
+      "status": "archived-unverified",
+      "title": "Market Pulse | AI Rebound Meets a Global Credit and Volatility Test",
+      "summary": "November 23 morning: U.S. technology futures rebound sharply after last week's correction, but Asia is mixed and corporate financing has not confirmed a recovery. Reuters 7:01 a.m. ET futures: Nasdaq-100 +3.43%, S&P 500 +2.77%, Dow +2.01%. Verification pending; premarket and global observations are not synchronized.",
+      "edition_date": "2026-11-23",
+      "published_at": "2026-11-23T07:59:38-05:00",
+      "observed_at": "2026-11-23T07:01:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; Reuters November 23 reporting, official BEA calendar and FRED series reviewed; independent human claim-by-claim editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened | Observed Facts",
+          "paragraphs": [
+            "Monday's premarket reversal: At 7:01 a.m. ET, Reuters reported Nasdaq-100 futures +3.43%, S&P 500 futures +2.77% and Dow futures +2.01%. Nvidia was up 8.0%, AMD 4.5%, Broadcom 5.4%, and Anthropic 3.4%. These are premarket prices, not U.S. regular-session returns. [Reuters, November 23, U.S. futures]",
+            "International breadth remains uneven: Reuters reported Taiwan equities +2.4% amid official stabilization measures, while South Korea's KOSPI was down about 3.3%. Chinese exchanges eased margin-financing conditions. A separate Reuters global-market snapshot put the 10-year U.S. Treasury yield near 4.95%, up 4.6 basis points, the dollar index around 103.9, gold +2.5% near $3,620 per ounce and Brent crude -1.3% near $91.30 per barrel. These readings were gathered at different times. [Reuters, November 23, global markets]",
+            "Volatility and credit: Saxo's November 23 morning note lists Friday's VIX close at 35.89; Monday's cash VIX was not yet available at this cutoff. FRED's most recent displayed ICE BofA U.S. high-yield option-adjusted spread is 3.52% on November 19; its Friday and Monday observations have not yet been established here. Do not infer tighter corporate funding from equity futures. [Saxo, November 23; FRED high-yield index through November 19]",
+            "Corporate development: CrowdStrike announced an all-stock acquisition of Zscaler valued at approximately $43.9 billion; Reuters reported Zscaler +16% and CrowdStrike -8.2% premarket. Deal terms are a separate sector-specific catalyst, not a broad credit indicator. [Reuters, November 23, CrowdStrike/Zscaler]"
+          ]
+        },
+        {
+          "heading": "What Mattered | Interpretation",
+          "paragraphs": [
+            "The material change since Friday's closing pulse is an abrupt, globally uneven relief bid in beaten-down technology and AI infrastructure shares. Lower perceived immediate liquidation pressure is plausible; it is not evidence that last week's valuation, cash-flow or refinancing concerns have been resolved.",
+            "Rising Treasury yields as equities rebound suggest some reversal of Friday's defensive government-bond demand. Yet an increase in a risk-free benchmark can offset any improvement in borrower spreads. Check funding-market prices, not just share-price recovery, before calling a financing turn."
+          ]
+        },
+        {
+          "heading": "What We're Watching",
+          "list": [
+            "U.S. cash-session breadth, Nvidia and neocloud share-price retention, and whether cash VIX retreats sustainably from Friday's elevated close.",
+            "New ICE BofA and issuer-specific credit spreads, primary issuance terms, collateral arrangements and AI infrastructure customer payment capacity; Friday's FRED reading has not been confirmed.",
+            "November flash S&P Global PMI and New York Fed President John Williams's comments on Monday; Tuesday's consumer confidence and Dell's earnings.",
+            "Wednesday, November 25, 8:30 a.m. ET: October PCE inflation/personal spending and the second estimate of third-quarter GDP. Thanksgiving closes U.S. equities Thursday; Friday has a shortened session.",
+            "South Korean and Taiwanese stabilization measures, USD and Treasury yield moves, energy supply normalization and Gulf shipping risk."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "Base case: volatile, selective price discovery remains more plausible than a clean, durable market-wide recovery; elevated event risk and thin holiday liquidity limit the interpretability of premarket futures.",
+            "Constructive scenario: sustained regular-session breadth, lower realized volatility, steady or tighter credit spreads, softer inflation and resilient enterprise hardware orders would increase the probability of stabilization.",
+            "Adverse scenario: a failed cash-session rebound, renewed volatility or widening financing spreads would raise the likelihood of another leg of deleveraging, especially in externally financed AI infrastructure. These are conditional assessments, not numerical forecasts.",
+            "Verification pending: source-linked observations have been reviewed, but independent human editorial approval remains outstanding. Primary U.S. futures observation is November 23 at 7:01 a.m. EST; Reuters global-market, credit and volatility observations have other cutoffs."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: The equity bounce is not yet a credit-market recovery. The next meaningful confirmation lies in spreads, liquidity and AI customer cash conversion, while Asian market divergence and rising Treasury yields warn against treating the futures rally as a completed reset.",
+      "verification_note": "Verification pending; archived-unverified. Reuters U.S. futures observations at 7:01 a.m. EST November 23, 2026; Reuters global cross-asset readings from a separate Monday snapshot; VIX refers to Friday November 20 close, not Monday cash trade; ICE BofA high-yield data is last established for Thursday November 19. Independent human editorial review remains outstanding. No synchronized live issuer CDS or corporate financing quotes were established.",
+      "tables": [
+        {
+          "title": "Monday morning indicators and reporting cutoffs",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Source cutoff"
+          ],
+          "rows": [
+            [
+              "Nasdaq-100 futures",
+              "+3.43%",
+              "Nov 23, 7:01 a.m. ET"
+            ],
+            [
+              "S&P 500 futures",
+              "+2.77%",
+              "Nov 23, 7:01 a.m. ET"
+            ],
+            [
+              "Dow futures",
+              "+2.01%",
+              "Nov 23, 7:01 a.m. ET"
+            ],
+            [
+              "Nvidia premarket",
+              "+8.0%",
+              "Nov 23, Reuters 7:01 a.m. report"
+            ],
+            [
+              "U.S. 10-year Treasury",
+              "~4.95%; +4.6 bp",
+              "Nov 23, Reuters global markets"
+            ],
+            [
+              "Brent crude",
+              "~$91.30/bbl; -1.3%",
+              "Nov 23, Reuters global markets"
+            ],
+            [
+              "VIX",
+              "35.89, prior close",
+              "Nov 20 close, Saxo Nov 23 report"
+            ],
+            [
+              "ICE BofA HY OAS",
+              "3.52%, prior published reading",
+              "Nov 19, FRED"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reuters, November 23, U.S. stock futures and AI-share premarket rebound",
+          "url": "https://www.reuters.com/business/wall-street-futures-rebound-after-rough-week-ai-linked-shares-2026-11-23/"
+        },
+        {
+          "label": "Reuters, November 23, global markets, Asian support measures, Treasuries, gold, dollar and oil",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-22/"
+        },
+        {
+          "label": "Saxo, November 23, prior Friday VIX close and high-volatility regime",
+          "url": "https://www.home.saxo/content/articles/macro/market-quick-take---sentiment-bounces-after-friday-mayhem---23-november-2026-23112026"
+        },
+        {
+          "label": "Federal Reserve Bank of St. Louis FRED, ICE BofA US High Yield Index OAS, latest displayed November 19",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "Reuters, November 23, CrowdStrike and Zscaler acquisition announcement",
+          "url": "https://www.reuters.com/legal/transactional/crowdstrike-buy-zscaler-439-billion-2026-11-23/"
+        },
+        {
+          "label": "Bureau of Economic Analysis, November 25 2026 economic release schedule",
+          "url": "https://www.bea.gov/news/schedule"
+        },
+        {
+          "label": "Associated Press, November 23, global equities, U.S. holiday session and economic calendar",
+          "url": "https://apnews.com/article/stocks-markets-rates-technology-ai-anthropic-49ba1beba78fa4ed2bd5898029f79c91"
+        }
+      ]
+    },
+    {
       "id": "2026-11-21-weekly",
       "kind": "weekly",
       "status": "archived-unverified",
