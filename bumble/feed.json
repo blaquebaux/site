@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-11-23T13:24:20+00:00",
+ "generated_at": "2026-11-23T20:08:31+00:00",
  "count": 6,
  "categories": {
   "equities": 4,
@@ -10,7 +10,7 @@
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "MACI",
+   "tkr": "NVDX",
    "cls": "watch",
    "pct": "+62%",
    "pdir": "up",
@@ -18,12 +18,12 @@
    "date": "November 23, 2026",
    "ts": "2026-11-23T23:58",
    "time": "today",
-   "head": "Top gainer: +62% to $13.30",
+   "head": "Top gainer: +62% to $9.34",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "MACI \u00b7 +62% to $13.30",
+    "title": "NVDX \u00b7 +62% to $9.34",
     "sub": "top gainer \u00b7 November 23, 2026",
     "sections": [
      {
@@ -57,25 +57,25 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "12fbe23e162011eeb059"
+   "id": "de3f9e995f3c9c0fd3fd"
   },
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "IREZ",
+   "tkr": "NVDB",
    "cls": "watch",
-   "pct": "+36%",
+   "pct": "+61%",
    "pdir": "up",
    "category": "equities",
    "date": "November 23, 2026",
    "ts": "2026-11-23T23:58",
    "time": "today",
-   "head": "Top gainer: +36% to $56.55",
+   "head": "Top gainer: +61% to $15.41",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "IREZ \u00b7 +36% to $56.55",
+    "title": "NVDB \u00b7 +61% to $15.41",
     "sub": "top gainer \u00b7 November 23, 2026",
     "sections": [
      {
@@ -109,25 +109,77 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "19e6b51b46ee2566010e"
+   "id": "9a072b539819ed8ba73d"
   },
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "MRAL",
+   "tkr": "NVDL",
    "cls": "watch",
-   "pct": "-37%",
+   "pct": "+61%",
+   "pdir": "up",
+   "category": "equities",
+   "date": "November 23, 2026",
+   "ts": "2026-11-23T23:58",
+   "time": "today",
+   "head": "Top gainer: +61% to $16.61",
+   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
+   "evi": "unusual activity \u00b7 unconfirmed",
+   "detail": {
+    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
+    "title": "NVDL \u00b7 +61% to $16.61",
+    "sub": "top gainer \u00b7 November 23, 2026",
+    "sections": [
+     {
+      "h": "Read",
+      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
+     }
+    ],
+    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
+   },
+   "fit": {
+    "with": [
+     "boom",
+     "broad",
+     "bull",
+     "benchmark",
+     "blackstone"
+    ],
+    "against": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
+    ],
+    "na": [
+     "apac",
+     "ballast",
+     "bands",
+     "bargain",
+     "barrel"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "dc36e8f27452c5b9972b"
+  },
+  {
+   "sender": "TAPE",
+   "chip": "TAPE",
+   "tkr": "NVDQ",
+   "cls": "watch",
+   "pct": "-62%",
    "pdir": "dn",
    "category": "equities",
    "date": "November 23, 2026",
    "ts": "2026-11-23T23:57",
    "time": "today",
-   "head": "Top decliner: -37% to $6.02",
+   "head": "Top decliner: -62% to $8.85",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "MRAL \u00b7 -37% to $6.02",
+    "title": "NVDQ \u00b7 -62% to $8.85",
     "sub": "top decliner \u00b7 November 23, 2026",
     "sections": [
      {
@@ -161,7 +213,7 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "9066b8a5815993bc1f5e"
+   "id": "e7824cc54f0a20036623"
   },
   {
    "sender": "FED",
@@ -179,7 +231,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
     "observed_at": "2026-11-20T21:15:00+00:00",
-    "retrieved_at": "2026-11-23T13:26:41+00:00"
+    "retrieved_at": "2026-11-23T20:11:40+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
@@ -229,7 +281,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
     "observed_at": "2026-11-20T15:00:00+00:00",
-    "retrieved_at": "2026-11-23T13:26:41+00:00"
+    "retrieved_at": "2026-11-23T20:11:40+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
@@ -262,59 +314,6 @@
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
    "id": "bf265d25ad0f5db4fa00"
-  },
-  {
-   "sender": "EDGAR",
-   "chip": "EDGAR \u00b7 4",
-   "tkr": "LITE",
-   "cls": "sell",
-   "category": "equities",
-   "date": "November 20, 2026",
-   "ts": "2026-11-20",
-   "time": "11-20",
-   "head": "2 insiders sold $1,412,120 open-market",
-   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
-   "evi": "insider cluster \u00b7 modest documented edge",
-   "detail": {
-    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
-    "title": "LITE \u00b7 2 insiders sell $1,412,120",
-    "sub": "Lumentum Holdings Inc.  (CIK 0001633978) \u00b7 open-market P/S \u00b7 filed 2026-11-20",
-    "sections": [
-     {
-      "h": "Who",
-      "list": [
-       "Wupen Yuen (PRESIDENT, GLOBAL BUS. UNITS) $833,200",
-       "Lundstrom Paul (Dir) $578,920"
-      ]
-     }
-    ],
-    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
-   },
-   "fit": {
-    "with": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "against": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
-    ],
-    "na": [
-     "apac",
-     "ballast",
-     "bands",
-     "bargain",
-     "barrel"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "aff6787ee3b85256e654"
   }
  ]
 }
