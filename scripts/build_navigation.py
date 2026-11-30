@@ -33,7 +33,6 @@ LINKS = [
     ("Toolkit", "/toolkit/"), ("Bumble", "/bumble/"), ("About", "/about/"),
     ("Data & evidence", "/evidence/"),
     ("Engage", "/engage/"),
-    ("Carter Warrens", "/#carter-warrens"),
 ]
 NAV_RE = re.compile(r'<nav class="bb-site-nav".*?</nav>', re.S)
 
