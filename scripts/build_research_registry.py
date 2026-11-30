@@ -52,7 +52,11 @@ def category(number: int) -> str:
 
 def related_products(repository: str) -> list[str]:
     needle = f"github.com/blaquebaux/{repository}"
-    return [name for name, path in PRODUCT_PAGES.items() if needle in path.read_text()]
+    public_link = f'/corpus/#research-{repository}"'
+    return [
+        name for name, path in PRODUCT_PAGES.items()
+        if any(reference in path.read_text() for reference in (needle, public_link))
+    ]
 
 
 def build() -> dict:

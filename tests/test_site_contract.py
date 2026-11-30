@@ -72,6 +72,17 @@ class CorpusStatusParser(HTMLParser):
 
 
 class SiteContractTests(unittest.TestCase):
+    def test_public_research_links_resolve_to_corpus_records(self):
+        corpus = (ROOT / "corpus/index.html").read_text()
+        for page in ROOT.rglob("*.html"):
+            source = page.read_text()
+            self.assertNotRegex(source, r'href="https://github\.com/blaquebaux/(?!site(?:[/"]|$))', str(page))
+            for slug in re.findall(r'href="/corpus/#research-([a-z0-9_-]+)"', source):
+                self.assertIn(f'id="research-{slug}"', corpus, str(page))
+        analysis = (ROOT / "analysis/index.html").read_text()
+        for slug in set(re.findall(r'cap:"([a-z0-9_-]+)"', analysis)):
+            self.assertIn(f'id="research-{slug}"', corpus)
+
     def test_broad_sec_universe_discovery_is_identity_only(self):
         sec = {
             "0": {"ticker": "CRWV", "title": "CoreWeave, Inc.", "cik_str": 1769628},

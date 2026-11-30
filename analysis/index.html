@@ -215,7 +215,7 @@ function render(r){
  if(r.eff<2) h+=`It is concentrated (${r.eff.toFixed(1)} effective bets): most names load the same factor, so it is closer to one bet than ${r.known.length}. `;
  if(r.M.wantPos && r.sk<0) h+=`The mandate wants a positive-skew book but yours is negative-skew: it will bleed in the tail you are trying to protect. `;
  if(r.M.wantNeg && r.sk>0) h+=`This mandate earns carry by selling convexity (negative skew); your defensively-skewed book will under-earn the income. `;
- h+=`The matching capstone is <a href="https://github.com/blaquebaux/${r.M.cap}" target="_blank" rel="noopener" style="color:var(--gold)">${r.M.cap}</a>.</div>`;
+ h+=`The matching capstone is <a href="/corpus/#research-${r.M.cap}" style="color:var(--gold)">${r.M.cap}</a>.</div>`;
 
  if(r.sugg.length) h+=`<div class="gap"><b>To fit the goal, add:</b><br>`+r.sugg.map(([f,[t,m]])=>`&bull; <b>${t}</b> (${m.n}) for ${FNAME[f]||f} exposure &rarr; sleeve ${slv(m.sleeve)}`).join("<br>")+`</div>`;
  else h+=`<div class="gap">No major factor gaps for this goal: the book already spans the mandate's exposures.</div>`;
