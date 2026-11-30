@@ -22,6 +22,7 @@ Production static site for **www.blaquebaux.com**.
 - `/toolkit/` — validation methods and audit record
 - `/bumble/` — reviewed market-event and briefing snapshots
 - `/about/` — company, methodology, status definitions, and disclaimers
+- `/engage/` — institutional services, intake, and consultation qualification
 - `CNAME` — GitHub Pages custom domain
 - `.nojekyll` — serve static files directly
 
