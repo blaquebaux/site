@@ -1,0 +1,127 @@
+{
+  "id": "2026-11-30-afternoon",
+  "kind": "afternoon",
+  "status": "archived-unverified",
+  "edition_date": "2026-11-30",
+  "title": "Market Pulse | Credit Begins to Confirm the Rebound; Rate Risk Remains",
+  "summary": "Technology gains extended into the cash session, and newly released Friday credit data show partial spread compression. Stronger Chicago business activity and expectations of December tightening temper the improvement. Independent editorial verification pending.",
+  "published_at": "2026-11-30T15:04:00-05:00",
+  "observed_at": "2026-11-30T14:01:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; source-linked review; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What happened: observed",
+      "paragraphs": [
+        "At 2:01 p.m. ET, AP reported the S&P 500 up 0.7%, Nasdaq Composite up 1.3% and Dow up 0.3%. Micron gained 7.9% and Western Digital 9.9%. The 10-year Treasury yield was reported near 4.93%, versus 4.94% Friday. These are intraday observations, not closing returns.",
+        "Newly released ICE BofA/FRED data through November 27 show investment-grade OAS at 97 bp and high-yield OAS at 368 bp, down 2 and 9 bp from the readings available this morning. High yield remains 45 bp above November 13. Cboe's November 30 digest reported a roughly 12-point weekly decline in VIX to around 24, but CDX investment-grade spreads remained elevated at the 89th percentile. Cash VIX and Monday corporate spread closes were not established.",
+        "The Chicago PMI rose to 57.4 from 55.3, above the 54.2 consensus reported by Investing.com. Cboe reported that a 25 bp December Fed hike was fully priced. A stronger regional survey is not a national employment reading."
+      ]
+    },
+    {
+      "heading": "What mattered: interpretation",
+      "paragraphs": [
+        "The change since this morning is partial credit confirmation: Friday's bond-index update now shows narrower risk premiums, while the equity recovery has continued into Monday's regular session. The data are lagged, so this is not evidence of simultaneous Monday spread compression.",
+        "The combination of improved regional activity and persistent tightening expectations leaves a trade-off: stronger demand can support corporate revenues but also sustain higher discount rates. The credit recovery remains incomplete, particularly for lower-rated borrowers."
+      ]
+    },
+    {
+      "heading": "What we're watching",
+      "list": [
+        "Month-end closing breadth and the next corporate spread observations; whether credit volatility follows equity volatility lower.",
+        "Friday, December 4 employment report; December 8-9 FOMC meeting and updated projections.",
+        "AI infrastructure refinancing terms and whether gains broaden beyond technology."
+      ]
+    },
+    {
+      "heading": "Where we see things going",
+      "paragraphs": [
+        "A selective recovery becomes more plausible if credit spreads continue to narrow and labor data support resilient demand without materially higher rate expectations. A renewed increase in expected policy rates or credit premiums would favor a more fragile rebound. No numerical scenario probabilities are justified."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Friday's spread compression is an improvement in financing-risk premiums, not a return to pre-selloff conditions. Look for sustained confirmation across credit and volatility.",
+  "verification_note": "Verification pending; archived-unverified. AP equity observation November 30 at 2:01 p.m. EST; Treasury yield from the same report, not necessarily simultaneous. ICE BofA/FRED daily closes through November 27, released November 30. Cboe weekly volatility digest and Chicago PMI published November 30. Edition timestamp reflects the research run, not public deployment. Independent human editorial verification pending.",
+  "tables": [
+    {
+      "title": "Cash-session and lagged risk snapshot",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Cutoff"
+      ],
+      "rows": [
+        [
+          "S&P 500",
+          "+0.7%",
+          "Nov 30, 2:01 p.m. ET"
+        ],
+        [
+          "Nasdaq Composite",
+          "+1.3%",
+          "Nov 30, 2:01 p.m. ET"
+        ],
+        [
+          "Dow",
+          "+0.3%",
+          "Nov 30, 2:01 p.m. ET"
+        ],
+        [
+          "10-year Treasury",
+          "4.93%",
+          "Nov 30, AP report"
+        ],
+        [
+          "IG OAS",
+          "97 bp; -2 bp",
+          "Nov 27 close"
+        ],
+        [
+          "HY OAS",
+          "368 bp; -9 bp",
+          "Nov 27 close"
+        ],
+        [
+          "VIX",
+          "~24",
+          "Nov 27 close, Cboe"
+        ],
+        [
+          "Chicago PMI",
+          "57.4",
+          "Nov 30 release"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Associated Press: afternoon market snapshot",
+      "url": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
+    },
+    {
+      "label": "ICE BofA/FRED: corporate OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "ICE BofA/FRED: high-yield OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "Cboe: November 30 macro volatility digest",
+      "url": "https://www.cboe.com/insights/posts/week-of-11-30-2026-vix-falls-but-the-options-market-isnt-buying-the-rebound/"
+    },
+    {
+      "label": "Investing.com: Chicago PMI release",
+      "url": "https://www.investing.com/economic-calendar/indeks-chicago-pmi-38"
+    },
+    {
+      "label": "BLS: employment release schedule",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    },
+    {
+      "label": "Federal Reserve: FOMC calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+  ]
+}
