@@ -19,14 +19,16 @@
         const p = entry.provenance;
         const drawer = document.createElement('details');
         drawer.className = 'provenance-drawer';
-        drawer.innerHTML = `<summary>Evidence record / ${entry.name}</summary><dl>${row('Evidence date', entry.evidence_date)}${row('Data window', p.data_window)}${row('Benchmark', p.benchmark)}${row('Costs', p.costs)}${row('Validation stage', p.validation_stage)}${row('Code commit', p.code_commit)}${row('Limitations', p.limitations)}</dl><p><a href="${entry.methods}" target="_blank" rel="noopener noreferrer">Repository methods ↗</a></p>`;
+        drawer.innerHTML = `<summary>Evidence record / ${entry.name}</summary><dl>${row('Evidence date', entry.evidence_date)}${row('Data window', p.data_window)}${row('Benchmark', p.benchmark)}${row('Costs', p.costs)}${row('Validation stage', p.validation_stage)}${row('Code commit', p.code_commit)}${row('Limitations', p.limitations)}</dl>`;
         card.insertAdjacentElement('afterend', drawer);
+        card.addEventListener('click', () => { drawer.open = true; });
+        if (location.hash === `#${card.id}`) drawer.open = true;
       });
     })
     .catch(error => {
       const notice = document.createElement('p');
       notice.className = 'provenance-error';
-      notice.textContent = 'Evidence records are temporarily unavailable. Repository links remain authoritative.';
+      notice.textContent = 'Evidence details are temporarily unavailable. Research summaries are available below.';
       root.prepend(notice);
       console.error('provenance registry unavailable', error);
     });
