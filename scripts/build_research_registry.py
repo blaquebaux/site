@@ -60,11 +60,11 @@ def build() -> dict:
     entries = []
     for match in ENTRY_RE.finditer(source):
         attrs = match.group("attrs")
-        href_match = re.search(r'href="([^"]+)"', attrs)
+        href_match = re.search(r'href="#research-([a-z0-9_-]+)"', attrs)
         if not href_match:
-            raise ValueError(f"Corpus entry {match.group('number')} has no repository URL")
-        repository_url = href_match.group(1)
-        repository = repository_url.rstrip("/").split("/")[-1]
+            raise ValueError(f"Corpus entry {match.group('number')} has no research anchor")
+        repository = href_match.group(1)
+        repository_url = f"https://github.com/blaquebaux/{repository}"
         number = int(clean(match.group("number")))
         entries.append(
             {
@@ -77,11 +77,11 @@ def build() -> dict:
                 "description": clean(match.group("description")),
                 "finding": clean(match.group("finding")),
                 "evidence_date": EVIDENCE_DATE,
-                "methods": repository_url + "#readme",
+                "methods": f"/corpus/#research-{repository}",
                 "provenance": {
-                    "data_window": "Not standardized in the site registry; see repository methods.",
-                    "benchmark": "Not standardized in the site registry; see repository methods.",
-                    "costs": "Not standardized in the site registry; see repository methods.",
+                    "data_window": "Not documented in the public research record.",
+                    "benchmark": "Not documented in the public research record.",
+                    "costs": "Not documented in the public research record.",
                     "validation_stage": clean(match.group("status")).removeprefix("● "),
                     "code_commit": None,
                     "limitations": "Site summary only. Repository assumptions and results have not been independently reproduced for this release.",
