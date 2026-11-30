@@ -36,7 +36,9 @@
   }
   if (enabled.length) {
     actions.hidden = false;
-    status.textContent = "Authorized Google Workspace intake or scheduling is available using the links above.";
+    status.textContent = bookingLink.hidden
+      ? "Consultation scheduling is arranged after your inquiry is reviewed."
+      : "Choose an available consultation time in Google Calendar.";
   }
 
   if (!form) return;
