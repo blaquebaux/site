@@ -123,7 +123,7 @@ class SiteContractTests(unittest.TestCase):
         self.assertIn("This page prepares an email inquiry", engage)
         self.assertNotIn("sample deliverable", engage.lower())
         self.assertNotRegex(engage, r"\$[0-9]")
-        self.assertIn("googleFormUrl: null", config)
+        self.assertRegex(config, r'googleFormUrl: "https://docs\.google\.com/forms/d/e/[A-Za-z0-9_-]+/viewform"')
         self.assertRegex(config, r'appointmentScheduleUrl: "https://calendar\.google\.com/calendar/appointments/schedules/[A-Za-z0-9_-]+"')
 
     def test_corpus_counts_reconcile(self):
