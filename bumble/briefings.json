@@ -2,6 +2,146 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-11-30-morning",
+      "kind": "morning",
+      "status": "archived-unverified",
+      "edition_date": "2026-11-30",
+      "title": "Market Pulse | Equity Recovery Outruns Credit as Rate Risks Persist",
+      "summary": "US equity futures extend last week's rebound, but the latest broad corporate spread readings have not improved from November 20. Market pricing still favors December tightening. Independent editorial verification pending.",
+      "published_at": "2026-11-30T08:05:22-05:00",
+      "observed_at": "2026-11-30T07:05:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; source-linked review of Reuters, ICE BofA/FRED, BLS and Federal Reserve calendar; independent human editorial review pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What happened: observed",
+          "paragraphs": [
+            "At 7:05 a.m. ET, S&P 500 futures rose 0.25%, Nasdaq-100 futures 0.64% and Dow futures 0.06%. Friday's cash session closed with the S&P 500 up 1.60% and Nasdaq Composite up 2.31%; their weekly gains were 5.6% and 6.68%, respectively. Reuters reported Monday premarket gains of 3.9% for Anthropic and 3.8% for Micron, while Nvidia fell 2.2%.",
+            "Credit: ICE BofA/FRED observations through November 26 put investment-grade OAS at 99 bp and high-yield OAS at 377 bp, both 1 bp above November 20 and respectively 2 and 14 bp above November 23. These are lagged broad index readings, not Monday funding quotes.",
+            "Reuters reported the dollar index at 104.28, up 0.22%, with a quarter-point December Fed hike fully priced and more than 65% probability of another in January. At 5:46 a.m. ET, January Brent was $96.15 and February Brent $91.33; January expires today. OPEC+ left existing output targets unchanged on Sunday and did not agree on new quotas. No synchronized cash VIX or current Treasury yield is included."
+          ]
+        },
+        {
+          "heading": "What mattered: interpretation",
+          "paragraphs": [
+            "The change since the November 23 afternoon archive is that the rebound survived the holiday week, but the initial credit improvement did not persist through the latest reported observations. This suggests equity repricing is running ahead of improvement in broad borrowing risk premiums. The credit observations precede Friday's equity rally, so they cannot establish a contemporaneous divergence.",
+            "Month-end positioning and contract rollover may complicate interpretation of equity and oil movements; persistent dollar strength and anticipated tightening remain potential constraints on financing-sensitive valuations."
+          ]
+        },
+        {
+          "heading": "What we're watching",
+          "list": [
+            "Monday cash-market breadth, VIX and the next available corporate spread readings.",
+            "November 30 Chicago PMI at 9:45 a.m. ET; December 4 employment report at 8:30 a.m. ET; December 8-9 FOMC meeting.",
+            "Nvidia's developer event and scheduled congressional appearances; new information on governance and regulatory exposure.",
+            "Physical oil flows and February Brent rather than an unadjusted comparison across the expiring January contract."
+          ]
+        },
+        {
+          "heading": "Where we see things going",
+          "paragraphs": [
+            "Selective recovery becomes more plausible if credit premiums narrow and participation broadens. If employment data reinforce tighter policy while credit remains elevated, the probability of renewed valuation pressure rises. Current evidence does not justify numerical scenario probabilities."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: The latest credit readings have not confirmed the equity recovery; distinguish a rebound in quoted prices from a reduction in financing risk.",
+      "verification_note": "Verification pending; archived-unverified. November 30, 2026 futures observation at 7:05 a.m. EST; oil at 5:46 a.m. EST, currency snapshot not synchronized; credit data through November 26. Edition timestamp reflects the morning research run, not confirmed Pages deployment. Independent human editorial verification pending.",
+      "tables": [
+        {
+          "title": "November 30 premarket and lagged credit snapshot",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Cutoff"
+          ],
+          "rows": [
+            [
+              "Dow futures",
+              "+0.06%",
+              "Nov 30, 7:05 a.m. ET"
+            ],
+            [
+              "S&P 500 futures",
+              "+0.25%",
+              "Nov 30, 7:05 a.m. ET"
+            ],
+            [
+              "Nasdaq-100 futures",
+              "+0.64%",
+              "Nov 30, 7:05 a.m. ET"
+            ],
+            [
+              "IG OAS",
+              "99 bp",
+              "Nov 26, FRED"
+            ],
+            [
+              "HY OAS",
+              "377 bp",
+              "Nov 26, FRED"
+            ],
+            [
+              "Dollar index",
+              "104.28; +0.22%",
+              "Nov 30, Reuters"
+            ],
+            [
+              "January Brent",
+              "$96.15/bbl",
+              "Nov 30, 5:46 a.m. ET"
+            ],
+            [
+              "February Brent",
+              "$91.33/bbl",
+              "Nov 30, 5:46 a.m. ET"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reuters: US equity futures, November 30",
+          "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+        },
+        {
+          "label": "Reuters: November 27 equity close",
+          "url": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/"
+        },
+        {
+          "label": "FRED: ICE BofA US Corporate OAS",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "FRED: ICE BofA US High Yield OAS",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "Reuters: dollar and rate expectations",
+          "url": "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets-2026-11-30/"
+        },
+        {
+          "label": "Reuters: oil contracts and export flows",
+          "url": "https://www.reuters.com/business/energy/oil-heads-first-monthly-loss-five-middle-east-exports-2026-11-30/"
+        },
+        {
+          "label": "Reuters commentary: OPEC+ meeting outcome",
+          "url": "https://www.reuters.com/commentary/reuters-open-interest/opec-fails-agree-how-handle-an-oil-market-that-doesnt-exist-2026-11-29/"
+        },
+        {
+          "label": "Reuters Morning Bid: economic calendar and Nvidia",
+          "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-11-30/"
+        },
+        {
+          "label": "BLS: Employment Situation schedule",
+          "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+        },
+        {
+          "label": "Federal Reserve: FOMC calendar",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ]
+    },
+    {
       "id": "2026-11-23-afternoon",
       "kind": "afternoon",
       "status": "archived-unverified",
