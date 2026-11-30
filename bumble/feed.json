@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-11-30T12:44:42+00:00",
+ "generated_at": "2026-11-30T21:21:40+00:00",
  "count": 6,
  "categories": {
   "equities": 4,
@@ -10,20 +10,20 @@
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "AEHL",
+   "tkr": "CBIO",
    "cls": "watch",
-   "pct": "+81%",
+   "pct": "+45%",
    "pdir": "up",
    "category": "equities",
    "date": "November 30, 2026",
    "ts": "2026-11-30T23:58",
    "time": "today",
-   "head": "Top gainer: +81% to $12.90",
+   "head": "Top gainer: +45% to $18.97",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "AEHL \u00b7 +81% to $12.90",
+    "title": "CBIO \u00b7 +45% to $18.97",
     "sub": "top gainer \u00b7 November 30, 2026",
     "sections": [
      {
@@ -57,129 +57,25 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "dea1c7e31edcb1673e39"
+   "id": "6cf186a100c584b10fef"
   },
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "RETO",
+   "tkr": "JAGX",
    "cls": "watch",
-   "pct": "+43%",
-   "pdir": "up",
-   "category": "equities",
-   "date": "November 30, 2026",
-   "ts": "2026-11-30T23:58",
-   "time": "today",
-   "head": "Top gainer: +43% to $5.48",
-   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
-   "evi": "unusual activity \u00b7 unconfirmed",
-   "detail": {
-    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "RETO \u00b7 +43% to $5.48",
-    "sub": "top gainer \u00b7 November 30, 2026",
-    "sections": [
-     {
-      "h": "Read",
-      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
-     }
-    ],
-    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
-   },
-   "fit": {
-    "with": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
-    ],
-    "against": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "na": [
-     "apac",
-     "ballast",
-     "bands",
-     "bargain",
-     "barrel"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "1f2ffce798ca83ccd4cf"
-  },
-  {
-   "sender": "TAPE",
-   "chip": "TAPE",
-   "tkr": "AIIO",
-   "cls": "watch",
-   "pct": "+42%",
-   "pdir": "up",
-   "category": "equities",
-   "date": "November 30, 2026",
-   "ts": "2026-11-30T23:58",
-   "time": "today",
-   "head": "Top gainer: +42% to $7.33",
-   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
-   "evi": "unusual activity \u00b7 unconfirmed",
-   "detail": {
-    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "AIIO \u00b7 +42% to $7.33",
-    "sub": "top gainer \u00b7 November 30, 2026",
-    "sections": [
-     {
-      "h": "Read",
-      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
-     }
-    ],
-    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
-   },
-   "fit": {
-    "with": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
-    ],
-    "against": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "na": [
-     "apac",
-     "ballast",
-     "bands",
-     "bargain",
-     "barrel"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "3269f962f83500ad7918"
-  },
-  {
-   "sender": "TAPE",
-   "chip": "TAPE",
-   "tkr": "SNDQ",
-   "cls": "watch",
-   "pct": "-31%",
+   "pct": "-37%",
    "pdir": "dn",
    "category": "equities",
    "date": "November 30, 2026",
    "ts": "2026-11-30T23:57",
    "time": "today",
-   "head": "Top decliner: -31% to $35.15",
+   "head": "Top decliner: -37% to $7.71",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "SNDQ \u00b7 -31% to $35.15",
+    "title": "JAGX \u00b7 -37% to $7.71",
     "sub": "top decliner \u00b7 November 30, 2026",
     "sections": [
      {
@@ -213,7 +109,114 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "960a470782aa78b0b735"
+   "id": "73113200e2589d2a4a65"
+  },
+  {
+   "sender": "EDGAR",
+   "chip": "EDGAR \u00b7 4",
+   "tkr": "PCTY",
+   "cls": "sell",
+   "category": "equities",
+   "date": "November 30, 2026",
+   "ts": "2026-11-30",
+   "time": "11-30",
+   "head": "3 insiders sold $1,738,676 open-market",
+   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
+   "evi": "insider cluster \u00b7 modest documented edge",
+   "detail": {
+    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
+    "title": "PCTY \u00b7 3 insiders sell $1,738,676",
+    "sub": "Paylocity Holding Corp  (CIK 0001591698) \u00b7 open-market P/S \u00b7 filed 2026-11-30",
+    "sections": [
+     {
+      "h": "Who",
+      "list": [
+       "Sarowitz Steven I (Dir/10%) $1,264,204",
+       "Cappotelli Andrew (SVP Operations and  CCO) $340,797",
+       "Rost Nicholas (VP CAO & Treasurer) $133,675"
+      ]
+     }
+    ],
+    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
+   },
+   "fit": {
+    "with": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
+    ],
+    "against": [
+     "boom",
+     "broad",
+     "bull",
+     "benchmark",
+     "blackstone"
+    ],
+    "na": [
+     "apac",
+     "ballast",
+     "bands",
+     "bargain",
+     "barrel"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "b5710769c6909c1462a0"
+  },
+  {
+   "sender": "EDGAR",
+   "chip": "EDGAR \u00b7 4",
+   "tkr": "RSKD",
+   "cls": "sell",
+   "category": "equities",
+   "date": "November 30, 2026",
+   "ts": "2026-11-30",
+   "time": "11-30",
+   "head": "2 insiders sold $672,188 open-market",
+   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
+   "evi": "insider cluster \u00b7 modest documented edge",
+   "detail": {
+    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
+    "title": "RSKD \u00b7 2 insiders sell $672,188",
+    "sub": "RISKIFIED LTD.  (CIK 0001851112) \u00b7 open-market P/S \u00b7 filed 2026-11-30",
+    "sections": [
+     {
+      "h": "Who",
+      "list": [
+       "Shachar Erez (Dir) $516,440",
+       "Shauli Avi (Chief Technology Officer) $155,748"
+      ]
+     }
+    ],
+    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
+   },
+   "fit": {
+    "with": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
+    ],
+    "against": [
+     "boom",
+     "broad",
+     "bull",
+     "benchmark",
+     "blackstone"
+    ],
+    "na": [
+     "apac",
+     "ballast",
+     "bands",
+     "bargain",
+     "barrel"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "7f2a22b0bccf4fd4fadd"
   },
   {
    "sender": "FED",
@@ -231,7 +234,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
     "observed_at": "2026-11-25T20:00:00+00:00",
-    "retrieved_at": "2026-11-30T12:45:58+00:00"
+    "retrieved_at": "2026-11-30T21:22:04+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
@@ -281,7 +284,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
     "observed_at": "2026-11-25T20:00:00+00:00",
-    "retrieved_at": "2026-11-30T12:45:58+00:00"
+    "retrieved_at": "2026-11-30T21:22:04+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
