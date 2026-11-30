@@ -42,7 +42,6 @@ NAV_DESTINATIONS = {
     "/about/",
     "/evidence/",
     "/engage/",
-    "/#carter-warrens",
     "https://github.com/blaquebaux",
 }
 
