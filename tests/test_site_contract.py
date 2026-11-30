@@ -25,6 +25,7 @@ PRIMARY_PAGES = [
     "bumble/index.html",
     "about/index.html",
     "evidence/index.html",
+    "engage/index.html",
 ]
 NAV_DESTINATIONS = {
     "/",
@@ -40,6 +41,7 @@ NAV_DESTINATIONS = {
     "/bumble/",
     "/about/",
     "/evidence/",
+    "/engage/",
     "/#carter-warrens",
     "https://github.com/blaquebaux",
 }
@@ -101,6 +103,17 @@ class SiteContractTests(unittest.TestCase):
         self.assertIn("BUILD. VALIDATE. INTEGRATE.", home)
         self.assertIn("A CARTER WARRENS COMPANY", home)
         self.assertNotIn("Proprietary capital deployment is underway", home)
+
+    def test_engage_page_preserves_commercial_boundaries(self):
+        engage = (ROOT / "engage/index.html").read_text()
+        config = (ROOT / "assets/engage-config.js").read_text()
+        self.assertIn("Independent by design.", engage)
+        self.assertIn("ceo@blaquebaux.com", engage)
+        self.assertIn("This page prepares an email inquiry", engage)
+        self.assertNotIn("sample deliverable", engage.lower())
+        self.assertNotRegex(engage, r"\$[0-9]")
+        self.assertIn("googleFormUrl: null", config)
+        self.assertRegex(config, r'appointmentScheduleUrl: "https://calendar\.google\.com/calendar/appointments/schedules/[A-Za-z0-9_-]+"')
 
     def test_corpus_counts_reconcile(self):
         corpus = (ROOT / "corpus/index.html").read_text()

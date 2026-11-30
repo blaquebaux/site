@@ -23,6 +23,7 @@ PAGES = {
     "bumble/index.html": "/bumble/",
     "about/index.html": "/about/",
     "evidence/index.html": "/evidence/",
+    "engage/index.html": "/engage/",
     "404.html": None,
 }
 LINKS = [
@@ -31,6 +32,7 @@ LINKS = [
     ("Capstone", "/capstone/"), ("Block", "/block/"), ("Tracker", "/tracker/"),
     ("Toolkit", "/toolkit/"), ("Bumble", "/bumble/"), ("About", "/about/"),
     ("Data & evidence", "/evidence/"),
+    ("Engage", "/engage/"),
     ("Carter Warrens", "/#carter-warrens"),
 ]
 NAV_RE = re.compile(r'<nav class="bb-site-nav".*?</nav>', re.S)
