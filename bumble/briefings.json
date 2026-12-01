@@ -2,6 +2,153 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-01-morning",
+      "kind": "morning",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-01",
+      "title": "Market Pulse | Lower Volatility Meets Higher Funding Benchmarks",
+      "summary": "The technology rebound continues into December, but Treasury yields are climbing and renewed reports of private AI fundraising difficulty highlight capital availability. Independent editorial verification pending.",
+      "published_at": "2026-12-01T07:55:42-05:00",
+      "observed_at": "2026-12-01T07:27:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; source-linked review; independent human editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What happened: observed",
+          "paragraphs": [
+            "Monday's gains held through the close: the S&P 500 rose approximately 0.6% and the Nasdaq 100 1.3%, according to the Financial Times. The S&P 500 nevertheless lost 3.1% in November.",
+            "Reuters' December 1 global report, timestamped 7:27 a.m. ET, showed positive S&P 500 futures, Nvidia up 4.5% premarket and VIX at 20.55. The two-year Treasury yield reached 4.78%; the ten-year touched 5%. The dollar index slipped to 104.18. Futures pricing implied a December Fed increase, with a 5.7% implied chance of 50 bp.",
+            "Reuters reported Brent at $91.67 and WTI at $83.37 at 6:37 a.m. ET, up 1.4% and 1.2%, respectively, as Gulf shipping risks competed with recovering supply.",
+            "Reuters relayed a Financial Times report that OpenAI was encountering difficulty completing a $20 billion fundraising round. Reuters had not independently verified the report. This is not evidence of a missed payment or failed financing.",
+            "The public FRED corporate spread series still end on November 27. No newer comparable credit reading was established at the cutoff."
+          ]
+        },
+        {
+          "heading": "What mattered: interpretation",
+          "paragraphs": [
+            "The change since Monday afternoon is that lower implied equity volatility now coincides with higher sovereign financing benchmarks. Even if borrower spreads narrow, a rising risk-free yield can offset some of that benefit.",
+            "The reported private funding difficulty, if confirmed, would sharpen the distinction between AI demand and the availability of capital to finance it. The simultaneous rise in oil also introduces an inflation risk ahead of the Fed meeting."
+          ]
+        },
+        {
+          "heading": "What we're watching",
+          "list": [
+            "December 1, 10 a.m. ET: ISM manufacturing PMI and October JOLTS; focus on new orders, prices and labor demand.",
+            "Cash-session breadth, Treasury yields, oil and the next corporate spread release.",
+            "Confirmed AI financing commitments and Nvidia's congressional appearances; November payrolls on December 4 and FOMC meeting December 8-9."
+          ]
+        },
+        {
+          "heading": "Where we see things going",
+          "paragraphs": [
+            "Selective stabilization becomes more plausible if yields settle and corporate risk premiums continue to compress. Persistent higher yields, renewed energy inflation or confirmed financing difficulties would increase the likelihood of renewed pressure on long-duration and capital-intensive businesses. No precise scenario probabilities are supported."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: Falling VIX is encouraging, but it does not establish falling capital costs. Monitor the risk-free curve and borrower premiums together.",
+      "verification_note": "Verification pending; archived-unverified. The primary cutoff is the timestamp of Reuters' 7:27 a.m. ET global report, not a synchronized execution-time snapshot. Oil observations at 6:37 a.m. ET; Monday equities are prior cash closes. Credit series last updated November 30 with data through November 27; current credit levels unavailable. Private fundraising report is attributed and not independently confirmed. Published_at records the research run timestamp, not deployment. Independent human review pending.",
+      "tables": [
+        {
+          "title": "Morning cross-asset snapshot",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Cutoff"
+          ],
+          "rows": [
+            [
+              "S&P 500",
+              "+0.6% (rounded)",
+              "Nov 30 close"
+            ],
+            [
+              "Nasdaq 100",
+              "+1.3%",
+              "Nov 30 close"
+            ],
+            [
+              "Nvidia",
+              "+4.5%",
+              "Dec 1 premarket report"
+            ],
+            [
+              "VIX",
+              "20.55",
+              "Dec 1 Reuters report"
+            ],
+            [
+              "2-year Treasury",
+              "4.78%",
+              "Dec 1 Reuters report"
+            ],
+            [
+              "10-year Treasury",
+              "Touched 5%",
+              "Dec 1 Reuters report"
+            ],
+            [
+              "Dollar index",
+              "104.18",
+              "Dec 1 Reuters report"
+            ],
+            [
+              "Brent",
+              "$91.67; +1.4%",
+              "Dec 1, 6:37 a.m. ET"
+            ],
+            [
+              "WTI",
+              "$83.37; +1.2%",
+              "Dec 1, 6:37 a.m. ET"
+            ],
+            [
+              "Corporate OAS",
+              "No newer reading",
+              "Latest available Nov 27"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Financial Times: November 30 US equities",
+          "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a"
+        },
+        {
+          "label": "Reuters: December 1 global markets",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/"
+        },
+        {
+          "label": "Reuters: December 1 oil markets",
+          "url": "https://www.reuters.com/business/energy/oil-edges-higher-mideast-disruptions-counter-supply-glut-concern-2026-12-01/"
+        },
+        {
+          "label": "Reuters: attributed report on OpenAI fundraising",
+          "url": "https://www.reuters.com/legal/transactional/openai-struggles-close-20-billion-fundraise-investor-doubts-grow-ft-reports-2026-12-01/"
+        },
+        {
+          "label": "FRED: investment-grade spread series availability",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "FRED: high-yield spread series availability",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "ISM: release calendar",
+          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+        },
+        {
+          "label": "BLS: December release calendar",
+          "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+        },
+        {
+          "label": "Federal Reserve: FOMC calendar",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-afternoon",
       "kind": "afternoon",
       "status": "archived-unverified",
