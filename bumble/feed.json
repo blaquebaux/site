@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-11-30T21:21:40+00:00",
+ "generated_at": "2026-12-01T03:25:08+00:00",
  "count": 6,
  "categories": {
   "equities": 4,
@@ -15,8 +15,8 @@
    "pct": "+45%",
    "pdir": "up",
    "category": "equities",
-   "date": "November 30, 2026",
-   "ts": "2026-11-30T23:58",
+   "date": "December 1, 2026",
+   "ts": "2026-12-01T23:58",
    "time": "today",
    "head": "Top gainer: +45% to $18.97",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
@@ -24,7 +24,7 @@
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
     "title": "CBIO \u00b7 +45% to $18.97",
-    "sub": "top gainer \u00b7 November 30, 2026",
+    "sub": "top gainer \u00b7 December 1, 2026",
     "sections": [
      {
       "h": "Read",
@@ -57,7 +57,7 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "6cf186a100c584b10fef"
+   "id": "b0992db18524cc573bb8"
   },
   {
    "sender": "TAPE",
@@ -67,8 +67,8 @@
    "pct": "-37%",
    "pdir": "dn",
    "category": "equities",
-   "date": "November 30, 2026",
-   "ts": "2026-11-30T23:57",
+   "date": "December 1, 2026",
+   "ts": "2026-12-01T23:57",
    "time": "today",
    "head": "Top decliner: -37% to $7.71",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
@@ -76,7 +76,7 @@
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
     "title": "JAGX \u00b7 -37% to $7.71",
-    "sub": "top decliner \u00b7 November 30, 2026",
+    "sub": "top decliner \u00b7 December 1, 2026",
     "sections": [
      {
       "h": "Read",
@@ -109,31 +109,31 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "73113200e2589d2a4a65"
+   "id": "95475384e6d6929f719d"
   },
   {
    "sender": "EDGAR",
    "chip": "EDGAR \u00b7 4",
-   "tkr": "PCTY",
+   "tkr": "U",
    "cls": "sell",
    "category": "equities",
    "date": "November 30, 2026",
    "ts": "2026-11-30",
    "time": "11-30",
-   "head": "3 insiders sold $1,738,676 open-market",
+   "head": "3 insiders sold $8,618,289 open-market incl. the CFO",
    "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
    "evi": "insider cluster \u00b7 modest documented edge",
    "detail": {
     "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
-    "title": "PCTY \u00b7 3 insiders sell $1,738,676",
-    "sub": "Paylocity Holding Corp  (CIK 0001591698) \u00b7 open-market P/S \u00b7 filed 2026-11-30",
+    "title": "U \u00b7 3 insiders sell $8,618,289",
+    "sub": "Unity Software Inc.  (CIK 0001810806) \u00b7 open-market P/S \u00b7 filed 2026-11-30",
     "sections": [
      {
       "h": "Who",
       "list": [
-       "Sarowitz Steven I (Dir/10%) $1,264,204",
-       "Cappotelli Andrew (SVP Operations and  CCO) $340,797",
-       "Rost Nicholas (VP CAO & Treasurer) $133,675"
+       "Blum Alexander (SVP, Chief Operating Officer) $4,922,828",
+       "Yahes Jarrod (SVP, Chief Financial Officer) $2,106,381",
+       "Boyden Rebecca Berenice (SVP, Chief Legal Officer) $1,589,080"
       ]
      }
     ],
@@ -163,30 +163,30 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "b5710769c6909c1462a0"
+   "id": "85ac336f298ecd2d1c02"
   },
   {
    "sender": "EDGAR",
    "chip": "EDGAR \u00b7 4",
-   "tkr": "RSKD",
+   "tkr": "ORLY",
    "cls": "sell",
    "category": "equities",
    "date": "November 30, 2026",
    "ts": "2026-11-30",
    "time": "11-30",
-   "head": "2 insiders sold $672,188 open-market",
+   "head": "2 insiders sold $901,710 open-market",
    "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
    "evi": "insider cluster \u00b7 modest documented edge",
    "detail": {
     "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
-    "title": "RSKD \u00b7 2 insiders sell $672,188",
-    "sub": "RISKIFIED LTD.  (CIK 0001851112) \u00b7 open-market P/S \u00b7 filed 2026-11-30",
+    "title": "ORLY \u00b7 2 insiders sell $901,710",
+    "sub": "O REILLY AUTOMOTIVE INC  (CIK 0000898173) \u00b7 open-market P/S \u00b7 filed 2026-11-30",
     "sections": [
      {
       "h": "Who",
       "list": [
-       "Shachar Erez (Dir) $516,440",
-       "Shauli Avi (Chief Technology Officer) $155,748"
+       "KALE JUSTIN CHRISTOPHER (SVP CENTRAL STORE OPS & SALES) $774,158",
+       "REAVES SHARI LYNNE (SVP OF HR AND TRAINING) $127,552"
       ]
      }
     ],
@@ -216,7 +216,7 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "7f2a22b0bccf4fd4fadd"
+   "id": "3fecf65176151f97f74d"
   },
   {
    "sender": "FED",
@@ -234,7 +234,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
     "observed_at": "2026-11-25T20:00:00+00:00",
-    "retrieved_at": "2026-11-30T21:22:04+00:00"
+    "retrieved_at": "2026-12-01T03:25:33+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
@@ -284,7 +284,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
     "observed_at": "2026-11-25T20:00:00+00:00",
-    "retrieved_at": "2026-11-30T21:22:04+00:00"
+    "retrieved_at": "2026-12-01T03:25:33+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
