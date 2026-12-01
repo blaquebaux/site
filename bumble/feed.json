@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-01T10:49:46+00:00",
+ "generated_at": "2026-12-01T21:43:54+00:00",
  "count": 6,
  "categories": {
   "equities": 4,
@@ -10,20 +10,20 @@
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "CBIO",
+   "tkr": "BNAI",
    "cls": "watch",
-   "pct": "+45%",
+   "pct": "+54%",
    "pdir": "up",
    "category": "equities",
    "date": "December 1, 2026",
    "ts": "2026-12-01T23:58",
    "time": "today",
-   "head": "Top gainer: +45% to $18.97",
+   "head": "Top gainer: +54% to $16.49",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "CBIO \u00b7 +45% to $18.97",
+    "title": "BNAI \u00b7 +54% to $16.49",
     "sub": "top gainer \u00b7 December 1, 2026",
     "sections": [
      {
@@ -57,25 +57,25 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "b0992db18524cc573bb8"
+   "id": "f82b9aa7674652f2b14e"
   },
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "JAGX",
+   "tkr": "CBRZ",
    "cls": "watch",
-   "pct": "-37%",
+   "pct": "-34%",
    "pdir": "dn",
    "category": "equities",
    "date": "December 1, 2026",
    "ts": "2026-12-01T23:57",
    "time": "today",
-   "head": "Top decliner: -37% to $7.71",
+   "head": "Top decliner: -34% to $11.60",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "JAGX \u00b7 -37% to $7.71",
+    "title": "CBRZ \u00b7 -34% to $11.60",
     "sub": "top decliner \u00b7 December 1, 2026",
     "sections": [
      {
@@ -109,7 +109,57 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "95475384e6d6929f719d"
+   "id": "20d9f42177dc65ec1e55"
+  },
+  {
+   "sender": "FED",
+   "chip": "POLICY \u00b7 FED",
+   "tkr": "FED",
+   "category": "policy",
+   "cls": "watch",
+   "date": "December 1, 2026",
+   "ts": "2026-12-01T21:00:00+00:00",
+   "time": "21:00 UTC",
+   "head": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
+   "note": "Official Federal Reserve release; open the source for the complete statement.",
+   "evi": "verified official release \u00b7 no inferred market direction",
+   "provenance": {
+    "provider": "Board of Governors of the Federal Reserve System",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+    "observed_at": "2026-12-01T21:00:00+00:00",
+    "retrieved_at": "2026-12-01T21:46:18+00:00"
+   },
+   "detail": {
+    "kicker": "FEDERAL RESERVE \u00b7 POLICY",
+    "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
+    "sub": "2026-12-01T21:00:00+00:00",
+    "sections": [
+     {
+      "h": "Official source",
+      "p": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+     }
+    ],
+    "pri": "Development only; market implications require separate sourced analysis."
+   },
+   "fit": {
+    "with": [
+     "bonds"
+    ],
+    "against": [
+     "bands",
+     "bide",
+     "bunker"
+    ],
+    "na": [
+     "apac",
+     "backfill",
+     "backlash",
+     "backsliders",
+     "backwards"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "2395b6205675daefd123"
   },
   {
    "sender": "EDGAR",
@@ -220,56 +270,6 @@
    "date": "November 25, 2026",
    "ts": "2026-11-25T20:00:00+00:00",
    "time": "20:00 UTC",
-   "head": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "note": "Official Federal Reserve release; open the source for the complete statement.",
-   "evi": "verified official release \u00b7 no inferred market direction",
-   "provenance": {
-    "provider": "Board of Governors of the Federal Reserve System",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-    "observed_at": "2026-11-25T20:00:00+00:00",
-    "retrieved_at": "2026-12-01T10:51:22+00:00"
-   },
-   "detail": {
-    "kicker": "FEDERAL RESERVE \u00b7 POLICY",
-    "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-    "sub": "2026-11-25T20:00:00+00:00",
-    "sections": [
-     {
-      "h": "Official source",
-      "p": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm"
-     }
-    ],
-    "pri": "Development only; market implications require separate sourced analysis."
-   },
-   "fit": {
-    "with": [
-     "bonds"
-    ],
-    "against": [
-     "bands",
-     "bide",
-     "bunker"
-    ],
-    "na": [
-     "apac",
-     "backfill",
-     "backlash",
-     "backsliders",
-     "backwards"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "10e230a00c7556af540c"
-  },
-  {
-   "sender": "FED",
-   "chip": "POLICY \u00b7 FED",
-   "tkr": "FED",
-   "category": "policy",
-   "cls": "watch",
-   "date": "November 25, 2026",
-   "ts": "2026-11-25T20:00:00+00:00",
-   "time": "20:00 UTC",
    "head": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
    "note": "Official Federal Reserve release; open the source for the complete statement.",
    "evi": "verified official release \u00b7 no inferred market direction",
@@ -277,7 +277,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
     "observed_at": "2026-11-25T20:00:00+00:00",
-    "retrieved_at": "2026-12-01T10:51:22+00:00"
+    "retrieved_at": "2026-12-01T21:46:18+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
