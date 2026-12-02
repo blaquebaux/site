@@ -1,0 +1,140 @@
+{
+  "id": "2026-12-02-morning",
+  "kind": "morning",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-02",
+  "title": "Market Pulse | Technology Rebound Stalls as Oil and Dollar Extend Gains",
+  "summary": "Technology futures weakened despite Tuesday's cash-market gains. Rising crude prices and a stronger dollar keep monetary tightening and global funding conditions in focus. Verification pending.",
+  "published_at": "2026-12-02T08:02:38-05:00",
+  "observed_at": "2026-12-02T07:13:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; source-linked review; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What happened: observed",
+      "paragraphs": [
+        "Tuesday's S&P 500 and Nasdaq Composite closed up 0.81% and 1.31%, respectively. At 7:13 a.m. ET Wednesday, Nasdaq-100 futures fell 0.71%, S&P 500 futures slipped 0.04%, and Dow futures rose 0.42%. Marvell declined 7.1% premarket amid concerns over its pending Lumentum acquisition; semiconductor and cloud infrastructure shares also weakened.",
+        "Reuters' Wednesday global-market report put Brent at $96.54 and WTI at $87.95, both up 1.8%, citing shipping disruptions in the Strait of Hormuz. The dollar reached a 21-month high and the yen weakened beyond 161 per dollar; Japan's finance minister reiterated readiness to intervene. LSEG pricing indicated roughly a 12% chance of a 50-basis-point December Fed increase.",
+        "The 10-year Treasury yield was near 5.07% in early trading, versus 5.06% in Tuesday's Reuters wrap. Both public ICE BofA corporate spread series on FRED remain current through November 30; no newer comparable credit observations or timestamped cash VIX quote were established."
+      ]
+    },
+    {
+      "heading": "What mattered: interpretation",
+      "paragraphs": [
+        "The change from Tuesday afternoon is a reversal in technology leadership while oil continues rising. Mixed index futures suggest sector-specific pressure rather than confirmed broad deleveraging. Marvell's reaction also suggests acquisition execution and capital allocation deserve scrutiny independently of AI demand.",
+        "Dollar strength and yen weakness add currency-intervention risk to the energy and rate backdrop. A larger Fed increase remains a minority market-implied outcome, not the base case."
+      ]
+    },
+    {
+      "heading": "What we're watching",
+      "list": [
+        "December 2, 8:15 a.m. ET: ADP private payrolls; 10:30 a.m. ET: US crude inventories. Neither release is included at this cutoff.",
+        "December 4, 8:30 a.m. ET: official November employment report; December 8-9: FOMC meeting.",
+        "Semiconductor breadth, VIX, updated corporate spreads, Gulf shipping flows and Japanese currency-intervention signals."
+      ]
+    },
+    {
+      "heading": "Where we see things going",
+      "paragraphs": [
+        "If oil stabilizes and employment data do not materially increase tightening expectations, a broader equity recovery becomes more plausible. Persistent energy inflation or further dollar appreciation would increase the probability of pressure on long-duration equities and dollar-funded borrowers. Current evidence does not establish a generalized credit deterioration."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Technology leadership has weakened while energy and dollar pressures persist. Watch whether the rotation broadens or transmits into credit, rather than treating a flat index future as evidence of stability.",
+  "verification_note": "Verification pending; archived-unverified. Accessible source text checked; independent human editorial review pending. Main timestamp is the 7:13 a.m. ET Reuters futures observation; other morning reports and prior-session closes are not synchronized. Credit data availability checked against both FRED series; underlying ICE index values omitted. No current cash VIX established. Published_at records the research run start, not deployment.",
+  "tables": [
+    {
+      "title": "Morning cross-asset snapshot",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Cutoff"
+      ],
+      "rows": [
+        [
+          "Nasdaq-100 futures",
+          "-0.71%",
+          "Dec 2, 7:13 a.m. ET"
+        ],
+        [
+          "S&P 500 futures",
+          "-0.04%",
+          "Dec 2, 7:13 a.m. ET"
+        ],
+        [
+          "Dow futures",
+          "+0.42%",
+          "Dec 2, 7:13 a.m. ET"
+        ],
+        [
+          "10-year Treasury",
+          "Near 5.07%",
+          "Dec 2, early trading"
+        ],
+        [
+          "Brent",
+          "$96.54; +1.8%",
+          "Dec 2, Reuters morning report"
+        ],
+        [
+          "WTI",
+          "$87.95; +1.8%",
+          "Dec 2, Reuters morning report"
+        ],
+        [
+          "USD/JPY",
+          "Above 161",
+          "Dec 2, Reuters morning report"
+        ],
+        [
+          "50 bp Fed hike probability",
+          "About 12%",
+          "Dec 2, LSEG via Reuters"
+        ],
+        [
+          "Corporate credit",
+          "No newer comparable reading",
+          "Nov 30 close"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reuters: December 2 US futures and semiconductor shares",
+      "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+    },
+    {
+      "label": "Reuters: December 2 global markets, currencies, oil and Fed pricing",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/"
+    },
+    {
+      "label": "Reuters: December 1 US equity closing report",
+      "url": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/"
+    },
+    {
+      "label": "Reuters: December 1 global market wrap and Treasury yields",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/"
+    },
+    {
+      "label": "TipRanks: December 2 early Treasury yield and economic calendar",
+      "url": "https://www.tipranks.com/news/wall-street-awaits-adp-jobs-data-and-oil-inventories-as-10-year-treasury-yield-holds-above-5"
+    },
+    {
+      "label": "FRED: investment-grade spread series availability",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: high-yield spread series availability",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "BLS: December 2026 economic release schedule",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+    },
+    {
+      "label": "Federal Reserve: FOMC meeting calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+  ]
+}
