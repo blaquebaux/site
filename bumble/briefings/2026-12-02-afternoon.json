@@ -1,0 +1,155 @@
+{
+  "id": "2026-12-02-afternoon",
+  "kind": "afternoon",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-02",
+  "title": "Market Pulse | Broader Market Holds as AI Shares Retreat",
+  "summary": "Healthcare and other sectors cushion semiconductor losses. Moderate private hiring, a pullback in oil from morning highs and softer implied equity volatility suggest selective stabilization rather than broad deleveraging. Verification pending.",
+  "published_at": "2026-12-02T14:56:16-05:00",
+  "observed_at": "2026-12-02T14:06:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; linked source review; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What happened: observed",
+      "paragraphs": [
+        "At 2:06 p.m. ET the Dow gained 0.7%, the S&P 500 added 0.1% and the Nasdaq Composite fell 0.3%, according to AP. Nvidia fell 2.3% amid congressional scrutiny. Earlier Reuters reporting showed eight of eleven S&P sectors higher, healthcare up nearly 2% and the semiconductor index down 2.5%.",
+        "ADP reported 76,000 private jobs added in November, with October revised down to 67,000. Education and health services contributed 40,000 jobs; manufacturing lost 5,000. Median base pay rose 3.3% year over year.",
+        "AP reported the 10-year Treasury at 5.08%, versus 5.06% late Tuesday, and Brent at $95.30 after touching $96.55. Reuters reported a 3.3 million barrel US crude inventory build, alongside continuing Gulf shipping risks. Its global report put the dollar index near 104.72 and the market-implied probability of a 50 bp December hike at 8.5%.",
+        "Benzinga's 1:45 p.m. ET updated report indicated VIX had traded below 19 today; the precise observation time was not supplied. Newly released FRED corporate credit observations through December 1 show both investment-grade and high-yield spreads narrowing versus November 30; today's closing credit readings are not yet available."
+      ]
+    },
+    {
+      "heading": "What mattered: interpretation",
+      "paragraphs": [
+        "The morning technology weakness persisted but did not become broad-based selling. Positive sector breadth, softer implied volatility and prior-session credit improvement favor a rotation interpretation. The lagged credit data cannot confirm today's conditions.",
+        "The inventory build and oil's retreat from morning highs temper the immediate energy shock without resolving shipping risk. ADP's sector mix suggests uneven labor demand; it is not a substitute for Friday's official employment report."
+      ]
+    },
+    {
+      "heading": "What we're watching",
+      "list": [
+        "December 3: Nvidia Senate Banking Committee testimony; monitor export-control and governance disclosures.",
+        "December 4, 8:30 a.m. ET: November employment report, especially wages, payroll breadth and unemployment.",
+        "December 8-9: FOMC decision and economic projections; monitor Treasury yields, physical Gulf oil flows, equity breadth and updated corporate spreads."
+      ]
+    },
+    {
+      "heading": "Where we see things going",
+      "paragraphs": [
+        "Selective stabilization becomes more plausible if non-technology breadth persists and oil risk premiums ease. A renewed energy spike, higher benchmark yields or widening credit premiums would increase the probability of a broader selloff. Today's evidence does not justify a numerical scenario probability."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: The divergence between semiconductor weakness and broader equity resilience points to rotation, not yet generalized deleveraging. Confirm with current credit and breadth.",
+  "verification_note": "Verification pending; archived-unverified. Accessible source text checked; independent human editorial verification pending. Primary cutoff is the 2:06 p.m. ET AP cash-equity snapshot; other reports are not synchronized. VIX threshold is a reported intraday observation without exact timestamp. ICE proprietary index levels and changes omitted; qualitative direction only. Published_at denotes the research run start, not deployment.",
+  "tables": [
+    {
+      "title": "Afternoon cross-asset snapshot",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Cutoff"
+      ],
+      "rows": [
+        [
+          "Dow",
+          "+0.7%",
+          "Dec 2, 2:06 p.m. ET"
+        ],
+        [
+          "S&P 500",
+          "+0.1%",
+          "Dec 2, 2:06 p.m. ET"
+        ],
+        [
+          "Nasdaq Composite",
+          "-0.3%",
+          "Dec 2, 2:06 p.m. ET"
+        ],
+        [
+          "10-year Treasury",
+          "5.08%",
+          "Dec 2, AP afternoon"
+        ],
+        [
+          "Brent",
+          "$95.30; +0.5%",
+          "Dec 2, AP afternoon"
+        ],
+        [
+          "Dollar index",
+          "104.72",
+          "Dec 2, Reuters global report"
+        ],
+        [
+          "VIX",
+          "Traded below 19",
+          "Dec 2, report updated 1:45 p.m. ET"
+        ],
+        [
+          "ADP private payrolls",
+          "+76,000",
+          "November release, Dec 2"
+        ],
+        [
+          "US crude inventory",
+          "+3.3 million barrels",
+          "Week ended Nov 27"
+        ],
+        [
+          "50 bp Fed hike probability",
+          "8.5%",
+          "Dec 2, CME via Reuters"
+        ],
+        [
+          "Corporate credit",
+          "IG and HY spreads narrowed",
+          "Dec 1 close"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "AP: December 2 afternoon markets",
+      "url": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+    },
+    {
+      "label": "Reuters: sector breadth and semiconductor weakness",
+      "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+    },
+    {
+      "label": "ADP: November employment report",
+      "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76%2C000-Jobs-in-November"
+    },
+    {
+      "label": "Reuters: oil and inventory release",
+      "url": "https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-hormuz-2026-12-02/"
+    },
+    {
+      "label": "Reuters: global markets and Fed pricing",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/"
+    },
+    {
+      "label": "Benzinga: intraday VIX threshold",
+      "url": "https://www.benzinga.com/markets/equities/26/12/63799744/vix-plunge-signal-sp500-higher-three-months-later"
+    },
+    {
+      "label": "FRED: investment-grade credit series",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: high-yield credit series",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "BLS: December release calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+    },
+    {
+      "label": "Federal Reserve: FOMC calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+  ]
+}
