@@ -1,0 +1,167 @@
+{
+  "id": "2026-12-03-morning",
+  "kind": "morning",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-03",
+  "title": "Market Pulse | Cryptographic Risk Reprices as Software Earnings Diverge",
+  "summary": "US equity futures weaken broadly, crypto sells off after a security warning, and software earnings separate winners from losers. Oil eases but dollar strength persists. Verification pending.",
+  "published_at": "2026-12-03T07:57:32-05:00",
+  "observed_at": "2026-12-03T06:49:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; linked source review; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What happened: observed",
+      "paragraphs": [
+        "Wednesday closed with the Dow up 0.63%, S&P 500 down 0.04% and Nasdaq Composite down 0.45%. Thursday at 5:31 a.m. ET, all three corresponding index futures were lower, with Dow and S&P futures down more than Nasdaq-100 futures (Reuters).",
+        "A joint technology-industry call to accelerate post-quantum cryptography adoption coincided with a sharp crypto selloff. Reuters reported Bitcoin near $52,200 after a roughly 12% drop, while crypto-linked equities fell and cybersecurity shares advanced. The warning is not proof that Bitcoin signatures have been compromised.",
+        "Salesforce fell about 10% premarket following a fourth-quarter revenue outlook below expectations, while Snowflake rose 8.2% after lifting its annual product-revenue forecast (Reuters). Salesforce reported quarterly revenue of $11.6 billion, up 13% year over year.",
+        "At 6:49 a.m. ET, February Brent fell 1.8% to $93.58 and January WTI fell 1.9% to $85.36 as rising US supply countered shipping risks (Reuters). The dollar index reached 105.09; separate premarket reporting put the 10-year Treasury yield at 5.07%. FRED corporate spread data remain dated December 1; no fresh cash VIX observation was established."
+      ]
+    },
+    {
+      "heading": "What mattered: interpretation",
+      "paragraphs": [
+        "Yesterday's sector rotation has given way to broader US futures weakness and a distinct digital-asset risk event. The simultaneous gains in cybersecurity shares suggest markets are pricing potential security expenditure as well as potential losses from cryptographic exposure. Forced crypto liquidations could amplify the move; they do not establish systemic credit stress.",
+        "Divergent software reactions reinforce the importance of expected monetization and forward revenue rather than AI exposure alone. Lower oil prices offer some inflation relief, but the stronger dollar and elevated Treasury yields limit that benefit for dollar-funded borrowers."
+      ]
+    },
+    {
+      "heading": "What we're watching",
+      "list": [
+        "Today at 8:30 a.m. ET: initial jobless claims; 10 a.m.: ISM services and Nvidia Senate export-control hearing.",
+        "Today around 9 a.m. ET: reported US-Japan finance officials' call; watch USD/JPY and intervention risk.",
+        "December 4, 8:30 a.m. ET: official payrolls; December 8-9: FOMC. Monitor crypto liquidation spillover, cash VIX, equity breadth and fresh corporate spreads."
+      ]
+    },
+    {
+      "heading": "Where we see things going",
+      "paragraphs": [
+        "If crypto selling stays contained, corporate spreads remain stable and oil continues easing, selective stabilization remains plausible. If liquidations propagate into broader funding markets or labor data intensify tightening expectations, the probability of wider risk reduction increases. The evidence does not justify precise scenario probabilities."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Distinguish repricing of cryptographic risk from demonstrated security failure; monitor whether crypto liquidation pressure reaches conventional credit and equity markets.",
+  "verification_note": "Verification pending; archived-unverified. Linked source text checked; independent human editorial verification pending. Primary timestamp is the 6:49 a.m. ET Reuters oil snapshot; futures are 5:31 a.m. ET and other premarket figures have separate or unspecified observation times. Published_at records research run start, not deployment. Cash VIX and new corporate spread data were unavailable; no proprietary ICE levels reproduced.",
+  "tables": [
+    {
+      "title": "Premarket cross-asset snapshot",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Cutoff"
+      ],
+      "rows": [
+        [
+          "Dow E-mini",
+          "-0.55%",
+          "Dec 3, 5:31 a.m. ET"
+        ],
+        [
+          "S&P 500 E-mini",
+          "-0.54%",
+          "Dec 3, 5:31 a.m. ET"
+        ],
+        [
+          "Nasdaq-100 E-mini",
+          "-0.41%",
+          "Dec 3, 5:31 a.m. ET"
+        ],
+        [
+          "10-year Treasury",
+          "5.07%",
+          "Dec 3, premarket report; exact time unspecified"
+        ],
+        [
+          "February Brent",
+          "$93.58; -1.8%",
+          "Dec 3, 6:49 a.m. ET"
+        ],
+        [
+          "January WTI",
+          "$85.36; -1.9%",
+          "Dec 3, 6:49 a.m. ET"
+        ],
+        [
+          "Dollar index",
+          "105.09 intraday high",
+          "Dec 3, Reuters morning FX report"
+        ],
+        [
+          "Bitcoin",
+          "About $52,200; nearly -12%",
+          "Dec 3, Reuters morning report"
+        ],
+        [
+          "Salesforce",
+          "About -10%",
+          "Dec 3, Reuters premarket"
+        ],
+        [
+          "Snowflake",
+          "+8.2%",
+          "Dec 3, Reuters premarket"
+        ],
+        [
+          "Corporate spreads",
+          "No newer data",
+          "Dec 1 close"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reuters: US premarket futures and company moves",
+      "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
+    },
+    {
+      "label": "Reuters: Wednesday closing equity markets",
+      "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+    },
+    {
+      "label": "Reuters: cryptographic risk and crypto liquidation",
+      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"
+    },
+    {
+      "label": "Salesforce: fiscal 2027 third-quarter results",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/?bc=OTH"
+    },
+    {
+      "label": "Reuters: oil futures",
+      "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/"
+    },
+    {
+      "label": "Reuters: dollar and Japan finance talks",
+      "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/"
+    },
+    {
+      "label": "Seeking Alpha via TradingView: Treasury yields",
+      "url": "https://www.tradingview.com/news/seekingalpha:8479903d6094b:0-stock-futures-fall-as-investors-await-labor-market-data-ahead-of-payrolls-report/"
+    },
+    {
+      "label": "FRED: investment-grade credit",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: high-yield credit",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "New York Fed: December economic calendar",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    },
+    {
+      "label": "Senate Banking Committee: export-control hearing",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    },
+    {
+      "label": "BLS: employment report calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+    },
+    {
+      "label": "Federal Reserve: FOMC calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+  ]
+}
