@@ -2,6 +2,162 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-03-afternoon",
+      "kind": "afternoon",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-03",
+      "title": "Market Pulse | Crypto Stress Meets Resilient Services Demand",
+      "summary": "US stocks recover from opening losses while crypto-linked equities remain under pressure. Services orders accelerate despite weaker hiring; prior-session corporate spreads narrow. Verification pending.",
+      "published_at": "2026-12-03T15:03:08-05:00",
+      "observed_at": "2026-12-03T13:42:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; linked source review; independent human editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What happened: observed",
+          "paragraphs": [
+            "At 1:42 p.m. ET the S&P 500 and Nasdaq Composite had reversed early losses, while the Dow remained negative. Nvidia pared its decline to 1.3% during Senate export-control scrutiny. AP reported Coinbase down 10.2% and Palo Alto Networks up 15.5%, illustrating divergent exposure to the encryption warning.",
+            "Reuters reported that initial unemployment claims fell to 181,000 in Thanksgiving week, the lowest since May 1969, while continuing claims increased to 1.730 million. Holiday seasonal adjustment warrants caution. ISM services PMI rose to 55.8 from 54.5; new orders reached 61.9, but employment fell to 48.9, below the expansion threshold.",
+            "The 10-year Treasury yield rebounded from 5.01% to 5.07% as stronger data offset falling oil prices. Brent was down 1.9% at $93.51 in AP's afternoon report. MarketWatch earlier reported VIX at 19.71 after a premarket peak of 21.87.",
+            "Reuters reported that US and Japanese finance officials agreed to maintain close coordination on foreign exchange. Newly released FRED data show both investment-grade and high-yield spreads narrowed on December 2. These observations predate today's crypto shock."
+          ]
+        },
+        {
+          "heading": "What mattered: interpretation",
+          "paragraphs": [
+            "The change since this morning is that broad equity selling has partially reversed despite persistent stress in crypto-linked shares. The volatility retreat from its early peak is consistent with some containment, but current-session credit data are needed to test transmission.",
+            "Strong services orders alongside contracting services employment suggest demand resilience without equivalent hiring momentum. Low initial claims alone should not be treated as evidence of accelerating job creation."
+          ]
+        },
+        {
+          "heading": "What we're watching",
+          "list": [
+            "December 4, 8:30 a.m. ET: November payrolls, unemployment and wages; compare with the divergence in claims and services hiring.",
+            "December 8-9: FOMC decision and projections; watch Treasury yields and the oil price response.",
+            "Crypto collateral and funding stress, cybersecurity spending commitments, current-session credit spreads and USD/JPY following the bilateral talks."
+          ]
+        },
+        {
+          "heading": "Where we see things going",
+          "paragraphs": [
+            "Containment becomes more plausible if broad equity resilience persists and fresh credit observations remain stable. A stronger wage or payroll surprise could reinforce restrictive policy expectations; renewed crypto collateral stress or wider borrower premiums would raise the probability of broader selling. No precise scenario probabilities are justified."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: Distinguish concentrated crypto collateral risk from system-wide funding stress, and resilient services demand from accelerating employment.",
+      "verification_note": "Verification pending; archived-unverified. Linked source text checked; independent human editorial review pending. Primary observed_at is AP's 1:42 p.m. ET equity snapshot; other observations are asynchronous, including morning VIX, prior-session credit, and scheduled economic releases. Published_at is research run start, not deployment. No proprietary ICE index levels reproduced.",
+      "tables": [
+        {
+          "title": "Cross-asset and macro snapshot",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Cutoff"
+          ],
+          "rows": [
+            [
+              "S&P 500",
+              "+0.2%",
+              "Dec 3, 1:42 p.m. ET"
+            ],
+            [
+              "Nasdaq Composite",
+              "+0.1%",
+              "Dec 3, 1:42 p.m. ET"
+            ],
+            [
+              "Dow Jones",
+              "-0.3%",
+              "Dec 3, 1:42 p.m. ET"
+            ],
+            [
+              "10-year Treasury",
+              "5.07%",
+              "Dec 3, AP afternoon report"
+            ],
+            [
+              "Brent",
+              "$93.51; -1.9%",
+              "Dec 3, AP afternoon report"
+            ],
+            [
+              "VIX",
+              "19.71; earlier high 21.87",
+              "Dec 3, MarketWatch earlier intraday report; exact time unspecified"
+            ],
+            [
+              "Initial claims",
+              "181,000",
+              "Week ended Nov 28; Dec 3 release"
+            ],
+            [
+              "Continuing claims",
+              "1.730 million",
+              "Week ended Nov 21; Dec 3 release"
+            ],
+            [
+              "ISM services PMI",
+              "55.8",
+              "November; Dec 3 release"
+            ],
+            [
+              "ISM services new orders",
+              "61.9",
+              "November; Dec 3 release"
+            ],
+            [
+              "ISM services employment",
+              "48.9",
+              "November; Dec 3 release"
+            ],
+            [
+              "Corporate spreads",
+              "Both narrower",
+              "Dec 2 close; released Dec 3"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "AP: afternoon equity, crypto, oil and Treasury markets",
+          "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de"
+        },
+        {
+          "label": "Reuters: claims and services activity",
+          "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/"
+        },
+        {
+          "label": "ISM: November services report",
+          "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html"
+        },
+        {
+          "label": "MarketWatch: intraday VIX",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing/card/investor-worries-are-easing-as-market-s-fear-gauge-falls-back-to-the-neutral-zone-sqeZflYyEhlexPCaGxEK"
+        },
+        {
+          "label": "Reuters: global markets and FX coordination",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
+        },
+        {
+          "label": "FRED: high-yield spreads",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "FRED: investment-grade spreads",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "BLS: release calendar",
+          "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+        },
+        {
+          "label": "Federal Reserve: FOMC calendar",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-morning",
       "kind": "morning",
       "status": "archived-unverified",
