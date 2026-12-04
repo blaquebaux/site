@@ -1,0 +1,167 @@
+{
+  "id": "2026-12-04-morning",
+  "kind": "morning",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-04",
+  "title": "Market Pulse | Payrolls Stall as AI Revenue Concerns Return",
+  "summary": "November payrolls unexpectedly decline and prior months are revised lower. Broad equity futures pare losses after the release, but technology remains under pressure amid reported AI revenue concerns. Verification pending.",
+  "published_at": "2026-12-04T08:53:12-05:00",
+  "observed_at": "2026-12-04T08:31:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; source review; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What happened: observed",
+      "paragraphs": [
+        "The Bureau of Labor Statistics reported a November payroll change of -6,000 at 8:30 a.m. ET, versus the Reuters consensus of +90,000. October was revised to +144,000 and September to +3,000; together, the revisions removed 78,000 jobs from previous estimates. Unemployment edged down to 4.0%, participation was 61.8%, and hourly earnings grew 0.2% monthly and 3.0% annually.",
+        "At 8:31 a.m. ET, S&P 500 futures had pared losses, while Nasdaq-100 futures remained notably weaker and Dow futures were positive. Reuters attributed earlier technology selling to a Wall Street Journal report that OpenAI was behind its quarterly revenue targets; the underlying company figures were not independently established. Bitcoin traded near $51,000 after reaching a two-year low.",
+        "Ahead of payrolls, Reuters reported lower crude prices following US inventory increases and a firmer dollar. Barron's reported a 10-year Treasury yield of 5.073% before the release. The Financial Times reported a subsequent decline in the two-year yield to 4.81%; the exact quote time was not specified in the accessible summary.",
+        "The FRED investment-grade and high-yield spread series still end on December 2. Neither December 3 credit observations nor a timestamped current cash VIX reading was established."
+      ]
+    },
+    {
+      "heading": "What mattered: interpretation",
+      "paragraphs": [
+        "The key change from Thursday afternoon is a material downside payroll surprise alongside renewed technology pressure. Low initial claims and flat net hiring can coexist; weaker payrolls and downward revisions challenge the inference that resilient services demand is generating broad job growth.",
+        "The initial futures response and lower front-end yields are consistent with reduced pressure for aggressive tightening, but slower employment also introduces demand risk. Reported AI revenue weakness adds a distinct monetization risk. Neither the crypto decline nor the technology selloff establishes systemic credit stress."
+      ]
+    },
+    {
+      "heading": "What we're watching",
+      "list": [
+        "Today's cash-session breadth, Treasury curve, policy futures and VIX following the payroll release.",
+        "Fresh corporate credit observations and crypto collateral stress; distinguish contagion from sector-specific selling.",
+        "Confirmed AI revenue, customer demand and infrastructure spending disclosures.",
+        "December 8-9 FOMC meeting and projections; December 10 November CPI at 8:30 a.m. ET."
+      ]
+    },
+    {
+      "heading": "Where we see things going",
+      "paragraphs": [
+        "A less aggressive policy path becomes more plausible if softer employment is accompanied by easing inflation. A sustained equity recovery also requires resilient earnings and stable credit. If weaker hiring signals deteriorating demand while technology revenue disappointments spread, the probability of broader downside increases. No precise scenario probabilities are warranted."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: The payroll surprise reduces the case for aggressive tightening but does not establish a healthier earnings outlook. Separate discount-rate relief from deterioration in demand.",
+  "verification_note": "Verification pending; archived-unverified. BLS and Reuters source text checked; Financial Times yield observation available through indexed summary, full article paywalled. Independent human editorial review pending. Primary observed_at is the 8:31 a.m. ET Reuters futures snapshot; other observations have separate cutoffs. Published_at is research run start, not deployment. No proprietary ICE spread levels reproduced.",
+  "tables": [
+    {
+      "title": "Cross-asset and labor snapshot",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Cutoff"
+      ],
+      "rows": [
+        [
+          "Nonfarm payrolls",
+          "-6,000 vs +90,000 expected",
+          "Nov; Dec 4 8:30 a.m. ET release"
+        ],
+        [
+          "Prior two months revisions",
+          "-78,000 combined",
+          "Dec 4 release"
+        ],
+        [
+          "Unemployment",
+          "4.0%",
+          "Nov; Dec 4 release"
+        ],
+        [
+          "Average hourly earnings",
+          "+0.2% MoM; +3.0% YoY",
+          "Nov; Dec 4 release"
+        ],
+        [
+          "S&P 500 futures",
+          "-0.41%",
+          "Dec 4, 8:31 a.m. ET"
+        ],
+        [
+          "Nasdaq-100 futures",
+          "-1.38%",
+          "Dec 4, 8:31 a.m. ET"
+        ],
+        [
+          "Dow futures",
+          "+0.21%",
+          "Dec 4, 8:31 a.m. ET"
+        ],
+        [
+          "10-year Treasury",
+          "5.073%",
+          "Dec 4, pre-payrolls; Barron's"
+        ],
+        [
+          "2-year Treasury",
+          "4.81%",
+          "Dec 4, post-payrolls; FT indexed summary, exact time unspecified"
+        ],
+        [
+          "Brent",
+          "$90.89; -2.2%",
+          "Dec 4, pre-payrolls Reuters report"
+        ],
+        [
+          "WTI",
+          "$82.58; -2.1%",
+          "Dec 4, pre-payrolls Reuters report"
+        ],
+        [
+          "Dollar index",
+          "105.18; +0.1%",
+          "Dec 4, pre-payrolls Reuters report"
+        ],
+        [
+          "Bitcoin",
+          "Around $51,000",
+          "Dec 4, pre-payrolls Reuters report"
+        ],
+        [
+          "Corporate spreads",
+          "Latest available through Dec 2",
+          "FRED, checked Dec 4 morning"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "BLS: November employment situation",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+      "label": "Reuters: futures after payrolls and consensus",
+      "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+    },
+    {
+      "label": "Reuters: pre-payrolls global markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+    },
+    {
+      "label": "Barron's: pre-release Treasury yields",
+      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120426/card/treasury-yields-steady-at-higher-levels-with-u-s-jobs-report-on-deck-cbnP1zSlwJEGzp5yjvvg"
+    },
+    {
+      "label": "Financial Times: payroll surprise and two-year yield (indexed summary)",
+      "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba"
+    },
+    {
+      "label": "FRED: investment-grade credit",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: high-yield credit",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "Federal Reserve: meeting calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "label": "BLS: December release schedule",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    }
+  ]
+}
