@@ -2,6 +2,176 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-04-afternoon",
+      "kind": "afternoon",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-04",
+      "title": "Market Pulse | AI Supply Chain Sells Off Despite Yield Relief",
+      "summary": "Technology losses deepen into the cash session as AI monetization and reporting risks reprice. Treasury yields fall, consumer inflation expectations ease and prior-session credit spreads show little new stress. Verification pending.",
+      "published_at": "2026-12-04T15:08:33-05:00",
+      "observed_at": "2026-12-04T13:53:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What happened: observed",
+          "paragraphs": [
+            "At 1:53 p.m. ET the Nasdaq Composite was down 2.4%, the S&P 500 1.4% and the Dow 0.6%, despite positive breadth among US stocks, according to AP. Nvidia fell 7.6%, Broadcom 7.8%, AMD 8% and CoreWeave 11.8%. Reuters reported a potential delay to Nvidia's quarterly filing alongside the previously reported OpenAI revenue-target miss. Neither report establishes a default or confirmed accounting irregularity.",
+            "Following this morning's payroll surprise, the 10-year Treasury yield fell to 5.01% from 5.07% before the release, per AP. Reuters reported that a hike of at least 25 basis points next week remained fully priced while expectations for additional 2027 hikes eased. The dollar index reversed earlier gains; Brent remained lower.",
+            "The preliminary University of Michigan December sentiment index rose to 55.7 from 51.5. Year-ahead inflation expectations fell from 3.7% to 3.5%, and five-year expectations from 3.3% to 3.2%, according to Reuters.",
+            "Bitcoin slipped below $50,000 shortly after 1 p.m. ET, per Bitcoin Magazine. A secondary SPXSet snapshot put VIX at 20.99 at 1:30 p.m. ET; a direct Cboe quote was not established. Newly available FRED observations through December 3 show investment-grade spreads narrowing and high-yield spreads unchanged. These credit observations precede Friday's selloff."
+          ]
+        },
+        {
+          "heading": "What mattered: interpretation",
+          "paragraphs": [
+            "The change since the morning pulse is that AI-related selling intensified even as sovereign yields declined. The concentration of losses in chip suppliers and cloud infrastructure points toward a reassessment of revenue conversion and capital commitments rather than a uniform collapse in risk appetite.",
+            "Easing inflation expectations provide a counterweight to weak hiring, but neither guarantees a change in next week's policy decision. The credit data do not yet establish whether today's equity and digital-asset losses have transmitted to borrower risk premiums."
+          ]
+        },
+        {
+          "heading": "What we're watching",
+          "list": [
+            "Closing equity breadth and the next corporate spread readings; distinguish concentration from broader funding stress.",
+            "Nvidia's actual filing status and supplier/customer disclosures on contract commitments, collections and capital expenditure.",
+            "December 8-9 FOMC decision and projections; December 10 November CPI at 8:30 a.m. ET.",
+            "Digital-asset collateral pressure and whether VIX remains elevated."
+          ]
+        },
+        {
+          "heading": "Where we see things going",
+          "paragraphs": [
+            "If inflation expectations continue easing and credit remains stable, selective stabilization becomes more plausible. If AI revenue shortfalls translate into delayed capital spending or wider credit premiums, the probability of a deeper supply-chain repricing rises. The available evidence does not support precise numerical scenario probabilities."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: Falling benchmark yields have not arrested the AI selloff. Track customer revenue conversion, supplier cash flows and borrower premiums before classifying the move as systemic.",
+      "verification_note": "Verification pending; archived-unverified. Public source text checked; independent human editorial review pending. AP cash equity snapshot at 1:53 p.m. ET is the primary observation cutoff; other reported observations are asynchronous. VIX from secondary SPXSet snapshot, not directly verified against Cboe. Corporate credit data through December 3 only; proprietary ICE index levels omitted. Published_at records the edition preparation time, not deployment.",
+      "tables": [
+        {
+          "title": "Cross-asset snapshot",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Cutoff / source"
+          ],
+          "rows": [
+            [
+              "S&P 500",
+              "-1.4%",
+              "1:53 p.m. ET; AP"
+            ],
+            [
+              "Nasdaq Composite",
+              "-2.4%",
+              "1:53 p.m. ET; AP"
+            ],
+            [
+              "Dow Jones",
+              "-0.6%",
+              "1:53 p.m. ET; AP"
+            ],
+            [
+              "Nvidia / AMD",
+              "-7.6% / -8.0%",
+              "AP afternoon report"
+            ],
+            [
+              "CoreWeave",
+              "-11.8%",
+              "AP afternoon report"
+            ],
+            [
+              "10-year Treasury",
+              "5.01% vs 5.07% pre-payrolls",
+              "AP afternoon report"
+            ],
+            [
+              "Brent crude",
+              "$91.63; -1.4%",
+              "AP afternoon report"
+            ],
+            [
+              "Dollar index",
+              "104.91; -0.17%",
+              "Reuters Friday report; exact quote time unspecified"
+            ],
+            [
+              "VIX",
+              "20.99",
+              "1:30 p.m. ET; SPXSet secondary source"
+            ],
+            [
+              "Bitcoin",
+              "Below $50,000",
+              "Shortly after 1 p.m. ET; Bitcoin Magazine"
+            ],
+            [
+              "Consumer sentiment",
+              "55.7 vs 51.5",
+              "December preliminary; University of Michigan"
+            ],
+            [
+              "1-year / 5-year inflation expectations",
+              "3.5% / 3.2%",
+              "December preliminary; Reuters"
+            ],
+            [
+              "Corporate spreads",
+              "IG narrower; HY unchanged",
+              "Dec 3; FRED"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "AP: afternoon equity and Treasury snapshot",
+          "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d"
+        },
+        {
+          "label": "Reuters: Nvidia reporting concerns and global markets",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+        },
+        {
+          "label": "Reuters: dollar and monetary policy pricing",
+          "url": "https://www.reuters.com/world/africa/dollar-heads-sixth-weekly-gain-bets-fed-tightening-grow-2026-12-04/"
+        },
+        {
+          "label": "Reuters: preliminary consumer sentiment and inflation expectations",
+          "url": "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-further-in-early-december-5067678"
+        },
+        {
+          "label": "University of Michigan: preliminary December results",
+          "url": "https://www.sca.isr.umich.edu/?j=165916&jb=309&l=18_HTML&mid=100023879&sfmc_sub=26208797"
+        },
+        {
+          "label": "SPXSet: timestamped secondary VIX snapshot",
+          "url": "https://spxset.com/index.php?type=structure"
+        },
+        {
+          "label": "Bitcoin Magazine: intraday Bitcoin threshold",
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000"
+        },
+        {
+          "label": "FRED: investment-grade credit",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "FRED: high-yield credit",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "Federal Reserve: meeting calendar",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        },
+        {
+          "label": "BLS: December release calendar",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-morning",
       "kind": "morning",
       "status": "archived-unverified",
