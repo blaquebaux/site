@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-03T18:57:51+00:00",
+ "generated_at": "2026-12-04T08:56:04+00:00",
  "count": 6,
  "categories": {
   "equities": 4,
@@ -10,73 +10,21 @@
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "CCTG",
-   "cls": "watch",
-   "pct": "+87%",
-   "pdir": "up",
-   "category": "equities",
-   "date": "December 3, 2026",
-   "ts": "2026-12-03T23:58",
-   "time": "today",
-   "head": "Top gainer: +87% to $9.36",
-   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
-   "evi": "unusual activity \u00b7 unconfirmed",
-   "detail": {
-    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "CCTG \u00b7 +87% to $9.36",
-    "sub": "top gainer \u00b7 December 3, 2026",
-    "sections": [
-     {
-      "h": "Read",
-      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
-     }
-    ],
-    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
-   },
-   "fit": {
-    "with": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
-    ],
-    "against": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "na": [
-     "apac",
-     "ballast",
-     "bands",
-     "bargain",
-     "barrel"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "73eb92f3706bf79ee14d"
-  },
-  {
-   "sender": "TAPE",
-   "chip": "TAPE",
    "tkr": "WQEY",
    "cls": "watch",
-   "pct": "+58%",
+   "pct": "+49%",
    "pdir": "up",
    "category": "equities",
-   "date": "December 3, 2026",
-   "ts": "2026-12-03T23:58",
+   "date": "December 4, 2026",
+   "ts": "2026-12-04T23:58",
    "time": "today",
-   "head": "Top gainer: +58% to $11.65",
+   "head": "Top gainer: +49% to $11.00",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "WQEY \u00b7 +58% to $11.65",
-    "sub": "top gainer \u00b7 December 3, 2026",
+    "title": "WQEY \u00b7 +49% to $11.00",
+    "sub": "top gainer \u00b7 December 4, 2026",
     "sections": [
      {
       "h": "Read",
@@ -109,78 +57,26 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "cc9aa638409d1cb4614e"
+   "id": "e2782e7b7e0706689814"
   },
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "ARQQ",
+   "tkr": "RETO",
    "cls": "watch",
-   "pct": "+52%",
-   "pdir": "up",
-   "category": "equities",
-   "date": "December 3, 2026",
-   "ts": "2026-12-03T23:58",
-   "time": "today",
-   "head": "Top gainer: +52% to $28.52",
-   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
-   "evi": "unusual activity \u00b7 unconfirmed",
-   "detail": {
-    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "ARQQ \u00b7 +52% to $28.52",
-    "sub": "top gainer \u00b7 December 3, 2026",
-    "sections": [
-     {
-      "h": "Read",
-      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
-     }
-    ],
-    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
-   },
-   "fit": {
-    "with": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
-    ],
-    "against": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "na": [
-     "apac",
-     "ballast",
-     "bands",
-     "bargain",
-     "barrel"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "c00a12719140db91f032"
-  },
-  {
-   "sender": "TAPE",
-   "chip": "TAPE",
-   "tkr": "IONZ",
-   "cls": "watch",
-   "pct": "-42%",
+   "pct": "-67%",
    "pdir": "dn",
    "category": "equities",
-   "date": "December 3, 2026",
-   "ts": "2026-12-03T23:57",
+   "date": "December 4, 2026",
+   "ts": "2026-12-04T23:57",
    "time": "today",
-   "head": "Top decliner: -42% to $13.56",
+   "head": "Top decliner: -67% to $10.37",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "IONZ \u00b7 -42% to $13.56",
-    "sub": "top decliner \u00b7 December 3, 2026",
+    "title": "RETO \u00b7 -67% to $10.37",
+    "sub": "top decliner \u00b7 December 4, 2026",
     "sections": [
      {
       "h": "Read",
@@ -213,7 +109,111 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "dbe4c49da5a8697200e9"
+   "id": "9ed4e911f7f84f484eb5"
+  },
+  {
+   "sender": "TAPE",
+   "chip": "TAPE",
+   "tkr": "IONZ",
+   "cls": "watch",
+   "pct": "-41%",
+   "pdir": "dn",
+   "category": "equities",
+   "date": "December 4, 2026",
+   "ts": "2026-12-04T23:57",
+   "time": "today",
+   "head": "Top decliner: -41% to $13.82",
+   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
+   "evi": "unusual activity \u00b7 unconfirmed",
+   "detail": {
+    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
+    "title": "IONZ \u00b7 -41% to $13.82",
+    "sub": "top decliner \u00b7 December 4, 2026",
+    "sections": [
+     {
+      "h": "Read",
+      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
+     }
+    ],
+    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
+   },
+   "fit": {
+    "with": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
+    ],
+    "against": [
+     "boom",
+     "broad",
+     "bull",
+     "benchmark",
+     "blackstone"
+    ],
+    "na": [
+     "apac",
+     "ballast",
+     "bands",
+     "bargain",
+     "barrel"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "b4787dd83a24abdd6c67"
+  },
+  {
+   "sender": "TAPE",
+   "chip": "TAPE",
+   "tkr": "BNAI",
+   "cls": "watch",
+   "pct": "-36%",
+   "pdir": "dn",
+   "category": "equities",
+   "date": "December 4, 2026",
+   "ts": "2026-12-04T23:57",
+   "time": "today",
+   "head": "Top decliner: -36% to $10.36",
+   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
+   "evi": "unusual activity \u00b7 unconfirmed",
+   "detail": {
+    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
+    "title": "BNAI \u00b7 -36% to $10.36",
+    "sub": "top decliner \u00b7 December 4, 2026",
+    "sections": [
+     {
+      "h": "Read",
+      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
+     }
+    ],
+    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
+   },
+   "fit": {
+    "with": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
+    ],
+    "against": [
+     "boom",
+     "broad",
+     "bull",
+     "benchmark",
+     "blackstone"
+    ],
+    "na": [
+     "apac",
+     "ballast",
+     "bands",
+     "bargain",
+     "barrel"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "f7d621c4353b10683326"
   },
   {
    "sender": "FED",
@@ -231,7 +231,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
     "observed_at": "2026-12-01T21:00:00+00:00",
-    "retrieved_at": "2026-12-03T19:00:02+00:00"
+    "retrieved_at": "2026-12-04T09:02:08+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
@@ -281,7 +281,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
     "observed_at": "2026-11-25T20:00:00+00:00",
-    "retrieved_at": "2026-12-03T19:00:02+00:00"
+    "retrieved_at": "2026-12-04T09:02:08+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
