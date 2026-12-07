@@ -2,6 +2,153 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-07-morning",
+      "kind": "morning",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-07",
+      "title": "Market Pulse | AI Governance Risk Meets Renewed Oil Pressure",
+      "summary": "Nvidia's confirmed late filing and control weaknesses add a governance dimension to Friday's technology selloff. Oil and Treasury yields rebound ahead of the Fed. Verification pending.",
+      "published_at": "2026-12-07T07:56:54-05:00",
+      "observed_at": "2026-12-07T05:25:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened: observed",
+          "paragraphs": [
+            "Equities: At 5:25 a.m. ET, Dow futures gained 0.24%, S&P 500 futures gained 0.02% and Nasdaq-100 futures fell 0.33%. Reuters also reported Nvidia down 3.5% premarket after Friday's 7.8% decline; AMD, Broadcom and Micron fell between 1.2% and 3.1%, while Alphabet and Amazon rose 1.2% and 0.3%. Individual stock observations are not precisely timestamped.",
+            "Governance: Nvidia's late-filing notice, accepted by the SEC at 4:45 p.m. ET Friday, confirms material weaknesses in financial reporting controls. The company says they did not cause misstatements in previously issued financial statements and intends to file within the five-calendar-day extension, implying December 9. A review of export compliance is ongoing. The disclosure does not establish a restatement or an export violation.",
+            "Rates and energy: Dow Jones reported early Treasury yields of 4.809% for two years and 5.029% for ten years, slightly higher after Friday's decline. Reuters reported Brent at $93.73, up 1.2%, and WTI at $83.94, up about 1%, at 5:15 a.m. ET, following renewed shipping-related supply concerns. A 25 bp Fed hike Wednesday remains widely expected; early LSEG pricing put the chance of a 50 bp move at 5%.",
+            "Credit and volatility: Both FRED corporate spread series still end December 3. No fresh, reliably timestamped cash VIX or dollar quote was established. Friday's funding-risk response remains unconfirmed."
+          ]
+        },
+        {
+          "heading": "What Mattered: interpretation",
+          "paragraphs": [
+            "The material change since Friday's pulse is that the possible filing delay has become a documented control issue. This increases uncertainty about the reliability of the reporting process, independently of demand for AI computing. Divergence between semiconductor shares and large cloud operators suggests the risk is not uniformly distributed.",
+            "The oil rebound and modest rise in yields also reverse some of Friday's macro relief. With the Fed decision and Nvidia's intended filing window converging on Wednesday, disentangling company-specific risk from policy repricing will matter."
+          ]
+        },
+        {
+          "heading": "What We're Watching",
+          "list": [
+            "December 8, 8:30 a.m. ET: revised third-quarter productivity and costs.",
+            "December 9: Nvidia's intended filing deadline; control remediation, related-party disclosures and export-compliance findings. FOMC decision and economic projections.",
+            "December 10, 8:30 a.m. ET: November CPI and real earnings.",
+            "Cash-session semiconductor breadth, updated corporate spreads, implied volatility and oil shipping flows; Broadcom and Adobe earnings this week."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "Selective stabilization becomes more plausible if Nvidia files within the extension, clarifies its control remediation and credit spreads remain contained. Renewed filing uncertainty, rising oil prices or more restrictive policy guidance would increase the probability of further risk-premium expansion. Evidence does not support calibrated scenario probabilities."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: Reporting-control risk is now documented, not merely anticipated. Separate the governance premium from AI demand and the policy-rate premium; look for confirmation in credit and supplier disclosures.",
+      "verification_note": "Verification pending; archived-unverified. Automated research desk checked linked source text; independent human review pending. Primary timestamp is the Reuters 5:25 a.m. ET index-futures snapshot; individual stock quotes in its morning report lack precise timestamps. Oil at 5:15 a.m. ET; Treasury and policy pricing from the 2:11 a.m. ET Dow Jones report. Observations are asynchronous. FRED data through December 3; proprietary index levels omitted. Published_at denotes edition preparation cutoff, not deployment.",
+      "tables": [
+        {
+          "title": "Monday premarket checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Dow futures",
+              "+0.24%",
+              "5:25 a.m. ET"
+            ],
+            [
+              "S&P 500 futures",
+              "+0.02%",
+              "5:25 a.m. ET"
+            ],
+            [
+              "Nasdaq-100 futures",
+              "-0.33%",
+              "5:25 a.m. ET"
+            ],
+            [
+              "Nvidia",
+              "-3.5%",
+              "Reuters morning report"
+            ],
+            [
+              "2-year Treasury",
+              "4.809%",
+              "Dow Jones early report"
+            ],
+            [
+              "10-year Treasury",
+              "5.029%",
+              "Dow Jones early report"
+            ],
+            [
+              "Brent crude",
+              "$93.73; +1.2%",
+              "5:15 a.m. ET"
+            ],
+            [
+              "WTI crude",
+              "$83.94; +1.0%",
+              "5:15 a.m. ET"
+            ],
+            [
+              "50 bp Fed hike probability",
+              "5%",
+              "Early LSEG pricing via Dow Jones"
+            ],
+            [
+              "Corporate spread data",
+              "Through December 3",
+              "FRED"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reuters via Investing.com: futures and premarket equities",
+          "url": "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398"
+        },
+        {
+          "label": "SEC: Nvidia Form NT 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "label": "SEC: filing acceptance timestamp",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
+        },
+        {
+          "label": "Dow Jones via MarketScreener: Treasury yields and policy pricing",
+          "url": "https://www.marketscreener.com/news/u-s-treasury-yields-edge-up-fed-s-wednesday-policy-decision-awaited-ce7851d3d98cff21"
+        },
+        {
+          "label": "Reuters via Euronext: oil rebound",
+          "url": "https://live.euronext.com/en/financial-news/oil-rises-1-tanker-attacks-add-supply-concerns"
+        },
+        {
+          "label": "FRED: investment-grade spreads",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "FRED: high-yield spreads",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "Federal Reserve: FOMC calendar",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        },
+        {
+          "label": "BLS: December releases",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-weekly",
       "kind": "weekly",
       "status": "archived-unverified",
