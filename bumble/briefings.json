@@ -2,6 +2,177 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-07-afternoon",
+      "kind": "afternoon",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-07",
+      "title": "Market Pulse | Risk Aversion Broadens as Household Credit Concerns Rise",
+      "summary": "Equity losses spread beyond chipmakers even as crude and yields ease. Fresh corporate spread data and the New York Fed household survey add evidence of financial strain. Verification pending.",
+      "published_at": "2026-12-07T14:55:49-05:00",
+      "observed_at": "2026-12-07T14:09:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened: observed",
+          "paragraphs": [
+            "Equities: At 2:09 p.m. ET, the S&P 500 was down 1.05%, the Nasdaq Composite 1.57% and the Dow 0.71%. The Russell 2000 fell more than 1% in the same Reuters report; NYSE decliners outnumbered advancers 2.68 to one. VIX reached 23.67, up two points. Tesla fell 10.8% after business combination talks with SpaceX ended without agreement on terms; Nvidia lost about 6% amid its filing delay. Communication services gained 2%, while technology, industrials and consumer discretionary fell roughly 2% or more. Individual equity and VIX observations lack exact timestamps.",
+            "Macro: The New York Fed's November household survey showed median one-year inflation expectations falling from 3.9% to 3.5%, while three-year expectations eased to 3.2% and five-year expectations stayed at 3.0%. Perceived job-loss probability rose to 15.4%, its highest since March 2025. Respondents reported worse current and expected credit availability, although expected missed debt payments declined to 12.4%.",
+            "Cross-asset: At 2:08 p.m. ET, Brent and WTI had reversed their early gains to $90.50 and $82.12, respectively. Reuters cited competition for crude buyers and expectations of excess supply alongside continued shipping disruptions. In separate Monday reports, the 10-year Treasury yield eased to 5.012%, and the dollar index fell 0.27% to 104.66. Reuters reported a quarter-point Fed hike remained widely expected, with a 5% chance of a larger increase; this is market pricing, not a forecast.",
+            "Credit: Newly available December 4 observations show widening in both investment-grade and high-yield corporate spreads versus December 3, with a more pronounced move in high yield. Monday closing credit data are not yet available."
+          ]
+        },
+        {
+          "heading": "What Mattered: interpretation",
+          "paragraphs": [
+            "The change since the morning is broader risk reduction despite the reversal in oil and Treasury yields. Weak small-cap participation and deteriorating breadth suggest the selloff is no longer confined to AI suppliers. Fresh credit data show some transmission into corporate risk premiums on Friday, but do not establish systemic stress.",
+            "Lower household inflation expectations are constructive for monetary policy; worsening perceived job security and credit access temper that benefit. Survey perceptions are not actual lending standards or realized defaults. The decline in expected delinquency is an important counterweight."
+          ]
+        },
+        {
+          "heading": "What We're Watching",
+          "list": [
+            "December 8, 8:30 a.m. ET: revised third-quarter productivity and labor costs.",
+            "December 9: FOMC decision and economic projections; Nvidia's intended filing deadline and reporting-control remediation.",
+            "December 10, 8:30 a.m. ET: November CPI and real earnings; Nvidia's scheduled closed-door House Intelligence Committee appearance later that day.",
+            "Monday closing breadth, high-yield spreads versus investment-grade spreads, supplier collections and household credit conditions."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "Stabilization becomes more plausible if fresh credit readings stop widening and the Fed's projected policy path does not exceed tightening expectations. If weaker equity breadth, widening borrower premiums and weaker household credit access persist together, broader financial tightening becomes more likely even if benchmark yields ease. No calibrated scenario probabilities are justified."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: Risk reduction is broadening as oil and Treasury yields ease. Watch the borrower premium and credit availability, not just the discount rate.",
+      "verification_note": "Verification pending; archived-unverified. Automated source checks against Reuters, the New York Fed, FRED, SEC, BLS and Federal Reserve calendars; independent human review pending. Primary index snapshot at 2:09 p.m. ET; oil at 2:08 p.m. ET. Other market observations are asynchronous, with precise timestamps unavailable. ICE proprietary spread levels omitted. Some secondary news reporting conflicts on the expected Fed direction; the stated hike expectation is attributed specifically to Reuters market pricing, not a verified policy outcome. Published_at is edition preparation cutoff, not deployment.",
+      "tables": [
+        {
+          "title": "Monday afternoon checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "S&P 500",
+              "-1.05%",
+              "2:09 p.m. ET"
+            ],
+            [
+              "Nasdaq Composite",
+              "-1.57%",
+              "2:09 p.m. ET"
+            ],
+            [
+              "Dow",
+              "-0.71%",
+              "2:09 p.m. ET"
+            ],
+            [
+              "Russell 2000",
+              "More than -1%",
+              "Reuters afternoon"
+            ],
+            [
+              "VIX",
+              "23.67; +2 points",
+              "Reuters afternoon"
+            ],
+            [
+              "Tesla",
+              "-10.8%",
+              "Reuters afternoon"
+            ],
+            [
+              "Nvidia",
+              "About -6%",
+              "Reuters afternoon"
+            ],
+            [
+              "Brent",
+              "$90.50; -1.23%",
+              "2:08 p.m. ET"
+            ],
+            [
+              "WTI",
+              "$82.12; -1.24%",
+              "2:08 p.m. ET"
+            ],
+            [
+              "10-year Treasury",
+              "5.012%",
+              "Reuters cross-asset report"
+            ],
+            [
+              "Dollar index",
+              "104.66; -0.27%",
+              "Reuters FX report"
+            ],
+            [
+              "Corporate credit",
+              "Wider in both grades",
+              "December 4 close"
+            ],
+            [
+              "One-year inflation expectations",
+              "3.5%; previously 3.9%",
+              "NY Fed November survey"
+            ],
+            [
+              "Perceived job-loss probability",
+              "15.4%",
+              "NY Fed November survey"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reuters: US equities and VIX",
+          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+        },
+        {
+          "label": "Reuters: oil",
+          "url": "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/"
+        },
+        {
+          "label": "Reuters: cross-asset markets",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
+        },
+        {
+          "label": "Reuters: FX and policy pricing",
+          "url": "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/"
+        },
+        {
+          "label": "New York Fed: November Survey of Consumer Expectations",
+          "url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261207"
+        },
+        {
+          "label": "FRED: investment-grade spreads",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "FRED: high-yield spreads",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "SEC: Nvidia Form NT 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "label": "Federal Reserve: FOMC calendar",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        },
+        {
+          "label": "BLS: December calendar",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-morning",
       "kind": "morning",
       "status": "archived-unverified",
