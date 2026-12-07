@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-07T15:59:13+00:00",
+ "generated_at": "2026-12-07T21:49:34+00:00",
  "count": 6,
  "categories": {
   "equities": 4,
@@ -10,20 +10,20 @@
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "VEEA",
+   "tkr": "ELRY",
    "cls": "watch",
-   "pct": "+53%",
+   "pct": "+78%",
    "pdir": "up",
    "category": "equities",
    "date": "December 7, 2026",
    "ts": "2026-12-07T23:58",
    "time": "today",
-   "head": "Top gainer: +53% to $8.61",
+   "head": "Top gainer: +78% to $6.95",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "VEEA \u00b7 +53% to $8.61",
+    "title": "ELRY \u00b7 +78% to $6.95",
     "sub": "top gainer \u00b7 December 7, 2026",
     "sections": [
      {
@@ -57,129 +57,25 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "d1216e116ae90413b241"
-  },
-  {
-   "sender": "TAPE",
-   "chip": "TAPE",
-   "tkr": "MOD",
-   "cls": "watch",
-   "pct": "+35%",
-   "pdir": "up",
-   "category": "equities",
-   "date": "December 7, 2026",
-   "ts": "2026-12-07T23:58",
-   "time": "today",
-   "head": "Top gainer: +35% to $192.40",
-   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
-   "evi": "unusual activity \u00b7 unconfirmed",
-   "detail": {
-    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "MOD \u00b7 +35% to $192.40",
-    "sub": "top gainer \u00b7 December 7, 2026",
-    "sections": [
-     {
-      "h": "Read",
-      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
-     }
-    ],
-    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
-   },
-   "fit": {
-    "with": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
-    ],
-    "against": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "na": [
-     "apac",
-     "ballast",
-     "bands",
-     "bargain",
-     "barrel"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "6189c7d3cf0ebeab33c5"
-  },
-  {
-   "sender": "TAPE",
-   "chip": "TAPE",
-   "tkr": "NCT",
-   "cls": "watch",
-   "pct": "+27%",
-   "pdir": "up",
-   "category": "equities",
-   "date": "December 7, 2026",
-   "ts": "2026-12-07T23:58",
-   "time": "today",
-   "head": "Top gainer: +27% to $5.90",
-   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
-   "evi": "unusual activity \u00b7 unconfirmed",
-   "detail": {
-    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "NCT \u00b7 +27% to $5.90",
-    "sub": "top gainer \u00b7 December 7, 2026",
-    "sections": [
-     {
-      "h": "Read",
-      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
-     }
-    ],
-    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
-   },
-   "fit": {
-    "with": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
-    ],
-    "against": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "na": [
-     "apac",
-     "ballast",
-     "bands",
-     "bargain",
-     "barrel"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "ad9ff1131e6d3f284c87"
+   "id": "7e2056aee70afc2e6b58"
   },
   {
    "sender": "TAPE",
    "chip": "TAPE",
    "tkr": "ZECX",
    "cls": "watch",
-   "pct": "-40%",
+   "pct": "-50%",
    "pdir": "dn",
    "category": "equities",
    "date": "December 7, 2026",
    "ts": "2026-12-07T23:57",
    "time": "today",
-   "head": "Top decliner: -40% to $24.72",
+   "head": "Top decliner: -50% to $20.67",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "ZECX \u00b7 -40% to $24.72",
+    "title": "ZECX \u00b7 -50% to $20.67",
     "sub": "top decliner \u00b7 December 7, 2026",
     "sections": [
      {
@@ -213,7 +109,60 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "0d62b955a942c4c5ceee"
+   "id": "e5d20fca1556f84385f6"
+  },
+  {
+   "sender": "EDGAR",
+   "chip": "EDGAR \u00b7 4",
+   "tkr": "DCI",
+   "cls": "sell",
+   "category": "equities",
+   "date": "December 7, 2026",
+   "ts": "2026-12-07",
+   "time": "12-07",
+   "head": "2 insiders sold $13,807,185 open-market",
+   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
+   "evi": "insider cluster \u00b7 modest documented edge",
+   "detail": {
+    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
+    "title": "DCI \u00b7 2 insiders sell $13,807,185",
+    "sub": "DONALDSON Co INC  (DCI)  (CIK 0000029644) \u00b7 open-market P/S \u00b7 filed 2026-12-07",
+    "sections": [
+     {
+      "h": "Who",
+      "list": [
+       "Carpenter Tod E. (Dir/Chairman, President and CEO) $12,086,165",
+       "Becker Amy C (Chief Legal Officer) $1,721,020"
+      ]
+     }
+    ],
+    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
+   },
+   "fit": {
+    "with": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
+    ],
+    "against": [
+     "boom",
+     "broad",
+     "bull",
+     "benchmark",
+     "blackstone"
+    ],
+    "na": [
+     "apac",
+     "ballast",
+     "bands",
+     "bargain",
+     "barrel"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "4ab2c96a2db4aa60e689"
   },
   {
    "sender": "FED",
@@ -231,7 +180,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
     "observed_at": "2026-12-04T21:30:00+00:00",
-    "retrieved_at": "2026-12-07T16:00:00+00:00"
+    "retrieved_at": "2026-12-07T21:51:29+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
@@ -266,6 +215,62 @@
    "id": "ec84d32a776522743d4e"
   },
   {
+   "sender": "EDGAR",
+   "chip": "EDGAR \u00b7 4",
+   "tkr": "DDOG",
+   "cls": "sell",
+   "category": "equities",
+   "date": "December 4, 2026",
+   "ts": "2026-12-04",
+   "time": "12-04",
+   "head": "8 insiders sold $22,728,275 open-market incl. the CFO",
+   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
+   "evi": "insider cluster \u00b7 modest documented edge",
+   "detail": {
+    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
+    "title": "DDOG \u00b7 8 insiders sell $22,728,275",
+    "sub": "Datadog, Inc.  (CIK 0001561550) \u00b7 open-market P/S \u00b7 filed 2026-12-04",
+    "sections": [
+     {
+      "h": "Who",
+      "list": [
+       "Blitzer Adam (Chief Operating Officer) $4,857,785",
+       "Pomel Olivier (Dir/Chief Executive Officer) $4,635,337",
+       "Le-Quoc Alexis (Dir/Chief Technology Officer) $3,832,354",
+       "OBSTLER DAVID M (Chief Financial Officer) $2,908,941",
+       "Walters Sean Michael (Chief Revenue Officer) $2,389,396"
+      ]
+     }
+    ],
+    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
+   },
+   "fit": {
+    "with": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
+    ],
+    "against": [
+     "boom",
+     "broad",
+     "bull",
+     "benchmark",
+     "blackstone"
+    ],
+    "na": [
+     "apac",
+     "ballast",
+     "bands",
+     "bargain",
+     "barrel"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "45e1b6a33f534bd218ac"
+  },
+  {
    "sender": "FED",
    "chip": "POLICY \u00b7 FED",
    "tkr": "FED",
@@ -281,7 +286,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
     "observed_at": "2026-12-01T21:00:00+00:00",
-    "retrieved_at": "2026-12-07T16:00:00+00:00"
+    "retrieved_at": "2026-12-07T21:51:29+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",

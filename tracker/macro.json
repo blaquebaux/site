@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:58:53.586Z",
+  "updatedAt": "2026-12-07T21:49:26.457Z",
   "source": "FRED",
   "observations": [
     {
@@ -7,40 +7,40 @@
       "label": "3M Treasury",
       "tenor": "3M",
       "value": 4.34,
-      "change": 0.009999999999999787,
-      "date": "2026-12-03"
+      "change": 0,
+      "date": "2026-12-04"
     },
     {
       "id": "DGS2",
       "label": "2Y Treasury",
       "tenor": "2Y",
-      "value": 4.86,
-      "change": 0,
-      "date": "2026-12-03"
+      "value": 4.79,
+      "change": -0.07000000000000028,
+      "date": "2026-12-04"
     },
     {
       "id": "DGS5",
       "label": "5Y Treasury",
       "tenor": "5Y",
-      "value": 4.92,
-      "change": 0.009999999999999787,
-      "date": "2026-12-03"
+      "value": 4.85,
+      "change": -0.07000000000000028,
+      "date": "2026-12-04"
     },
     {
       "id": "DGS10",
       "label": "10Y Treasury",
       "tenor": "10Y",
-      "value": 5.08,
-      "change": 0.009999999999999787,
-      "date": "2026-12-03"
+      "value": 5.01,
+      "change": -0.07000000000000028,
+      "date": "2026-12-04"
     },
     {
       "id": "DGS30",
       "label": "30Y Treasury",
       "tenor": "30Y",
-      "value": 5.42,
-      "change": 0,
-      "date": "2026-12-03"
+      "value": 5.37,
+      "change": -0.04999999999999982,
+      "date": "2026-12-04"
     },
     {
       "id": "DFF",
@@ -48,15 +48,15 @@
       "tenor": "EFFR",
       "value": 3.89,
       "change": 0,
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     },
     {
       "id": "VIXCLS",
       "label": "VIX close",
       "tenor": "VIX",
-      "value": 18.46,
-      "change": 0.08000000000000185,
-      "date": "2026-12-03"
+      "value": 21.67,
+      "change": 3.210000000000001,
+      "date": "2026-12-04"
     }
   ]
 }
