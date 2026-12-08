@@ -1,0 +1,157 @@
+{
+  "id": "2026-12-08-morning",
+  "kind": "morning",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-08",
+  "title": "Market Pulse | Technology Rebounds as Dollar and Oil Firm",
+  "summary": "AI shares recover in premarket trading after two difficult cash sessions, but dollar strength and renewed oil supply risk complicate the stabilization thesis. Verification pending.",
+  "published_at": "2026-12-08T08:02:44-05:00",
+  "observed_at": "2026-12-08T06:25:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; independent editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "Monday's closing losses were broad: S&P 500 -1.0%, Nasdaq Composite -1.5%, Dow -0.7% and Russell 2000 -1.7%, according to AP. Tuesday at 5:06 a.m. ET, all three major US equity futures were higher. Reuters reported premarket gains in AMD, Intel and CoreWeave, while Tesla continued lower. Nvidia was up 1.5% in a separate Reuters report; its quarterly filing deadline remains Wednesday.",
+        "Energy reversed overnight weakness: at 6:25 a.m. ET Brent rose 0.85% to $90.65 and WTI rose 1.05% to $82.45. Reuters attributed the reversal to shipping disruption risk despite improving supply. A separate Reuters report updated at 7:11 a.m. ET put the dollar index at 104.89 (+0.2%) and USD/JPY at 160.63; exact quote times were unspecified. The Reserve Bank of Australia held its cash rate at 4.85%.",
+        "The Federal Reserve begins its two-day meeting today. Reuters reports a quarter-point increase is widely expected Wednesday; that is market expectation, not a decision. Public FRED corporate spread series still end December 4. A reliably timestamped current Treasury yield and cash VIX reading were not established for this edition."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The change from Monday afternoon is a tentative recovery in AI infrastructure equities, alongside firmer oil and dollar pricing. This combination is consistent with selective bargain buying rather than confirmed broad financial easing. Monday's small-cap losses reinforce the need to assess participation beyond large technology names.",
+        "A stronger dollar and renewed oil pressure could complicate funding and input costs even if equities rebound. The premarket recovery does not resolve the outstanding corporate reporting risks or establish that credit stress has receded."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 8, 8:30 a.m. ET: revised third-quarter productivity and labor costs; unit labor costs relative to output.",
+        "December 9, 2 p.m. ET: FOMC decision; 2:30 p.m. press conference and 2027 policy guidance. Nvidia filing deadline and Broadcom and Adobe earnings this week.",
+        "December 10, 8:30 a.m. ET: November CPI and real earnings.",
+        "Cash-session breadth, VIX, refreshed corporate spreads, USD/JPY intervention risk and physical oil flows."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "A sustained recovery becomes more plausible if cash-market participation broadens and fresh credit spreads stabilize. Further dollar or oil strength, more restrictive Fed guidance or renewed corporate disclosure concerns would increase the probability that the rebound fades. Available evidence does not justify calibrated scenario probabilities."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: A premarket rebound is not yet a reversal in financial conditions. Look for confirmation in breadth, borrower premiums and the dollar.",
+  "verification_note": "Verification pending; archived-unverified. Automated checks of AP, Reuters, FRED, BLS and Federal Reserve sources; independent editorial review pending. Primary timestamp is the latest explicitly timed market quote used, oil at 6:25 a.m. ET; equity futures at 5:06 a.m. ET. FX report updated 7:11 a.m. ET but exact quote times unavailable. Published_at denotes edition preparation reference time, not deployment. ICE proprietary spread levels omitted.",
+  "tables": [
+    {
+      "title": "Tuesday premarket checkpoints",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "Dow futures",
+          "+0.12%",
+          "5:06 a.m. ET"
+        ],
+        [
+          "S&P 500 futures",
+          "+0.30%",
+          "5:06 a.m. ET"
+        ],
+        [
+          "Nasdaq-100 futures",
+          "+0.44%",
+          "5:06 a.m. ET"
+        ],
+        [
+          "Nvidia",
+          "+1.5%",
+          "Reuters premarket"
+        ],
+        [
+          "AMD",
+          "+2.6%",
+          "Reuters premarket"
+        ],
+        [
+          "CoreWeave",
+          "+3%",
+          "Reuters premarket"
+        ],
+        [
+          "Tesla",
+          "-1.8%",
+          "Reuters premarket"
+        ],
+        [
+          "Brent",
+          "$90.65; +0.85%",
+          "6:25 a.m. ET"
+        ],
+        [
+          "WTI",
+          "$82.45; +1.05%",
+          "6:25 a.m. ET"
+        ],
+        [
+          "Dollar index",
+          "104.89; +0.2%",
+          "Reuters report updated 7:11 a.m. ET"
+        ],
+        [
+          "USD/JPY",
+          "160.63",
+          "Same report"
+        ],
+        [
+          "RBA cash rate",
+          "4.85%; unchanged",
+          "December 8 decision"
+        ],
+        [
+          "Corporate credit",
+          "Data through Dec. 4",
+          "FRED"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "AP: Monday closing indexes",
+      "url": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b"
+    },
+    {
+      "label": "Reuters: equity futures and corporate developments",
+      "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+    },
+    {
+      "label": "Reuters via AOL: cross-asset markets and central banks",
+      "url": "https://www.aol.com/articles/asian-shares-extend-slump-ai-014505000.html"
+    },
+    {
+      "label": "Reuters: oil market",
+      "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/"
+    },
+    {
+      "label": "FRED: investment-grade spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: high-yield spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "Federal Reserve: December calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+    },
+    {
+      "label": "BLS: December releases",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    }
+  ]
+}
