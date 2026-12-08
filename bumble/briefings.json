@@ -2,6 +2,192 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-08-afternoon",
+      "kind": "afternoon",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-08",
+      "title": "Market Pulse | Productivity Improves as Credit Stress Persists",
+      "summary": "Software shares recover while small caps and semiconductors lag. Revised productivity data ease labor-cost concerns, but corporate spreads widened again on Monday. Verification pending.",
+      "published_at": "2026-12-08T14:58:15-05:00",
+      "observed_at": "2026-12-08T13:03:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; independent editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened: observed",
+          "paragraphs": [
+            "The premarket chip rebound lost momentum. Reuters reported Nvidia down 1.1% and the semiconductor index down about 0.9% in its late-morning report; NYSE decliners outnumbered advancers 2.02 to one. By 1:03 p.m. ET, StockTitan reported gains in SPY and QQQ, but IWM remained lower. Software fund IGV gained 3.81%. These are ETF returns, not cash index returns.",
+            "BLS revised third-quarter nonfarm business productivity from 3.6% to 4.9% annualized. Output grew 4.9% with hours unchanged; unit labor costs fell 2.0%, versus a preliminary decline of 0.7%. Manufacturing unit labor costs increased 4.1%. Labor share fell to 52.7%, the lowest in the series dating to 1947.",
+            "Fresh FRED data show both investment-grade and high-yield corporate spreads widened again on December 7, more markedly in high yield. Monday's VIX close was 23.26, versus 21.67 Friday; a reliable Tuesday cash VIX observation was not established.",
+            "Reuters reported the 10-year Treasury yield at 4.985%, down 1.9 basis points, and USD/JPY at 160.69; exact quote times were unspecified. At 12:37 p.m. ET, Brent and WTI had relinquished their morning gains as economic demand concerns offset supply risk. Markets continue to expect a 25-basis-point Fed hike Wednesday, according to Reuters; no decision has been announced."
+          ]
+        },
+        {
+          "heading": "What Mattered: interpretation",
+          "paragraphs": [
+            "The change since this morning is a rotation toward software and away from the initial chip rebound, alongside renewed evidence of credit spread widening. Equity index resilience is not equivalent to broad improvement in financing conditions.",
+            "Higher output per hour can ease aggregate cost pressure without requiring weaker output. But rising manufacturing labor costs and a historically low labor share indicate uneven benefits. The productivity data do not establish that AI caused the improvement, nor that consumer inflation will fall immediately."
+          ]
+        },
+        {
+          "heading": "What We're Watching",
+          "list": [
+            "December 9, 2 p.m. ET: FOMC decision; 2:30 p.m. press conference. Compare the projected policy path with the productivity revision.",
+            "December 9: Nvidia's delayed quarterly filing deadline; revenue quality and control remediation.",
+            "December 10, 8:30 a.m. ET: November CPI and real earnings.",
+            "Fresh credit spreads, small-cap participation, semiconductor breadth and cash VIX after the policy decision."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "If productivity gains persist and inflation moderates, a less restrictive subsequent policy path becomes more plausible. If borrower premiums continue widening despite lower benchmark yields, financing-sensitive businesses may remain under pressure. No calibrated scenario probabilities are supported by the available evidence."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: Productivity is improving, but the borrower premium is still rising. Distinguish aggregate cost relief from actual financing conditions.",
+      "verification_note": "Verification pending; archived-unverified. Automated source checks of BLS, FRED, Reuters and StockTitan; independent editorial verification pending. Primary observation cutoff is the 1:03 p.m. ET ETF snapshot; oil quotes at 12:37 p.m. ET, other Reuters cross-asset quotes lack exact timestamps. Corporate credit and VIX are prior-session closes. ICE proprietary spread levels omitted. Published_at denotes edition preparation reference time, not deployment.",
+      "tables": [
+        {
+          "title": "Tuesday market checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "SPY",
+              "+0.36%",
+              "1:03 p.m. ET"
+            ],
+            [
+              "QQQ",
+              "+0.84%",
+              "1:03 p.m. ET"
+            ],
+            [
+              "IWM",
+              "-0.55%",
+              "1:03 p.m. ET"
+            ],
+            [
+              "IGV",
+              "+3.81%",
+              "1:03 p.m. ET"
+            ],
+            [
+              "10-year Treasury",
+              "4.985%; -1.9 bp",
+              "Reuters; exact quote time unspecified"
+            ],
+            [
+              "Dollar index",
+              "104.69; +0.04%",
+              "Reuters; exact quote time unspecified"
+            ],
+            [
+              "USD/JPY",
+              "160.69",
+              "Reuters; exact quote time unspecified"
+            ],
+            [
+              "Brent",
+              "$89.81; -0.1%",
+              "12:37 p.m. ET"
+            ],
+            [
+              "WTI",
+              "$81.53; -0.1%",
+              "12:37 p.m. ET"
+            ],
+            [
+              "VIX",
+              "23.26",
+              "Dec. 7 close"
+            ],
+            [
+              "Investment-grade spreads",
+              "Wider",
+              "Dec. 7 close vs. Dec. 4"
+            ],
+            [
+              "High-yield spreads",
+              "Wider",
+              "Dec. 7 close vs. Dec. 4"
+            ]
+          ]
+        },
+        {
+          "title": "Q3 productivity and cost revisions",
+          "columns": [
+            "Measure",
+            "Previous",
+            "Revised"
+          ],
+          "rows": [
+            [
+              "Nonfarm business productivity",
+              "+3.6%",
+              "+4.9%"
+            ],
+            [
+              "Nonfarm business unit labor costs",
+              "-0.7%",
+              "-2.0%"
+            ],
+            [
+              "Manufacturing unit labor costs",
+              "+2.7%",
+              "+4.1%"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reuters: US equities and Fed expectations",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+        },
+        {
+          "label": "StockTitan: early afternoon ETF snapshot",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026"
+        },
+        {
+          "label": "BLS: revised third-quarter productivity and costs",
+          "url": "https://www.bls.gov/news.release/prod2.nr0.htm"
+        },
+        {
+          "label": "Reuters: global markets",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/"
+        },
+        {
+          "label": "Reuters: crude oil",
+          "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/"
+        },
+        {
+          "label": "FRED: investment-grade corporate spreads",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "FRED: high-yield corporate spreads",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "FRED: Cboe VIX closes",
+          "url": "https://fred.stlouisfed.org/data/VIXCLS"
+        },
+        {
+          "label": "Federal Reserve: December calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+        },
+        {
+          "label": "BLS: December release calendar",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-morning",
       "kind": "morning",
       "status": "archived-unverified",
