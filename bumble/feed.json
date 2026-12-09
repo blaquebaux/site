@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-09T14:27:32+00:00",
+ "generated_at": "2026-12-09T23:24:57+00:00",
  "count": 6,
  "categories": {
   "equities": 4,
@@ -10,20 +10,20 @@
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "RPGL",
+   "tkr": "AVXX",
    "cls": "watch",
-   "pct": "+52%",
+   "pct": "+67%",
    "pdir": "up",
    "category": "equities",
    "date": "December 9, 2026",
    "ts": "2026-12-09T23:58",
    "time": "today",
-   "head": "Top gainer: +52% to $15.99",
+   "head": "Top gainer: +67% to $16.51",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "RPGL \u00b7 +52% to $15.99",
+    "title": "AVXX \u00b7 +67% to $16.51",
     "sub": "top gainer \u00b7 December 9, 2026",
     "sections": [
      {
@@ -57,26 +57,26 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "e225bb9a88a5624afec2"
+   "id": "01cd652e735fd32c6e1f"
   },
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "FVN",
+   "tkr": "MBX",
    "cls": "watch",
-   "pct": "-58%",
-   "pdir": "dn",
+   "pct": "+64%",
+   "pdir": "up",
    "category": "equities",
    "date": "December 9, 2026",
-   "ts": "2026-12-09T23:57",
+   "ts": "2026-12-09T23:58",
    "time": "today",
-   "head": "Top decliner: -58% to $10.00",
+   "head": "Top gainer: +64% to $80.38",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "FVN \u00b7 -58% to $10.00",
-    "sub": "top decliner \u00b7 December 9, 2026",
+    "title": "MBX \u00b7 +64% to $80.38",
+    "sub": "top gainer \u00b7 December 9, 2026",
     "sections": [
      {
       "h": "Read",
@@ -87,18 +87,18 @@
    },
    "fit": {
     "with": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "against": [
      "boom",
      "broad",
      "bull",
      "benchmark",
      "blackstone"
+    ],
+    "against": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
     ],
     "na": [
      "apac",
@@ -107,28 +107,28 @@
      "bargain",
      "barrel"
     ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "ce88d9bf327e84f86078"
+   "id": "f2c7aaf40a51bdf486b5"
   },
   {
    "sender": "TAPE",
    "chip": "TAPE",
    "tkr": "TANH",
    "cls": "watch",
-   "pct": "-44%",
-   "pdir": "dn",
+   "pct": "+52%",
+   "pdir": "up",
    "category": "equities",
    "date": "December 9, 2026",
-   "ts": "2026-12-09T23:57",
+   "ts": "2026-12-09T23:58",
    "time": "today",
-   "head": "Top decliner: -44% to $17.50",
+   "head": "Top gainer: +52% to $26.64",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "TANH \u00b7 -44% to $17.50",
-    "sub": "top decliner \u00b7 December 9, 2026",
+    "title": "TANH \u00b7 +52% to $26.64",
+    "sub": "top gainer \u00b7 December 9, 2026",
     "sections": [
      {
       "h": "Read",
@@ -139,18 +139,18 @@
    },
    "fit": {
     "with": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "against": [
      "boom",
      "broad",
      "bull",
      "benchmark",
      "blackstone"
+    ],
+    "against": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
     ],
     "na": [
      "apac",
@@ -159,27 +159,27 @@
      "bargain",
      "barrel"
     ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "03a95e90562dfa4b9f95"
+   "id": "2b8aed458fb196f01a4a"
   },
   {
    "sender": "TAPE",
    "chip": "TAPE",
    "tkr": "AGXI",
    "cls": "watch",
-   "pct": "-42%",
+   "pct": "-57%",
    "pdir": "dn",
    "category": "equities",
    "date": "December 9, 2026",
    "ts": "2026-12-09T23:57",
    "time": "today",
-   "head": "Top decliner: -42% to $75.00",
+   "head": "Top decliner: -57% to $32.50",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "AGXI \u00b7 -42% to $75.00",
+    "title": "AGXI \u00b7 -57% to $32.50",
     "sub": "top decliner \u00b7 December 9, 2026",
     "sections": [
      {
@@ -213,7 +213,7 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "5683e33c785943142e43"
+   "id": "0cc1fa6425b4190b39e1"
   },
   {
    "sender": "FED",
@@ -221,26 +221,26 @@
    "tkr": "FED",
    "category": "policy",
    "cls": "watch",
-   "date": "December 4, 2026",
-   "ts": "2026-12-04T21:30:00+00:00",
-   "time": "21:30 UTC",
-   "head": "Federal Reserve Board announces approval of application by First Bancorp",
+   "date": "December 9, 2026",
+   "ts": "2026-12-09T19:00:00+00:00",
+   "time": "19:00 UTC",
+   "head": "Federal Reserve issues FOMC statement",
    "note": "Official Federal Reserve release; open the source for the complete statement.",
    "evi": "verified official release \u00b7 no inferred market direction",
    "provenance": {
     "provider": "Board of Governors of the Federal Reserve System",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-    "observed_at": "2026-12-04T21:30:00+00:00",
-    "retrieved_at": "2026-12-09T14:28:56+00:00"
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "observed_at": "2026-12-09T19:00:00+00:00",
+    "retrieved_at": "2026-12-09T23:26:46+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
-    "title": "Federal Reserve Board announces approval of application by First Bancorp",
-    "sub": "2026-12-04T21:30:00+00:00",
+    "title": "Federal Reserve issues FOMC statement",
+    "sub": "2026-12-09T19:00:00+00:00",
     "sections": [
      {
       "h": "Official source",
-      "p": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
+      "p": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
      }
     ],
     "pri": "Development only; market implications require separate sourced analysis."
@@ -263,7 +263,7 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "ec84d32a776522743d4e"
+   "id": "8ff5bf5e21f98dbd0746"
   },
   {
    "sender": "FED",
@@ -271,26 +271,26 @@
    "tkr": "FED",
    "category": "policy",
    "cls": "watch",
-   "date": "December 1, 2026",
-   "ts": "2026-12-01T21:00:00+00:00",
-   "time": "21:00 UTC",
-   "head": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
+   "date": "December 9, 2026",
+   "ts": "2026-12-09T19:00:00+00:00",
+   "time": "19:00 UTC",
+   "head": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
    "note": "Official Federal Reserve release; open the source for the complete statement.",
    "evi": "verified official release \u00b7 no inferred market direction",
    "provenance": {
     "provider": "Board of Governors of the Federal Reserve System",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-    "observed_at": "2026-12-01T21:00:00+00:00",
-    "retrieved_at": "2026-12-09T14:28:56+00:00"
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+    "observed_at": "2026-12-09T19:00:00+00:00",
+    "retrieved_at": "2026-12-09T23:26:46+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
-    "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
-    "sub": "2026-12-01T21:00:00+00:00",
+    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "sub": "2026-12-09T19:00:00+00:00",
     "sections": [
      {
       "h": "Official source",
-      "p": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+      "p": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
      }
     ],
     "pri": "Development only; market implications require separate sourced analysis."
@@ -313,7 +313,7 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "2395b6205675daefd123"
+   "id": "93090e3b5d4e946cb7d8"
   }
  ]
 }
