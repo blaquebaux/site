@@ -1,0 +1,177 @@
+{
+  "id": "2026-12-09-afternoon",
+  "kind": "afternoon",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-09",
+  "title": "Market Pulse | Fed Raises the 2027 Rate Path as Housing Weakens",
+  "summary": "The Fed delivered the expected quarter-point hike but lifted its 2027 median rate projection. Equities fell after the decision, while housing weakness and modest prior-session credit improvement illustrate uneven policy transmission. Verification pending.",
+  "published_at": "2026-12-09T15:03:09-05:00",
+  "observed_at": "2026-12-09T14:30:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; independent editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "At 2 p.m. ET the FOMC unanimously increased its target range by 25 basis points to 4.00%-4.25%. The December projections raised the median 2027 year-end policy rate from 4.1% in September to 4.6%, consistent with two additional quarter-point increases. Median 2027 core PCE inflation rose from 2.5% to 2.7%, while real GDP growth rose from 2.4% to 2.5%. These projections are conditional assessments, not commitments.",
+        "Equities weakened after the decision. Reuters reported that ten of eleven S&P 500 sectors were lower at its early post-decision snapshot. AP reported that the S&P 500 and Nasdaq Composite were each down about 1% by 2:30 p.m. ET; the Dow was down 0.9%. AP reported a brief rise in the ten-year Treasury yield to 4.99% after the announcement, followed by a retreat to about 4.96%.",
+        "November existing-home sales fell to their weakest annualized pace since 2010, according to Reuters. The report points to high mortgage rates as a constraint on demand.",
+        "Newly available FRED observations show both investment-grade and high-yield corporate spreads narrowed modestly on December 8, reversing part of Monday's widening. These readings predate the Fed decision.",
+        "Official US inventory figures showed builds of 2.4 million barrels of crude, 4.4 million barrels of gasoline and 5.9 million barrels of distillates. Brent traded at $89.82 and WTI at $82.16 at 1:28 p.m. ET, according to Reuters. A reliably timed post-decision VIX and dollar quote was not established."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The change since the morning pulse is not the anticipated hike itself but confirmation of a higher policy path relative to September and a broad equity response. The housing report illustrates existing pressure on rate-sensitive activity despite resilient aggregate growth projections.",
+        "The retreat in the ten-year yield after its initial rise may reflect competing growth and inflation expectations. Modest Tuesday credit improvement is encouraging but does not establish resilience to today's decision. The evidence does not yet justify a systemic funding-stress conclusion."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 10, 8:30 a.m. ET: November CPI and real earnings; assess whether the inflation outlook supports the higher projected policy path.",
+        "December 9: Nvidia's delayed quarterly filing and Broadcom's after-close results; distinguish reporting risks from realized demand.",
+        "Post-decision front-end yields, curve slope, VIX, dollar and corporate spreads; compare financing-sensitive sectors with broader equities."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "Persistent inflation would increase the likelihood that the projected tightening materializes. Softer inflation and further weakening of rate-sensitive demand would increase the likelihood of a less restrictive path. A durable equity recovery is more plausible if credit premiums remain contained and earnings withstand higher financing costs. No calibrated numerical scenario probabilities are supported."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: The expected hike is now a higher projected rate path. Watch housing and borrower premiums for evidence of policy transmission.",
+  "verification_note": "Verification pending; archived-unverified. Automated source review of Fed statement and projections, Reuters, AP, FRED and BLS calendar; independent editorial review pending. Primary equity observation cutoff 2:30 p.m. ET; other observations are asynchronous. Treasury quote time unspecified within AP post-decision reporting; oil at 1:28 p.m.; spreads through Dec. 8. No current cash VIX or post-decision FX figure established. ICE index levels omitted. Published_at is the edition preparation reference, not deployment.",
+  "tables": [
+    {
+      "title": "Market checkpoints",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "Fed target range",
+          "4.00%-4.25%; +25 bp",
+          "2 p.m. ET; 12-0 vote"
+        ],
+        [
+          "S&P 500",
+          "-1.0%",
+          "2:30 p.m. ET; AP"
+        ],
+        [
+          "Nasdaq Composite",
+          "-1.0%",
+          "2:30 p.m. ET; AP"
+        ],
+        [
+          "Dow Jones",
+          "-0.9%",
+          "2:30 p.m. ET; AP"
+        ],
+        [
+          "10-year Treasury",
+          "About 4.96%; briefly 4.99%",
+          "Post-decision; AP; exact time unspecified"
+        ],
+        [
+          "Brent",
+          "$89.82; -1.02%",
+          "1:28 p.m. ET"
+        ],
+        [
+          "WTI",
+          "$82.16; -0.16%",
+          "1:28 p.m. ET"
+        ],
+        [
+          "US crude inventories",
+          "+2.4 million barrels",
+          "Week ended Dec. 4"
+        ],
+        [
+          "Investment-grade spreads",
+          "Narrower",
+          "Dec. 8 close"
+        ],
+        [
+          "High-yield spreads",
+          "Narrower",
+          "Dec. 8 close"
+        ]
+      ]
+    },
+    {
+      "title": "Fed median 2027 projections",
+      "columns": [
+        "Indicator",
+        "September",
+        "December"
+      ],
+      "rows": [
+        [
+          "Federal funds rate",
+          "4.1%",
+          "4.6%"
+        ],
+        [
+          "Core PCE inflation",
+          "2.5%",
+          "2.7%"
+        ],
+        [
+          "Real GDP growth",
+          "2.4%",
+          "2.5%"
+        ],
+        [
+          "Unemployment rate",
+          "4.1%",
+          "4.2%"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Federal Reserve: December 9 FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "label": "Federal Reserve: December economic projections",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+    },
+    {
+      "label": "Reuters: early post-decision equities and sector breadth",
+      "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
+    },
+    {
+      "label": "Associated Press: 2:30 p.m. equity snapshot and Treasury reaction",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed"
+    },
+    {
+      "label": "Reuters: existing-home sales",
+      "url": "https://www.reuters.com/business/us-existing-home-sales-drop-nearly-16-12-year-low-november-2026-12-09/"
+    },
+    {
+      "label": "FRED: investment-grade corporate spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: high-yield corporate spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "Reuters: official inventory release and oil quotes",
+      "url": "https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/"
+    },
+    {
+      "label": "BLS: December release calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    }
+  ]
+}
