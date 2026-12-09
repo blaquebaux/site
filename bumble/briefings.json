@@ -2,6 +2,209 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-09-morning",
+      "kind": "morning",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-09",
+      "title": "Market Pulse | Policy Path and Chip Compliance Collide",
+      "summary": "Semiconductor weakness returns before the Fed decision, while new export-control charges increase scrutiny of AI supply chains. A quarter-point hike is widely priced in; the 2027 path matters more. Verification pending.",
+      "published_at": "2026-12-09T07:56:56-05:00",
+      "observed_at": "2026-12-09T06:49:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; independent editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened: observed",
+          "paragraphs": [
+            "Tuesday's recovery was incomplete: the S&P 500, Nasdaq and Dow advanced while the Russell 2000 fell. Wednesday's premarket reversal is concentrated in chips; Nasdaq-100 futures fell 0.98% at 6:45 a.m. ET, and the SMH semiconductor ETF fell 1.40% at 6:49 a.m. ET. Nvidia was down 0.9% in Reuters' morning report.",
+            "On December 8 the Justice Department announced a superseding indictment alleging diversion of servers containing Nvidia technology to China on behalf of Megaspeed and its customers. The allegations are not findings of guilt and do not establish wrongdoing by Nvidia. Its delayed quarterly filing is due today, according to Reuters.",
+            "Reuters reported CME FedWatch pricing of approximately 95% for a 25-basis-point increase and 5% for a 50-basis-point increase. The Reserve Bank of New Zealand raised its cash rate to 3.0% and indicated further tightening may be needed. The dollar remains firm; the yen weakened further versus the dollar.",
+            "Tuesday's VIX reading fell to 21.83 from 23.26 Monday. FRED corporate spread series still end on December 7, so Tuesday's credit response is not established. Tuesday's late-session Treasury quotes imply an 18.5-basis-point 2s10s spread; Reuters described yields as broadly steady Wednesday morning.",
+            "Oil eased at 5:51 a.m. ET after industry figures indicated a 2.23-million-barrel US crude inventory build, above the 1.3-million-barrel Reuters poll estimate. Official inventory figures are due later today."
+          ]
+        },
+        {
+          "heading": "What Mattered: interpretation",
+          "paragraphs": [
+            "The new development since Tuesday afternoon is renewed chip weakness alongside a documented downstream export-control enforcement action. Potential effects on customer eligibility, order conversion and supplier collections deserve scrutiny; no quantified revenue impairment is established.",
+            "With a quarter-point Fed increase largely anticipated, the projected 2027 rate path may be the greater source of repricing. A narrower yield curve and weaker small-cap participation warrant attention even if headline equity indices recover."
+          ]
+        },
+        {
+          "heading": "What We're Watching",
+          "list": [
+            "December 9, 10:30 a.m. ET: EIA oil inventories; compare official figures with the industry estimate.",
+            "December 9, 2 p.m. ET: FOMC decision and projections; 2:30 p.m. press conference. Monitor the front end and dollar.",
+            "December 9: Nvidia filing deadline; Broadcom and Adobe results after the close.",
+            "December 10, 8:30 a.m. ET: November CPI and real earnings. Monitor updated credit spreads and small-cap breadth."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "A sustained recovery becomes more plausible if the Fed's projected path is no more restrictive than priced, corporate disclosures clarify commercial exposure and credit spreads stabilize. A higher projected rate path or evidence of disrupted customer orders would increase the probability of renewed pressure. No calibrated scenario probabilities are supported."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: Separate the expected policy move from the future rate path, and chip demand from downstream compliance exposure.",
+      "verification_note": "Verification pending; archived-unverified. Automated checks of Reuters, AP, StockTitan, DOJ, RBNZ, Cboe, FRED and official release calendars; independent editorial review pending. Primary observation cutoff is 6:49 a.m. ET ETF snapshot. Oil quotes at 5:51 a.m.; FX and market-implied probabilities have unspecified quote times. Treasury and VIX observations are from December 8; credit data through December 7. ICE spread levels omitted. Published_at is the edition preparation reference time, not deployment.",
+      "tables": [
+        {
+          "title": "Market checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Dow futures",
+              "-0.43%",
+              "6:45 a.m. ET"
+            ],
+            [
+              "S&P 500 futures",
+              "-0.54%",
+              "6:45 a.m. ET"
+            ],
+            [
+              "Nasdaq-100 futures",
+              "-0.98%",
+              "6:45 a.m. ET"
+            ],
+            [
+              "SMH semiconductor ETF",
+              "-1.40%",
+              "6:49 a.m. ET"
+            ],
+            [
+              "Russell 2000",
+              "-0.3%",
+              "Dec. 8 close"
+            ],
+            [
+              "S&P 500",
+              "+0.5%",
+              "Dec. 8 close"
+            ],
+            [
+              "Nasdaq Composite",
+              "+0.8%",
+              "Dec. 8 close"
+            ],
+            [
+              "Dow Jones",
+              "+0.6%",
+              "Dec. 8 close"
+            ],
+            [
+              "VIX",
+              "21.83; -1.43 points",
+              "Dec. 8"
+            ],
+            [
+              "2-year Treasury",
+              "4.811%",
+              "Dec. 8 late session"
+            ],
+            [
+              "10-year Treasury",
+              "4.996%",
+              "Dec. 8 late session"
+            ],
+            [
+              "Dollar index",
+              "104.77; +0.05%",
+              "Morning; quote time unspecified"
+            ],
+            [
+              "USD/JPY",
+              "161.20",
+              "Morning; quote time unspecified"
+            ],
+            [
+              "Brent",
+              "$90.20; -0.6%",
+              "5:51 a.m. ET"
+            ],
+            [
+              "WTI",
+              "$81.94; -0.4%",
+              "5:51 a.m. ET"
+            ],
+            [
+              "RBNZ cash rate",
+              "3.0%; +25 bp",
+              "Dec. 9 decision"
+            ],
+            [
+              "Corporate spreads",
+              "Data through Dec. 7",
+              "FRED; Dec. 8 update"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reuters: US equity futures",
+          "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
+        },
+        {
+          "label": "StockTitan: premarket ETF snapshot",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+        },
+        {
+          "label": "AP: Tuesday closing indexes",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"
+        },
+        {
+          "label": "DOJ: superseding indictment announcement",
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+        },
+        {
+          "label": "Reuters: dollar and FedWatch pricing",
+          "url": "https://www.reuters.com/business/dollar-near-21-month-high-ahead-fed-decision-kiwi-jumps-after-rbnz-hike-2026-12-09/"
+        },
+        {
+          "label": "RBNZ: December monetary policy decision",
+          "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+        },
+        {
+          "label": "Reuters: Tuesday yields",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/"
+        },
+        {
+          "label": "Reuters: Wednesday global markets",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/"
+        },
+        {
+          "label": "Cboe: VIX product data",
+          "url": "https://www.cboe.com/tradable-products/vix/?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "label": "FRED: investment-grade spreads",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "FRED: high-yield spreads",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "Reuters: oil inventories and pricing",
+          "url": "https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/"
+        },
+        {
+          "label": "Federal Reserve: December calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+        },
+        {
+          "label": "BLS: December release calendar",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-afternoon",
       "kind": "afternoon",
       "status": "archived-unverified",
