@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-08T20:21:45+00:00",
+ "generated_at": "2026-12-09T01:58:56+00:00",
  "count": 6,
  "categories": {
   "equities": 4,
@@ -12,19 +12,19 @@
    "chip": "TAPE",
    "tkr": "RPGL",
    "cls": "watch",
-   "pct": "+42%",
+   "pct": "+52%",
    "pdir": "up",
    "category": "equities",
-   "date": "December 8, 2026",
-   "ts": "2026-12-08T23:58",
+   "date": "December 9, 2026",
+   "ts": "2026-12-09T23:58",
    "time": "today",
-   "head": "Top gainer: +42% to $14.91",
+   "head": "Top gainer: +52% to $15.99",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "RPGL \u00b7 +42% to $14.91",
-    "sub": "top gainer \u00b7 December 8, 2026",
+    "title": "RPGL \u00b7 +52% to $15.99",
+    "sub": "top gainer \u00b7 December 9, 2026",
     "sections": [
      {
       "h": "Read",
@@ -57,7 +57,7 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "2c4226a364ba9873e506"
+   "id": "e225bb9a88a5624afec2"
   },
   {
    "sender": "TAPE",
@@ -67,8 +67,8 @@
    "pct": "-58%",
    "pdir": "dn",
    "category": "equities",
-   "date": "December 8, 2026",
-   "ts": "2026-12-08T23:57",
+   "date": "December 9, 2026",
+   "ts": "2026-12-09T23:57",
    "time": "today",
    "head": "Top decliner: -58% to $10.00",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
@@ -76,7 +76,7 @@
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
     "title": "FVN \u00b7 -58% to $10.00",
-    "sub": "top decliner \u00b7 December 8, 2026",
+    "sub": "top decliner \u00b7 December 9, 2026",
     "sections": [
      {
       "h": "Read",
@@ -109,26 +109,78 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "86b15e01306aad7aa733"
+   "id": "ce88d9bf327e84f86078"
+  },
+  {
+   "sender": "TAPE",
+   "chip": "TAPE",
+   "tkr": "TANH",
+   "cls": "watch",
+   "pct": "-44%",
+   "pdir": "dn",
+   "category": "equities",
+   "date": "December 9, 2026",
+   "ts": "2026-12-09T23:57",
+   "time": "today",
+   "head": "Top decliner: -44% to $17.50",
+   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
+   "evi": "unusual activity \u00b7 unconfirmed",
+   "detail": {
+    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
+    "title": "TANH \u00b7 -44% to $17.50",
+    "sub": "top decliner \u00b7 December 9, 2026",
+    "sections": [
+     {
+      "h": "Read",
+      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
+     }
+    ],
+    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
+   },
+   "fit": {
+    "with": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
+    ],
+    "against": [
+     "boom",
+     "broad",
+     "bull",
+     "benchmark",
+     "blackstone"
+    ],
+    "na": [
+     "apac",
+     "ballast",
+     "bands",
+     "bargain",
+     "barrel"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "03a95e90562dfa4b9f95"
   },
   {
    "sender": "TAPE",
    "chip": "TAPE",
    "tkr": "AGXI",
    "cls": "watch",
-   "pct": "-36%",
+   "pct": "-42%",
    "pdir": "dn",
    "category": "equities",
-   "date": "December 8, 2026",
-   "ts": "2026-12-08T23:57",
+   "date": "December 9, 2026",
+   "ts": "2026-12-09T23:57",
    "time": "today",
-   "head": "Top decliner: -36% to $83.50",
+   "head": "Top decliner: -42% to $75.00",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "AGXI \u00b7 -36% to $83.50",
-    "sub": "top decliner \u00b7 December 8, 2026",
+    "title": "AGXI \u00b7 -42% to $75.00",
+    "sub": "top decliner \u00b7 December 9, 2026",
     "sections": [
      {
       "h": "Read",
@@ -161,61 +213,7 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "f2b2e3d07800e7cc1cf0"
-  },
-  {
-   "sender": "EDGAR",
-   "chip": "EDGAR \u00b7 4",
-   "tkr": "WMB",
-   "cls": "sell",
-   "category": "equities",
-   "date": "December 8, 2026",
-   "ts": "2026-12-08",
-   "time": "12-08",
-   "head": "3 insiders sold $3,386,010 open-market",
-   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
-   "evi": "insider cluster \u00b7 modest documented edge",
-   "detail": {
-    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
-    "title": "WMB \u00b7 3 insiders sell $3,386,010",
-    "sub": "WILLIAMS COMPANIES, INC.  (WMB)  (CIK 0000107263) \u00b7 open-market P/S \u00b7 filed 2026-12-08",
-    "sections": [
-     {
-      "h": "Who",
-      "list": [
-       "PICKLE DEBBIE L. (SVP & Chief HR Officer) $2,147,550",
-       "Larsen Larry C (Executive Vice President & COO) $948,220",
-       "Wilson Terrance Lane (SVP & General Counsel) $290,240"
-      ]
-     }
-    ],
-    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
-   },
-   "fit": {
-    "with": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "against": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
-    ],
-    "na": [
-     "apac",
-     "ballast",
-     "bands",
-     "bargain",
-     "barrel"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "3db3c9cb7950f73910bd"
+   "id": "5683e33c785943142e43"
   },
   {
    "sender": "FED",
@@ -233,7 +231,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
     "observed_at": "2026-12-04T21:30:00+00:00",
-    "retrieved_at": "2026-12-08T20:22:13+00:00"
+    "retrieved_at": "2026-12-09T02:00:26+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
@@ -283,7 +281,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
     "observed_at": "2026-12-01T21:00:00+00:00",
-    "retrieved_at": "2026-12-08T20:22:13+00:00"
+    "retrieved_at": "2026-12-09T02:00:26+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
