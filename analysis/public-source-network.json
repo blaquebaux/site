@@ -1,7 +1,7 @@
 {
   "schema_version": "an-211.public.v0.1",
   "dataset_state": "REVIEW_REQUIRED",
-  "refreshed_at": "2026-12-08T23:44:52+00:00",
+  "refreshed_at": "2026-12-10T03:34:07+00:00",
   "coverage_note": "SEC XBRL supplies issuer-tagged financial facts, not named supply-chain relationships. Relationship maps remain empty until narrative disclosures or counterparty filings are reviewed.",
   "entities": {
     "AAPL": {
@@ -253,71 +253,71 @@
     "NVDA": {
       "name": "NVIDIA CORP",
       "cik": "0001045810",
-      "source_period": "2026-07-26",
-      "source_filed": "2026-08-26",
+      "source_period": "2026-10-25",
+      "source_filed": "2026-12-09",
       "source_form": "10-Q",
-      "source_accession": "0001045810-26-000075",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+      "source_accession": "0001045810-26-000101",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
       "latest_detected": {
         "form": "10-Q",
-        "filing_date": "2026-08-26",
-        "accession": "0001045810-26-000075"
+        "filing_date": "2026-12-09",
+        "accession": "0001045810-26-000101"
       },
       "review_state": "structured_only",
       "review_note": "Automated SEC filing metadata and issuer-tagged XBRL facts. Narrative context and relationships have not been reviewed.",
       "observations": [
         {
-          "id": "0001045810-26-000075-revenues",
+          "id": "0001045810-26-000101-revenues",
           "type": "structured_financial_fact",
           "classification": "SEC XBRL structured fact; automated extraction",
           "label": "Revenue",
-          "value": "$96.2B",
-          "period": "2026-04-27 to 2026-07-26",
-          "detail": "Issuer-tagged us-gaap:Revenues; fiscal period Q2. No adjustment or cross-company normalization applied.",
+          "value": "$115.8B",
+          "period": "2026-07-27 to 2026-10-25",
+          "detail": "Issuer-tagged us-gaap:Revenues; fiscal period Q3. No adjustment or cross-company normalization applied.",
           "interpretation": "Neutral observation. Revenue scale or change requires segment, margin, demand and comparability context.",
           "source_locator": "SEC Companyfacts / us-gaap:Revenues"
         },
         {
-          "id": "0001045810-26-000075-netincomeloss",
+          "id": "0001045810-26-000101-netincomeloss",
           "type": "structured_financial_fact",
           "classification": "SEC XBRL structured fact; automated extraction",
           "label": "Net income",
-          "value": "$59.7B",
-          "period": "2026-04-27 to 2026-07-26",
-          "detail": "Issuer-tagged us-gaap:NetIncomeLoss; fiscal period Q2. No adjustment or cross-company normalization applied.",
+          "value": "$65.3B",
+          "period": "2026-07-27 to 2026-10-25",
+          "detail": "Issuer-tagged us-gaap:NetIncomeLoss; fiscal period Q3. No adjustment or cross-company normalization applied.",
           "interpretation": "Neutral observation. Net income requires reconciliation to operating drivers, cash flow and non-recurring items.",
           "source_locator": "SEC Companyfacts / us-gaap:NetIncomeLoss"
         },
         {
-          "id": "0001045810-26-000075-netcashprovidedbyusedinoperatingactivities",
+          "id": "0001045810-26-000101-netcashprovidedbyusedinoperatingactivities",
           "type": "structured_financial_fact",
           "classification": "SEC XBRL structured fact; automated extraction",
           "label": "Operating cash flow",
-          "value": "$74.4B",
-          "period": "2026-01-26 to 2026-07-26",
-          "detail": "Issuer-tagged us-gaap:NetCashProvidedByUsedInOperatingActivities; fiscal period Q2. No adjustment or cross-company normalization applied.",
+          "value": "$122.7B",
+          "period": "2026-01-26 to 2026-10-25",
+          "detail": "Issuer-tagged us-gaap:NetCashProvidedByUsedInOperatingActivities; fiscal period Q3. No adjustment or cross-company normalization applied.",
           "interpretation": "Neutral observation. Cash generation should be read with working capital, capital spending and period length.",
           "source_locator": "SEC Companyfacts / us-gaap:NetCashProvidedByUsedInOperatingActivities"
         },
         {
-          "id": "0001045810-26-000075-paymentsforrepurchaseofcommonstock",
+          "id": "0001045810-26-000101-paymentsforrepurchaseofcommonstock",
           "type": "structured_financial_fact",
           "classification": "SEC XBRL structured fact; automated extraction",
           "label": "Share repurchases",
-          "value": "$39.0B",
-          "period": "2026-01-26 to 2026-07-26",
-          "detail": "Issuer-tagged us-gaap:PaymentsForRepurchaseOfCommonStock; fiscal period Q2. No adjustment or cross-company normalization applied.",
+          "value": "$61.2B",
+          "period": "2026-01-26 to 2026-10-25",
+          "detail": "Issuer-tagged us-gaap:PaymentsForRepurchaseOfCommonStock; fiscal period Q3. No adjustment or cross-company normalization applied.",
           "interpretation": "Neutral observation. Repurchases may be constructive or adverse depending on valuation, funding, liquidity and alternatives.",
           "source_locator": "SEC Companyfacts / us-gaap:PaymentsForRepurchaseOfCommonStock"
         },
         {
-          "id": "0001045810-26-000075-cashandcashequivalentsatcarryingvalue",
+          "id": "0001045810-26-000101-cashandcashequivalentsatcarryingvalue",
           "type": "structured_financial_fact",
           "classification": "SEC XBRL structured fact; automated extraction",
           "label": "Cash and equivalents",
-          "value": "$22.4B",
-          "period": "2026-07-26",
-          "detail": "Issuer-tagged us-gaap:CashAndCashEquivalentsAtCarryingValue; fiscal period Q2. No adjustment or cross-company normalization applied.",
+          "value": "$29.1B",
+          "period": "2026-10-25",
+          "detail": "Issuer-tagged us-gaap:CashAndCashEquivalentsAtCarryingValue; fiscal period Q3. No adjustment or cross-company normalization applied.",
           "interpretation": "Neutral observation. Cash is a liquidity input, not a standalone conclusion about resilience or excess capital.",
           "source_locator": "SEC Companyfacts / us-gaap:CashAndCashEquivalentsAtCarryingValue"
         }
