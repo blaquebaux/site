@@ -2,6 +2,204 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-10-morning",
+      "kind": "morning",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-10",
+      "title": "Market Pulse | AI Infrastructure Financing Moves Into Focus",
+      "summary": "US equity futures weaken before CPI. Nvidia's quarterly filing quantifies contingent credit exposure, Nscale pauses construction pending financing, and Broadcom raises its AI revenue outlook. Verification pending.",
+      "published_at": "2026-12-10T07:57:09-05:00",
+      "observed_at": "2026-12-10T06:48:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; independent editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened: observed",
+          "paragraphs": [
+            "Wednesday's post-Fed equity losses largely reversed by the close: the S&P 500 rose 0.01%, Nasdaq Composite gained 0.16% and Dow fell 0.01%. Reuters reported a late-session 10-year Treasury yield of 4.931%, with the 2s10s spread at 16 basis points after touching 13. VIX closed at 20.73 versus 21.83 on Tuesday.",
+            "Thursday futures fell ahead of CPI. At 6:48 a.m. ET, Dow futures were down 0.87%, S&P 500 futures 0.63% and Nasdaq-100 futures 0.90%. CoreWeave and Nebius each fell more than 2% in premarket reporting.",
+            "Nvidia's delayed 10-Q was accepted by the SEC at 4:41:29 p.m. ET on December 9. Note 10 reports $118 billion of maximum gross guarantee exposure as of October 25, including $105 billion of SB Energy credit support tied to an OpenAI affiliate's leases. The latter guarantees activate as qualifying leases commence, and payments depend on specified defaults. Nvidia reported no guarantee payments to date. Separately, its maximum neocloud service commitments were $32 billion, mostly not yet effective and contingent on financing and operational capacity. These amounts are not realized losses or immediately payable debt.",
+            "Nscale announced a phased construction pause at its West Virginia Monarch campus pending full financing; management expects financing to close in Q1 2027, not a confirmed outcome. By contrast, Broadcom reported $35.4 billion quarterly revenue and $13.3 billion free cash flow, and raised its fiscal 2027 AI semiconductor revenue forecast from $115 billion to $125 billion, according to Reuters.",
+            "Morning global reporting placed the dollar index at 104.8, up 0.3%, and the 10-year Treasury near 4.95%. Brent and WTI weakened amid supply expectations. Public corporate spread series reviewed still end December 8; no post-Fed spread change is established. November CPI and real earnings are scheduled for 8:30 a.m. ET; results are not included in this pre-release edition."
+          ]
+        },
+        {
+          "heading": "What Mattered: interpretation",
+          "paragraphs": [
+            "Since yesterday afternoon, the equity recovery has given way to renewed premarket weakness, and AI financing risk has become more measurable. Nvidia's contingent guarantees and Nscale's construction pause illustrate two different channels: counterparty default exposure and delayed conversion of demand into installed capacity. Broadcom's results show that strong supplier demand and financing bottlenecks can coexist.",
+            "The guarantee ceiling is not an expected loss; evaluating activation, tenant credit, recovery and duration matters more than simply adding contractual amounts. No sector-wide default or systemic funding stress has been established."
+          ]
+        },
+        {
+          "heading": "What We're Watching",
+          "list": [
+            "Today, 8:30 a.m. ET: November CPI and real earnings; assess the front-end yield response and revised policy expectations.",
+            "Nscale financing milestones; Nvidia guarantee activation and counterparty credit; Broadcom guidance conversion into realized revenue and cash flow.",
+            "Cash-session breadth, VIX, Treasury curve and newly released corporate spreads; compare specialized AI cloud providers with diversified suppliers."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "Softer inflation and evidence of secured project financing would increase the likelihood of selective stabilization. Persistent inflation, deferred deployments or deteriorating counterparty credit would raise the probability of a more fundamental repricing. Strong orders alone cannot confirm future cash realization; no calibrated scenario probabilities are supported."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: AI demand is not the same as financeable demand. Track conditional guarantees, project financing and cash conversion alongside the policy-rate path.",
+      "verification_note": "Verification pending; archived-unverified. Automated review of SEC filings, Reuters, BLS, FRED and Yahoo Finance; independent editorial review pending. Primary futures observation at 6:48 a.m. ET; VIX at 6:36:31 a.m. ET; oil at 4:06 a.m. ET; other observations asynchronous. No December 9 corporate spread reading or CPI result established at the edition reference. ICE index levels omitted. Published_at is the edition preparation reference, not deployment.",
+      "tables": [
+        {
+          "title": "Market checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Dow futures",
+              "-0.87%",
+              "6:48 a.m. ET"
+            ],
+            [
+              "S&P 500 futures",
+              "-0.63%",
+              "6:48 a.m. ET"
+            ],
+            [
+              "Nasdaq-100 futures",
+              "-0.90%",
+              "6:48 a.m. ET"
+            ],
+            [
+              "VIX",
+              "21.24; +2.46%",
+              "6:36:31 a.m. ET; Yahoo Finance"
+            ],
+            [
+              "10-year Treasury",
+              "About 4.95%",
+              "Morning Reuters; exact time unspecified"
+            ],
+            [
+              "Dollar index",
+              "104.8; +0.3%",
+              "Morning Reuters; exact time unspecified"
+            ],
+            [
+              "Brent",
+              "$89.44; -0.29%",
+              "4:06 a.m. ET"
+            ],
+            [
+              "WTI",
+              "$81.67; -0.4%",
+              "Same Reuters oil report"
+            ],
+            [
+              "Corporate credit",
+              "Through Dec. 8",
+              "FRED; pre-Fed"
+            ]
+          ]
+        },
+        {
+          "title": "AI capital and counterparty checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Nvidia maximum gross guarantees",
+              "$118 billion",
+              "Oct. 25; 10-Q Note 10"
+            ],
+            [
+              "SB Energy credit support",
+              "$105 billion",
+              "Included in $118 billion; conditional"
+            ],
+            [
+              "Nvidia neocloud service commitments",
+              "$32 billion",
+              "Separate maximum; conditional"
+            ],
+            [
+              "Broadcom Q4 revenue",
+              "$35.4 billion",
+              "Dec. 9 results"
+            ],
+            [
+              "Broadcom Q4 free cash flow",
+              "$13.3 billion",
+              "Dec. 9 results"
+            ],
+            [
+              "Broadcom FY2027 AI chip revenue outlook",
+              "$125 billion; previously $115 billion",
+              "Management forecast; Reuters"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reuters: Thursday equity futures",
+          "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+        },
+        {
+          "label": "Reuters: Wednesday close and Treasury curve",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/"
+        },
+        {
+          "label": "SEC: Nvidia 10-Q filing acceptance",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html"
+        },
+        {
+          "label": "SEC: Nvidia 10-Q, Note 10 and risk factors",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "label": "Reuters via Investing.com: Nscale construction pause",
+          "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"
+        },
+        {
+          "label": "SEC: Broadcom earnings release",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+        },
+        {
+          "label": "Reuters: Broadcom forecast",
+          "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
+        },
+        {
+          "label": "Reuters: Thursday global markets",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/"
+        },
+        {
+          "label": "Reuters: crude prices",
+          "url": "https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/"
+        },
+        {
+          "label": "Yahoo Finance: VIX snapshot and prior closes",
+          "url": "https://finance.yahoo.com/quote/%5EVIX/history/?frequency=1d"
+        },
+        {
+          "label": "FRED: investment-grade spread series",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "FRED: high-yield spread series",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "BLS: December release schedule",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-afternoon",
       "kind": "afternoon",
       "status": "archived-unverified",
