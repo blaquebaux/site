@@ -1,0 +1,197 @@
+{
+  "id": "2026-12-10-afternoon",
+  "kind": "afternoon",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-10",
+  "title": "Market Pulse | Cheaper Gasoline Fails to Arrest Risk Repricing",
+  "summary": "November headline CPI falls as gasoline prices retreat, but core inflation remains persistent. Equity losses broaden to industrial suppliers and small caps as January tightening expectations rise. Verification pending.",
+  "published_at": "2026-12-10T15:00:07-05:00",
+  "observed_at": "2026-12-10T14:16:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; independent editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "November headline CPI fell 0.1% month over month and rose 3.7% year over year, both matching Reuters consensus. Gasoline fell 8.6% on the month, while core CPI increased 0.2% monthly and 2.9% annually. Shelter rose 0.4%. Real hourly earnings increased 0.3% monthly but fell 0.7% annually. Initial unemployment claims reached 193,000 for the week ended December 5, up from 181,000; the four-week average declined to 191,750.",
+        "At 2:16 p.m. ET, all three major US equity indices were down more than 2.6%. The Russell 2000 lost 2.6%; NYSE decliners outnumbered advancers 4.86 to one. The Philadelphia Semiconductor Index fell nearly 4%. Caterpillar lost 7.5% amid concerns about financing for Nscale's data center project, for which it supplies equipment. Nvidia fell about 5%, while Broadcom gained 3%.",
+        "Reuters' earlier global report put the market-implied probability of at least a quarter-point January rate increase at 78.1%, versus 74.1% in the previous session. The two-year Treasury yield rose while the ten-year yield edged lower; the dollar strengthened. Bitcoin and gold declined, while crude was nearly flat to modestly lower. A separate midday vendor-derived VIX observation was 24.34 at 12:25 p.m. ET.",
+        "Newly available corporate credit observations for December 9 show unchanged investment-grade spreads and wider high-yield spreads versus December 8. These are prior-session observations and do not measure today's selloff."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "Since the morning pulse, the financing-risk theme has extended from AI cloud and chip companies into industrial equipment suppliers, alongside broad small-cap weakness. This is consistent with repricing of project execution and financing exposure; it does not establish cancelled orders or realized credit losses.",
+        "The decline in headline CPI is primarily energy-led. Persistent core and shelter inflation, combined with negative annual real wage growth, leaves a less favorable balance between monetary policy and household purchasing power. Rising front-end yields and a stronger dollar, despite softer long yields, are consistent with tightening expectations and growth concerns. The curve alone does not establish recession risk or its timing."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "Closing breadth and volatility; December 10 investment-grade and high-yield spread updates when available.",
+        "Nscale financing milestones, equipment supplier backlog conversion, receivables and customer concentration.",
+        "December 15, 8:30 a.m. ET: November producer prices; December 17, 8:30 a.m. ET: import and export prices. Assess whether non-energy price pressure persists.",
+        "January rate expectations, the two-year yield and the dollar; distinguish a higher policy path from deterioration in expected demand."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "Selective stabilization becomes more plausible if non-energy inflation moderates, borrower premiums stabilize and infrastructure projects secure financing. Persistent core inflation together with widening credit spreads or project delays would raise the probability of broader earnings and funding pressure. No calibrated scenario probabilities are supported."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Energy-led CPI relief has not lowered tightening expectations. Monitor the borrower premium and industrial supply-chain cash conversion for confirmation of broader risk transmission.",
+  "verification_note": "Verification pending; archived-unverified. Automated review of BLS releases, Reuters reporting, a secondary VIX snapshot and FRED series; independent human editorial review pending. Primary equity snapshot 2:16 p.m. ET; global cross-asset report updated at 1:24 p.m. ET, exact quotation times unspecified; VIX at 12:25:16 p.m. ET, secondary vendor-derived observation. The BLS permanent archive URLs could not be retrieved; current release URLs were checked on December 10. ICE proprietary index levels omitted. Published_at reflects the edition preparation reference, not confirmed deployment.",
+  "tables": [
+    {
+      "title": "Market checkpoints",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "Dow Jones",
+          "-2.86%",
+          "2:16 p.m. ET"
+        ],
+        [
+          "S&P 500",
+          "-2.67%",
+          "2:16 p.m. ET"
+        ],
+        [
+          "Nasdaq Composite",
+          "-2.79%",
+          "2:16 p.m. ET"
+        ],
+        [
+          "Russell 2000",
+          "-2.6%",
+          "Reuters afternoon"
+        ],
+        [
+          "VIX",
+          "24.34; +17.41%",
+          "12:25 p.m. ET; vendor-derived"
+        ],
+        [
+          "2-year Treasury",
+          "4.794%",
+          "Earlier Reuters global report"
+        ],
+        [
+          "10-year Treasury",
+          "4.935%",
+          "Earlier Reuters global report"
+        ],
+        [
+          "Dollar index",
+          "105.44; +0.81%",
+          "Earlier Reuters global report"
+        ],
+        [
+          "Brent crude",
+          "$89.60; -0.09%",
+          "Earlier Reuters global report"
+        ],
+        [
+          "WTI crude",
+          "$81.75; -0.32%",
+          "Earlier Reuters global report"
+        ],
+        [
+          "Bitcoin",
+          "$47,535.93; -4.96%",
+          "Earlier Reuters global report"
+        ],
+        [
+          "January hike probability",
+          "78.1%; previously 74.1%",
+          "CME FedWatch via Reuters; market-implied"
+        ],
+        [
+          "Investment-grade spreads",
+          "Unchanged",
+          "Dec. 9 vs. Dec. 8"
+        ],
+        [
+          "High-yield spreads",
+          "Wider",
+          "Dec. 9 vs. Dec. 8"
+        ]
+      ]
+    },
+    {
+      "title": "November inflation and purchasing power",
+      "columns": [
+        "Indicator",
+        "MoM",
+        "YoY"
+      ],
+      "rows": [
+        [
+          "Headline CPI",
+          "-0.1%",
+          "+3.7%"
+        ],
+        [
+          "Core CPI",
+          "+0.2%",
+          "+2.9%"
+        ],
+        [
+          "Gasoline",
+          "-8.6%",
+          "+22.2%"
+        ],
+        [
+          "Real hourly earnings",
+          "+0.3%",
+          "-0.7%"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "BLS: November CPI",
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    },
+    {
+      "label": "BLS: November real earnings",
+      "url": "https://www.bls.gov/news.release/realer.nr0.htm"
+    },
+    {
+      "label": "RTTNews via Nasdaq: unemployment claims",
+      "url": "https://www.nasdaq.com/articles/us-weekly-jobless-claims-rebound-roughly-line-estimates"
+    },
+    {
+      "label": "Reuters: afternoon US equities",
+      "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+    },
+    {
+      "label": "Reuters via Investing.com: global markets and FedWatch",
+      "url": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961"
+    },
+    {
+      "label": "STL.News: midday VIX snapshot",
+      "url": "https://www.stl.news/stock-market-today-update-december-10-2026-1230-pm-et/"
+    },
+    {
+      "label": "FRED: investment-grade spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: high-yield spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "BLS: December release calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    }
+  ]
+}
