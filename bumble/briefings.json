@@ -2,6 +2,168 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-11-morning",
+      "kind": "morning",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-11",
+      "title": "Market Pulse | Oil Risk Premium Retreats as AI Stress Goes Global",
+      "summary": "US futures recover from overnight losses while Asian equities fall sharply. Crude drops more than 5% as geopolitical risk is repriced; lower yields and softer January tightening expectations offer relief, but credit confirmation is pending. Verification pending.",
+      "published_at": "2026-12-11T08:20:48-05:00",
+      "observed_at": "2026-12-11T07:25:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; independent editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened: observed",
+          "paragraphs": [
+            "Thursday's cash session ended with the S&P 500 down 2.91%, Nasdaq Composite down 3.03% and Dow down 3.13%. All eleven S&P sectors fell; the semiconductor index lost 4.7% and VIX finished at 26.23. Friday's US futures reversed overnight losses by 6:49 a.m. ET; Micron gained 3.5% and Nvidia 1.3% in premarket reporting. Overseas selling persisted, with South Korea's KOSPI down 5.4% and Japan's Nikkei down 3.8%.",
+            "At 7:25 a.m. ET, Brent was down 5.9% and WTI 5.6%. Reuters attributed the move to reduced perceived escalation risk following a US House resolution seeking to limit hostilities against Iran and a change in Israel's government. Neither development guarantees restored shipping flows. The IEA simultaneously lowered its estimate of the 2027 oil surplus.",
+            "The ten-year Treasury yield reached 4.87% before recovering to 4.91% in Reuters morning reporting. The dollar index eased to 105.1 after Thursday's 21-month high. January Fed hike odds were around 70% according to CME FedWatch via Reuters, versus 78.1% reported in the prior pulse; these are market prices, not forecasts. FRED's available corporate credit series still end December 9; Thursday's credit response is not yet established."
+          ]
+        },
+        {
+          "heading": "What Mattered: interpretation",
+          "paragraphs": [
+            "The material change since Thursday afternoon is the combination of a global equity selloff and a sharp reduction in the geopolitical premium embedded in oil. Cheaper energy can ease prospective inflation pressure, while lower sovereign yields may also reflect defensive positioning. Neither establishes improved borrower creditworthiness.",
+            "US futures have recovered, but Asian market losses and elevated prior-close volatility argue against treating the bounce as a durable reversal. Separate geopolitical disinflation from AI project-financing stress; they have different implications for earnings and capital availability."
+          ]
+        },
+        {
+          "heading": "What We're Watching",
+          "list": [
+            "Cash-session breadth, semiconductor participation and VIX relative to Thursday's close; updated investment-grade and high-yield spreads.",
+            "Oil shipping flows and physical supply; whether geopolitical risk relief persists beyond headlines.",
+            "Today, 2 p.m. ET: Fed Governor Waller discussion on payments; 2:15 p.m.: Governor Cook on financial stability analysis. Monitor relevant financial conditions commentary without assuming new policy guidance."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "Sustained lower energy prices alongside stable credit spreads would increase the likelihood of selective stabilization. Renewed supply disruptions or a widening borrower premium despite falling Treasury yields would increase the probability of further risk repricing. No calibrated numerical scenario probabilities are supported."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: Oil risk relief is not credit relief. Look for confirmation in borrower premiums and cash-market breadth before interpreting the futures bounce as a reversal.",
+      "verification_note": "Verification pending; archived-unverified. Reuters equity, global and oil reports, FRED series and Federal Reserve calendar reviewed automatically; independent human editorial verification pending. Latest explicitly timestamped market observation is oil at 7:25 a.m. ET; US futures at 6:49 a.m. ET; individual global quotations are asynchronous with exact times unspecified. VIX is Thursday's close; credit data through December 9. ICE proprietary levels omitted. Published_at is the edition preparation reference, not confirmed deployment.",
+      "tables": [
+        {
+          "title": "Market checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Dow futures",
+              "+0.17%",
+              "6:49 a.m. ET"
+            ],
+            [
+              "S&P 500 futures",
+              "+0.27%",
+              "6:49 a.m. ET"
+            ],
+            [
+              "Nasdaq-100 futures",
+              "+0.49%",
+              "6:49 a.m. ET"
+            ],
+            [
+              "S&P 500",
+              "-2.91%",
+              "Dec. 10 close"
+            ],
+            [
+              "Nasdaq Composite",
+              "-3.03%",
+              "Dec. 10 close"
+            ],
+            [
+              "Dow Jones",
+              "-3.13%",
+              "Dec. 10 close"
+            ],
+            [
+              "VIX",
+              "26.23",
+              "Dec. 10 close"
+            ],
+            [
+              "KOSPI",
+              "-5.4%",
+              "Friday Asia session"
+            ],
+            [
+              "Nikkei",
+              "-3.8%",
+              "Friday Asia session"
+            ],
+            [
+              "Brent crude",
+              "$84.87; -5.9%",
+              "7:25 a.m. ET"
+            ],
+            [
+              "WTI crude",
+              "$77.29; -5.6%",
+              "7:25 a.m. ET"
+            ],
+            [
+              "10-year Treasury",
+              "4.91%; earlier 4.87%",
+              "Reuters morning report"
+            ],
+            [
+              "Dollar index",
+              "105.1; -0.5%",
+              "Reuters morning report"
+            ],
+            [
+              "January Fed hike odds",
+              "Approximately 70%",
+              "CME FedWatch via Reuters"
+            ],
+            [
+              "Corporate credit",
+              "Through Dec. 9",
+              "FRED; Dec. 10 unavailable"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reuters: US futures and premarket equities",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        },
+        {
+          "label": "Reuters: global markets, rates and currencies",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+        },
+        {
+          "label": "Reuters: oil and geopolitical risk",
+          "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/"
+        },
+        {
+          "label": "Reuters: Thursday equity close and volatility",
+          "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+        },
+        {
+          "label": "FRED: investment-grade credit spreads",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "FRED: high-yield credit spreads",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "Federal Reserve: December calendar",
+          "url": "https://www.federalreserve.gov/newsevents/calendar.htm?s=Federal+Reserve"
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-afternoon",
       "kind": "afternoon",
       "status": "archived-unverified",
