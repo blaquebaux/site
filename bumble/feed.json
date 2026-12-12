@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-11T10:59:20+00:00",
+ "generated_at": "2026-12-12T01:28:00+00:00",
  "count": 6,
  "categories": {
   "equities": 4,
@@ -10,21 +10,21 @@
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "NACB",
+   "tkr": "TANH",
    "cls": "watch",
-   "pct": "-60%",
-   "pdir": "dn",
+   "pct": "+60%",
+   "pdir": "up",
    "category": "equities",
-   "date": "December 11, 2026",
-   "ts": "2026-12-11T23:57",
+   "date": "December 12, 2026",
+   "ts": "2026-12-12T23:58",
    "time": "today",
-   "head": "Top decliner: -60% to $24.00",
+   "head": "Top gainer: +60% to $45.30",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "NACB \u00b7 -60% to $24.00",
-    "sub": "top decliner \u00b7 December 11, 2026",
+    "title": "TANH \u00b7 +60% to $45.30",
+    "sub": "top gainer \u00b7 December 12, 2026",
     "sections": [
      {
       "h": "Read",
@@ -35,18 +35,18 @@
    },
    "fit": {
     "with": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "against": [
      "boom",
      "broad",
      "bull",
      "benchmark",
      "blackstone"
+    ],
+    "against": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
     ],
     "na": [
      "apac",
@@ -55,28 +55,28 @@
      "bargain",
      "barrel"
     ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "39ace2721b3173862f99"
+   "id": "fdcf5dabf562d525e5d7"
   },
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "LOVE",
+   "tkr": "FISN",
    "cls": "watch",
-   "pct": "-50%",
-   "pdir": "dn",
+   "pct": "+52%",
+   "pdir": "up",
    "category": "equities",
-   "date": "December 11, 2026",
-   "ts": "2026-12-11T23:57",
+   "date": "December 12, 2026",
+   "ts": "2026-12-12T23:58",
    "time": "today",
-   "head": "Top decliner: -50% to $5.83",
+   "head": "Top gainer: +52% to $5.10",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "LOVE \u00b7 -50% to $5.83",
-    "sub": "top decliner \u00b7 December 11, 2026",
+    "title": "FISN \u00b7 +52% to $5.10",
+    "sub": "top gainer \u00b7 December 12, 2026",
     "sections": [
      {
       "h": "Read",
@@ -87,18 +87,18 @@
    },
    "fit": {
     "with": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "against": [
      "boom",
      "broad",
      "bull",
      "benchmark",
      "blackstone"
+    ],
+    "against": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
     ],
     "na": [
      "apac",
@@ -107,28 +107,80 @@
      "bargain",
      "barrel"
     ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "04e2f067ff43d19fac3d"
+   "id": "e483ad58e041bfa86381"
   },
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "JHMC",
+   "tkr": "AIIO",
    "cls": "watch",
-   "pct": "-38%",
-   "pdir": "dn",
+   "pct": "+47%",
+   "pdir": "up",
    "category": "equities",
-   "date": "December 11, 2026",
-   "ts": "2026-12-11T23:57",
+   "date": "December 12, 2026",
+   "ts": "2026-12-12T23:58",
    "time": "today",
-   "head": "Top decliner: -38% to $24.98",
+   "head": "Top gainer: +47% to $10.63",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "JHMC \u00b7 -38% to $24.98",
-    "sub": "top decliner \u00b7 December 11, 2026",
+    "title": "AIIO \u00b7 +47% to $10.63",
+    "sub": "top gainer \u00b7 December 12, 2026",
+    "sections": [
+     {
+      "h": "Read",
+      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
+     }
+    ],
+    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
+   },
+   "fit": {
+    "with": [
+     "boom",
+     "broad",
+     "bull",
+     "benchmark",
+     "blackstone"
+    ],
+    "against": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
+    ],
+    "na": [
+     "apac",
+     "ballast",
+     "bands",
+     "bargain",
+     "barrel"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "3ae30b300bc134ee9314"
+  },
+  {
+   "sender": "TAPE",
+   "chip": "TAPE",
+   "tkr": "AGXI",
+   "cls": "watch",
+   "pct": "-36%",
+   "pdir": "dn",
+   "category": "equities",
+   "date": "December 12, 2026",
+   "ts": "2026-12-12T23:57",
+   "time": "today",
+   "head": "Top decliner: -36% to $21.74",
+   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
+   "evi": "unusual activity \u00b7 unconfirmed",
+   "detail": {
+    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
+    "title": "AGXI \u00b7 -36% to $21.74",
+    "sub": "top decliner \u00b7 December 12, 2026",
     "sections": [
      {
       "h": "Read",
@@ -161,7 +213,57 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "91f58c03ae072337340e"
+   "id": "cb70a10902b600f6f8e9"
+  },
+  {
+   "sender": "FED",
+   "chip": "POLICY \u00b7 FED",
+   "tkr": "FED",
+   "category": "policy",
+   "cls": "watch",
+   "date": "December 11, 2026",
+   "ts": "2026-12-11T16:00:00+00:00",
+   "time": "16:00 UTC",
+   "head": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "note": "Official Federal Reserve release; open the source for the complete statement.",
+   "evi": "verified official release \u00b7 no inferred market direction",
+   "provenance": {
+    "provider": "Board of Governors of the Federal Reserve System",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+    "observed_at": "2026-12-11T16:00:00+00:00",
+    "retrieved_at": "2026-12-12T01:30:17+00:00"
+   },
+   "detail": {
+    "kicker": "FEDERAL RESERVE \u00b7 POLICY",
+    "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+    "sub": "2026-12-11T16:00:00+00:00",
+    "sections": [
+     {
+      "h": "Official source",
+      "p": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
+     }
+    ],
+    "pri": "Development only; market implications require separate sourced analysis."
+   },
+   "fit": {
+    "with": [
+     "bonds"
+    ],
+    "against": [
+     "bands",
+     "bide",
+     "bunker"
+    ],
+    "na": [
+     "apac",
+     "backfill",
+     "backlash",
+     "backsliders",
+     "backwards"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "c699c816dcfe9a379d17"
   },
   {
    "sender": "FED",
@@ -179,7 +281,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
     "observed_at": "2026-12-10T16:45:00+00:00",
-    "retrieved_at": "2026-12-11T11:00:53+00:00"
+    "retrieved_at": "2026-12-12T01:30:17+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
@@ -212,109 +314,6 @@
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
    "id": "f6d6d77f9c5023705ef6"
-  },
-  {
-   "sender": "EDGAR",
-   "chip": "EDGAR \u00b7 4",
-   "tkr": "SNOW",
-   "cls": "sell",
-   "category": "equities",
-   "date": "December 10, 2026",
-   "ts": "2026-12-10",
-   "time": "12-10",
-   "head": "2 insiders sold $1,696,651 open-market incl. the CFO",
-   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
-   "evi": "insider cluster \u00b7 modest documented edge",
-   "detail": {
-    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
-    "title": "SNOW \u00b7 2 insiders sell $1,696,651",
-    "sub": "Snowflake Inc.  (SNOW)  (CIK 0001640147) \u00b7 open-market P/S \u00b7 filed 2026-12-10",
-    "sections": [
-     {
-      "h": "Who",
-      "list": [
-       "Briggs Teresa (Dir) $880,680",
-       "Kleinerman Christian (EVP, Product Management) $815,971"
-      ]
-     }
-    ],
-    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
-   },
-   "fit": {
-    "with": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "against": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
-    ],
-    "na": [
-     "apac",
-     "ballast",
-     "bands",
-     "bargain",
-     "barrel"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "14e17e95ffecda509a69"
-  },
-  {
-   "sender": "FED",
-   "chip": "POLICY \u00b7 FED",
-   "tkr": "FED",
-   "category": "policy",
-   "cls": "watch",
-   "date": "December 9, 2026",
-   "ts": "2026-12-09T19:00:00+00:00",
-   "time": "19:00 UTC",
-   "head": "Federal Reserve issues FOMC statement",
-   "note": "Official Federal Reserve release; open the source for the complete statement.",
-   "evi": "verified official release \u00b7 no inferred market direction",
-   "provenance": {
-    "provider": "Board of Governors of the Federal Reserve System",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-    "observed_at": "2026-12-09T19:00:00+00:00",
-    "retrieved_at": "2026-12-11T11:00:53+00:00"
-   },
-   "detail": {
-    "kicker": "FEDERAL RESERVE \u00b7 POLICY",
-    "title": "Federal Reserve issues FOMC statement",
-    "sub": "2026-12-09T19:00:00+00:00",
-    "sections": [
-     {
-      "h": "Official source",
-      "p": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-     }
-    ],
-    "pri": "Development only; market implications require separate sourced analysis."
-   },
-   "fit": {
-    "with": [
-     "bonds"
-    ],
-    "against": [
-     "bands",
-     "bide",
-     "bunker"
-    ],
-    "na": [
-     "apac",
-     "backfill",
-     "backlash",
-     "backsliders",
-     "backwards"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "8ff5bf5e21f98dbd0746"
   }
  ]
 }
