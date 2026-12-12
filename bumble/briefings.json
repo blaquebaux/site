@@ -2,6 +2,232 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-12-weekly",
+      "kind": "weekly",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-12",
+      "title": "Weekly Brief | The Cost of Financing AI: December 7 to 11",
+      "summary": "Broad equity losses, wider credit spreads and a higher projected policy rate expose the distinction between AI demand and financeable demand. Friday's oil relief and technology rebound were incomplete. Verification pending.",
+      "published_at": "2026-12-12T08:47:12-05:00",
+      "observed_at": "2026-12-11T16:00:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened: December 7 to 11; observed",
+          "paragraphs": [
+            "Equities: The S&P 500 lost 3.2% for the week, the Dow 3.5%, Nasdaq Composite 2.5% and Russell 2000 4.6%. Friday's technology-led rebound was incomplete: the Nasdaq gained 1.1%, S&P 500 0.3%, while the Dow and Russell each declined 0.3% (AP). VIX finished at 23.25 versus 21.67 on December 4, after reaching a closing level of 26.23 Thursday (Yahoo Finance historical data).",
+            "Policy and inflation: The Federal Reserve unanimously raised its target range by 25 basis points to 4.00\u20134.25% on December 9. Its median end-2027 rate projection increased to 4.6% from 4.1% in September. November CPI fell 0.1% month over month but rose 3.7% year over year; core CPI increased 0.2% monthly and 2.9% annually. Gasoline fell 8.6% monthly while shelter rose 0.4%. Revised Q3 nonfarm business productivity increased at a 4.9% annualized rate and unit labor costs declined 2.0%; manufacturing productivity fell 0.5%.",
+            "Credit and cross-assets: From December 4 through December 10, investment-grade option-adjusted spreads widened by 3 basis points and high-yield spreads by 21 basis points (calculated from FRED daily closes). Friday's credit observation was unavailable. Reuters reported the ten-year Treasury yield near 4.881%, about 14 basis points lower on the week, and the dollar index at 105.49 on Friday, down 0.19% on the day. Brent settled at $84.77 and WTI at $77.20 Friday, down 6.0% and 5.75% respectively, as geopolitical risk expectations eased and inventory concerns persisted.",
+            "AI infrastructure: Nvidia's December 9 quarterly filing reports $118 billion in maximum gross guarantees as of October 25, including $105 billion in SB Energy credit support. These are contingent contractual exposures, not realized losses. Nscale announced a phased construction pause at its West Virginia Monarch Compute Campus pending financing; it anticipates financing closure in Q1 2027, without certainty. Reuters reported Dell shares fell 7% Friday amid concern over its Nscale exposure. Broadcom, by contrast, reported quarterly revenue of $35.4 billion, up 97% year over year, and free cash flow of $13.3 billion. On December 11, Fed Governor Lisa Cook noted AI was the most frequently cited risk in the latest market-contact financial stability survey, including complex financing, valuations and cybersecurity."
+          ]
+        },
+        {
+          "heading": "What Mattered: interpretation",
+          "paragraphs": [
+            "The prior week was characterized by a relatively flat headline index and concentrated technology weakness. This week small caps underperformed and credit premiums widened, making broader risk transmission a more credible concern. The data do not establish systemic funding stress.",
+            "The decline in benchmark yields alongside wider borrower spreads separates sovereign-rate relief from corporate credit risk. A higher projected short-rate path and a lower long-term yield can coexist when investors reassess growth, demand safety or revise inflation expectations.",
+            "AI infrastructure has become a balance-sheet question as much as a technology question. Nscale's pause and Dell's exposure show how delayed financing can affect equipment deployments and collections. Nvidia's guarantee ceiling needs to be evaluated using triggers, duration, collateral and recovery assumptions, not treated as expected loss. Broadcom's results show that commercial strength and financing constraints can coexist.",
+            "Energy-led headline inflation relief is constructive, but rising shelter prices and positive core inflation limit its policy significance. The productivity revision improves the potential supply-side picture without proving that AI caused the gains. Lower oil prices also do not guarantee that physical shipping flows normalize."
+          ]
+        },
+        {
+          "heading": "What We're Watching",
+          "list": [
+            "December 14: Oracle earnings; cloud revenue, data center financing, contracted capacity and cash conversion.",
+            "December 15, 8:30 a.m. ET: November Producer Price Index; distinguish underlying cost pressures from energy relief.",
+            "December 16, 10 a.m. ET: employer costs for employee compensation; assess labor-cost transmission.",
+            "December 17, 8:30 a.m. ET: November import and export prices. Micron earnings are also expected Thursday; watch margins and order backlog.",
+            "Next available investment-grade and high-yield spreads, equity breadth, VIX and Treasury curve; test whether Friday's equity recovery extends to credit and smaller companies.",
+            "AI infrastructure: project financing closure, guarantee activation conditions, equipment leases, receivables, counterparty concentration and supplier backlog conversion. Monitor physical oil flows, dollar strength and yen intervention risk."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "Selective stabilization becomes more plausible if producer prices moderate, earnings support realized cash flows and credit premiums stop widening. A technology rebound without confirmation from credit and smaller companies would be weaker evidence.",
+            "Persistent underlying inflation or higher corporate funding costs would increase the likelihood of further dispersion and capital expenditure delays. A decline in Treasury yields driven by weaker demand rather than disinflation could also leave earnings under pressure.",
+            "Beyond the coming week, distinguish funded demand from announced demand. Stress testing should connect borrower refinancing, deployment milestones, vendor collections and contingent support. Numerical scenario probabilities are not calibrated by the available evidence."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: The AI trade is increasingly a credit trade. Lower Treasury yields and cheaper oil do not automatically lower the cost or improve the availability of capital for infrastructure borrowers.",
+      "verification_note": "Verification pending; archived-unverified. Public market reporting, SEC filings, BLS releases, Federal Reserve publications and FRED tables checked by the automated desk; independent human editorial review pending. Primary market cutoff December 11 at 4 p.m. ET, US cash close; VIX later close, oil settlements and Reuters cross-asset observations are asynchronous. Corporate spread comparisons end December 10; proprietary ICE levels omitted. Published_at is the edition preparation reference, not deployment.",
+      "tables": [
+        {
+          "title": "Week ending December 11: US equity benchmarks",
+          "columns": [
+            "Index",
+            "Friday close",
+            "Friday change",
+            "Weekly change"
+          ],
+          "rows": [
+            [
+              "S&P 500",
+              "7,066.17",
+              "+0.3%",
+              "-3.2%"
+            ],
+            [
+              "Dow Jones",
+              "48,993.88",
+              "-0.3%",
+              "-3.5%"
+            ],
+            [
+              "Nasdaq Composite",
+              "23,587.96",
+              "+1.1%",
+              "-2.5%"
+            ],
+            [
+              "Russell 2000",
+              "2,646.16",
+              "-0.3%",
+              "-4.6%"
+            ]
+          ]
+        },
+        {
+          "title": "Cross-asset and macro checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "VIX",
+              "23.25 vs 21.67",
+              "Dec 11 vs Dec 4 close; Yahoo Finance"
+            ],
+            [
+              "10-year Treasury",
+              "4.881%; about -14 bp weekly",
+              "Friday Reuters snapshot"
+            ],
+            [
+              "Dollar index",
+              "105.49; -0.19%",
+              "Friday Reuters snapshot; daily change"
+            ],
+            [
+              "Brent / WTI",
+              "$84.77 / $77.20",
+              "Friday futures settlements"
+            ],
+            [
+              "IG / HY OAS",
+              "+3 bp / +21 bp",
+              "Dec 4 to Dec 10; calculated"
+            ],
+            [
+              "Fed target",
+              "4.00\u20134.25%; +25 bp",
+              "Dec 9 decision"
+            ],
+            [
+              "2027 median rate projection",
+              "4.6% vs 4.1%",
+              "December vs September SEP"
+            ],
+            [
+              "Headline / core CPI",
+              "+3.7% / +2.9%",
+              "November year over year"
+            ],
+            [
+              "Productivity / unit labor costs",
+              "+4.9% / -2.0%",
+              "Q3 revised; annualized"
+            ],
+            [
+              "Nvidia gross guarantees",
+              "$118B",
+              "Oct 25; contingent maximum"
+            ],
+            [
+              "Broadcom quarterly revenue / FCF",
+              "$35.4B / $13.3B",
+              "Fiscal Q4; company release"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "AP: Friday closes and weekly equity returns",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1"
+        },
+        {
+          "label": "Yahoo Finance: VIX historical closes",
+          "url": "https://finance.yahoo.com/quote/%5EVIX/history/"
+        },
+        {
+          "label": "Federal Reserve: December 9 FOMC statement",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2"
+        },
+        {
+          "label": "Federal Reserve: December economic projections",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+        },
+        {
+          "label": "BLS: November CPI",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+        },
+        {
+          "label": "BLS: Q3 revised productivity and costs",
+          "url": "https://www.bls.gov/news.release/prod2.nr0.htm"
+        },
+        {
+          "label": "FRED: investment-grade OAS",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "FRED: high-yield OAS",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "Reuters: Friday global markets",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+        },
+        {
+          "label": "Reuters: Friday oil settlements and geopolitical risk",
+          "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/"
+        },
+        {
+          "label": "SEC: Nvidia quarterly report, Note 10",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "label": "WV MetroNews: Nscale statement on financing pause",
+          "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/"
+        },
+        {
+          "label": "Reuters: Dell and Nscale exposure",
+          "url": "https://www.reuters.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-2026-12-11/"
+        },
+        {
+          "label": "SEC: Broadcom results",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+        },
+        {
+          "label": "Federal Reserve: Cook financial stability speech",
+          "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm"
+        },
+        {
+          "label": "BLS: December release schedule",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        },
+        {
+          "label": "Reuters: week ahead earnings",
+          "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-seek-balm-tech-earnings-after-rocky-week-2026-12-11/"
+        }
+      ],
+      "x_teaser": "The AI trade is becoming a credit trade. Treasury yields fell, but high-yield spreads widened 21 bp through Thursday. Demand for chips is not the same as financeable infrastructure demand. BLAQUE BAUX Weekly Brief: https://www.blaquebaux.com/bumble/#brief/2026-12-12-weekly"
+    },
+    {
       "id": "2026-12-11-afternoon",
       "kind": "afternoon",
       "status": "archived-unverified",
