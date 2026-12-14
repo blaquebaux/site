@@ -2,6 +2,197 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-14-morning",
+      "kind": "morning",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-14",
+      "title": "Market Pulse | Oracle Faces a Cash Conversion Test as Oil Rebounds",
+      "summary": "US futures edge higher, but oil and the dollar regain strength and AI shares remain mixed. Index reconstitution introduces a separate flow risk ahead of Oracle earnings. Verification pending.",
+      "published_at": "2026-12-14T08:03:38-05:00",
+      "observed_at": "2026-12-14T07:33:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened: observed",
+          "paragraphs": [
+            "At 7:13 a.m. ET, Dow futures gained 0.22%, S&P 500 futures 0.19% and Nasdaq-100 futures 0.04%. Reuters reported mixed AI shares, with Micron up 1.2% and CoreWeave down 0.44%. Nasdaq announced CoreWeave's removal from the Nasdaq-100, effective before the December 21 open. Oracle shares were approximately 2% higher in Investopedia's 7:45 a.m. report, ahead of tonight's results.",
+            "Oil regained ground following Friday's sharp selloff. At 7:33 a.m. ET, Brent was $85.60 (+1.0%) and WTI $77.91 (+0.9%), as renewed Middle East supply-security concerns competed with expectations of a 2027 surplus. The dollar index rose 0.2% to 105.71 and USD/JPY reached 161.84 in Reuters reporting. Investopedia reported the ten-year Treasury yield near 4.882%.",
+            "Japan's Tankan large-manufacturer sentiment index rose to +27 from +24, although firms anticipate weaker conditions ahead. Reuters reported market pricing of about an 80% chance of a January Fed increase; quarter-point hikes are expected from the ECB, Bank of England and Bank of Japan this week, with the UK decision less certain. US federal funding was extended through March 19, removing the immediate shutdown threat.",
+            "Friday's VIX closed at 23.25. The checked FRED investment-grade and high-yield spread tables still end on December 10; Friday's credit response is not established."
+          ]
+        },
+        {
+          "heading": "What Mattered: interpretation",
+          "paragraphs": [
+            "Since Friday, part of the energy risk relief has reversed and the dollar has strengthened, even as equity futures remain positive. This weakens the case for a broad easing of financial conditions.",
+            "CoreWeave's index removal adds a potential passive-flow effect distinct from changes in creditworthiness. Oracle's results provide a more direct test of funded capacity, capital expenditure requirements and the conversion of contracted demand into cash. Japan's stronger survey alongside prospective tightening adds another source of global funding and currency risk."
+          ]
+        },
+        {
+          "heading": "What We're Watching",
+          "list": [
+            "December 14 after the close: Oracle fiscal Q2 results; conference call at 5 p.m. ET. Examine operating cash flow, capex, financing commitments and backlog conversion.",
+            "December 15, 8:30 a.m. ET: November PPI. Later this week: ECB, Bank of England and Bank of Japan decisions.",
+            "Fresh corporate spreads, cash-session breadth, VIX, oil shipping flows and USD/JPY; CoreWeave liquidity ahead of the December 21 index change."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "A broader recovery becomes more plausible if Oracle demonstrates funded growth and credit spreads stabilize. Further energy or dollar strength, tighter global policy guidance or weaker cash conversion would increase the likelihood of renewed dispersion. Index-related selling alone would not establish deteriorating borrower fundamentals. No calibrated numerical scenario probabilities are supported."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: Separate index-flow pressure from credit deterioration. Oracle's cash conversion and financing requirements are the next substantive test.",
+      "verification_note": "Verification pending; archived-unverified. Automated review of the linked public reports, company and exchange announcements, central bank and BLS calendars and FRED tables; independent human review pending. Latest explicitly timed market quote 7:33 a.m. ET; equity futures 7:13 a.m., other quotes asynchronous, including a 7:45 a.m. published secondary rates and Oracle snapshot with no exact quote time. VIX is Friday's close; credit series end December 10. Published_at denotes edition preparation reference, not deployment. Proprietary ICE spread levels omitted.",
+      "tables": [
+        {
+          "title": "Premarket and cross-asset checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Dow futures",
+              "+0.22%",
+              "7:13 a.m. ET"
+            ],
+            [
+              "S&P 500 futures",
+              "+0.19%",
+              "7:13 a.m. ET"
+            ],
+            [
+              "Nasdaq-100 futures",
+              "+0.04%",
+              "7:13 a.m. ET"
+            ],
+            [
+              "Micron",
+              "+1.2%",
+              "Reuters premarket"
+            ],
+            [
+              "CoreWeave",
+              "-0.44%",
+              "Reuters premarket"
+            ],
+            [
+              "Oracle",
+              "Approximately +2%",
+              "Investopedia morning report"
+            ],
+            [
+              "Brent",
+              "$85.60; +1.0%",
+              "7:33 a.m. ET"
+            ],
+            [
+              "WTI",
+              "$77.91; +0.9%",
+              "7:33 a.m. ET"
+            ],
+            [
+              "Dollar index",
+              "105.71; +0.2%",
+              "Reuters morning report"
+            ],
+            [
+              "USD/JPY",
+              "161.84",
+              "Reuters morning report"
+            ],
+            [
+              "10-year Treasury",
+              "Approximately 4.882%",
+              "Investopedia morning report"
+            ],
+            [
+              "VIX",
+              "23.25",
+              "December 11 close"
+            ],
+            [
+              "IG / HY spreads",
+              "Through December 10",
+              "FRED checked tables"
+            ],
+            [
+              "January Fed hike probability",
+              "About 80%",
+              "CME FedWatch via Reuters"
+            ],
+            [
+              "Japan large manufacturers Tankan",
+              "+27 vs +24",
+              "December vs September"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reuters: US futures and AI shares",
+          "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+        },
+        {
+          "label": "Nasdaq: annual index reconstitution",
+          "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+        },
+        {
+          "label": "Investopedia: morning Treasury yield and Oracle shares",
+          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-14-2026-12368312"
+        },
+        {
+          "label": "Reuters: crude futures",
+          "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/"
+        },
+        {
+          "label": "Reuters: currency markets",
+          "url": "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/"
+        },
+        {
+          "label": "Reuters: global rates expectations",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/"
+        },
+        {
+          "label": "Reuters: Japan Tankan survey",
+          "url": "https://www.reuters.com/markets/europe/japan-business-mood-improves-boj-tankan-shows-2026-12-14/"
+        },
+        {
+          "label": "Bank of Japan: release calendar",
+          "url": "https://www.boj.or.jp/en/about/calendar"
+        },
+        {
+          "label": "Reuters: federal funding extension",
+          "url": "https://www.reuters.com/legal/government/us-senate-poised-pass-spending-bill-avert-government-shutdown-2026-12-11/"
+        },
+        {
+          "label": "Yahoo Finance: VIX history",
+          "url": "https://finance.yahoo.com/quote/%5EVIX/history/?guccounter=1"
+        },
+        {
+          "label": "FRED: investment-grade OAS",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "FRED: high-yield OAS",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "Oracle: earnings announcement schedule",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+        },
+        {
+          "label": "BLS: December release calendar",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-weekly",
       "kind": "weekly",
       "status": "archived-unverified",
