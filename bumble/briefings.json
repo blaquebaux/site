@@ -2,6 +2,172 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-14-afternoon",
+      "kind": "afternoon",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-14",
+      "title": "Market Pulse | Credit Widening Outlasts Friday's Equity Bounce",
+      "summary": "US equities reverse early gains as semiconductor and regional bank shares weaken. Newly available Friday credit data show further spread widening despite the technology rebound. Verification pending.",
+      "published_at": "2026-12-14T14:57:04-05:00",
+      "observed_at": "2026-12-14T13:23:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened: observed",
+          "paragraphs": [
+            "Monday's early advance reversed. Reuters reported the Dow down 0.71%, S&P 500 down 0.63% and Nasdaq Composite down 0.51% at 12:38 p.m. ET. The semiconductor index fell 1.1%, while the KBW Regional Banking Index fell 1.3%, putting it on course for an eleventh consecutive declining session. At 1:23 p.m., secondary market reporting put the Russell 2000 down 0.58% and VIX at 24.01, up from Friday's 23.25.",
+            "Fresh ICE BofA spread observations published through FRED show Friday's high-yield option-adjusted spread widened another 4 basis points and investment-grade widened 2 basis points. Relative to December 4, the increases are 25 and 5 basis points, respectively. Monday's corporate spread response is not yet established.",
+            "Brent's morning advance faded to 0.14% at 11:55 a.m. ET; WTI was up 0.5%. Reuters reported additional Middle East supply disruptions and an OPEC-reported Saudi production reduction of more than 10% in November. The dollar index strengthened to 105.89, up 0.38%, while midday reporting put the ten-year Treasury yield near 4.87%.",
+            "St. Louis Fed President Alberto Musalem advocated additional rate increases through spring in a CNBC interview, arguing that inflation remains persistent. He is not an FOMC voter in 2026 or 2027; this is his view, not a new committee decision."
+          ]
+        },
+        {
+          "heading": "What Mattered: interpretation",
+          "paragraphs": [
+            "The material change since this morning is that Friday's technology rebound is now accompanied by confirmed further credit deterioration, not spread relief. Today's weakness in regional banks and smaller companies adds a separate financial-sector transmission signal. Equity prices alone do not establish bank funding or asset-quality stress.",
+            "The fading oil rebound reduces one immediate source of inflation pressure, but firmer dollar pricing and wider borrower premiums weaken the case for broad financial easing. Oracle's cash conversion is still an unresolved test, not an earnings outcome."
+          ]
+        },
+        {
+          "heading": "What We're Watching",
+          "list": [
+            "Today after the close: Oracle fiscal Q2 results; 5 p.m. ET webcast. Compare operating cash flow, capital expenditure, incremental financing and backlog conversion.",
+            "December 15, 8:30 a.m. ET: November producer prices; assess underlying cost pressures.",
+            "Monday's credit spread update when released, regional bank relative performance, equity breadth and volatility; monitor funding costs and asset quality before inferring banking stress.",
+            "Later this week: ECB, Bank of England and Bank of Japan decisions; watch the dollar and cross-border funding conditions."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "Stabilization becomes more plausible if corporate spreads stop widening and Oracle demonstrates that expansion can be financed on sustainable terms. Further credit widening alongside weakness in bank and small-cap equities would increase the likelihood of a broader repricing. No calibrated numerical scenario probabilities are supported."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: Friday's equity bounce did not reach corporate credit. Watch the borrower premium and regional bank participation for confirmation of broader risk transmission.",
+      "verification_note": "Verification pending; archived-unverified. Automated review of linked market reports, FRED tables, Oracle investor relations and BLS calendar; independent human editorial review pending. Primary Reuters equity snapshot 12:38 p.m. ET; secondary Russell and VIX readings at 1:23 p.m.; crude 11:55 a.m.; rates and currency quotes asynchronous. Spread changes calculated from daily observations through December 11, not Monday intraday; absolute ICE index levels omitted. Published_at is the edition preparation reference, not deployment time.",
+      "tables": [
+        {
+          "title": "Cash-session and credit checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Dow",
+              "-0.71%",
+              "12:38 p.m. ET"
+            ],
+            [
+              "S&P 500",
+              "-0.63%",
+              "12:38 p.m. ET"
+            ],
+            [
+              "Nasdaq Composite",
+              "-0.51%",
+              "12:38 p.m. ET"
+            ],
+            [
+              "Russell 2000",
+              "-0.58%",
+              "1:23 p.m. ET; secondary"
+            ],
+            [
+              "Semiconductor index",
+              "-1.1%",
+              "Reuters intraday"
+            ],
+            [
+              "KBW Regional Banking Index",
+              "-1.3%",
+              "Reuters intraday"
+            ],
+            [
+              "VIX",
+              "24.01",
+              "1:23 p.m. ET; secondary"
+            ],
+            [
+              "10-year Treasury",
+              "Approximately 4.87%",
+              "Midday report"
+            ],
+            [
+              "Dollar index",
+              "105.89; +0.38%",
+              "Reuters; quote time unspecified"
+            ],
+            [
+              "Brent",
+              "$84.89; +0.14%",
+              "11:55 a.m. ET"
+            ],
+            [
+              "WTI",
+              "$77.58; +0.5%",
+              "11:55 a.m. ET"
+            ],
+            [
+              "High-yield OAS",
+              "Friday +4 bp; week +25 bp",
+              "Through December 11"
+            ],
+            [
+              "Investment-grade OAS",
+              "Friday +2 bp; week +5 bp",
+              "Through December 11"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reuters: cash equities, semiconductors and regional banks",
+          "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+        },
+        {
+          "label": "STL.News: separately timed afternoon Russell and VIX observations",
+          "url": "https://www.stl.news/stock-market-today-update-december-14-2026-130-pm-et/"
+        },
+        {
+          "label": "FRED: ICE BofA high-yield OAS",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "FRED: ICE BofA investment-grade OAS",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "Reuters: oil market",
+          "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/"
+        },
+        {
+          "label": "Reuters: currency markets and central bank calendar",
+          "url": "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/"
+        },
+        {
+          "label": "Motley Fool: midday Treasury observation",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-midday-dec-14-markets-edge-higher-as-tech-steadies-oracle-gains-ahead-of-earnings/"
+        },
+        {
+          "label": "Reuters: Musalem policy comments",
+          "url": "https://www.reuters.com/markets/us/feds-musalem-tells-cnbc-that-interest-rates-need-rise-2026-12-14/"
+        },
+        {
+          "label": "Oracle: earnings release schedule",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+        },
+        {
+          "label": "BLS: December economic releases",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-morning",
       "kind": "morning",
       "status": "archived-unverified",
