@@ -1,0 +1,202 @@
+{
+  "id": "2026-12-15-afternoon",
+  "kind": "afternoon",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-15",
+  "title": "Market Pulse | Energy Disinflation Fails to Lift Market Breadth",
+  "summary": "US equities reverse morning gains despite Oracle's rally. Producer-price relief is concentrated in energy, services prices rise and Monday's corporate credit premiums widen again. Verification pending.",
+  "published_at": "2026-12-15T15:03:58-05:00",
+  "observed_at": "2026-12-15T14:09:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "The morning equity rebound faded. At 2:09 p.m. ET the S&P 500 fell 0.80%, Nasdaq Composite 0.28% and Russell 2000 0.58%; the Dow-tracking DIA ETF declined 1.31%. Oracle gained 10.73%, but 381 of 503 S&P 500 constituents declined. VIX reached 24.99 versus Monday's 24.61. Energy led sector losses; midday reporting also identified bank weakness.",
+        "November final-demand PPI fell 0.1% monthly and rose 5.7% annually. Energy fell 6.8% and services rose 0.5%. Excluding food, energy and trade services, PPI rose 0.4% monthly and 4.9% annually. The BLS also reported a 31.2% monthly increase in its printed circuit assemblies, boards, modules and modems price category; this is a specific producer-price series, not a broad semiconductor price index.",
+        "New York Fed President John Williams indicated that further tightening would likely be appropriate in 2027, without specifying timing or magnitude. Earlier Reuters cross-asset reporting put the ten-year Treasury near 4.855%, the dollar index at 105.88 and USD/JPY at 161.94. At 11:57 a.m. ET Brent and WTI traded at $82.86 and $75.81, down 2.3% and 2.2%; demand and surplus concerns outweighed shipping risks.",
+        "Fresh corporate credit observations through December 14 show investment-grade spreads widened 2 basis points and high-yield spreads widened 5 basis points versus Friday. Tuesday's credit response is not yet available."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The material change since the morning pulse is that Oracle's strong equity response has failed to support broad participation. Producer inflation relief is concentrated in energy, while services and selected electronics inputs remain expensive. The latter could pressure equipment procurement budgets and margins, although the reported price category cannot establish the cost increase for any particular AI project.",
+        "Falling oil prices can ease input costs while also signaling demand concerns. With corporate spreads widening and Williams still favoring tighter policy, a broad reduction in financing pressure is not established. The credit observations precede today's trading."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 16, 10 a.m. ET: employer compensation costs for September; assess labor-cost pressure.",
+        "December 17, 8:30 a.m. ET: November import and export prices; assess non-energy input costs.",
+        "ECB, Bank of England and Bank of Japan policy decisions later this week; monitor funding currencies and rate differentials.",
+        "Closing equity breadth, refreshed corporate spreads, energy borrower exposure and whether electronics input-price pressure persists."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "Broader stabilization becomes more plausible if non-energy producer inflation moderates and borrower premiums narrow. Persistent services inflation alongside weak market breadth and rising procurement costs would increase the likelihood of continuing sector dispersion and financing pressure. A single producer-price category is insufficient evidence of economy-wide AI cost inflation; calibrated numerical scenario probabilities are not supported."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Cheaper energy is not broad disinflation. Track services costs, electronics procurement and borrower premiums rather than the headline PPI or a single AI equity rally.",
+  "verification_note": "Verification pending; archived-unverified. Automated source review of BLS, New York Fed, Reuters, MarketWatch, InsiderFinance and FRED; independent human editorial review pending. Equity and VIX snapshot at 2:09 p.m. ET is secondary vendor data; oil at 11:57 a.m. ET; rates and currencies earlier asynchronous Reuters observations with exact quote time unspecified. Credit through December 14; absolute proprietary ICE index values omitted. Published_at is edition preparation reference, not deployment time.",
+  "tables": [
+    {
+      "title": "Afternoon cross-asset checkpoints",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "S&P 500",
+          "-0.80%",
+          "2:09 p.m. ET"
+        ],
+        [
+          "Nasdaq Composite",
+          "-0.28%",
+          "2:09 p.m. ET"
+        ],
+        [
+          "Russell 2000",
+          "-0.58%",
+          "2:09 p.m. ET"
+        ],
+        [
+          "Dow-tracking DIA ETF",
+          "-1.31%",
+          "2:09 p.m. ET; ETF proxy"
+        ],
+        [
+          "Oracle",
+          "+10.73%",
+          "2:09 p.m. ET"
+        ],
+        [
+          "S&P 500 breadth",
+          "122 up; 381 down",
+          "2:09 p.m. ET"
+        ],
+        [
+          "VIX",
+          "24.99; +0.38 points",
+          "2:09 p.m. ET"
+        ],
+        [
+          "10-year Treasury",
+          "4.855%",
+          "Earlier Reuters snapshot"
+        ],
+        [
+          "Dollar index",
+          "105.88",
+          "Earlier Reuters snapshot"
+        ],
+        [
+          "USD/JPY",
+          "161.94",
+          "Earlier Reuters snapshot"
+        ],
+        [
+          "Brent",
+          "$82.86; -2.3%",
+          "11:57 a.m. ET"
+        ],
+        [
+          "WTI",
+          "$75.81; -2.2%",
+          "11:57 a.m. ET"
+        ],
+        [
+          "Investment-grade OAS",
+          "+2 bp",
+          "December 11 to 14"
+        ],
+        [
+          "High-yield OAS",
+          "+5 bp",
+          "December 11 to 14"
+        ]
+      ]
+    },
+    {
+      "title": "November producer-price decomposition",
+      "columns": [
+        "Indicator",
+        "Monthly",
+        "Annual"
+      ],
+      "rows": [
+        [
+          "Final demand",
+          "-0.1%",
+          "+5.7%"
+        ],
+        [
+          "Excluding food, energy and trade services",
+          "+0.4%",
+          "+4.9%"
+        ],
+        [
+          "Final demand energy",
+          "-6.8%",
+          "Not shown"
+        ],
+        [
+          "Final demand services",
+          "+0.5%",
+          "Not shown"
+        ],
+        [
+          "Printed circuit assemblies, boards, modules and modems",
+          "+31.2%",
+          "Not shown"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "InsiderFinance: 2:09 p.m. market snapshot",
+      "url": "https://www.insiderfinance.io/stock-market-today"
+    },
+    {
+      "label": "MarketWatch: midday equity and sector weakness",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-ppi-inflation-data-november/card/dow-s-selloff-picking-up-steam-in-midday-trading-but-oracle-and-anthropic-keep-nasdaq-afloat-RsspDRI3oOcQXkCao5K7"
+    },
+    {
+      "label": "BLS: November 2026 PPI",
+      "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+    },
+    {
+      "label": "New York Fed: Williams December 15 remarks",
+      "url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261215"
+    },
+    {
+      "label": "Reuters: global markets and currencies",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/"
+    },
+    {
+      "label": "Reuters: oil markets, 11:57 a.m. ET",
+      "url": "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/"
+    },
+    {
+      "label": "FRED: investment-grade spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: high-yield spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "BLS: December release calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    }
+  ]
+}
