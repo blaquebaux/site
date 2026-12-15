@@ -2,6 +2,238 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-15-morning",
+      "kind": "morning",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-15",
+      "title": "Market Pulse | Oracle's Funding Reassurance Meets a Flattening Yield Curve",
+      "summary": "US futures rebound after Oracle's earnings and investment funding update, but Asian equities remain weak and the Treasury curve is narrow. Verification pending.",
+      "published_at": "2026-12-15T08:03:45-05:00",
+      "observed_at": "2026-12-15T07:17:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened: observed",
+          "paragraphs": [
+            "Monday's equity reversal deepened into the close; the S&P 500 lost 1.15%, the Nasdaq Composite 1.18% and the semiconductor index 3.07%. VIX closed at 24.61 versus 23.25 Friday. On Tuesday at 7:17 a.m. ET, Dow, S&P 500 and Nasdaq-100 futures rose 0.47%, 0.56% and 0.63%, respectively. Reuters reported Oracle up 2.6% premarket.",
+            "Oracle's fiscal Q2 revenue reached $22.1 billion, up 38% year over year. Operating cash flow of $6.4 billion was outweighed by $30.8 billion in capital expenditure, leaving negative free cash flow of $24.4 billion. Management reports $20 billion in completed equity and debt issuance and says its investment program through FY2030 is funded, excluding existing debt refinancing. Expected upfront outlay deferrals total about $110 billion across customer prepayments, customer-provided hardware and vendor financing; these are not equivalent to cash on hand. Management projects positive free cash flow in the second half of FY2028.",
+            "The rebound is not global: Reuters reported Asian equities outside Japan down 1.9%, with Taiwan down 2.5%, as Nvidia suspended shipments of certain AI chips to China. Early Treasury yields of 4.7232% (two-year) and 4.8591% (ten-year) imply a positive spread of about 13.6 basis points. USD/JPY was near 161.9. Brent and WTI fell 0.72% and 0.39% at 4:10 a.m. ET as expected supply surpluses outweighed production restraint. FRED corporate spread observations still end December 11; Monday's credit response is unavailable."
+          ]
+        },
+        {
+          "heading": "What Mattered: interpretation",
+          "paragraphs": [
+            "Since the prior pulse, Oracle has supplied more concrete evidence of access to financing, but its negative free cash flow remains substantial. Customer and vendor arrangements may reduce its upfront funding needs while shifting or distributing obligations across counterparties. Refinancing and execution risk remain separate from management's investment funding assertion.",
+            "The narrow Treasury curve and weakness in Asian equities suggest the US futures rebound is not sufficient evidence of broad financial easing. Nvidia's reported shipment suspension introduces a distinct regulatory risk to the supply chain."
+          ]
+        },
+        {
+          "heading": "What We're Watching",
+          "list": [
+            "Today at 8:30 a.m. ET: November Producer Price Index; distinguish energy-driven relief from underlying producer costs.",
+            "Oracle's realization of customer prepayments, supplier financing, capacity delivery and refinancing; distinguish committed support from realized cash.",
+            "Updated investment-grade and high-yield spreads, cash-session equity breadth, VIX and the two-to-ten-year Treasury spread.",
+            "Fed officials' remarks and expected ECB, Bank of England and Bank of Japan decisions later this week; monitor cross-border funding and currency exposure."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "Selective stabilization becomes more plausible if producer inflation moderates, borrower premiums narrow and Oracle's financing commitments translate into operating capacity and cash receipts. Persistent negative free cash flow, additional export restrictions or renewed credit widening would increase the likelihood of further sector dispersion. No calibrated numerical scenario probabilities are supported."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: Funded expansion is not self-funded expansion. Track actual cash realization and refinancing alongside the borrower premium.",
+      "verification_note": "Verification pending; archived-unverified. Automated source review of Oracle investor relations, Reuters market reporting, BLS calendar, FRED series and secondary closing market data; independent human editorial review pending. Latest explicitly timed futures snapshot 7:17 a.m. ET; oil 4:10 a.m. ET; Asian, currency and Treasury observations asynchronous; VIX is Monday's close. Corporate credit data through December 11 only. Published_at is the edition preparation reference, not deployment time.",
+      "tables": [
+        {
+          "title": "Premarket and cross-asset checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Dow futures",
+              "+0.47%",
+              "7:17 a.m. ET"
+            ],
+            [
+              "S&P 500 futures",
+              "+0.56%",
+              "7:17 a.m. ET"
+            ],
+            [
+              "Nasdaq-100 futures",
+              "+0.63%",
+              "7:17 a.m. ET"
+            ],
+            [
+              "Oracle",
+              "+2.6%",
+              "Premarket; time unspecified"
+            ],
+            [
+              "S&P 500",
+              "-1.15%",
+              "Monday close"
+            ],
+            [
+              "Nasdaq Composite",
+              "-1.18%",
+              "Monday close"
+            ],
+            [
+              "PHLX Semiconductor Index",
+              "-3.07%",
+              "Monday close"
+            ],
+            [
+              "VIX",
+              "24.61; +1.36 points",
+              "Monday close"
+            ],
+            [
+              "MSCI Asia-Pacific ex Japan",
+              "-1.9%",
+              "Tuesday Asian session"
+            ],
+            [
+              "Two-year Treasury",
+              "4.7232%",
+              "Early Tuesday"
+            ],
+            [
+              "Ten-year Treasury",
+              "4.8591%",
+              "Early Tuesday"
+            ],
+            [
+              "2s10s spread",
+              "+13.6 bp",
+              "Calculated from early yields"
+            ],
+            [
+              "USD/JPY",
+              "Approximately 161.9",
+              "Early Tuesday"
+            ],
+            [
+              "Brent",
+              "$84.17; -0.72%",
+              "4:10 a.m. ET"
+            ],
+            [
+              "WTI",
+              "$77.22; -0.39%",
+              "4:10 a.m. ET"
+            ],
+            [
+              "Corporate OAS",
+              "Through December 11",
+              "No new observation"
+            ]
+          ]
+        },
+        {
+          "title": "Oracle fiscal Q2 FY2027 cash and financing checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Revenue",
+              "$22.1B; +38% YoY",
+              "Reported Q2"
+            ],
+            [
+              "Operating cash flow",
+              "$6.4B",
+              "Reported Q2"
+            ],
+            [
+              "Capital expenditure",
+              "$30.8B",
+              "Reported Q2"
+            ],
+            [
+              "Free cash flow",
+              "-$24.4B",
+              "Reported Q2; non-GAAP"
+            ],
+            [
+              "New infrastructure contracts",
+              "$42B",
+              "Signed during Q2"
+            ],
+            [
+              "Remaining performance obligations",
+              "$638B",
+              "Quarter end"
+            ],
+            [
+              "Equity and debt proceeds",
+              "$20B",
+              "Combined gross proceeds"
+            ],
+            [
+              "Customer prepayments",
+              "$40B",
+              "Expected upfront cash outlay deferral"
+            ],
+            [
+              "Customer-provided hardware",
+              "$45B",
+              "Expected upfront cash outlay deferral"
+            ],
+            [
+              "Vendor financing",
+              "$25B",
+              "Expected upfront cash outlay deferral"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reuters: US equity futures and Oracle reaction",
+          "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/"
+        },
+        {
+          "label": "Oracle: fiscal Q2 FY2027 results, cash flow and funding",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+        },
+        {
+          "label": "Reuters via Euronext: Asian equities, Treasury yields and currencies",
+          "url": "https://live.euronext.com/en/financial-news/asia-stocks-hit-three-week-low-nvidia-oracle-add-ai-worries"
+        },
+        {
+          "label": "CEO Economy: Monday closing equities and VIX",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14"
+        },
+        {
+          "label": "Reuters: oil futures",
+          "url": "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/"
+        },
+        {
+          "label": "FRED: investment-grade corporate OAS",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "FRED: high-yield corporate OAS",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "BLS: December 2026 release calendar",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-afternoon",
       "kind": "afternoon",
       "status": "archived-unverified",
