@@ -2,6 +2,229 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-16-afternoon",
+      "kind": "afternoon",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-16",
+      "title": "Market Pulse | Chips Rebound as Pricing Power Weakens",
+      "summary": "Semiconductors lead an afternoon equity recovery as Micron and Apple announce financial commitments. New activity data show slowing growth and weaker cost pass-through, while corporate spreads widened again on Tuesday. Verification pending.",
+      "published_at": "2026-12-16T15:04:06-05:00",
+      "observed_at": "2026-12-16T14:45:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened: observed",
+          "paragraphs": [
+            "The morning futures rebound extended into cash trading. At 2:45 p.m. ET, AP reported gains of 1.1% for the S&P 500, 1.4% for the Nasdaq Composite and 0.5% for the Dow. Micron rose 7.7%. At 1:01 p.m. ET, the semiconductor ETF SOXX gained 4.26% versus 0.65% for SPY and 0.29% for the Russell 2000 ETF. VIX fell to 23.35 at 2:11 p.m. ET from Tuesday's 25.40 close.",
+            "Micron and Apple announced approximately $8.5 billion in direct financial commitments for memory purchases from Micron's Virginia facility, including memory for Apple's cellular modems. Production is expected to start in 2028 and continue beyond 2030; the announced amount is not current-period revenue or cash received.",
+            "November retail sales were flat in nominal terms, but sales excluding autos, gasoline, building materials and food services increased 0.7%. Federal Reserve data showed industrial output fell 0.1% and manufacturing output fell 0.2% in November. The preliminary December US composite PMI declined to 51.3 from 53.7; factory output fell below 50. Reuters reported that input-price growth accelerated while selling-price growth moderated as demand weakened.",
+            "Fresh ICE BofA spread data via FRED confirm that investment-grade and high-yield option-adjusted spreads widened 2 and 6 basis points respectively between December 14 and 15. Wednesday credit observations are not yet available. The ten-year Treasury yield rose to approximately 4.89%; Reuters reported the dollar index at 106.35, up 0.49%. At 12:55 p.m. ET Brent and WTI rose 3.7% and 3.1% after an unexpected US crude inventory decline of about 2.1 million barrels and renewed Gulf shipping concerns."
+          ]
+        },
+        {
+          "heading": "What Mattered: interpretation",
+          "paragraphs": [
+            "The material change since the morning pulse is evidence of weaker realized pricing power alongside new contractual semiconductor demand. The PMI divergence suggests that pricing intentions reported by CFOs may not translate into realized selling prices if orders slow. This raises the risk of margin compression even where nominal sales remain resilient.",
+            "Apple's memory commitments provide a specific customer-demand signal outside data-center AI. They improve visibility into future purchases but do not establish upfront payment, realized margins or investment returns. The chip-led rebound and lower implied equity volatility coexist with Tuesday's further credit widening and higher oil and Treasury yields; the latest credit data predate Wednesday's rally."
+          ]
+        },
+        {
+          "heading": "What We're Watching",
+          "list": [
+            "December 17, 8:30 a.m. ET: US import and export price indexes; assess non-energy costs and currency transmission.",
+            "December 17, 4:30 p.m. ET: Micron earnings call; examine memory pricing, capacity investment, customer commitments and cash conversion.",
+            "Closing equity breadth, Wednesday corporate spread data when released, and the persistence of oil supply risk."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "A broader recovery becomes more plausible if borrower premiums narrow and order volumes hold while input-cost pressure eases. Continued weakening in order growth alongside rising input prices or funding costs would increase the likelihood of margin pressure and sector dispersion. The evidence does not establish a recession or support calibrated numerical scenario probabilities."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: Contracted demand can support chip valuations; realized pricing power and borrower premiums will determine whether the recovery broadens.",
+      "verification_note": "Verification pending; archived-unverified. Automated source review of AP, Reuters, company releases, Federal Reserve, FRED, BLS and secondary market data; independent human editorial review pending. Latest explicit equity observation 2:45 p.m. ET, VIX 2:11 p.m. ET, ETF readings 1:01 p.m. ET, oil 12:55 p.m. ET. Rates and currency readings asynchronous with exact quote times not specified. Credit observations through December 15; changes calculated from daily OAS. VIX prior close corrected to 25.40; morning edition's 24.61 was an earlier observation, not Tuesday's close. Published_at is edition preparation reference, not deployment time.",
+      "tables": [
+        {
+          "title": "Market checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "S&P 500",
+              "+1.1%",
+              "2:45 p.m. ET; AP"
+            ],
+            [
+              "Nasdaq Composite",
+              "+1.4%",
+              "2:45 p.m. ET; AP"
+            ],
+            [
+              "Dow",
+              "+0.5%",
+              "2:45 p.m. ET; AP"
+            ],
+            [
+              "Micron",
+              "+7.7%",
+              "AP afternoon report"
+            ],
+            [
+              "SOXX ETF",
+              "+4.26%",
+              "1:01 p.m. ET"
+            ],
+            [
+              "SPY ETF",
+              "+0.65%",
+              "1:01 p.m. ET"
+            ],
+            [
+              "Russell 2000 ETF",
+              "+0.29%",
+              "1:01 p.m. ET"
+            ],
+            [
+              "VIX",
+              "23.35; -2.05 points",
+              "2:11 p.m. ET; vendor"
+            ],
+            [
+              "10-year Treasury",
+              "4.89%",
+              "AP afternoon report"
+            ],
+            [
+              "Dollar index",
+              "106.35; +0.49%",
+              "Reuters"
+            ],
+            [
+              "Brent",
+              "$86.23; +3.7%",
+              "12:55 p.m. ET"
+            ],
+            [
+              "WTI",
+              "$78.46; +3.1%",
+              "12:55 p.m. ET"
+            ],
+            [
+              "Investment-grade OAS",
+              "+2 bp",
+              "December 14\u201315"
+            ],
+            [
+              "High-yield OAS",
+              "+6 bp",
+              "December 14\u201315"
+            ]
+          ]
+        },
+        {
+          "title": "Economic and corporate checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation"
+          ],
+          "rows": [
+            [
+              "November retail sales",
+              "0.0% MoM; nominal"
+            ],
+            [
+              "Retail control group",
+              "+0.7% MoM; nominal"
+            ],
+            [
+              "November industrial output",
+              "-0.1% MoM"
+            ],
+            [
+              "November manufacturing output",
+              "-0.2% MoM"
+            ],
+            [
+              "December flash composite PMI",
+              "51.3; previously 53.7"
+            ],
+            [
+              "December flash factory output index",
+              "49.2"
+            ],
+            [
+              "Micron\u2013Apple commitments",
+              "Approximately $8.5B"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "AP: Afternoon market report",
+          "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf"
+        },
+        {
+          "label": "StockTitan: 1:01 p.m. ETF observations",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-16-2026"
+        },
+        {
+          "label": "Yahoo Finance: VIX history and intraday observation",
+          "url": "https://finance.yahoo.com/quote/%5EVIX/history/?p=%5EVIX"
+        },
+        {
+          "label": "Micron: Apple partnership",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
+        },
+        {
+          "label": "Apple: Micron partnership",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+        },
+        {
+          "label": "Reuters: Retail sales",
+          "url": "https://www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026-12-16/"
+        },
+        {
+          "label": "Federal Reserve: Industrial production",
+          "url": "https://www.federalreserve.gov/releases/g17/20261216/default.htm"
+        },
+        {
+          "label": "Reuters: Flash PMI",
+          "url": "https://www.reuters.com/business/us-business-activity-slows-sharply-factory-output-contracts-survey-shows-2026-12-16/"
+        },
+        {
+          "label": "FRED: Investment-grade OAS",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "FRED: High-yield OAS",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "Reuters: Dollar",
+          "url": "https://www.reuters.com/world/africa/dollar-holds-ground-as-traders-brace-more-rate-rises-2026-12-16/"
+        },
+        {
+          "label": "Reuters: Oil and inventory data",
+          "url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/"
+        },
+        {
+          "label": "BLS: December calendar",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        },
+        {
+          "label": "Micron: Earnings schedule",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx?mod=article_inline"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-morning",
       "kind": "morning",
       "status": "archived-unverified",
