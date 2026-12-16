@@ -2,6 +2,197 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-16-morning",
+      "kind": "morning",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-16",
+      "title": "Market Pulse | Chip Rebound Meets Persistent Corporate Pricing Pressure",
+      "summary": "Technology futures recover after a broad selloff, while dollar strength and new CFO pricing expectations challenge the case for broad financial easing. Verification pending.",
+      "published_at": "2026-12-16T07:56:14-05:00",
+      "observed_at": "2026-12-16T07:26:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened: observed",
+          "paragraphs": [
+            "Tuesday's losses deepened after the prior pulse. All eleven S&P 500 sectors closed lower; energy fell 2.4% and financials 1.6%. The Dow and Nasdaq ended below their 2025 closing levels. At 7:03 a.m. ET Wednesday, Nasdaq-100 futures rose 1.04%, S&P 500 futures 0.51% and Dow futures just 0.02%. Micron gained 3.5% in premarket trading.",
+            "Global equities remained near their lowest levels since April. Reuters reported that the dollar index reached 106.34, its highest since March 2025, while the euro-area flash composite PMI fell to 51.3. German ten-year yields reached five-month lows. Market pricing put the probability of a January Fed increase at approximately 81%.",
+            "At 7:26 a.m. ET Brent traded at $84.71 and WTI at $77.34, up 1.85% and 1.66%. An unexpected private-sector inventory draw and supply disruptions supported crude, but weak demand and anticipated oversupply restrained the recovery. Official EIA inventory figures are still due. Corporate spread observations available through FRED remain dated December 14; no Tuesday update is confirmed.",
+            "Separately, today's 7:30 a.m. CFO Survey release, reported by Reuters at 7:35 a.m., shows respondents expect their firms' prices to rise an average 4.4% in 2027, versus a 6% increase reported for 2026. Roughly 450 executives participated November 2\u201320. Researchers warned that more frequent repricing could accelerate cost pass-through. These are firm-level survey expectations, not a CPI forecast."
+          ]
+        },
+        {
+          "heading": "What Mattered: interpretation",
+          "paragraphs": [
+            "The new evidence is corporate pricing intent: yesterday's energy-led PPI relief does not necessarily translate into subdued future selling prices. Firms with pricing power may defend margins; firms unable to pass on costs may face margin compression. The survey predates the latest PPI and does not establish how firms will respond to it.",
+            "The Nasdaq-led futures bounce is narrow relative to the Dow. Dollar strength alongside demand for sovereign bonds is consistent with defensive positioning and divergent policy expectations, rather than a synchronized improvement in financing conditions. Tuesday's completed breadth confirms that yesterday's Oracle rally did not arrest the broader selloff."
+          ]
+        },
+        {
+          "heading": "What We're Watching",
+          "list": [
+            "December 16, 8:30 a.m. ET: November retail sales; distinguish nominal spending from volume and price effects.",
+            "9:15 a.m. ET: industrial production; 9:45 a.m.: flash US PMIs; 10 a.m.: employer compensation costs; 10:30 a.m.: EIA crude inventories.",
+            "December 17: Micron fiscal Q1 earnings call at 4:30 p.m. ET; examine memory pricing, margins and customer demand. Import/export prices at 8:30 a.m. ET.",
+            "Cash-session breadth, refreshed credit spreads, and ECB, Bank of England and Bank of Japan decisions later this week."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "A broad recovery becomes more plausible if demand holds without additional price pressure and credit premiums stabilize. Strong nominal sales with persistent pricing pressure could instead reinforce tightening expectations; weak activity accompanied by wider credit spreads would increase the likelihood of earnings deterioration. The available evidence does not support numerical scenario probabilities."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: The chip rebound is not yet a broad recovery. Track corporate price pass-through, real demand and borrower premiums.",
+      "verification_note": "Verification pending; archived-unverified. Automated review of Reuters, AP, Portfolio Terminal, Yahoo Finance, FRED, Census, BLS, Morningstar and Micron investor relations; human editorial verification pending. Latest explicit market quote time 7:26 a.m. ET; equities 7:03 a.m.; VIX vendor quote 7:09 a.m.; dollar and foreign-market readings asynchronous with exact quote time unspecified. CFO survey reported after market cutoff at 7:35 a.m.; included separately. Primary CFO results page still displayed Q3 when checked, so Q4 details rely on Reuters. Corporate credit through December 14; no new spread change inferred. Published_at is edition preparation reference, not deployment time.",
+      "tables": [
+        {
+          "title": "Premarket and prior close checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "S&P 500 futures",
+              "+0.51%",
+              "7:03 a.m. ET"
+            ],
+            [
+              "Nasdaq-100 futures",
+              "+1.04%",
+              "7:03 a.m. ET"
+            ],
+            [
+              "Dow futures",
+              "+0.02%",
+              "7:03 a.m. ET"
+            ],
+            [
+              "Micron",
+              "+3.5%",
+              "Premarket Reuters"
+            ],
+            [
+              "S&P 500",
+              "-1.30%",
+              "December 15 close"
+            ],
+            [
+              "Dow",
+              "-1.62%",
+              "December 15 close"
+            ],
+            [
+              "Nasdaq Composite",
+              "-0.87%",
+              "December 15 close"
+            ],
+            [
+              "Russell 2000",
+              "-1.34%",
+              "December 15 close"
+            ],
+            [
+              "VIX",
+              "24.61",
+              "7:09 a.m. ET; Yahoo Finance"
+            ],
+            [
+              "10-year Treasury",
+              "4.839%",
+              "December 15 close; secondary source"
+            ],
+            [
+              "Dollar index",
+              "106.34",
+              "Morning high; Reuters"
+            ],
+            [
+              "Brent",
+              "$84.71; +1.85%",
+              "7:26 a.m. ET"
+            ],
+            [
+              "WTI",
+              "$77.34; +1.66%",
+              "7:26 a.m. ET"
+            ],
+            [
+              "Corporate credit",
+              "Through December 14",
+              "FRED; no new data"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reuters: US futures, 7:03 a.m. ET",
+          "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
+        },
+        {
+          "label": "Reuters: Tuesday equity close and sector breadth",
+          "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/"
+        },
+        {
+          "label": "AP: Tuesday closing indexes",
+          "url": "https://apnews.com/article/37b550b57015b933455a6c8c7a94d4cc"
+        },
+        {
+          "label": "Portfolio Terminal: Tuesday closing rates and equity data",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-15-2026"
+        },
+        {
+          "label": "Yahoo Finance: VIX premarket vendor quote",
+          "url": "https://finance.yahoo.com/quote/%5EVIX/history/?p=%5EVIX"
+        },
+        {
+          "label": "Reuters: Global markets and dollar",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/"
+        },
+        {
+          "label": "Reuters: Crude prices, 7:26 a.m. ET",
+          "url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/"
+        },
+        {
+          "label": "Reuters: Q4 CFO survey",
+          "url": "https://www.reuters.com/business/fed-survey-shows-cfos-expect-higher-inflation-2027-2026-12-16/"
+        },
+        {
+          "label": "Richmond Fed: CFO survey release schedule and methodology",
+          "url": "https://www.richmondfed.org/research/national_economy/cfo_survey/about_the_survey"
+        },
+        {
+          "label": "FRED: Investment-grade OAS",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "FRED: High-yield OAS",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "Census: Retail sales release schedule",
+          "url": "https://www.census.gov/retail/release_schedule.html"
+        },
+        {
+          "label": "BLS: December release calendar",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        },
+        {
+          "label": "Morningstar: December 16 market calendar",
+          "url": "https://www.morningstar.com/markets/calendar?category=economic-releases&date=2026-12-16"
+        },
+        {
+          "label": "Micron: Fiscal Q1 earnings announcement",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-afternoon",
       "kind": "afternoon",
       "status": "archived-unverified",
