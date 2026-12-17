@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-17T15:55:54+00:00",
+ "generated_at": "2026-12-17T18:59:17+00:00",
  "count": 6,
  "categories": {
   "equities": 4,
@@ -12,18 +12,18 @@
    "chip": "TAPE",
    "tkr": "OCC",
    "cls": "watch",
-   "pct": "+65%",
+   "pct": "+62%",
    "pdir": "up",
    "category": "equities",
    "date": "December 17, 2026",
    "ts": "2026-12-17T23:58",
    "time": "today",
-   "head": "Top gainer: +65% to $13.31",
+   "head": "Top gainer: +62% to $13.03",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "OCC \u00b7 +65% to $13.31",
+    "title": "OCC \u00b7 +62% to $13.03",
     "sub": "top gainer \u00b7 December 17, 2026",
     "sections": [
      {
@@ -57,25 +57,25 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "3f25e0a5503eec4f0d45"
+   "id": "dbae69912e196fc1dabd"
   },
   {
    "sender": "TAPE",
    "chip": "TAPE",
-   "tkr": "MRNX",
+   "tkr": "MEI",
    "cls": "watch",
-   "pct": "+49%",
+   "pct": "+42%",
    "pdir": "up",
    "category": "equities",
    "date": "December 17, 2026",
    "ts": "2026-12-17T23:58",
    "time": "today",
-   "head": "Top gainer: +49% to $216.63",
+   "head": "Top gainer: +42% to $8.05",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "MRNX \u00b7 +49% to $216.63",
+    "title": "MEI \u00b7 +42% to $8.05",
     "sub": "top gainer \u00b7 December 17, 2026",
     "sections": [
      {
@@ -109,7 +109,59 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "7819c85ee29f78234bd8"
+   "id": "553c80a4ddf6721ea57e"
+  },
+  {
+   "sender": "TAPE",
+   "chip": "TAPE",
+   "tkr": "AIIO",
+   "cls": "watch",
+   "pct": "+41%",
+   "pdir": "up",
+   "category": "equities",
+   "date": "December 17, 2026",
+   "ts": "2026-12-17T23:58",
+   "time": "today",
+   "head": "Top gainer: +41% to $10.50",
+   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
+   "evi": "unusual activity \u00b7 unconfirmed",
+   "detail": {
+    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
+    "title": "AIIO \u00b7 +41% to $10.50",
+    "sub": "top gainer \u00b7 December 17, 2026",
+    "sections": [
+     {
+      "h": "Read",
+      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
+     }
+    ],
+    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
+   },
+   "fit": {
+    "with": [
+     "boom",
+     "broad",
+     "bull",
+     "benchmark",
+     "blackstone"
+    ],
+    "against": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
+    ],
+    "na": [
+     "apac",
+     "ballast",
+     "bands",
+     "bargain",
+     "barrel"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "9a62d3c0d4be891e078e"
   },
   {
    "sender": "TAPE",
@@ -122,12 +174,12 @@
    "date": "December 17, 2026",
    "ts": "2026-12-17T23:57",
    "time": "today",
-   "head": "Top decliner: -53% to $11.83",
+   "head": "Top decliner: -53% to $11.86",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "UNX \u00b7 -53% to $11.83",
+    "title": "UNX \u00b7 -53% to $11.86",
     "sub": "top decliner \u00b7 December 17, 2026",
     "sections": [
      {
@@ -161,86 +213,34 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "457652c91031349ff289"
+   "id": "f6aa06689ee26336d308"
   },
   {
-   "sender": "TAPE",
-   "chip": "TAPE",
-   "tkr": "NBIZ",
+   "sender": "FED",
+   "chip": "POLICY \u00b7 FED",
+   "tkr": "FED",
+   "category": "policy",
    "cls": "watch",
-   "pct": "-27%",
-   "pdir": "dn",
-   "category": "equities",
    "date": "December 17, 2026",
-   "ts": "2026-12-17T23:57",
-   "time": "today",
-   "head": "Top decliner: -27% to $31.10",
-   "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
-   "evi": "unusual activity \u00b7 unconfirmed",
-   "detail": {
-    "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "NBIZ \u00b7 -27% to $31.10",
-    "sub": "top decliner \u00b7 December 17, 2026",
-    "sections": [
-     {
-      "h": "Read",
-      "p": "A large move; Bumble cross-references the EDGAR stream and flags if a Form 4 or 8-K lands to explain it. Mean-reversion risk if it is positioning-driven."
-     }
-    ],
-    "pri": "Potential outcome: only promote to a tilt if a filing or confirmed catalyst follows."
-   },
-   "fit": {
-    "with": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "against": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
-    ],
-    "na": [
-     "apac",
-     "ballast",
-     "bands",
-     "bargain",
-     "barrel"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "3e63abecb8b4242ac187"
-  },
-  {
-   "sender": "FED",
-   "chip": "POLICY \u00b7 FED",
-   "tkr": "FED",
-   "category": "policy",
-   "cls": "watch",
-   "date": "December 11, 2026",
-   "ts": "2026-12-11T16:00:00+00:00",
+   "ts": "2026-12-17T16:00:00+00:00",
    "time": "16:00 UTC",
-   "head": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "head": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
    "note": "Official Federal Reserve release; open the source for the complete statement.",
    "evi": "verified official release \u00b7 no inferred market direction",
    "provenance": {
     "provider": "Board of Governors of the Federal Reserve System",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-    "observed_at": "2026-12-11T16:00:00+00:00",
-    "retrieved_at": "2026-12-17T15:57:57+00:00"
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+    "observed_at": "2026-12-17T16:00:00+00:00",
+    "retrieved_at": "2026-12-17T19:01:40+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
-    "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-    "sub": "2026-12-11T16:00:00+00:00",
+    "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+    "sub": "2026-12-17T16:00:00+00:00",
     "sections": [
      {
       "h": "Official source",
-      "p": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
+      "p": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
      }
     ],
     "pri": "Development only; market implications require separate sourced analysis."
@@ -263,7 +263,7 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "c699c816dcfe9a379d17"
+   "id": "c48b8502e6e656d97e5f"
   },
   {
    "sender": "FED",
@@ -271,26 +271,26 @@
    "tkr": "FED",
    "category": "policy",
    "cls": "watch",
-   "date": "December 10, 2026",
-   "ts": "2026-12-10T16:45:00+00:00",
-   "time": "16:45 UTC",
-   "head": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "date": "December 17, 2026",
+   "ts": "2026-12-17T16:00:00+00:00",
+   "time": "16:00 UTC",
+   "head": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
    "note": "Official Federal Reserve release; open the source for the complete statement.",
    "evi": "verified official release \u00b7 no inferred market direction",
    "provenance": {
     "provider": "Board of Governors of the Federal Reserve System",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-    "observed_at": "2026-12-10T16:45:00+00:00",
-    "retrieved_at": "2026-12-17T15:57:57+00:00"
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+    "observed_at": "2026-12-17T16:00:00+00:00",
+    "retrieved_at": "2026-12-17T19:01:40+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
-    "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-    "sub": "2026-12-10T16:45:00+00:00",
+    "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+    "sub": "2026-12-17T16:00:00+00:00",
     "sections": [
      {
       "h": "Official source",
-      "p": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+      "p": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
      }
     ],
     "pri": "Development only; market implications require separate sourced analysis."
@@ -313,7 +313,7 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "f6d6d77f9c5023705ef6"
+   "id": "17557b478ac40a354be2"
   }
  ]
 }
