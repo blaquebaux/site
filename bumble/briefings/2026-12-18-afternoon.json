@@ -1,0 +1,173 @@
+{
+  "id": "2026-12-18-afternoon",
+  "kind": "afternoon",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-18",
+  "title": "Market Pulse | Credit Relief Confirms Thursday's Rally as Chips Lag",
+  "summary": "US stocks extend their rebound despite semiconductor weakness. Thursday's corporate spread compression and improving consumer sentiment offer confirmation, but long-term funding costs remain elevated. Verification pending.",
+  "published_at": "2026-12-18T15:47:19-05:00",
+  "observed_at": "2026-12-18T15:00:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "Friday's cash session reversed the cautious premarket tone. At approximately 3 p.m. ET, AP reported gains of 1.5% for the S&P 500 and Dow and 1.7% for the Nasdaq Composite. Micron remained down 6.3% despite its earnings beat. Reuters reported broad sector participation, consumer discretionary leadership and semiconductor underperformance; VIX traded below 20 earlier in the session.",
+        "Newly available ICE BofA spread observations through December 17 show compression in both investment-grade and high-yield credit, with the larger improvement in high yield. Friday's credit response is not yet available.",
+        "University of Michigan's final December sentiment index rose to 56.4 from November's 51.5. One-year inflation expectations declined to 3.5% from 3.7%, and longer-run expectations eased to 3.2% from 3.3%. Only 8% expected favorable business conditions over the coming year; the survey notes that holiday discounts helped durable-goods buying conditions.",
+        "AP reported the ten-year Treasury yield near 4.98% and Brent at $90.02, up 0.4%. A separate Reuters intraday snapshot put USD/JPY at 161.66 and the dollar index at 106.28; it reported roughly 58 basis points of Fed tightening priced for 2027. The yen surrendered its initial gains following Japan's rate increase. Oil recovered from its morning decline."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The material change since this morning is confirmation that Thursday's equity recovery reached corporate credit, while Friday's stock gains broadened beyond chips. Narrower borrower premiums are constructive, but a near-5% Treasury yield means lower spreads alone do not establish broadly cheaper financing.",
+        "Improved household sentiment and slightly softer inflation expectations reduce one near-term downside risk. Holiday discounts may support volumes without improving margins; the survey does not establish durable growth in real consumption. Micron's continuing weakness highlights the distinction between realized earnings and future demand. Quarterly derivatives expiration may amplify flows and makes closing prices a less definitive signal of fundamental repricing."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "Closing breadth and post-expiration volatility when markets reopen December 21; distinguish mechanical flows from persistent demand.",
+        "Friday's corporate spread observations when released, Treasury yields, and USD/JPY following the Bank of Japan decision.",
+        "Household spending volumes, promotional intensity and realized margins after the holiday period; monitor physical crude supply.",
+        "Wolfspeed's planned debt repayment: the previously announced December 18 transaction closing remains unconfirmed in the sources checked."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "A broader stabilization becomes more plausible if credit compression and non-chip participation persist after expiration, with resilient real spending. If yields remain elevated and gains reverse as liquidity thins, the recovery may prove more flow-driven than fundamental. Renewed energy pressure or persistent inflation could raise the likelihood of further tightening. No calibrated scenario probabilities are asserted."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Credit is confirming the prior equity rebound, but funding is not demonstrably cheap. Watch post-expiration breadth, borrower premiums and realized margins.",
+  "verification_note": "Verification pending; archived-unverified. Automated review of AP, Reuters, University of Michigan and FRED; independent human editorial verification pending. The latest explicitly timed equity observation is approximately 3 p.m. ET (one hour before the close). Other intraday readings are asynchronous; VIX is an earlier observation. Corporate spread direction through December 17; proprietary ICE index values omitted. No Friday closing quotes used. Published_at denotes preparation reference, not deployment.",
+  "tables": [
+    {
+      "title": "Market checkpoints",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "S&P 500",
+          "+1.5%",
+          "Approx. 3 p.m. ET"
+        ],
+        [
+          "Dow",
+          "+1.5%",
+          "Approx. 3 p.m. ET"
+        ],
+        [
+          "Nasdaq Composite",
+          "+1.7%",
+          "Approx. 3 p.m. ET"
+        ],
+        [
+          "Micron",
+          "-6.3%",
+          "AP afternoon report"
+        ],
+        [
+          "VIX",
+          "Below 20",
+          "Earlier intraday"
+        ],
+        [
+          "US 10-year Treasury",
+          "4.98%",
+          "AP afternoon report"
+        ],
+        [
+          "Brent",
+          "$90.02; +0.4%",
+          "AP afternoon report"
+        ],
+        [
+          "USD/JPY",
+          "161.66",
+          "Reuters intraday"
+        ],
+        [
+          "Dollar index",
+          "106.28",
+          "Reuters intraday"
+        ],
+        [
+          "Investment-grade credit",
+          "Narrower",
+          "Dec. 16–17"
+        ],
+        [
+          "High-yield credit",
+          "Narrower; larger improvement",
+          "Dec. 16–17"
+        ]
+      ]
+    },
+    {
+      "title": "Household expectations",
+      "columns": [
+        "Indicator",
+        "November",
+        "December final"
+      ],
+      "rows": [
+        [
+          "Consumer sentiment",
+          "51.5",
+          "56.4"
+        ],
+        [
+          "One-year inflation expectations",
+          "3.7%",
+          "3.5%"
+        ],
+        [
+          "Long-run inflation expectations",
+          "3.3%",
+          "3.2%"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Associated Press: Equity and cross-asset observations with one hour remaining",
+      "url": "https://apnews.com/article/stocks-markets-rates-oil-nvidia-a75a8821396d828af35003cb0aafb3b7"
+    },
+    {
+      "label": "Reuters: Broad equity participation and quarterly expiration",
+      "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+    },
+    {
+      "label": "Reuters via Fidelity: Earlier intraday volatility",
+      "url": "https://www.fidelity.com/news/article/us-markets/202612181044RTRSNEWSCOMBINED_L3N47T111_1"
+    },
+    {
+      "label": "Reuters: Intraday currency and rate expectations",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+    },
+    {
+      "label": "University of Michigan: Final December survey",
+      "url": "https://www.sca.isr.umich.edu/?_sp=e1bd5aae-7fa8-4643-9bdb-e3e9cf0e3654"
+    },
+    {
+      "label": "FRED: Investment-grade corporate spread series",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield corporate spread series",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "Wolfspeed: Planned transaction and debt repayment",
+      "url": "https://www.wolfspeed.com/company/news-events/news/micron-and-wolfspeed-announce-600-million-strategic-collaboration/"
+    }
+  ]
+}
