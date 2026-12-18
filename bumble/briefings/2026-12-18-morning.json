@@ -1,0 +1,204 @@
+{
+  "id": "2026-12-18-morning",
+  "kind": "morning",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-18",
+  "title": "Market Pulse | Record Chip Cash Flow Meets Higher Funding Costs",
+  "summary": "Micron's record cash generation fails to sustain semiconductor momentum, while Japan raises its policy rate and oil gives back part of Thursday's surge. Verification pending.",
+  "published_at": "2026-12-18T08:52:29-05:00",
+  "observed_at": "2026-12-18T07:33:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "Thursday's recovery held into the close: the S&P 500 gained 3.19%, Nasdaq Composite 4.14% and Dow 2.21%. VIX closed at a two-week low. Friday's futures were mixed at 6:38 a.m. ET, and Micron fell 5.3% premarket. Reuters attributed the weakness to concerns about export restrictions, Chinese consumer demand and data-center regulation despite strong earnings.",
+        "Micron reported fiscal Q1 revenue of $63.61 billion and operating cash flow of $48.25 billion. Net capital investment was $11.73 billion and adjusted free cash flow was $36.52 billion, a company-defined non-GAAP measure that includes government incentive proceeds in net capital investment. Its board expanded repurchase authorization by $36 billion, not actual repurchases. Fiscal Q2 revenue guidance is $68 billion plus or minus $1.5 billion.",
+        "The Bank of Japan voted 7-2 to raise its overnight policy rate by 25 basis points to 1.50%, effective December 21. It identified AI demand, oil costs and yen depreciation as contributors to producer-price pressure and signaled further conditional tightening. At 5:35 a.m. ET, USD/JPY was 161.50, DXY 106.11 and the US ten-year Treasury yield 4.97%.",
+        "At 7:33 a.m. ET, Brent was $88.97, down 0.8%, and WTI $80.66, down 1.0%, after both rose roughly 4% Thursday. Reuters reported that continued regional exports offset some shipping-risk pressure. FRED corporate credit observations remain current through December 16; Thursday's response is not yet confirmed."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "Since yesterday afternoon, Micron's realized cash generation provides stronger evidence of financing capacity than announced investment alone. Yet the negative share-price response suggests that expectations for future demand and regulatory access matter more at the margin than backward-looking earnings. A buyback authorization is not evidence of cash already returned.",
+        "Japan's decision adds a new international monetary transmission channel: AI investment can support supplier profits while contributing to input-price pressure and tighter policy. Higher yen funding costs could reduce the appeal of leveraged positions, although the modest currency response does not establish a carry-trade unwind."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "Today's final University of Michigan consumer sentiment reading and inflation expectations.",
+        "Quarterly derivatives expiration: opening and closing imbalances, market breadth and volatility after settlement; distinguish mechanical flows from fundamental repricing.",
+        "Micron's memory pricing, export exposure, capital spending and realized repurchases; confirm the previously announced Wolfspeed transaction and actual debt retirement.",
+        "Thursday corporate spread data when available, USD/JPY and Japanese sovereign yields; monitor physical oil exports and freight costs."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "A durable recovery becomes more plausible if corporate credit confirms Thursday's equity gains and strong semiconductor cash flows persist. If export restrictions, softer demand or higher funding costs undermine earnings expectations, further dispersion is more likely. Expiration-related volatility alone would not establish a change in fundamentals. No calibrated scenario probabilities are asserted."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Strong supplier cash generation does not eliminate forward demand risk. Track regulatory exposure, funding costs and realized cash deployment.",
+  "verification_note": "Verification pending; archived-unverified. Automated source review of Micron's official release, Bank of Japan policy statement, Reuters, Newsquawk and FRED. Independent human editorial verification pending. Latest explicitly timed market observation is oil at 7:33 a.m. ET; equity futures at 6:38 a.m. and FX/rates at 5:35 a.m. Corporate credit through December 16; Friday cash session not yet open. Published_at is the preparation reference, not production deployment.",
+  "tables": [
+    {
+      "title": "Market checkpoints",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "S&P 500",
+          "+3.19%",
+          "Thursday close"
+        ],
+        [
+          "Nasdaq Composite",
+          "+4.14%",
+          "Thursday close"
+        ],
+        [
+          "Dow",
+          "+2.21%",
+          "Thursday close"
+        ],
+        [
+          "VIX",
+          "Two-week closing low",
+          "Thursday close"
+        ],
+        [
+          "S&P 500 futures",
+          "-0.11%",
+          "6:38 a.m. ET"
+        ],
+        [
+          "Nasdaq-100 futures",
+          "-0.25%",
+          "6:38 a.m. ET"
+        ],
+        [
+          "Dow futures",
+          "+0.11%",
+          "6:38 a.m. ET"
+        ],
+        [
+          "Micron",
+          "-5.3%",
+          "Premarket"
+        ],
+        [
+          "US 10-year Treasury",
+          "4.97%",
+          "5:35 a.m. ET"
+        ],
+        [
+          "USD/JPY",
+          "161.50",
+          "5:35 a.m. ET"
+        ],
+        [
+          "Dollar index",
+          "106.11",
+          "5:35 a.m. ET"
+        ],
+        [
+          "Brent",
+          "$88.97; -0.8%",
+          "7:33 a.m. ET"
+        ],
+        [
+          "WTI",
+          "$80.66; -1.0%",
+          "7:33 a.m. ET"
+        ],
+        [
+          "Corporate credit",
+          "Through Dec. 16",
+          "Daily closing observations"
+        ]
+      ]
+    },
+    {
+      "title": "Micron and monetary policy",
+      "columns": [
+        "Indicator",
+        "Observation"
+      ],
+      "rows": [
+        [
+          "Fiscal Q1 revenue",
+          "$63.61B"
+        ],
+        [
+          "Operating cash flow",
+          "$48.25B"
+        ],
+        [
+          "Net capital investment",
+          "$11.73B"
+        ],
+        [
+          "Adjusted free cash flow",
+          "$36.52B; non-GAAP"
+        ],
+        [
+          "Additional buyback authorization",
+          "$36B"
+        ],
+        [
+          "Fiscal Q2 revenue guidance",
+          "$68B +/- $1.5B"
+        ],
+        [
+          "BOJ overnight rate",
+          "1.50%; +25 bp effective Dec. 21"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reuters: Thursday closing equities and volatility",
+      "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
+    },
+    {
+      "label": "Reuters: Friday premarket and quarterly expiration",
+      "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+    },
+    {
+      "label": "Micron: Fiscal Q1 2027 official results",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/"
+    },
+    {
+      "label": "Bank of Japan: December 18 monetary policy decision",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    },
+    {
+      "label": "Newsquawk: Timed opening FX and rates snapshot",
+      "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
+    },
+    {
+      "label": "Reuters: Oil prices at 1233 GMT",
+      "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/"
+    },
+    {
+      "label": "FRED: Investment-grade spread observations",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield spread observations",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "Wolfspeed: Previously announced strategic collaboration",
+      "url": "https://www.wolfspeed.com/company/news-events/news/micron-and-wolfspeed-announce-600-million-strategic-collaboration/"
+    }
+  ]
+}
