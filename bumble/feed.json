@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-18T20:40:49+00:00",
+ "generated_at": "2026-12-18T23:39:59+00:00",
  "count": 6,
  "categories": {
   "equities": 4,
@@ -12,18 +12,18 @@
    "chip": "TAPE",
    "tkr": "LIS",
    "cls": "watch",
-   "pct": "+56%",
+   "pct": "+55%",
    "pdir": "up",
    "category": "equities",
    "date": "December 18, 2026",
    "ts": "2026-12-18T23:58",
    "time": "today",
-   "head": "Top gainer: +56% to $14.00",
+   "head": "Top gainer: +55% to $13.98",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "LIS \u00b7 +56% to $14.00",
+    "title": "LIS \u00b7 +55% to $13.98",
     "sub": "top gainer \u00b7 December 18, 2026",
     "sections": [
      {
@@ -57,25 +57,25 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
    },
-   "id": "67f51c13868fd2cfafce"
+   "id": "447cae471485267574d4"
   },
   {
    "sender": "TAPE",
    "chip": "TAPE",
    "tkr": "NBTX",
    "cls": "watch",
-   "pct": "-38%",
+   "pct": "-39%",
    "pdir": "dn",
    "category": "equities",
    "date": "December 18, 2026",
    "ts": "2026-12-18T23:57",
    "time": "today",
-   "head": "Top decliner: -38% to $19.90",
+   "head": "Top decliner: -39% to $19.70",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "NBTX \u00b7 -38% to $19.90",
+    "title": "NBTX \u00b7 -39% to $19.70",
     "sub": "top decliner \u00b7 December 18, 2026",
     "sections": [
      {
@@ -109,25 +109,25 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "c39a197068a4bc770852"
+   "id": "0cfdfb217993d94d8ce2"
   },
   {
    "sender": "TAPE",
    "chip": "TAPE",
    "tkr": "RGTZ",
    "cls": "watch",
-   "pct": "-29%",
+   "pct": "-35%",
    "pdir": "dn",
    "category": "equities",
    "date": "December 18, 2026",
    "ts": "2026-12-18T23:57",
    "time": "today",
-   "head": "Top decliner: -29% to $8.53",
+   "head": "Top decliner: -35% to $7.83",
    "note": "A large move; cross-check EDGAR for a filing that explains it. A watch, not a confirm.",
    "evi": "unusual activity \u00b7 unconfirmed",
    "detail": {
     "kicker": "TAPE \u00b7 UNUSUAL ACTIVITY",
-    "title": "RGTZ \u00b7 -29% to $8.53",
+    "title": "RGTZ \u00b7 -35% to $7.83",
     "sub": "top decliner \u00b7 December 18, 2026",
     "sections": [
      {
@@ -161,7 +161,62 @@
     ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "5dcde8a357960839e88d"
+   "id": "12b284a6a123854667b6"
+  },
+  {
+   "sender": "EDGAR",
+   "chip": "EDGAR \u00b7 4",
+   "tkr": "ZS",
+   "cls": "sell",
+   "category": "equities",
+   "date": "December 18, 2026",
+   "ts": "2026-12-18",
+   "time": "12-18",
+   "head": "4 insiders sold $2,938,909 open-market incl. the CFO",
+   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
+   "evi": "insider cluster \u00b7 modest documented edge",
+   "detail": {
+    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
+    "title": "ZS \u00b7 4 insiders sell $2,938,909",
+    "sub": "Zscaler, Inc.  (ZS)  (CIK 0001713683) \u00b7 open-market P/S \u00b7 filed 2026-12-18",
+    "sections": [
+     {
+      "h": "Who",
+      "list": [
+       "Schlossman Robert (Chief Legal Officer) $776,532",
+       "Geller Adam (Chief Product Officer) $762,423",
+       "Tackett Ross Justyn (Chief Revenue Officer) $744,656",
+       "RUBIN KEVIN (Chief Financial Officer) $655,297"
+      ]
+     }
+    ],
+    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
+   },
+   "fit": {
+    "with": [
+     "bleed",
+     "bear",
+     "bombs-away",
+     "breach",
+     "buttress"
+    ],
+    "against": [
+     "boom",
+     "broad",
+     "bull",
+     "benchmark",
+     "blackstone"
+    ],
+    "na": [
+     "apac",
+     "ballast",
+     "bands",
+     "bargain",
+     "barrel"
+    ],
+    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
+   },
+   "id": "fad72f707ce770382c60"
   },
   {
    "sender": "FED",
@@ -179,7 +234,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
     "observed_at": "2026-12-17T20:30:00+00:00",
-    "retrieved_at": "2026-12-18T20:44:25+00:00"
+    "retrieved_at": "2026-12-18T23:43:00+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
@@ -229,7 +284,7 @@
     "provider": "Board of Governors of the Federal Reserve System",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
     "observed_at": "2026-12-17T16:00:00+00:00",
-    "retrieved_at": "2026-12-18T20:44:25+00:00"
+    "retrieved_at": "2026-12-18T23:43:00+00:00"
    },
    "detail": {
     "kicker": "FEDERAL RESERVE \u00b7 POLICY",
@@ -262,59 +317,6 @@
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
    "id": "c48b8502e6e656d97e5f"
-  },
-  {
-   "sender": "EDGAR",
-   "chip": "EDGAR \u00b7 4",
-   "tkr": "ARE",
-   "cls": "sell",
-   "category": "equities",
-   "date": "December 17, 2026",
-   "ts": "2026-12-17",
-   "time": "12-17",
-   "head": "2 insiders sold $2,002,990 open-market incl. the CFO",
-   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
-   "evi": "insider cluster \u00b7 modest documented edge",
-   "detail": {
-    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
-    "title": "ARE \u00b7 2 insiders sell $2,002,990",
-    "sub": "ALEXANDRIA REAL ESTATE EQUITIES, INC.  (ARE)  (CIK 0001035443) \u00b7 open-market P/S \u00b7 filed 2026-12-17",
-    "sections": [
-     {
-      "h": "Who",
-      "list": [
-       "Kass Hunter (Co-President  and  RMD) $1,716,238",
-       "Lee Orraparn C. (EVP - Accounting) $286,753"
-      ]
-     }
-    ],
-    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
-   },
-   "fit": {
-    "with": [
-     "bleed",
-     "bear",
-     "bombs-away",
-     "breach",
-     "buttress"
-    ],
-    "against": [
-     "boom",
-     "broad",
-     "bull",
-     "benchmark",
-     "blackstone"
-    ],
-    "na": [
-     "apac",
-     "ballast",
-     "bands",
-     "bargain",
-     "barrel"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "acbe325d5387abe8171c"
   }
  ]
 }
