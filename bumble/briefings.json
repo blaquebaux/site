@@ -2,6 +2,294 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-19-weekly",
+      "kind": "weekly",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-19",
+      "title": "Weekly Brief | Risk Premiums Ease, Capital Costs Rise: December 14 to 18",
+      "summary": "A three-session equity recovery erased early-week losses, but Treasury yields and crude rose. AI cash generation diverged sharply across business models as input costs and slowing activity complicated the outlook. Verification pending.",
+      "published_at": "2026-12-19T08:35:49-05:00",
+      "observed_at": "2026-12-18T16:00:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened: December 14 to 18; observed",
+          "paragraphs": [
+            "Equities: The S&P 500 gained 3.3% for the week, Nasdaq Composite 5.5%, Dow 1.2% and Russell 2000 1.5% (AP). The S&P finished Friday 6.6% below its record. VIX closed at 17.39 versus 23.25 on December 11, after reaching 25.40 on Tuesday (Yahoo Finance historical data). Micron nevertheless fell 6.2% Friday after its earnings release (Reuters).",
+            "Credit and cross-assets: Investment-grade spreads were unchanged and high-yield spreads narrowed 9 basis points between December 11 and 17, including respective declines of 4 and 18 basis points on Thursday (FRED; calculated). Friday credit data are not yet available. CME reported the ten-year Treasury yield ended near 4.98%, up about 9 basis points on the week. Brent finished at $90.02, up 6.2% weekly; WTI at $81.25, up 5.2%, as tanker attacks renewed supply concerns (The Nation). Reuters reported an eighth consecutive weekly dollar gain and USD/JPY at 161.68 after Japan's rate increase.",
+            "Policy and macro: The ECB raised its deposit rate by 25 basis points to 2.75%, effective December 23. The Bank of Japan raised its policy rate by 25 basis points to 1.50%, effective December 21; the Bank of England held at 4.00% in a 5-4 vote. November US final-demand PPI fell 0.1% monthly, but the measure excluding food, energy and trade services rose 0.4% and nonfuel import prices rose 0.9%. December flash composite PMI fell to 51.3 from 53.7; firms reported faster input-cost growth but slower selling-price growth (Reuters). November building permits fell 8.2% monthly. Final December Michigan consumer sentiment improved to 56.4 from 51.5.",
+            "AI financing: Oracle reported $6.4 billion operating cash flow and negative $24.4 billion free cash flow for fiscal Q2. Management says its investment cycle through FY2030 is funded, excluding existing-debt refinancing; approximately $110 billion of upfront outlays are expected to be deferred through customer prepayments, customer-provided hardware and vendor financing. Micron reported $48.25 billion operating cash flow and $36.52 billion adjusted free cash flow for fiscal Q1, a company-defined non-GAAP measure. Its announced $600 million collaboration with Wolfspeed includes $200 million in equity; Wolfspeed intends to retire remaining first-lien debt and estimates $100 million annual interest savings. Actual debt retirement was not confirmed in the sources checked."
+          ]
+        },
+        {
+          "heading": "What Mattered: interpretation",
+          "paragraphs": [
+            "Compared with the previous week's broad selloff, the late-week recovery and partial credit improvement reduce immediate evidence of broad risk transmission. Yet smaller companies lagged technology and the S&P, and benchmark yields rose. Spread compression should not be confused with a lower all-in borrowing cost. Friday's derivatives expiration also limits the inference from one session's flows.",
+            "Oracle and Micron demonstrate why aggregate AI expenditure is insufficient as a financial indicator. The former relies in part on contractual arrangements to reduce upfront funding needs, while the latter is generating substantial current cash and can potentially support a supplier's balance sheet. Map exposure across customers, vendors and lenders; contracted deferrals are not cash on hand, and expected debt repayment is not completed repayment.",
+            "Falling headline producer prices masked persistent underlying pressure. The PMI evidence of weaker cost pass-through and the housing-permit decline suggest a risk of margin compression outside technology. Oil's rebound could complicate further disinflation. Improved consumer sentiment is encouraging, but does not establish stronger real spending."
+          ]
+        },
+        {
+          "heading": "What We're Watching",
+          "list": [
+            "December 21: Post-expiration equity breadth, small-cap participation, VIX and the next corporate spread observations; compare spread changes with benchmark yields.",
+            "December 23, 8:30 a.m. ET: November personal income and outlays (including PCE inflation) and third-estimate Q3 GDP with corporate profits, per BEA. Separate real spending from price changes and examine profit margins.",
+            "Holiday-shortened trading: liquidity, Treasury auction demand, short-term funding conditions, yen and physical crude flows. Distinguish thin-market price moves from fundamental repricing.",
+            "AI balance sheets: Oracle's realized customer receipts, vendor financing and refinancing; Micron's capital deployment and regulatory exposure; confirmation of Wolfspeed debt retirement. Monitor housing demand and corporate input-cost pass-through."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "A sustained recovery becomes more plausible if underlying inflation moderates, breadth extends beyond technology and corporate spreads narrow without a further rise in benchmark yields. Hotter inflation or renewed oil pressure would raise the likelihood of more restrictive rate expectations and weaker valuations.",
+            "If business activity slows while input and funding costs remain elevated, further margin and credit dispersion becomes more likely. Thin holiday liquidity could amplify either outcome; seasonal tendencies are not sufficient evidence of durable gains.",
+            "Beyond next week, research should separate businesses generating cash from businesses financing capacity with counterparty support. Stress test contractual receipts, refinancing, supplier collections and repayment execution. The evidence does not calibrate numerical scenario probabilities."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: Risk premiums can fall while the cost of capital rises. Evaluate AI cash conversion and counterparty financing alongside benchmark yields, not equity momentum alone.",
+      "verification_note": "Verification pending; archived-unverified. Automated desk checked linked public market reports, company releases, central bank statements and economic series; independent human editorial verification pending. Primary cutoff is December 18 US equity cash close at 4 p.m. ET; VIX later close, oil settlements and currency/rates observations are asynchronous. Credit comparisons end December 17; proprietary absolute ICE levels omitted. Published_at is the edition preparation reference, not deployment. Wolfspeed debt retirement remains unconfirmed.",
+      "tables": [
+        {
+          "title": "Week ending December 18: US equity benchmarks",
+          "columns": [
+            "Index",
+            "Friday close",
+            "Friday change",
+            "Weekly change"
+          ],
+          "rows": [
+            [
+              "S&P 500",
+              "7,301.33",
+              "+1.5%",
+              "+3.3%"
+            ],
+            [
+              "Dow Jones",
+              "49,574.63",
+              "+1.2%",
+              "+1.2%"
+            ],
+            [
+              "Nasdaq Composite",
+              "24,888.18",
+              "+1.9%",
+              "+5.5%"
+            ],
+            [
+              "Russell 2000",
+              "2,687.17",
+              "+0.7%",
+              "+1.5%"
+            ]
+          ]
+        },
+        {
+          "title": "Cross-asset and macro checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "VIX",
+              "17.39 vs 23.25",
+              "Dec 18 vs Dec 11 close"
+            ],
+            [
+              "10-year Treasury",
+              "4.98%; approx. +9 bp",
+              "Weekly; CME"
+            ],
+            [
+              "IG / HY OAS",
+              "0 bp / -9 bp",
+              "Dec 11 to 17; calculated"
+            ],
+            [
+              "IG / HY OAS",
+              "-4 bp / -18 bp",
+              "Dec 16 to 17; calculated"
+            ],
+            [
+              "Brent",
+              "$90.02; +6.2%",
+              "Friday settlement; weekly change"
+            ],
+            [
+              "WTI",
+              "$81.25; +5.2%",
+              "Friday settlement; weekly change"
+            ],
+            [
+              "USD/JPY",
+              "161.68",
+              "Friday Reuters snapshot"
+            ],
+            [
+              "ECB deposit / BOJ / BoE",
+              "2.75% / 1.50% / 4.00%",
+              "Announced policy rates"
+            ],
+            [
+              "Headline PPI / ex food, energy, trade",
+              "-0.1% / +0.4%",
+              "November MoM"
+            ],
+            [
+              "Nonfuel import prices",
+              "+0.9%",
+              "November MoM"
+            ],
+            [
+              "Composite PMI",
+              "51.3 vs 53.7",
+              "December flash vs November"
+            ],
+            [
+              "Building permits",
+              "-8.2%",
+              "November MoM"
+            ],
+            [
+              "Consumer sentiment",
+              "56.4 vs 51.5",
+              "December final vs November"
+            ]
+          ]
+        },
+        {
+          "title": "AI cash conversion and financing",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Oracle operating / free cash flow",
+              "$6.4B / -$24.4B",
+              "Fiscal Q2 FY2027"
+            ],
+            [
+              "Oracle expected deferred upfront outlays",
+              "$110B",
+              "Management expectation"
+            ],
+            [
+              "Micron operating / adjusted free cash flow",
+              "$48.25B / $36.52B",
+              "Fiscal Q1 FY2027; adjusted FCF non-GAAP"
+            ],
+            [
+              "Micron / Wolfspeed collaboration",
+              "$600M; $200M equity",
+              "Announced Dec 17"
+            ],
+            [
+              "Wolfspeed interest savings",
+              "$100M annually",
+              "Management expectation; conditional"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "AP: Friday close and weekly index returns",
+          "url": "https://www.wral.com/news/ap/d4b68-how-major-us-stock-indexes-fared-friday-12-18-2026/"
+        },
+        {
+          "label": "Yahoo Finance: VIX daily history",
+          "url": "https://finance.yahoo.com/quote/%5EVIX/history/?frequency=1d"
+        },
+        {
+          "label": "Reuters: Global markets, currencies and Micron",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+        },
+        {
+          "label": "FRED: Investment-grade spreads",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "FRED: High-yield spreads",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "CME: Weekly Treasury yield commentary",
+          "url": "https://www.cmegroup.com/videos/2026/12/18/treasury-futures-eyed-as-10-year-yield-neared-5-level-12-18-26.html"
+        },
+        {
+          "label": "The Nation: Oil settlements and weekly returns",
+          "url": "https://www.nationthailand.com/news/world/40074805"
+        },
+        {
+          "label": "ECB: December policy decision",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+        },
+        {
+          "label": "Reuters: BOJ policy decision",
+          "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/"
+        },
+        {
+          "label": "Bank of Japan: December decision and effective date",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1"
+        },
+        {
+          "label": "Bank of England: December decision",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+        },
+        {
+          "label": "BLS: November PPI",
+          "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+        },
+        {
+          "label": "BLS: November import prices",
+          "url": "https://www.bls.gov/news.release/ximpim.htm"
+        },
+        {
+          "label": "Reuters: US flash PMI",
+          "url": "https://www.reuters.com/business/us-business-activity-slows-sharply-factory-output-contracts-survey-shows-2026-12-16/"
+        },
+        {
+          "label": "Census: Residential construction",
+          "url": "https://www.census.gov/construction/nrc/current/"
+        },
+        {
+          "label": "University of Michigan: December final sentiment",
+          "url": "https://www.sca.isr.umich.edu/"
+        },
+        {
+          "label": "Oracle: Quarterly results and financing",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+        },
+        {
+          "label": "Micron: Fiscal Q1 results",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/"
+        },
+        {
+          "label": "Wolfspeed: Strategic collaboration and intended debt repayment",
+          "url": "https://investor.wolfspeed.com/news/news-details/2026/Micron-and-Wolfspeed-Announce-600-Million-Strategic-Collaboration/default.aspx"
+        },
+        {
+          "label": "BEA: Release schedule",
+          "url": "https://www.bea.gov/news/schedule"
+        },
+        {
+          "label": "Reuters: Holiday week outlook",
+          "url": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/"
+        },
+        {
+          "label": "Markets.com: Quarterly expiration calendar",
+          "url": "https://www.markets.com/news/market-week-ahead-us-ppi-oracle-micron-december-14-2026"
+        }
+      ],
+      "x_teaser": "The S&P 500 gained 3.3% this week; VIX fell to 17.39, yet the 10-year Treasury yield rose to 4.98%. Risk premiums eased, but capital did not necessarily get cheaper. Oracle and Micron tell two different cash-flow stories. BLAQUE BAUX: https://www.blaquebaux.com/bumble/#brief/2026-12-19-weekly"
+    },
+    {
       "id": "2026-12-18-afternoon",
       "kind": "afternoon",
       "status": "archived-unverified",
