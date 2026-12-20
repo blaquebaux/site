@@ -1,4629 +1,585 @@
 {
-  "updatedAt": "2026-12-17T12:55:21.250Z",
-  "providerOrder": [
-    "Nasdaq",
-    "Yahoo Finance"
-  ],
+  "updatedAt": "2026-12-20T18:25:14.652Z",
+  "asof": "2026-12-18",
   "chains": [
     {
       "symbol": "SPY",
-      "underlyingPrice": 696.09,
-      "source": "Nasdaq",
-      "expirations": [
-        {
-          "date": "2026-12-17",
-          "calls": [
-            {
-              "strike": 683,
-              "lastPrice": 13.5,
-              "bid": 20.78,
-              "ask": 23.17,
-              "volume": 382,
-              "openInterest": 67,
-              "inTheMoney": true
-            },
-            {
-              "strike": 684,
-              "lastPrice": 13.44,
-              "bid": 19.79,
-              "ask": 22.19,
-              "volume": 546,
-              "openInterest": 345,
-              "inTheMoney": true
-            },
-            {
-              "strike": 685,
-              "lastPrice": 11.74,
-              "bid": 18.77,
-              "ask": 21.2,
-              "volume": 5785,
-              "openInterest": 1725,
-              "inTheMoney": true
-            },
-            {
-              "strike": 686,
-              "lastPrice": 11.58,
-              "bid": 17.78,
-              "ask": 20.3,
-              "volume": 572,
-              "openInterest": 253,
-              "inTheMoney": true
-            },
-            {
-              "strike": 687,
-              "lastPrice": 10.68,
-              "bid": 16.87,
-              "ask": 19.32,
-              "volume": 2628,
-              "openInterest": 844,
-              "inTheMoney": true
-            },
-            {
-              "strike": 688,
-              "lastPrice": 9.94,
-              "bid": 15.83,
-              "ask": 18.35,
-              "volume": 6607,
-              "openInterest": 601,
-              "inTheMoney": true
-            },
-            {
-              "strike": 689,
-              "lastPrice": 8.6,
-              "bid": 14.86,
-              "ask": 17.42,
-              "volume": 10962,
-              "openInterest": 2326,
-              "inTheMoney": true
-            },
-            {
-              "strike": 690,
-              "lastPrice": 8.26,
-              "bid": 13.92,
-              "ask": 16.37,
-              "volume": 18244,
-              "openInterest": 2885,
-              "inTheMoney": true
-            },
-            {
-              "strike": 691,
-              "lastPrice": 7.49,
-              "bid": 12.95,
-              "ask": 15.38,
-              "volume": 13870,
-              "openInterest": 1567,
-              "inTheMoney": true
-            },
-            {
-              "strike": 692,
-              "lastPrice": 6.77,
-              "bid": 11.97,
-              "ask": 14.53,
-              "volume": 18487,
-              "openInterest": 2685,
-              "inTheMoney": true
-            },
-            {
-              "strike": 693,
-              "lastPrice": 6.02,
-              "bid": 11.05,
-              "ask": 12.86,
-              "volume": 17532,
-              "openInterest": 2286,
-              "inTheMoney": true
-            },
-            {
-              "strike": 694,
-              "lastPrice": 5.37,
-              "bid": 10.09,
-              "ask": 12.56,
-              "volume": 21706,
-              "openInterest": 4987,
-              "inTheMoney": true
-            },
-            {
-              "strike": 695,
-              "lastPrice": 4.68,
-              "bid": 9.19,
-              "ask": 10.68,
-              "volume": 33264,
-              "openInterest": 4584,
-              "inTheMoney": true
-            },
-            {
-              "strike": 696,
-              "lastPrice": 4.09,
-              "bid": 8.26,
-              "ask": 9.76,
-              "volume": 23584,
-              "openInterest": 3955,
-              "inTheMoney": true
-            },
-            {
-              "strike": 697,
-              "lastPrice": 3.53,
-              "bid": 7.3,
-              "ask": 8.98,
-              "volume": 39569,
-              "openInterest": 2751,
-              "inTheMoney": false
-            },
-            {
-              "strike": 698,
-              "lastPrice": 3.02,
-              "bid": 6.47,
-              "ask": 7.97,
-              "volume": 39974,
-              "openInterest": 3874,
-              "inTheMoney": false
-            },
-            {
-              "strike": 699,
-              "lastPrice": 2.55,
-              "bid": 5.55,
-              "ask": 7.25,
-              "volume": 27916,
-              "openInterest": 4492,
-              "inTheMoney": false
-            },
-            {
-              "strike": 700,
-              "lastPrice": 2.13,
-              "bid": 5.3,
-              "ask": 6.2,
-              "volume": 51279,
-              "openInterest": 6904,
-              "inTheMoney": false
-            },
-            {
-              "strike": 701,
-              "lastPrice": 1.76,
-              "bid": 4.99,
-              "ask": 5.49,
-              "volume": 23576,
-              "openInterest": 4270,
-              "inTheMoney": false
-            },
-            {
-              "strike": 702,
-              "lastPrice": 1.45,
-              "bid": 4.42,
-              "ask": 4.6,
-              "volume": 26492,
-              "openInterest": 8691,
-              "inTheMoney": false
-            },
-            {
-              "strike": 703,
-              "lastPrice": 1.16,
-              "bid": 3.84,
-              "ask": 3.88,
-              "volume": 15999,
-              "openInterest": 3360,
-              "inTheMoney": false
-            },
-            {
-              "strike": 704,
-              "lastPrice": 0.93,
-              "bid": 3.18,
-              "ask": 3.23,
-              "volume": 22158,
-              "openInterest": 4045,
-              "inTheMoney": false
-            },
-            {
-              "strike": 705,
-              "lastPrice": 0.73,
-              "bid": 2.59,
-              "ask": 2.62,
-              "volume": 24894,
-              "openInterest": 6721,
-              "inTheMoney": false
-            },
-            {
-              "strike": 706,
-              "lastPrice": 0.58,
-              "bid": 2.07,
-              "ask": 2.1,
-              "volume": 19629,
-              "openInterest": 4826,
-              "inTheMoney": false
-            },
-            {
-              "strike": 707,
-              "lastPrice": 0.45,
-              "bid": 1.62,
-              "ask": 1.65,
-              "volume": 24494,
-              "openInterest": 10947,
-              "inTheMoney": false
-            },
-            {
-              "strike": 708,
-              "lastPrice": 0.34,
-              "bid": 1.24,
-              "ask": 1.27,
-              "volume": 14044,
-              "openInterest": 4499,
-              "inTheMoney": false
-            },
-            {
-              "strike": 709,
-              "lastPrice": 0.27,
-              "bid": 0.94,
-              "ask": 0.97,
-              "volume": 11324,
-              "openInterest": 4138,
-              "inTheMoney": false
-            },
-            {
-              "strike": 710,
-              "lastPrice": 0.2,
-              "bid": 0.69,
-              "ask": 0.72,
-              "volume": 19449,
-              "openInterest": 9084,
-              "inTheMoney": false
-            }
-          ],
-          "puts": [
-            {
-              "strike": 683,
-              "lastPrice": 0.68,
-              "bid": 0.05,
-              "ask": 0.09,
-              "volume": 13757,
-              "openInterest": 2318,
-              "inTheMoney": false
-            },
-            {
-              "strike": 684,
-              "lastPrice": 0.78,
-              "bid": 0.06,
-              "ask": 0.1,
-              "volume": 14124,
-              "openInterest": 3109,
-              "inTheMoney": false
-            },
-            {
-              "strike": 685,
-              "lastPrice": 0.87,
-              "bid": 0.09,
-              "ask": 0.11,
-              "volume": 31024,
-              "openInterest": 5707,
-              "inTheMoney": false
-            },
-            {
-              "strike": 686,
-              "lastPrice": 0.99,
-              "bid": 0.1,
-              "ask": 0.14,
-              "volume": 17558,
-              "openInterest": 4153,
-              "inTheMoney": false
-            },
-            {
-              "strike": 687,
-              "lastPrice": 1.13,
-              "bid": 0.12,
-              "ask": 0.16,
-              "volume": 16363,
-              "openInterest": 3075,
-              "inTheMoney": false
-            },
-            {
-              "strike": 688,
-              "lastPrice": 1.29,
-              "bid": 0.14,
-              "ask": 0.18,
-              "volume": 23229,
-              "openInterest": 3369,
-              "inTheMoney": false
-            },
-            {
-              "strike": 689,
-              "lastPrice": 1.48,
-              "bid": 0.17,
-              "ask": 0.2,
-              "volume": 35316,
-              "openInterest": 6857,
-              "inTheMoney": false
-            },
-            {
-              "strike": 690,
-              "lastPrice": 1.68,
-              "bid": 0.21,
-              "ask": 0.25,
-              "volume": 68812,
-              "openInterest": 15866,
-              "inTheMoney": false
-            },
-            {
-              "strike": 691,
-              "lastPrice": 1.88,
-              "bid": 0.23,
-              "ask": 0.28,
-              "volume": 29133,
-              "openInterest": 4218,
-              "inTheMoney": false
-            },
-            {
-              "strike": 692,
-              "lastPrice": 2.15,
-              "bid": 0.27,
-              "ask": 0.32,
-              "volume": 34851,
-              "openInterest": 4408,
-              "inTheMoney": false
-            },
-            {
-              "strike": 693,
-              "lastPrice": 2.45,
-              "bid": 0.32,
-              "ask": 0.38,
-              "volume": 25192,
-              "openInterest": 2295,
-              "inTheMoney": false
-            },
-            {
-              "strike": 694,
-              "lastPrice": 2.76,
-              "bid": 0.39,
-              "ask": 0.42,
-              "volume": 15910,
-              "openInterest": 2187,
-              "inTheMoney": false
-            },
-            {
-              "strike": 695,
-              "lastPrice": 3.14,
-              "bid": 0.47,
-              "ask": 0.48,
-              "volume": 30050,
-              "openInterest": 3496,
-              "inTheMoney": false
-            },
-            {
-              "strike": 696,
-              "lastPrice": 3.55,
-              "bid": 0.54,
-              "ask": 0.56,
-              "volume": 32557,
-              "openInterest": 4111,
-              "inTheMoney": false
-            },
-            {
-              "strike": 697,
-              "lastPrice": 4.01,
-              "bid": 0.63,
-              "ask": 0.64,
-              "volume": 34334,
-              "openInterest": 5706,
-              "inTheMoney": true
-            },
-            {
-              "strike": 698,
-              "lastPrice": 4.47,
-              "bid": 0.74,
-              "ask": 0.77,
-              "volume": 19776,
-              "openInterest": 2825,
-              "inTheMoney": true
-            },
-            {
-              "strike": 699,
-              "lastPrice": 4.97,
-              "bid": 0.87,
-              "ask": 0.9,
-              "volume": 5292,
-              "openInterest": 1502,
-              "inTheMoney": true
-            },
-            {
-              "strike": 700,
-              "lastPrice": 5.57,
-              "bid": 1.04,
-              "ask": 1.06,
-              "volume": 5112,
-              "openInterest": 1864,
-              "inTheMoney": true
-            },
-            {
-              "strike": 701,
-              "lastPrice": 6.15,
-              "bid": 1.23,
-              "ask": 1.25,
-              "volume": 1110,
-              "openInterest": 590,
-              "inTheMoney": true
-            },
-            {
-              "strike": 702,
-              "lastPrice": 6.9,
-              "bid": 1.46,
-              "ask": 1.49,
-              "volume": 2515,
-              "openInterest": 1908,
-              "inTheMoney": true
-            },
-            {
-              "strike": 703,
-              "lastPrice": 7.49,
-              "bid": 1.74,
-              "ask": 1.78,
-              "volume": 396,
-              "openInterest": 525,
-              "inTheMoney": true
-            },
-            {
-              "strike": 704,
-              "lastPrice": 8.28,
-              "bid": 2.1,
-              "ask": 2.12,
-              "volume": 385,
-              "openInterest": 649,
-              "inTheMoney": true
-            },
-            {
-              "strike": 705,
-              "lastPrice": 8.81,
-              "bid": 2.5,
-              "ask": 2.52,
-              "volume": 506,
-              "openInterest": 3092,
-              "inTheMoney": true
-            },
-            {
-              "strike": 706,
-              "lastPrice": 9.9,
-              "bid": 2.96,
-              "ask": 3,
-              "volume": 213,
-              "openInterest": 1100,
-              "inTheMoney": true
-            },
-            {
-              "strike": 707,
-              "lastPrice": 10.76,
-              "bid": 3.5,
-              "ask": 3.55,
-              "volume": 162,
-              "openInterest": 850,
-              "inTheMoney": true
-            },
-            {
-              "strike": 708,
-              "lastPrice": 13.1,
-              "bid": 2.96,
-              "ask": 5.54,
-              "volume": 210,
-              "openInterest": 691,
-              "inTheMoney": true
-            },
-            {
-              "strike": 709,
-              "lastPrice": 12,
-              "bid": 4.75,
-              "ask": 6.22,
-              "volume": 80,
-              "openInterest": 2511,
-              "inTheMoney": true
-            },
-            {
-              "strike": 710,
-              "lastPrice": 13.51,
-              "bid": 4.52,
-              "ask": 7.03,
-              "volume": 118,
-              "openInterest": 457,
-              "inTheMoney": true
-            }
-          ]
-        },
-        {
-          "date": "2026-12-18",
-          "calls": [
-            {
-              "strike": 683,
-              "lastPrice": 15.31,
-              "bid": 20.66,
-              "ask": 23.38,
-              "volume": 28,
-              "openInterest": 22,
-              "inTheMoney": true
-            },
-            {
-              "strike": 684,
-              "lastPrice": 13.72,
-              "bid": 19.67,
-              "ask": 22.31,
-              "volume": 68,
-              "openInterest": 14,
-              "inTheMoney": true
-            },
-            {
-              "strike": 685,
-              "lastPrice": 12.31,
-              "bid": 18.74,
-              "ask": 21.55,
-              "volume": 373,
-              "openInterest": 2837,
-              "inTheMoney": true
-            },
-            {
-              "strike": 686,
-              "lastPrice": 11.97,
-              "bid": 17.85,
-              "ask": 20.32,
-              "volume": 465,
-              "openInterest": 346,
-              "inTheMoney": true
-            },
-            {
-              "strike": 687,
-              "lastPrice": 11.93,
-              "bid": 16.84,
-              "ask": 19.56,
-              "volume": 358,
-              "openInterest": 346,
-              "inTheMoney": true
-            },
-            {
-              "strike": 688,
-              "lastPrice": 10.28,
-              "bid": 15.78,
-              "ask": 18.59,
-              "volume": 1641,
-              "openInterest": 968,
-              "inTheMoney": true
-            },
-            {
-              "strike": 689,
-              "lastPrice": 9.29,
-              "bid": 14.91,
-              "ask": 17.71,
-              "volume": 2888,
-              "openInterest": 7894,
-              "inTheMoney": true
-            },
-            {
-              "strike": 690,
-              "lastPrice": 8.5,
-              "bid": 13.97,
-              "ask": 15.55,
-              "volume": 9605,
-              "openInterest": 7025,
-              "inTheMoney": true
-            },
-            {
-              "strike": 691,
-              "lastPrice": 8.09,
-              "bid": 13.02,
-              "ask": 15.82,
-              "volume": 4198,
-              "openInterest": 1223,
-              "inTheMoney": true
-            },
-            {
-              "strike": 692,
-              "lastPrice": 7.3,
-              "bid": 12.02,
-              "ask": 14.81,
-              "volume": 10597,
-              "openInterest": 3435,
-              "inTheMoney": true
-            },
-            {
-              "strike": 693,
-              "lastPrice": 6.29,
-              "bid": 11.18,
-              "ask": 13.91,
-              "volume": 5866,
-              "openInterest": 1855,
-              "inTheMoney": true
-            },
-            {
-              "strike": 694,
-              "lastPrice": 6.14,
-              "bid": 10.38,
-              "ask": 12.7,
-              "volume": 6409,
-              "openInterest": 1872,
-              "inTheMoney": true
-            },
-            {
-              "strike": 695,
-              "lastPrice": 5.43,
-              "bid": 9.38,
-              "ask": 11.9,
-              "volume": 22251,
-              "openInterest": 8792,
-              "inTheMoney": true
-            },
-            {
-              "strike": 696,
-              "lastPrice": 4.85,
-              "bid": 8.52,
-              "ask": 11,
-              "volume": 5333,
-              "openInterest": 5347,
-              "inTheMoney": true
-            },
-            {
-              "strike": 697,
-              "lastPrice": 4.45,
-              "bid": 7.58,
-              "ask": 10,
-              "volume": 5269,
-              "openInterest": 2554,
-              "inTheMoney": false
-            },
-            {
-              "strike": 698,
-              "lastPrice": 3.82,
-              "bid": 6.88,
-              "ask": 8.3,
-              "volume": 8694,
-              "openInterest": 8133,
-              "inTheMoney": false
-            },
-            {
-              "strike": 699,
-              "lastPrice": 3.39,
-              "bid": 6.06,
-              "ask": 8.67,
-              "volume": 6057,
-              "openInterest": 2743,
-              "inTheMoney": false
-            },
-            {
-              "strike": 700,
-              "lastPrice": 2.98,
-              "bid": 6,
-              "ask": 6.9,
-              "volume": 74952,
-              "openInterest": 34092,
-              "inTheMoney": false
-            },
-            {
-              "strike": 701,
-              "lastPrice": 2.6,
-              "bid": 5.34,
-              "ask": 6,
-              "volume": 3801,
-              "openInterest": 3583,
-              "inTheMoney": false
-            },
-            {
-              "strike": 702,
-              "lastPrice": 2.24,
-              "bid": 4.85,
-              "ask": 5.5,
-              "volume": 10595,
-              "openInterest": 12234,
-              "inTheMoney": false
-            },
-            {
-              "strike": 703,
-              "lastPrice": 2,
-              "bid": 4.2,
-              "ask": 4.77,
-              "volume": 4513,
-              "openInterest": 5850,
-              "inTheMoney": false
-            },
-            {
-              "strike": 704,
-              "lastPrice": 1.66,
-              "bid": 3.91,
-              "ask": 4.09,
-              "volume": 7291,
-              "openInterest": 5651,
-              "inTheMoney": false
-            },
-            {
-              "strike": 705,
-              "lastPrice": 1.44,
-              "bid": 3.3,
-              "ask": 3.5,
-              "volume": 18097,
-              "openInterest": 20673,
-              "inTheMoney": false
-            },
-            {
-              "strike": 706,
-              "lastPrice": 1.24,
-              "bid": 2.72,
-              "ask": 3.04,
-              "volume": 2763,
-              "openInterest": 3099,
-              "inTheMoney": false
-            },
-            {
-              "strike": 707,
-              "lastPrice": 1.04,
-              "bid": 2.32,
-              "ask": 2.72,
-              "volume": 5114,
-              "openInterest": 8504,
-              "inTheMoney": false
-            },
-            {
-              "strike": 708,
-              "lastPrice": 0.87,
-              "bid": 2.05,
-              "ask": 2.4,
-              "volume": 5775,
-              "openInterest": 8855,
-              "inTheMoney": false
-            },
-            {
-              "strike": 709,
-              "lastPrice": 0.75,
-              "bid": 1.71,
-              "ask": 1.9,
-              "volume": 3097,
-              "openInterest": 3689,
-              "inTheMoney": false
-            },
-            {
-              "strike": 710,
-              "lastPrice": 0.61,
-              "bid": 1.46,
-              "ask": 1.55,
-              "volume": 37656,
-              "openInterest": 34658,
-              "inTheMoney": false
-            }
-          ],
-          "puts": [
-            {
-              "strike": 683,
-              "lastPrice": 1.89,
-              "bid": 0.46,
-              "ask": 0.54,
-              "volume": 1970,
-              "openInterest": 1696,
-              "inTheMoney": false
-            },
-            {
-              "strike": 684,
-              "lastPrice": 2.07,
-              "bid": 0.5,
-              "ask": 0.61,
-              "volume": 3574,
-              "openInterest": 4155,
-              "inTheMoney": false
-            },
-            {
-              "strike": 685,
-              "lastPrice": 2.25,
-              "bid": 0.6,
-              "ask": 0.69,
-              "volume": 18943,
-              "openInterest": 40331,
-              "inTheMoney": false
-            },
-            {
-              "strike": 686,
-              "lastPrice": 2.5,
-              "bid": 0.65,
-              "ask": 0.75,
-              "volume": 3613,
-              "openInterest": 2171,
-              "inTheMoney": false
-            },
-            {
-              "strike": 687,
-              "lastPrice": 2.65,
-              "bid": 0.71,
-              "ask": 0.82,
-              "volume": 2852,
-              "openInterest": 1339,
-              "inTheMoney": false
-            },
-            {
-              "strike": 688,
-              "lastPrice": 3,
-              "bid": 0.85,
-              "ask": 0.88,
-              "volume": 7937,
-              "openInterest": 9324,
-              "inTheMoney": false
-            },
-            {
-              "strike": 689,
-              "lastPrice": 3.27,
-              "bid": 0.88,
-              "ask": 0.96,
-              "volume": 7738,
-              "openInterest": 2272,
-              "inTheMoney": false
-            },
-            {
-              "strike": 690,
-              "lastPrice": 3.6,
-              "bid": 1.02,
-              "ask": 1.12,
-              "volume": 35206,
-              "openInterest": 35501,
-              "inTheMoney": false
-            },
-            {
-              "strike": 691,
-              "lastPrice": 3.94,
-              "bid": 1.13,
-              "ask": 1.29,
-              "volume": 5333,
-              "openInterest": 3251,
-              "inTheMoney": false
-            },
-            {
-              "strike": 692,
-              "lastPrice": 4.28,
-              "bid": 1.25,
-              "ask": 1.43,
-              "volume": 7353,
-              "openInterest": 7974,
-              "inTheMoney": false
-            },
-            {
-              "strike": 693,
-              "lastPrice": 4.77,
-              "bid": 1.4,
-              "ask": 1.59,
-              "volume": 5226,
-              "openInterest": 4249,
-              "inTheMoney": false
-            },
-            {
-              "strike": 694,
-              "lastPrice": 5.1,
-              "bid": 1.58,
-              "ask": 1.75,
-              "volume": 2697,
-              "openInterest": 2402,
-              "inTheMoney": false
-            },
-            {
-              "strike": 695,
-              "lastPrice": 5.59,
-              "bid": 1.75,
-              "ask": 1.93,
-              "volume": 22588,
-              "openInterest": 41753,
-              "inTheMoney": false
-            },
-            {
-              "strike": 696,
-              "lastPrice": 5.94,
-              "bid": 1.99,
-              "ask": 2.18,
-              "volume": 3399,
-              "openInterest": 7124,
-              "inTheMoney": false
-            },
-            {
-              "strike": 697,
-              "lastPrice": 6.58,
-              "bid": 2.26,
-              "ask": 2.42,
-              "volume": 4457,
-              "openInterest": 5239,
-              "inTheMoney": true
-            },
-            {
-              "strike": 698,
-              "lastPrice": 7.1,
-              "bid": 2.44,
-              "ask": 2.7,
-              "volume": 1971,
-              "openInterest": 17971,
-              "inTheMoney": true
-            },
-            {
-              "strike": 699,
-              "lastPrice": 7.67,
-              "bid": 2.76,
-              "ask": 2.99,
-              "volume": 521,
-              "openInterest": 2425,
-              "inTheMoney": true
-            },
-            {
-              "strike": 700,
-              "lastPrice": 8.34,
-              "bid": 3.14,
-              "ask": 3.3,
-              "volume": 15998,
-              "openInterest": 54136,
-              "inTheMoney": true
-            },
-            {
-              "strike": 701,
-              "lastPrice": 8.95,
-              "bid": 3.5,
-              "ask": 3.67,
-              "volume": 1166,
-              "openInterest": 3548,
-              "inTheMoney": true
-            },
-            {
-              "strike": 702,
-              "lastPrice": 9.99,
-              "bid": 3.85,
-              "ask": 4.1,
-              "volume": 229,
-              "openInterest": 25121,
-              "inTheMoney": true
-            },
-            {
-              "strike": 703,
-              "lastPrice": 10.35,
-              "bid": 4.26,
-              "ask": 4.53,
-              "volume": 401,
-              "openInterest": 5040,
-              "inTheMoney": true
-            },
-            {
-              "strike": 704,
-              "lastPrice": 11.17,
-              "bid": 4.67,
-              "ask": 4.97,
-              "volume": 372,
-              "openInterest": 16015,
-              "inTheMoney": true
-            },
-            {
-              "strike": 705,
-              "lastPrice": 11.66,
-              "bid": 5.09,
-              "ask": 5.65,
-              "volume": 1637,
-              "openInterest": 13710,
-              "inTheMoney": true
-            },
-            {
-              "strike": 706,
-              "lastPrice": 13.66,
-              "bid": 4.5,
-              "ask": 6.15,
-              "volume": 203,
-              "openInterest": 20995,
-              "inTheMoney": true
-            },
-            {
-              "strike": 707,
-              "lastPrice": 14.14,
-              "bid": 5.18,
-              "ask": 7.82,
-              "volume": 1416,
-              "openInterest": 2891,
-              "inTheMoney": true
-            },
-            {
-              "strike": 708,
-              "lastPrice": 12.9,
-              "bid": 5.94,
-              "ask": 8.46,
-              "volume": 526,
-              "openInterest": 6376,
-              "inTheMoney": true
-            },
-            {
-              "strike": 709,
-              "lastPrice": 15.27,
-              "bid": 6.66,
-              "ask": 9.17,
-              "volume": 91,
-              "openInterest": 4206,
-              "inTheMoney": true
-            },
-            {
-              "strike": 710,
-              "lastPrice": 16,
-              "bid": 7.4,
-              "ask": 9.58,
-              "volume": 12974,
-              "openInterest": 39376,
-              "inTheMoney": true
-            }
-          ]
-        },
-        {
-          "date": "2026-12-21",
-          "calls": [
-            {
-              "strike": 683,
-              "lastPrice": 14.09,
-              "bid": 20.85,
-              "ask": 23.44,
-              "volume": 4,
-              "openInterest": 3,
-              "inTheMoney": true
-            },
-            {
-              "strike": 684,
-              "lastPrice": 13.23,
-              "bid": 19.29,
-              "ask": 22.43,
-              "volume": 8,
-              "openInterest": 3,
-              "inTheMoney": true
-            },
-            {
-              "strike": 685,
-              "lastPrice": 12.49,
-              "bid": 18.21,
-              "ask": 21.52,
-              "volume": 90,
-              "openInterest": 148,
-              "inTheMoney": true
-            },
-            {
-              "strike": 686,
-              "lastPrice": 11.73,
-              "bid": 17.97,
-              "ask": 20.57,
-              "volume": 48,
-              "openInterest": 26,
-              "inTheMoney": true
-            },
-            {
-              "strike": 687,
-              "lastPrice": 10.99,
-              "bid": 16.31,
-              "ask": 19.77,
-              "volume": 127,
-              "openInterest": 35,
-              "inTheMoney": true
-            },
-            {
-              "strike": 688,
-              "lastPrice": 10.27,
-              "bid": 16.07,
-              "ask": 18.75,
-              "volume": 147,
-              "openInterest": 48,
-              "inTheMoney": true
-            },
-            {
-              "strike": 689,
-              "lastPrice": 9.58,
-              "bid": 15.17,
-              "ask": 17.82,
-              "volume": 555,
-              "openInterest": 128,
-              "inTheMoney": true
-            },
-            {
-              "strike": 690,
-              "lastPrice": 8.88,
-              "bid": 14.14,
-              "ask": 17.46,
-              "volume": 9111,
-              "openInterest": 4651,
-              "inTheMoney": true
-            },
-            {
-              "strike": 691,
-              "lastPrice": 8.29,
-              "bid": 13.34,
-              "ask": 16.11,
-              "volume": 1999,
-              "openInterest": 838,
-              "inTheMoney": true
-            },
-            {
-              "strike": 692,
-              "lastPrice": 7.45,
-              "bid": 12.45,
-              "ask": 15.04,
-              "volume": 895,
-              "openInterest": 306,
-              "inTheMoney": true
-            },
-            {
-              "strike": 693,
-              "lastPrice": 7.71,
-              "bid": 11.61,
-              "ask": 14.17,
-              "volume": 724,
-              "openInterest": 243,
-              "inTheMoney": true
-            },
-            {
-              "strike": 694,
-              "lastPrice": 6.87,
-              "bid": 10.78,
-              "ask": 13.32,
-              "volume": 946,
-              "openInterest": 420,
-              "inTheMoney": true
-            },
-            {
-              "strike": 695,
-              "lastPrice": 6.54,
-              "bid": 9.91,
-              "ask": 12.58,
-              "volume": 1698,
-              "openInterest": 2857,
-              "inTheMoney": true
-            },
-            {
-              "strike": 696,
-              "lastPrice": 6.14,
-              "bid": 9.13,
-              "ask": 11.74,
-              "volume": 736,
-              "openInterest": 540,
-              "inTheMoney": true
-            },
-            {
-              "strike": 697,
-              "lastPrice": 5.6,
-              "bid": 8.38,
-              "ask": 10.96,
-              "volume": 1091,
-              "openInterest": 794,
-              "inTheMoney": false
-            },
-            {
-              "strike": 698,
-              "lastPrice": 5,
-              "bid": 7.69,
-              "ask": 10.2,
-              "volume": 852,
-              "openInterest": 540,
-              "inTheMoney": false
-            },
-            {
-              "strike": 699,
-              "lastPrice": 4.55,
-              "bid": 6.91,
-              "ask": 9.58,
-              "volume": 491,
-              "openInterest": 256,
-              "inTheMoney": false
-            },
-            {
-              "strike": 700,
-              "lastPrice": 4.11,
-              "bid": 7.33,
-              "ask": 7.75,
-              "volume": 4102,
-              "openInterest": 5354,
-              "inTheMoney": false
-            },
-            {
-              "strike": 701,
-              "lastPrice": 3.7,
-              "bid": 5.62,
-              "ask": 7.8,
-              "volume": 763,
-              "openInterest": 701,
-              "inTheMoney": false
-            },
-            {
-              "strike": 702,
-              "lastPrice": 3.35,
-              "bid": 6.08,
-              "ask": 6.6,
-              "volume": 583,
-              "openInterest": 464,
-              "inTheMoney": false
-            },
-            {
-              "strike": 703,
-              "lastPrice": 2.97,
-              "bid": 5.52,
-              "ask": 5.87,
-              "volume": 747,
-              "openInterest": 484,
-              "inTheMoney": false
-            },
-            {
-              "strike": 704,
-              "lastPrice": 2.63,
-              "bid": 5.03,
-              "ask": 5.3,
-              "volume": 292,
-              "openInterest": 536,
-              "inTheMoney": false
-            },
-            {
-              "strike": 705,
-              "lastPrice": 2.3,
-              "bid": 4.46,
-              "ask": 4.92,
-              "volume": 4287,
-              "openInterest": 5454,
-              "inTheMoney": false
-            },
-            {
-              "strike": 706,
-              "lastPrice": 2.09,
-              "bid": 3.98,
-              "ask": 4.32,
-              "volume": 1034,
-              "openInterest": 538,
-              "inTheMoney": false
-            },
-            {
-              "strike": 707,
-              "lastPrice": 1.82,
-              "bid": 3.52,
-              "ask": 3.87,
-              "volume": 1673,
-              "openInterest": 1023,
-              "inTheMoney": false
-            },
-            {
-              "strike": 708,
-              "lastPrice": 1.6,
-              "bid": 3.15,
-              "ask": 3.44,
-              "volume": 1375,
-              "openInterest": 5681,
-              "inTheMoney": false
-            },
-            {
-              "strike": 709,
-              "lastPrice": 1.35,
-              "bid": 2.77,
-              "ask": 3.08,
-              "volume": 972,
-              "openInterest": 625,
-              "inTheMoney": false
-            },
-            {
-              "strike": 710,
-              "lastPrice": 1.19,
-              "bid": 2.45,
-              "ask": 2.61,
-              "volume": 2128,
-              "openInterest": 2344,
-              "inTheMoney": false
-            }
-          ],
-          "puts": [
-            {
-              "strike": 683,
-              "lastPrice": 2.81,
-              "bid": 0.86,
-              "ask": 1.06,
-              "volume": 227,
-              "openInterest": 306,
-              "inTheMoney": false
-            },
-            {
-              "strike": 684,
-              "lastPrice": 2.95,
-              "bid": 0.98,
-              "ask": 1.18,
-              "volume": 326,
-              "openInterest": 238,
-              "inTheMoney": false
-            },
-            {
-              "strike": 685,
-              "lastPrice": 3.3,
-              "bid": 1.08,
-              "ask": 1.28,
-              "volume": 1401,
-              "openInterest": 1138,
-              "inTheMoney": false
-            },
-            {
-              "strike": 686,
-              "lastPrice": 3.65,
-              "bid": 1.19,
-              "ask": 1.38,
-              "volume": 1178,
-              "openInterest": 812,
-              "inTheMoney": false
-            },
-            {
-              "strike": 687,
-              "lastPrice": 4.24,
-              "bid": 1.32,
-              "ask": 1.51,
-              "volume": 731,
-              "openInterest": 192,
-              "inTheMoney": false
-            },
-            {
-              "strike": 688,
-              "lastPrice": 4.19,
-              "bid": 1.44,
-              "ask": 1.64,
-              "volume": 1391,
-              "openInterest": 441,
-              "inTheMoney": false
-            },
-            {
-              "strike": 689,
-              "lastPrice": 4.39,
-              "bid": 1.59,
-              "ask": 1.79,
-              "volume": 1001,
-              "openInterest": 272,
-              "inTheMoney": false
-            },
-            {
-              "strike": 690,
-              "lastPrice": 4.77,
-              "bid": 1.75,
-              "ask": 1.95,
-              "volume": 4319,
-              "openInterest": 2345,
-              "inTheMoney": false
-            },
-            {
-              "strike": 691,
-              "lastPrice": 4.98,
-              "bid": 1.93,
-              "ask": 2.12,
-              "volume": 885,
-              "openInterest": 1170,
-              "inTheMoney": false
-            },
-            {
-              "strike": 692,
-              "lastPrice": 5.5,
-              "bid": 2.1,
-              "ask": 2.35,
-              "volume": 1182,
-              "openInterest": 639,
-              "inTheMoney": false
-            },
-            {
-              "strike": 693,
-              "lastPrice": 5.98,
-              "bid": 2.32,
-              "ask": 2.56,
-              "volume": 338,
-              "openInterest": 382,
-              "inTheMoney": false
-            },
-            {
-              "strike": 694,
-              "lastPrice": 6.52,
-              "bid": 2.52,
-              "ask": 2.79,
-              "volume": 454,
-              "openInterest": 455,
-              "inTheMoney": false
-            },
-            {
-              "strike": 695,
-              "lastPrice": 6.8,
-              "bid": 2.78,
-              "ask": 3.03,
-              "volume": 1050,
-              "openInterest": 1565,
-              "inTheMoney": false
-            },
-            {
-              "strike": 696,
-              "lastPrice": 7.31,
-              "bid": 3.08,
-              "ask": 3.3,
-              "volume": 480,
-              "openInterest": 607,
-              "inTheMoney": false
-            },
-            {
-              "strike": 697,
-              "lastPrice": 7.85,
-              "bid": 3.32,
-              "ask": 3.59,
-              "volume": 889,
-              "openInterest": 470,
-              "inTheMoney": true
-            },
-            {
-              "strike": 698,
-              "lastPrice": 8.3,
-              "bid": 3.63,
-              "ask": 3.9,
-              "volume": 412,
-              "openInterest": 497,
-              "inTheMoney": true
-            },
-            {
-              "strike": 699,
-              "lastPrice": 8.95,
-              "bid": 3.96,
-              "ask": 4.24,
-              "volume": 145,
-              "openInterest": 145,
-              "inTheMoney": true
-            },
-            {
-              "strike": 700,
-              "lastPrice": 10.25,
-              "bid": 4.22,
-              "ask": 4.62,
-              "volume": 478,
-              "openInterest": 1364,
-              "inTheMoney": true
-            },
-            {
-              "strike": 701,
-              "lastPrice": 9,
-              "bid": 4.7,
-              "ask": 5.02,
-              "volume": 44,
-              "openInterest": 252,
-              "inTheMoney": true
-            },
-            {
-              "strike": 702,
-              "lastPrice": 10.01,
-              "bid": 4.99,
-              "ask": 5.33,
-              "volume": 55,
-              "openInterest": 181,
-              "inTheMoney": true
-            },
-            {
-              "strike": 703,
-              "lastPrice": 10.92,
-              "bid": 5.58,
-              "ask": 5.87,
-              "volume": 45,
-              "openInterest": 320,
-              "inTheMoney": true
-            },
-            {
-              "strike": 704,
-              "lastPrice": 11.8,
-              "bid": 6.01,
-              "ask": 6.34,
-              "volume": 37,
-              "openInterest": 216,
-              "inTheMoney": true
-            },
-            {
-              "strike": 705,
-              "lastPrice": 13.25,
-              "bid": 6.5,
-              "ask": 6.87,
-              "volume": 122,
-              "openInterest": 546,
-              "inTheMoney": true
-            },
-            {
-              "strike": 706,
-              "lastPrice": 12.43,
-              "bid": 6.85,
-              "ask": 8.49,
-              "volume": 26,
-              "openInterest": 75,
-              "inTheMoney": true
-            },
-            {
-              "strike": 707,
-              "lastPrice": 13.5,
-              "bid": 6.49,
-              "ask": 9.04,
-              "volume": 25,
-              "openInterest": 206,
-              "inTheMoney": true
-            },
-            {
-              "strike": 708,
-              "lastPrice": 16.83,
-              "bid": 7.07,
-              "ask": 9.62,
-              "volume": 27,
-              "openInterest": 249,
-              "inTheMoney": true
-            },
-            {
-              "strike": 709,
-              "lastPrice": 16.17,
-              "bid": 7.69,
-              "ask": 10.26,
-              "volume": 9,
-              "openInterest": 673,
-              "inTheMoney": true
-            },
-            {
-              "strike": 710,
-              "lastPrice": 17.28,
-              "bid": 8.33,
-              "ask": 10.89,
-              "volume": 42,
-              "openInterest": 737,
-              "inTheMoney": true
-            }
-          ]
-        }
-      ]
+      "model": {
+        "asOf": "2026-12-18",
+        "spot": 727.39,
+        "vol": 0.2186,
+        "rate": 0,
+        "dividendYield": 0,
+        "method": "Black-Scholes",
+        "scenarios": [
+          {
+            "days": 7,
+            "rows": [
+              {
+                "strike": 655,
+                "call": 72.3914,
+                "put": 0.0014
+              },
+              {
+                "strike": 669,
+                "call": 58.4081,
+                "put": 0.0181
+              },
+              {
+                "strike": 684,
+                "call": 43.5565,
+                "put": 0.1665
+              },
+              {
+                "strike": 698,
+                "call": 30.2487,
+                "put": 0.8587
+              },
+              {
+                "strike": 713,
+                "call": 17.721,
+                "put": 3.331
+              },
+              {
+                "strike": 727,
+                "call": 8.9785,
+                "put": 8.5885
+              },
+              {
+                "strike": 742,
+                "call": 3.4159,
+                "put": 18.0259
+              },
+              {
+                "strike": 756,
+                "call": 1.079,
+                "put": 29.689
+              },
+              {
+                "strike": 771,
+                "call": 0.2358,
+                "put": 43.8458
+              },
+              {
+                "strike": 786,
+                "call": 0.038,
+                "put": 58.648
+              },
+              {
+                "strike": 800,
+                "call": 0.0053,
+                "put": 72.6153
+              }
+            ]
+          },
+          {
+            "days": 30,
+            "rows": [
+              {
+                "strike": 655,
+                "call": 73.235,
+                "put": 0.845
+              },
+              {
+                "strike": 669,
+                "call": 60.2353,
+                "put": 1.8453
+              },
+              {
+                "strike": 684,
+                "call": 47.2041,
+                "put": 3.8141
+              },
+              {
+                "strike": 698,
+                "call": 36.2336,
+                "put": 6.8436
+              },
+              {
+                "strike": 713,
+                "call": 26.1054,
+                "put": 11.7154
+              },
+              {
+                "strike": 727,
+                "call": 18.3741,
+                "put": 17.9841
+              },
+              {
+                "strike": 742,
+                "call": 11.9774,
+                "put": 26.5874
+              },
+              {
+                "strike": 756,
+                "call": 7.6402,
+                "put": 36.2502
+              },
+              {
+                "strike": 771,
+                "call": 4.4662,
+                "put": 48.0762
+              },
+              {
+                "strike": 786,
+                "call": 2.4646,
+                "put": 61.0746
+              },
+              {
+                "strike": 800,
+                "call": 1.3434,
+                "put": 73.9534
+              }
+            ]
+          },
+          {
+            "days": 90,
+            "rows": [
+              {
+                "strike": 655,
+                "call": 79.0446,
+                "put": 6.6546
+              },
+              {
+                "strike": 669,
+                "call": 67.9605,
+                "put": 9.5705
+              },
+              {
+                "strike": 684,
+                "call": 57.0095,
+                "put": 13.6195
+              },
+              {
+                "strike": 698,
+                "call": 47.7407,
+                "put": 18.3507
+              },
+              {
+                "strike": 713,
+                "call": 38.8936,
+                "put": 24.5036
+              },
+              {
+                "strike": 727,
+                "call": 31.671,
+                "put": 31.281
+              },
+              {
+                "strike": 742,
+                "call": 25.0267,
+                "put": 39.6367
+              },
+              {
+                "strike": 756,
+                "call": 19.8023,
+                "put": 48.4123
+              },
+              {
+                "strike": 771,
+                "call": 15.1731,
+                "put": 58.7831
+              },
+              {
+                "strike": 786,
+                "call": 11.4437,
+                "put": 70.0537
+              },
+              {
+                "strike": 800,
+                "call": 8.6718,
+                "put": 81.2818
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "symbol": "QQQ",
-      "underlyingPrice": 638.85,
-      "source": "Nasdaq",
-      "expirations": [
-        {
-          "date": "2026-12-17",
-          "calls": [
-            {
-              "strike": 625,
-              "lastPrice": 16.4,
-              "bid": 24.12,
-              "ask": 28.5,
-              "volume": 349,
-              "openInterest": 204,
-              "inTheMoney": true
-            },
-            {
-              "strike": 626,
-              "lastPrice": 13.8,
-              "bid": 23.13,
-              "ask": 27.54,
-              "volume": 243,
-              "openInterest": 140,
-              "inTheMoney": true
-            },
-            {
-              "strike": 627,
-              "lastPrice": 13.42,
-              "bid": 22.14,
-              "ask": 26.56,
-              "volume": 1037,
-              "openInterest": 543,
-              "inTheMoney": true
-            },
-            {
-              "strike": 628,
-              "lastPrice": 12.5,
-              "bid": 21.16,
-              "ask": 25.5,
-              "volume": 647,
-              "openInterest": 127,
-              "inTheMoney": true
-            },
-            {
-              "strike": 629,
-              "lastPrice": 12.05,
-              "bid": 20.17,
-              "ask": 24.61,
-              "volume": 1945,
-              "openInterest": 347,
-              "inTheMoney": true
-            },
-            {
-              "strike": 630,
-              "lastPrice": 10.97,
-              "bid": 19.19,
-              "ask": 23.63,
-              "volume": 7872,
-              "openInterest": 944,
-              "inTheMoney": true
-            },
-            {
-              "strike": 631,
-              "lastPrice": 10.45,
-              "bid": 18.21,
-              "ask": 22.66,
-              "volume": 5310,
-              "openInterest": 730,
-              "inTheMoney": true
-            },
-            {
-              "strike": 632,
-              "lastPrice": 9.55,
-              "bid": 17.06,
-              "ask": 21.69,
-              "volume": 8718,
-              "openInterest": 890,
-              "inTheMoney": true
-            },
-            {
-              "strike": 633,
-              "lastPrice": 8.6,
-              "bid": 16.09,
-              "ask": 20.72,
-              "volume": 13058,
-              "openInterest": 1300,
-              "inTheMoney": true
-            },
-            {
-              "strike": 634,
-              "lastPrice": 7.91,
-              "bid": 15.31,
-              "ask": 19.77,
-              "volume": 11892,
-              "openInterest": 959,
-              "inTheMoney": true
-            },
-            {
-              "strike": 635,
-              "lastPrice": 7.17,
-              "bid": 14.17,
-              "ask": 18.72,
-              "volume": 15528,
-              "openInterest": 2167,
-              "inTheMoney": true
-            },
-            {
-              "strike": 636,
-              "lastPrice": 6.62,
-              "bid": 13.49,
-              "ask": 16.55,
-              "volume": 9663,
-              "openInterest": 1721,
-              "inTheMoney": true
-            },
-            {
-              "strike": 637,
-              "lastPrice": 5.84,
-              "bid": 12.55,
-              "ask": 16.4,
-              "volume": 7465,
-              "openInterest": 1318,
-              "inTheMoney": true
-            },
-            {
-              "strike": 638,
-              "lastPrice": 5.25,
-              "bid": 11.34,
-              "ask": 15.95,
-              "volume": 13781,
-              "openInterest": 2706,
-              "inTheMoney": true
-            },
-            {
-              "strike": 639,
-              "lastPrice": 4.68,
-              "bid": 12.1,
-              "ask": 13.55,
-              "volume": 8523,
-              "openInterest": 1314,
-              "inTheMoney": false
-            },
-            {
-              "strike": 640,
-              "lastPrice": 4.11,
-              "bid": 11.4,
-              "ask": 12.4,
-              "volume": 37549,
-              "openInterest": 9130,
-              "inTheMoney": false
-            },
-            {
-              "strike": 641,
-              "lastPrice": 3.64,
-              "bid": 10.33,
-              "ask": 11.25,
-              "volume": 12564,
-              "openInterest": 1428,
-              "inTheMoney": false
-            },
-            {
-              "strike": 642,
-              "lastPrice": 3.2,
-              "bid": 9.5,
-              "ask": 10.97,
-              "volume": 13562,
-              "openInterest": 3222,
-              "inTheMoney": false
-            },
-            {
-              "strike": 643,
-              "lastPrice": 2.74,
-              "bid": 8.68,
-              "ask": 9.57,
-              "volume": 8518,
-              "openInterest": 2623,
-              "inTheMoney": false
-            },
-            {
-              "strike": 644,
-              "lastPrice": 2.33,
-              "bid": 7.87,
-              "ask": 8.72,
-              "volume": 12845,
-              "openInterest": 3867,
-              "inTheMoney": false
-            },
-            {
-              "strike": 645,
-              "lastPrice": 1.99,
-              "bid": 7.25,
-              "ask": 7.9,
-              "volume": 23177,
-              "openInterest": 5743,
-              "inTheMoney": false
-            },
-            {
-              "strike": 646,
-              "lastPrice": 1.66,
-              "bid": 6.35,
-              "ask": 7,
-              "volume": 11794,
-              "openInterest": 5841,
-              "inTheMoney": false
-            },
-            {
-              "strike": 647,
-              "lastPrice": 1.4,
-              "bid": 5.97,
-              "ask": 6.55,
-              "volume": 7571,
-              "openInterest": 1828,
-              "inTheMoney": false
-            },
-            {
-              "strike": 648,
-              "lastPrice": 1.17,
-              "bid": 4.97,
-              "ask": 5.5,
-              "volume": 9420,
-              "openInterest": 3280,
-              "inTheMoney": false
-            },
-            {
-              "strike": 649,
-              "lastPrice": 0.94,
-              "bid": 4.33,
-              "ask": 5,
-              "volume": 9493,
-              "openInterest": 2952,
-              "inTheMoney": false
-            },
-            {
-              "strike": 650,
-              "lastPrice": 0.78,
-              "bid": 3.75,
-              "ask": 4.1,
-              "volume": 25674,
-              "openInterest": 9973,
-              "inTheMoney": false
-            },
-            {
-              "strike": 651,
-              "lastPrice": 0.62,
-              "bid": 3.25,
-              "ask": 3.6,
-              "volume": 11148,
-              "openInterest": 3107,
-              "inTheMoney": false
-            },
-            {
-              "strike": 652,
-              "lastPrice": 0.51,
-              "bid": 2.85,
-              "ask": 3,
-              "volume": 6095,
-              "openInterest": 2021,
-              "inTheMoney": false
-            }
-          ],
-          "puts": [
-            {
-              "strike": 625,
-              "lastPrice": 0.91,
-              "bid": 0.04,
-              "ask": 0.1,
-              "volume": 16486,
-              "openInterest": 4034,
-              "inTheMoney": false
-            },
-            {
-              "strike": 626,
-              "lastPrice": 1.04,
-              "bid": 0.08,
-              "ask": 0.2,
-              "volume": 11607,
-              "openInterest": 2688,
-              "inTheMoney": false
-            },
-            {
-              "strike": 627,
-              "lastPrice": 1.17,
-              "bid": 0.04,
-              "ask": 0.18,
-              "volume": 6944,
-              "openInterest": 1345,
-              "inTheMoney": false
-            },
-            {
-              "strike": 628,
-              "lastPrice": 1.3,
-              "bid": 0.08,
-              "ask": 0.15,
-              "volume": 14708,
-              "openInterest": 2801,
-              "inTheMoney": false
-            },
-            {
-              "strike": 629,
-              "lastPrice": 1.51,
-              "bid": 0.07,
-              "ask": 0.25,
-              "volume": 9099,
-              "openInterest": 1609,
-              "inTheMoney": false
-            },
-            {
-              "strike": 630,
-              "lastPrice": 1.67,
-              "bid": 0.13,
-              "ask": 0.23,
-              "volume": 29918,
-              "openInterest": 4571,
-              "inTheMoney": false
-            },
-            {
-              "strike": 631,
-              "lastPrice": 1.9,
-              "bid": 0.11,
-              "ask": 0.27,
-              "volume": 12292,
-              "openInterest": 1645,
-              "inTheMoney": false
-            },
-            {
-              "strike": 632,
-              "lastPrice": 2.15,
-              "bid": 0.16,
-              "ask": 0.32,
-              "volume": 18979,
-              "openInterest": 3071,
-              "inTheMoney": false
-            },
-            {
-              "strike": 633,
-              "lastPrice": 2.39,
-              "bid": 0.23,
-              "ask": 0.28,
-              "volume": 19184,
-              "openInterest": 2174,
-              "inTheMoney": false
-            },
-            {
-              "strike": 634,
-              "lastPrice": 2.68,
-              "bid": 0.25,
-              "ask": 0.3,
-              "volume": 17984,
-              "openInterest": 1937,
-              "inTheMoney": false
-            },
-            {
-              "strike": 635,
-              "lastPrice": 3,
-              "bid": 0.28,
-              "ask": 0.33,
-              "volume": 23808,
-              "openInterest": 4834,
-              "inTheMoney": false
-            },
-            {
-              "strike": 636,
-              "lastPrice": 3.3,
-              "bid": 0.31,
-              "ask": 0.44,
-              "volume": 8268,
-              "openInterest": 1773,
-              "inTheMoney": false
-            },
-            {
-              "strike": 637,
-              "lastPrice": 3.69,
-              "bid": 0.38,
-              "ask": 0.45,
-              "volume": 7395,
-              "openInterest": 1662,
-              "inTheMoney": false
-            },
-            {
-              "strike": 638,
-              "lastPrice": 4.09,
-              "bid": 0.42,
-              "ask": 0.55,
-              "volume": 13563,
-              "openInterest": 2678,
-              "inTheMoney": false
-            },
-            {
-              "strike": 639,
-              "lastPrice": 4.54,
-              "bid": 0.48,
-              "ask": 0.78,
-              "volume": 13440,
-              "openInterest": 1669,
-              "inTheMoney": true
-            },
-            {
-              "strike": 640,
-              "lastPrice": 4.96,
-              "bid": 0.6,
-              "ask": 0.7,
-              "volume": 24213,
-              "openInterest": 3213,
-              "inTheMoney": true
-            },
-            {
-              "strike": 641,
-              "lastPrice": 5.48,
-              "bid": 0.73,
-              "ask": 0.97,
-              "volume": 14127,
-              "openInterest": 1331,
-              "inTheMoney": true
-            },
-            {
-              "strike": 642,
-              "lastPrice": 5.99,
-              "bid": 0.7,
-              "ask": 1.12,
-              "volume": 3371,
-              "openInterest": 599,
-              "inTheMoney": true
-            },
-            {
-              "strike": 643,
-              "lastPrice": 6.6,
-              "bid": 0.95,
-              "ask": 1.08,
-              "volume": 881,
-              "openInterest": 461,
-              "inTheMoney": true
-            },
-            {
-              "strike": 644,
-              "lastPrice": 7.18,
-              "bid": 1.11,
-              "ask": 1.42,
-              "volume": 632,
-              "openInterest": 572,
-              "inTheMoney": true
-            },
-            {
-              "strike": 645,
-              "lastPrice": 7.85,
-              "bid": 1.26,
-              "ask": 1.4,
-              "volume": 3469,
-              "openInterest": 783,
-              "inTheMoney": true
-            },
-            {
-              "strike": 646,
-              "lastPrice": 8.89,
-              "bid": 1.5,
-              "ask": 1.75,
-              "volume": 267,
-              "openInterest": 337,
-              "inTheMoney": true
-            },
-            {
-              "strike": 647,
-              "lastPrice": 9.1,
-              "bid": 1.7,
-              "ask": 2.01,
-              "volume": 292,
-              "openInterest": 404,
-              "inTheMoney": true
-            },
-            {
-              "strike": 648,
-              "lastPrice": 10,
-              "bid": 1.98,
-              "ask": 2.2,
-              "volume": 91,
-              "openInterest": 220,
-              "inTheMoney": true
-            },
-            {
-              "strike": 649,
-              "lastPrice": 11.18,
-              "bid": 2.35,
-              "ask": 2.52,
-              "volume": 369,
-              "openInterest": 337,
-              "inTheMoney": true
-            },
-            {
-              "strike": 650,
-              "lastPrice": 11.5,
-              "bid": 2.69,
-              "ask": 2.81,
-              "volume": 402,
-              "openInterest": 1100,
-              "inTheMoney": true
-            },
-            {
-              "strike": 651,
-              "lastPrice": 12.86,
-              "bid": 3.11,
-              "ask": 3.29,
-              "volume": 29,
-              "openInterest": 232,
-              "inTheMoney": true
-            },
-            {
-              "strike": 652,
-              "lastPrice": 12.9,
-              "bid": 3.5,
-              "ask": 3.93,
-              "volume": 123,
-              "openInterest": 122,
-              "inTheMoney": true
-            }
-          ]
-        },
-        {
-          "date": "2026-12-18",
-          "calls": [
-            {
-              "strike": 625,
-              "lastPrice": 17.36,
-              "bid": 25,
-              "ask": 29.13,
-              "volume": 683,
-              "openInterest": 3734,
-              "inTheMoney": true
-            },
-            {
-              "strike": 626,
-              "lastPrice": 15.08,
-              "bid": 24.05,
-              "ask": 28.18,
-              "volume": 214,
-              "openInterest": 373,
-              "inTheMoney": true
-            },
-            {
-              "strike": 627,
-              "lastPrice": 17.02,
-              "bid": 23.11,
-              "ask": 27.17,
-              "volume": 480,
-              "openInterest": 600,
-              "inTheMoney": true
-            },
-            {
-              "strike": 628,
-              "lastPrice": 14.23,
-              "bid": 22.17,
-              "ask": 25.95,
-              "volume": 807,
-              "openInterest": 332,
-              "inTheMoney": true
-            },
-            {
-              "strike": 629,
-              "lastPrice": 13.49,
-              "bid": 21.24,
-              "ask": 25.33,
-              "volume": 917,
-              "openInterest": 546,
-              "inTheMoney": true
-            },
-            {
-              "strike": 630,
-              "lastPrice": 13.1,
-              "bid": 20.31,
-              "ask": 24.43,
-              "volume": 5467,
-              "openInterest": 9609,
-              "inTheMoney": true
-            },
-            {
-              "strike": 631,
-              "lastPrice": 12.18,
-              "bid": 19.39,
-              "ask": 23.51,
-              "volume": 1734,
-              "openInterest": 655,
-              "inTheMoney": true
-            },
-            {
-              "strike": 632,
-              "lastPrice": 11.65,
-              "bid": 18.48,
-              "ask": 22.52,
-              "volume": 3560,
-              "openInterest": 1588,
-              "inTheMoney": true
-            },
-            {
-              "strike": 633,
-              "lastPrice": 10.9,
-              "bid": 17.57,
-              "ask": 21.52,
-              "volume": 3346,
-              "openInterest": 3680,
-              "inTheMoney": true
-            },
-            {
-              "strike": 634,
-              "lastPrice": 10.3,
-              "bid": 16.68,
-              "ask": 20.73,
-              "volume": 4077,
-              "openInterest": 4193,
-              "inTheMoney": true
-            },
-            {
-              "strike": 635,
-              "lastPrice": 9.4,
-              "bid": 15.8,
-              "ask": 19.58,
-              "volume": 11881,
-              "openInterest": 5942,
-              "inTheMoney": true
-            },
-            {
-              "strike": 636,
-              "lastPrice": 8.93,
-              "bid": 15.12,
-              "ask": 18.72,
-              "volume": 3569,
-              "openInterest": 7505,
-              "inTheMoney": true
-            },
-            {
-              "strike": 637,
-              "lastPrice": 8.58,
-              "bid": 14.07,
-              "ask": 17.87,
-              "volume": 2485,
-              "openInterest": 1208,
-              "inTheMoney": true
-            },
-            {
-              "strike": 638,
-              "lastPrice": 7.61,
-              "bid": 13.23,
-              "ask": 17.38,
-              "volume": 4808,
-              "openInterest": 2257,
-              "inTheMoney": true
-            },
-            {
-              "strike": 639,
-              "lastPrice": 7.01,
-              "bid": 13.91,
-              "ask": 15,
-              "volume": 2560,
-              "openInterest": 1152,
-              "inTheMoney": false
-            },
-            {
-              "strike": 640,
-              "lastPrice": 6.48,
-              "bid": 12.83,
-              "ask": 13.9,
-              "volume": 17668,
-              "openInterest": 17203,
-              "inTheMoney": false
-            },
-            {
-              "strike": 641,
-              "lastPrice": 6,
-              "bid": 10.83,
-              "ask": 14.63,
-              "volume": 5582,
-              "openInterest": 2582,
-              "inTheMoney": false
-            },
-            {
-              "strike": 642,
-              "lastPrice": 5.55,
-              "bid": 10.59,
-              "ask": 12.75,
-              "volume": 5314,
-              "openInterest": 2044,
-              "inTheMoney": false
-            },
-            {
-              "strike": 643,
-              "lastPrice": 5,
-              "bid": 9.22,
-              "ask": 13,
-              "volume": 2281,
-              "openInterest": 1859,
-              "inTheMoney": false
-            },
-            {
-              "strike": 644,
-              "lastPrice": 4.55,
-              "bid": 10.11,
-              "ask": 11.04,
-              "volume": 2993,
-              "openInterest": 2059,
-              "inTheMoney": false
-            },
-            {
-              "strike": 645,
-              "lastPrice": 4.13,
-              "bid": 9.4,
-              "ask": 10,
-              "volume": 13486,
-              "openInterest": 21383,
-              "inTheMoney": false
-            },
-            {
-              "strike": 646,
-              "lastPrice": 3.87,
-              "bid": 8.72,
-              "ask": 9.57,
-              "volume": 2774,
-              "openInterest": 7701,
-              "inTheMoney": false
-            },
-            {
-              "strike": 647,
-              "lastPrice": 3.57,
-              "bid": 8.06,
-              "ask": 8.88,
-              "volume": 1794,
-              "openInterest": 1853,
-              "inTheMoney": false
-            },
-            {
-              "strike": 648,
-              "lastPrice": 3.08,
-              "bid": 7.41,
-              "ask": 7.94,
-              "volume": 1656,
-              "openInterest": 2198,
-              "inTheMoney": false
-            },
-            {
-              "strike": 649,
-              "lastPrice": 2.79,
-              "bid": 6.79,
-              "ask": 7.55,
-              "volume": 1561,
-              "openInterest": 1433,
-              "inTheMoney": false
-            },
-            {
-              "strike": 650,
-              "lastPrice": 2.49,
-              "bid": 6.25,
-              "ask": 6.6,
-              "volume": 43394,
-              "openInterest": 45889,
-              "inTheMoney": false
-            },
-            {
-              "strike": 651,
-              "lastPrice": 2.33,
-              "bid": 5.61,
-              "ask": 6.17,
-              "volume": 2902,
-              "openInterest": 5226,
-              "inTheMoney": false
-            },
-            {
-              "strike": 652,
-              "lastPrice": 1.97,
-              "bid": 5.09,
-              "ask": 5.58,
-              "volume": 2266,
-              "openInterest": 2457,
-              "inTheMoney": false
-            }
-          ],
-          "puts": [
-            {
-              "strike": 625,
-              "lastPrice": 2.31,
-              "bid": 0.55,
-              "ask": 0.7,
-              "volume": 18001,
-              "openInterest": 37209,
-              "inTheMoney": false
-            },
-            {
-              "strike": 626,
-              "lastPrice": 2.55,
-              "bid": 0.47,
-              "ask": 0.71,
-              "volume": 1434,
-              "openInterest": 1217,
-              "inTheMoney": false
-            },
-            {
-              "strike": 627,
-              "lastPrice": 2.7,
-              "bid": 0.52,
-              "ask": 0.76,
-              "volume": 1709,
-              "openInterest": 1803,
-              "inTheMoney": false
-            },
-            {
-              "strike": 628,
-              "lastPrice": 2.95,
-              "bid": 0.58,
-              "ask": 0.82,
-              "volume": 3319,
-              "openInterest": 2168,
-              "inTheMoney": false
-            },
-            {
-              "strike": 629,
-              "lastPrice": 3.18,
-              "bid": 0.64,
-              "ask": 1.05,
-              "volume": 7070,
-              "openInterest": 2584,
-              "inTheMoney": false
-            },
-            {
-              "strike": 630,
-              "lastPrice": 3.45,
-              "bid": 0.81,
-              "ask": 0.95,
-              "volume": 29344,
-              "openInterest": 58295,
-              "inTheMoney": false
-            },
-            {
-              "strike": 631,
-              "lastPrice": 3.72,
-              "bid": 0.76,
-              "ask": 1.12,
-              "volume": 2548,
-              "openInterest": 1958,
-              "inTheMoney": false
-            },
-            {
-              "strike": 632,
-              "lastPrice": 4.02,
-              "bid": 0.9,
-              "ask": 1.14,
-              "volume": 4451,
-              "openInterest": 3965,
-              "inTheMoney": false
-            },
-            {
-              "strike": 633,
-              "lastPrice": 4.3,
-              "bid": 1,
-              "ask": 1.29,
-              "volume": 6160,
-              "openInterest": 3151,
-              "inTheMoney": false
-            },
-            {
-              "strike": 634,
-              "lastPrice": 4.59,
-              "bid": 1.13,
-              "ask": 1.54,
-              "volume": 3932,
-              "openInterest": 16294,
-              "inTheMoney": false
-            },
-            {
-              "strike": 635,
-              "lastPrice": 4.94,
-              "bid": 1.35,
-              "ask": 1.5,
-              "volume": 10778,
-              "openInterest": 37536,
-              "inTheMoney": false
-            },
-            {
-              "strike": 636,
-              "lastPrice": 5.34,
-              "bid": 1.31,
-              "ask": 1.65,
-              "volume": 4962,
-              "openInterest": 6556,
-              "inTheMoney": false
-            },
-            {
-              "strike": 637,
-              "lastPrice": 5.71,
-              "bid": 1.45,
-              "ask": 1.79,
-              "volume": 2865,
-              "openInterest": 2331,
-              "inTheMoney": false
-            },
-            {
-              "strike": 638,
-              "lastPrice": 6.15,
-              "bid": 1.61,
-              "ask": 1.99,
-              "volume": 2328,
-              "openInterest": 2776,
-              "inTheMoney": false
-            },
-            {
-              "strike": 639,
-              "lastPrice": 6.56,
-              "bid": 1.8,
-              "ask": 2.19,
-              "volume": 2441,
-              "openInterest": 1323,
-              "inTheMoney": true
-            },
-            {
-              "strike": 640,
-              "lastPrice": 7.07,
-              "bid": 2.1,
-              "ask": 2.45,
-              "volume": 12328,
-              "openInterest": 55271,
-              "inTheMoney": true
-            },
-            {
-              "strike": 641,
-              "lastPrice": 7.51,
-              "bid": 2.16,
-              "ask": 2.67,
-              "volume": 2420,
-              "openInterest": 2509,
-              "inTheMoney": true
-            },
-            {
-              "strike": 642,
-              "lastPrice": 8.03,
-              "bid": 2.38,
-              "ask": 2.89,
-              "volume": 2290,
-              "openInterest": 2551,
-              "inTheMoney": true
-            },
-            {
-              "strike": 643,
-              "lastPrice": 8.4,
-              "bid": 2.7,
-              "ask": 3.13,
-              "volume": 815,
-              "openInterest": 965,
-              "inTheMoney": true
-            },
-            {
-              "strike": 644,
-              "lastPrice": 8.9,
-              "bid": 2.87,
-              "ask": 3.39,
-              "volume": 665,
-              "openInterest": 1105,
-              "inTheMoney": true
-            },
-            {
-              "strike": 645,
-              "lastPrice": 9.39,
-              "bid": 3.23,
-              "ask": 3.67,
-              "volume": 2220,
-              "openInterest": 33013,
-              "inTheMoney": true
-            },
-            {
-              "strike": 646,
-              "lastPrice": 10.12,
-              "bid": 3.44,
-              "ask": 3.98,
-              "volume": 969,
-              "openInterest": 6108,
-              "inTheMoney": true
-            },
-            {
-              "strike": 647,
-              "lastPrice": 11.31,
-              "bid": 3.76,
-              "ask": 4.3,
-              "volume": 1393,
-              "openInterest": 1050,
-              "inTheMoney": true
-            },
-            {
-              "strike": 648,
-              "lastPrice": 12.02,
-              "bid": 4.1,
-              "ask": 4.65,
-              "volume": 158,
-              "openInterest": 1031,
-              "inTheMoney": true
-            },
-            {
-              "strike": 649,
-              "lastPrice": 12.7,
-              "bid": 4.47,
-              "ask": 5.02,
-              "volume": 74,
-              "openInterest": 724,
-              "inTheMoney": true
-            },
-            {
-              "strike": 650,
-              "lastPrice": 14,
-              "bid": 5,
-              "ask": 5.43,
-              "volume": 3430,
-              "openInterest": 51170,
-              "inTheMoney": true
-            },
-            {
-              "strike": 651,
-              "lastPrice": 14.16,
-              "bid": 5.12,
-              "ask": 5.85,
-              "volume": 363,
-              "openInterest": 546,
-              "inTheMoney": true
-            },
-            {
-              "strike": 652,
-              "lastPrice": 14.94,
-              "bid": 5.55,
-              "ask": 6.28,
-              "volume": 15,
-              "openInterest": 1581,
-              "inTheMoney": true
-            }
-          ]
-        },
-        {
-          "date": "2026-12-21",
-          "calls": [
-            {
-              "strike": 625,
-              "lastPrice": 14.7,
-              "bid": 25.68,
-              "ask": 29.39,
-              "volume": 93,
-              "openInterest": 103,
-              "inTheMoney": true
-            },
-            {
-              "strike": 626,
-              "lastPrice": 16.79,
-              "bid": 24.77,
-              "ask": 28.47,
-              "volume": 12,
-              "openInterest": 207,
-              "inTheMoney": true
-            },
-            {
-              "strike": 627,
-              "lastPrice": 12.49,
-              "bid": 23.89,
-              "ask": 27.56,
-              "volume": 78,
-              "openInterest": 70,
-              "inTheMoney": true
-            },
-            {
-              "strike": 628,
-              "lastPrice": 16.23,
-              "bid": 23,
-              "ask": 26.38,
-              "volume": 93,
-              "openInterest": 57,
-              "inTheMoney": true
-            },
-            {
-              "strike": 629,
-              "lastPrice": 16,
-              "bid": 22.1,
-              "ask": 25.8,
-              "volume": 132,
-              "openInterest": 75,
-              "inTheMoney": true
-            },
-            {
-              "strike": 630,
-              "lastPrice": 14.98,
-              "bid": 21.23,
-              "ask": 24.6,
-              "volume": 684,
-              "openInterest": 2323,
-              "inTheMoney": true
-            },
-            {
-              "strike": 631,
-              "lastPrice": 13.45,
-              "bid": 20.36,
-              "ask": 23.9,
-              "volume": 242,
-              "openInterest": 116,
-              "inTheMoney": true
-            },
-            {
-              "strike": 632,
-              "lastPrice": 13.75,
-              "bid": 19.47,
-              "ask": 22.87,
-              "volume": 392,
-              "openInterest": 177,
-              "inTheMoney": true
-            },
-            {
-              "strike": 633,
-              "lastPrice": 12.99,
-              "bid": 18.65,
-              "ask": 22.01,
-              "volume": 284,
-              "openInterest": 194,
-              "inTheMoney": true
-            },
-            {
-              "strike": 634,
-              "lastPrice": 12.08,
-              "bid": 17.8,
-              "ask": 21.17,
-              "volume": 474,
-              "openInterest": 221,
-              "inTheMoney": true
-            },
-            {
-              "strike": 635,
-              "lastPrice": 9.9,
-              "bid": 16.99,
-              "ask": 20.34,
-              "volume": 1105,
-              "openInterest": 523,
-              "inTheMoney": true
-            },
-            {
-              "strike": 636,
-              "lastPrice": 11.45,
-              "bid": 16.15,
-              "ask": 19.84,
-              "volume": 705,
-              "openInterest": 293,
-              "inTheMoney": true
-            },
-            {
-              "strike": 637,
-              "lastPrice": 8.64,
-              "bid": 15.39,
-              "ask": 18.72,
-              "volume": 240,
-              "openInterest": 409,
-              "inTheMoney": true
-            },
-            {
-              "strike": 638,
-              "lastPrice": 9.1,
-              "bid": 14.58,
-              "ask": 18.24,
-              "volume": 408,
-              "openInterest": 236,
-              "inTheMoney": true
-            },
-            {
-              "strike": 639,
-              "lastPrice": 8.53,
-              "bid": 13.81,
-              "ask": 17.15,
-              "volume": 198,
-              "openInterest": 204,
-              "inTheMoney": false
-            },
-            {
-              "strike": 640,
-              "lastPrice": 7.79,
-              "bid": 13.05,
-              "ask": 14.9,
-              "volume": 2044,
-              "openInterest": 779,
-              "inTheMoney": false
-            },
-            {
-              "strike": 641,
-              "lastPrice": 6.8,
-              "bid": 13.06,
-              "ask": 14.54,
-              "volume": 347,
-              "openInterest": 289,
-              "inTheMoney": false
-            },
-            {
-              "strike": 642,
-              "lastPrice": 6.84,
-              "bid": 12.35,
-              "ask": 13.78,
-              "volume": 510,
-              "openInterest": 374,
-              "inTheMoney": false
-            },
-            {
-              "strike": 643,
-              "lastPrice": 6.42,
-              "bid": 11.65,
-              "ask": 13.05,
-              "volume": 1085,
-              "openInterest": 981,
-              "inTheMoney": false
-            },
-            {
-              "strike": 644,
-              "lastPrice": 6.06,
-              "bid": 10.96,
-              "ask": 12.31,
-              "volume": 262,
-              "openInterest": 264,
-              "inTheMoney": false
-            },
-            {
-              "strike": 645,
-              "lastPrice": 5.65,
-              "bid": 10.3,
-              "ask": 11.63,
-              "volume": 1712,
-              "openInterest": 1093,
-              "inTheMoney": false
-            },
-            {
-              "strike": 646,
-              "lastPrice": 5.65,
-              "bid": 9.64,
-              "ask": 10.93,
-              "volume": 375,
-              "openInterest": 282,
-              "inTheMoney": false
-            },
-            {
-              "strike": 647,
-              "lastPrice": 4.61,
-              "bid": 9.02,
-              "ask": 10.27,
-              "volume": 171,
-              "openInterest": 1195,
-              "inTheMoney": false
-            },
-            {
-              "strike": 648,
-              "lastPrice": 4,
-              "bid": 8.42,
-              "ask": 9.63,
-              "volume": 382,
-              "openInterest": 274,
-              "inTheMoney": false
-            },
-            {
-              "strike": 649,
-              "lastPrice": 4.6,
-              "bid": 7.83,
-              "ask": 8.99,
-              "volume": 110,
-              "openInterest": 149,
-              "inTheMoney": false
-            },
-            {
-              "strike": 650,
-              "lastPrice": 3.55,
-              "bid": 7.26,
-              "ask": 8.41,
-              "volume": 7482,
-              "openInterest": 7810,
-              "inTheMoney": false
-            },
-            {
-              "strike": 651,
-              "lastPrice": 3.07,
-              "bid": 6.7,
-              "ask": 7.83,
-              "volume": 136,
-              "openInterest": 379,
-              "inTheMoney": false
-            },
-            {
-              "strike": 652,
-              "lastPrice": 2.7,
-              "bid": 6.17,
-              "ask": 7.11,
-              "volume": 153,
-              "openInterest": 295,
-              "inTheMoney": false
-            }
-          ],
-          "puts": [
-            {
-              "strike": 625,
-              "lastPrice": 3.85,
-              "bid": 1.04,
-              "ask": 1.62,
-              "volume": 1782,
-              "openInterest": 1637,
-              "inTheMoney": false
-            },
-            {
-              "strike": 626,
-              "lastPrice": 4.14,
-              "bid": 1.14,
-              "ask": 1.72,
-              "volume": 201,
-              "openInterest": 106,
-              "inTheMoney": false
-            },
-            {
-              "strike": 627,
-              "lastPrice": 4.66,
-              "bid": 1.24,
-              "ask": 1.84,
-              "volume": 253,
-              "openInterest": 118,
-              "inTheMoney": false
-            },
-            {
-              "strike": 628,
-              "lastPrice": 4.77,
-              "bid": 1.35,
-              "ask": 1.96,
-              "volume": 501,
-              "openInterest": 299,
-              "inTheMoney": false
-            },
-            {
-              "strike": 629,
-              "lastPrice": 5.3,
-              "bid": 1.49,
-              "ask": 2.09,
-              "volume": 457,
-              "openInterest": 268,
-              "inTheMoney": false
-            },
-            {
-              "strike": 630,
-              "lastPrice": 5.35,
-              "bid": 1.61,
-              "ask": 2.09,
-              "volume": 3062,
-              "openInterest": 2342,
-              "inTheMoney": false
-            },
-            {
-              "strike": 631,
-              "lastPrice": 5.39,
-              "bid": 1.75,
-              "ask": 2.37,
-              "volume": 747,
-              "openInterest": 279,
-              "inTheMoney": false
-            },
-            {
-              "strike": 632,
-              "lastPrice": 5.98,
-              "bid": 1.9,
-              "ask": 2.53,
-              "volume": 495,
-              "openInterest": 307,
-              "inTheMoney": false
-            },
-            {
-              "strike": 633,
-              "lastPrice": 6.35,
-              "bid": 2.06,
-              "ask": 2.69,
-              "volume": 1003,
-              "openInterest": 425,
-              "inTheMoney": false
-            },
-            {
-              "strike": 634,
-              "lastPrice": 7.17,
-              "bid": 2.23,
-              "ask": 2.87,
-              "volume": 563,
-              "openInterest": 174,
-              "inTheMoney": false
-            },
-            {
-              "strike": 635,
-              "lastPrice": 7.1,
-              "bid": 2.42,
-              "ask": 3.06,
-              "volume": 1262,
-              "openInterest": 996,
-              "inTheMoney": false
-            },
-            {
-              "strike": 636,
-              "lastPrice": 7.34,
-              "bid": 2.62,
-              "ask": 3.26,
-              "volume": 364,
-              "openInterest": 343,
-              "inTheMoney": false
-            },
-            {
-              "strike": 637,
-              "lastPrice": 8,
-              "bid": 2.83,
-              "ask": 3.48,
-              "volume": 294,
-              "openInterest": 649,
-              "inTheMoney": false
-            },
-            {
-              "strike": 638,
-              "lastPrice": 8.39,
-              "bid": 3.06,
-              "ask": 3.71,
-              "volume": 427,
-              "openInterest": 180,
-              "inTheMoney": false
-            },
-            {
-              "strike": 639,
-              "lastPrice": 8.84,
-              "bid": 3.3,
-              "ask": 3.95,
-              "volume": 220,
-              "openInterest": 139,
-              "inTheMoney": true
-            },
-            {
-              "strike": 640,
-              "lastPrice": 9.24,
-              "bid": 3.8,
-              "ask": 4.05,
-              "volume": 3614,
-              "openInterest": 1473,
-              "inTheMoney": true
-            },
-            {
-              "strike": 641,
-              "lastPrice": 9.82,
-              "bid": 3.82,
-              "ask": 4.49,
-              "volume": 731,
-              "openInterest": 270,
-              "inTheMoney": true
-            },
-            {
-              "strike": 642,
-              "lastPrice": 10.18,
-              "bid": 4.1,
-              "ask": 4.79,
-              "volume": 755,
-              "openInterest": 388,
-              "inTheMoney": true
-            },
-            {
-              "strike": 643,
-              "lastPrice": 10,
-              "bid": 4.41,
-              "ask": 5.1,
-              "volume": 65,
-              "openInterest": 262,
-              "inTheMoney": true
-            },
-            {
-              "strike": 644,
-              "lastPrice": 10.49,
-              "bid": 4.73,
-              "ask": 5.43,
-              "volume": 56,
-              "openInterest": 274,
-              "inTheMoney": true
-            },
-            {
-              "strike": 645,
-              "lastPrice": 13.07,
-              "bid": 5.06,
-              "ask": 5.77,
-              "volume": 217,
-              "openInterest": 974,
-              "inTheMoney": true
-            },
-            {
-              "strike": 646,
-              "lastPrice": 12,
-              "bid": 5.42,
-              "ask": 6.13,
-              "volume": 31,
-              "openInterest": 109,
-              "inTheMoney": true
-            },
-            {
-              "strike": 647,
-              "lastPrice": 13.5,
-              "bid": 5.8,
-              "ask": 6.51,
-              "volume": 7,
-              "openInterest": 63,
-              "inTheMoney": true
-            },
-            {
-              "strike": 648,
-              "lastPrice": 12.8,
-              "bid": 6.19,
-              "ask": 6.91,
-              "volume": 18,
-              "openInterest": 132,
-              "inTheMoney": true
-            },
-            {
-              "strike": 649,
-              "lastPrice": 13.62,
-              "bid": 6.85,
-              "ask": 7.32,
-              "volume": 25,
-              "openInterest": 112,
-              "inTheMoney": true
-            },
-            {
-              "strike": 650,
-              "lastPrice": 16.09,
-              "bid": 7.25,
-              "ask": 7.76,
-              "volume": 231,
-              "openInterest": 652,
-              "inTheMoney": true
-            },
-            {
-              "strike": 651,
-              "lastPrice": 14.59,
-              "bid": 7.32,
-              "ask": 8.21,
-              "volume": 3,
-              "openInterest": 72,
-              "inTheMoney": true
-            },
-            {
-              "strike": 652,
-              "lastPrice": 15.8,
-              "bid": 7.8,
-              "ask": 8.68,
-              "volume": 105,
-              "openInterest": 222,
-              "inTheMoney": true
-            }
-          ]
-        }
-      ]
+      "model": {
+        "asOf": "2026-12-18",
+        "spot": 677.9,
+        "vol": 0.3312,
+        "rate": 0,
+        "dividendYield": 0,
+        "method": "Black-Scholes",
+        "scenarios": [
+          {
+            "days": 7,
+            "rows": [
+              {
+                "strike": 610,
+                "call": 68.0076,
+                "put": 0.1076
+              },
+              {
+                "strike": 624,
+                "call": 54.319,
+                "put": 0.419
+              },
+              {
+                "strike": 637,
+                "call": 42.1145,
+                "put": 1.2145
+              },
+              {
+                "strike": 651,
+                "call": 30.0573,
+                "put": 3.1573
+              },
+              {
+                "strike": 664,
+                "call": 20.4572,
+                "put": 6.5572
+              },
+              {
+                "strike": 678,
+                "call": 12.3541,
+                "put": 12.4541
+              },
+              {
+                "strike": 691,
+                "call": 7.0476,
+                "put": 20.1476
+              },
+              {
+                "strike": 705,
+                "call": 3.4576,
+                "put": 30.5576
+              },
+              {
+                "strike": 719,
+                "call": 1.51,
+                "put": 42.61
+              },
+              {
+                "strike": 732,
+                "call": 0.6292,
+                "put": 54.7292
+              },
+              {
+                "strike": 746,
+                "call": 0.2186,
+                "put": 68.3186
+              }
+            ]
+          },
+          {
+            "days": 30,
+            "rows": [
+              {
+                "strike": 610,
+                "call": 71.9923,
+                "put": 4.0923
+              },
+              {
+                "strike": 624,
+                "call": 60.4161,
+                "put": 6.5161
+              },
+              {
+                "strike": 637,
+                "call": 50.5023,
+                "put": 9.6023
+              },
+              {
+                "strike": 651,
+                "call": 40.8617,
+                "put": 13.9617
+              },
+              {
+                "strike": 664,
+                "call": 32.9582,
+                "put": 19.0582
+              },
+              {
+                "strike": 678,
+                "call": 25.6215,
+                "put": 25.7215
+              },
+              {
+                "strike": 691,
+                "call": 19.8918,
+                "put": 32.9918
+              },
+              {
+                "strike": 705,
+                "call": 14.8305,
+                "put": 41.9305
+              },
+              {
+                "strike": 719,
+                "call": 10.8172,
+                "put": 51.9172
+              },
+              {
+                "strike": 732,
+                "call": 7.9135,
+                "put": 62.0135
+              },
+              {
+                "strike": 746,
+                "call": 5.535,
+                "put": 73.635
+              }
+            ]
+          },
+          {
+            "days": 90,
+            "rows": [
+              {
+                "strike": 610,
+                "call": 84.5275,
+                "put": 16.6275
+              },
+              {
+                "strike": 624,
+                "call": 74.8971,
+                "put": 20.9971
+              },
+              {
+                "strike": 637,
+                "call": 66.5774,
+                "put": 25.6774
+              },
+              {
+                "strike": 651,
+                "call": 58.3059,
+                "put": 31.4059
+              },
+              {
+                "strike": 664,
+                "call": 51.2696,
+                "put": 37.3696
+              },
+              {
+                "strike": 678,
+                "call": 44.3809,
+                "put": 44.4809
+              },
+              {
+                "strike": 691,
+                "call": 38.6094,
+                "put": 51.7094
+              },
+              {
+                "strike": 705,
+                "call": 33.0434,
+                "put": 60.1434
+              },
+              {
+                "strike": 719,
+                "call": 28.1175,
+                "put": 69.2175
+              },
+              {
+                "strike": 732,
+                "call": 24.0815,
+                "put": 78.1815
+              },
+              {
+                "strike": 746,
+                "call": 20.2724,
+                "put": 88.3724
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "symbol": "IWM",
-      "underlyingPrice": 258.47,
-      "source": "Nasdaq",
-      "expirations": [
-        {
-          "date": "2026-12-17",
-          "calls": [
-            {
-              "strike": 245,
-              "lastPrice": 13.58,
-              "bid": 14.93,
-              "ask": 16.17,
-              "volume": null,
-              "openInterest": 1,
-              "inTheMoney": true
-            },
-            {
-              "strike": 246,
-              "lastPrice": null,
-              "bid": 12.5,
-              "ask": 16.57,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": true
-            },
-            {
-              "strike": 247,
-              "lastPrice": null,
-              "bid": 11.5,
-              "ask": 15.57,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": true
-            },
-            {
-              "strike": 247.5,
-              "lastPrice": null,
-              "bid": 12.43,
-              "ask": 13.68,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": true
-            },
-            {
-              "strike": 248,
-              "lastPrice": null,
-              "bid": 10.51,
-              "ask": 14.58,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": true
-            },
-            {
-              "strike": 249,
-              "lastPrice": null,
-              "bid": 9.51,
-              "ask": 13.58,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": true
-            },
-            {
-              "strike": 250,
-              "lastPrice": 8.3,
-              "bid": 9.94,
-              "ask": 11.17,
-              "volume": 3,
-              "openInterest": 1,
-              "inTheMoney": true
-            },
-            {
-              "strike": 251,
-              "lastPrice": 7.58,
-              "bid": 8.94,
-              "ask": 10.18,
-              "volume": 71,
-              "openInterest": 62,
-              "inTheMoney": true
-            },
-            {
-              "strike": 252,
-              "lastPrice": 6.96,
-              "bid": 7.95,
-              "ask": 9.18,
-              "volume": 16,
-              "openInterest": 13,
-              "inTheMoney": true
-            },
-            {
-              "strike": 253,
-              "lastPrice": 3.56,
-              "bid": 6.97,
-              "ask": 8,
-              "volume": 44,
-              "openInterest": 26,
-              "inTheMoney": true
-            },
-            {
-              "strike": 254,
-              "lastPrice": 4.61,
-              "bid": 5.98,
-              "ask": 7.21,
-              "volume": 200,
-              "openInterest": 87,
-              "inTheMoney": true
-            },
-            {
-              "strike": 255,
-              "lastPrice": 3.93,
-              "bid": 5.02,
-              "ask": 6.23,
-              "volume": 683,
-              "openInterest": 209,
-              "inTheMoney": true
-            },
-            {
-              "strike": 256,
-              "lastPrice": 3.36,
-              "bid": 4.1,
-              "ask": 5.26,
-              "volume": 2048,
-              "openInterest": 915,
-              "inTheMoney": true
-            },
-            {
-              "strike": 257,
-              "lastPrice": 2.54,
-              "bid": 3.25,
-              "ask": 4,
-              "volume": 4826,
-              "openInterest": 1320,
-              "inTheMoney": true
-            },
-            {
-              "strike": 258,
-              "lastPrice": 1.87,
-              "bid": 2.44,
-              "ask": 3.38,
-              "volume": 5886,
-              "openInterest": 1669,
-              "inTheMoney": true
-            },
-            {
-              "strike": 259,
-              "lastPrice": 1.3,
-              "bid": 1.86,
-              "ask": 2.3,
-              "volume": 6651,
-              "openInterest": 2774,
-              "inTheMoney": false
-            },
-            {
-              "strike": 260,
-              "lastPrice": 0.84,
-              "bid": 1.28,
-              "ask": 1.62,
-              "volume": 9031,
-              "openInterest": 2867,
-              "inTheMoney": false
-            },
-            {
-              "strike": 261,
-              "lastPrice": 0.51,
-              "bid": 0.87,
-              "ask": 0.92,
-              "volume": 4866,
-              "openInterest": 1194,
-              "inTheMoney": false
-            },
-            {
-              "strike": 262,
-              "lastPrice": 0.29,
-              "bid": 0.43,
-              "ask": 0.5,
-              "volume": 2697,
-              "openInterest": 725,
-              "inTheMoney": false
-            },
-            {
-              "strike": 263,
-              "lastPrice": 0.14,
-              "bid": 0.21,
-              "ask": 0.26,
-              "volume": 1772,
-              "openInterest": 769,
-              "inTheMoney": false
-            },
-            {
-              "strike": 264,
-              "lastPrice": 0.08,
-              "bid": 0.08,
-              "ask": 0.14,
-              "volume": 1844,
-              "openInterest": 3522,
-              "inTheMoney": false
-            },
-            {
-              "strike": 265,
-              "lastPrice": 0.05,
-              "bid": 0.03,
-              "ask": 0.07,
-              "volume": 1447,
-              "openInterest": 2686,
-              "inTheMoney": false
-            },
-            {
-              "strike": 266,
-              "lastPrice": 0.04,
-              "bid": 0.01,
-              "ask": 0.09,
-              "volume": 371,
-              "openInterest": 1249,
-              "inTheMoney": false
-            },
-            {
-              "strike": 267,
-              "lastPrice": 0.02,
-              "bid": 0.01,
-              "ask": 0.04,
-              "volume": 674,
-              "openInterest": 351,
-              "inTheMoney": false
-            },
-            {
-              "strike": 268,
-              "lastPrice": 0.01,
-              "bid": null,
-              "ask": 0.01,
-              "volume": 1013,
-              "openInterest": 1970,
-              "inTheMoney": false
-            },
-            {
-              "strike": 269,
-              "lastPrice": 0.02,
-              "bid": null,
-              "ask": 0.03,
-              "volume": 458,
-              "openInterest": 746,
-              "inTheMoney": false
-            },
-            {
-              "strike": 270,
-              "lastPrice": 0.02,
-              "bid": null,
-              "ask": 0.03,
-              "volume": 1122,
-              "openInterest": 978,
-              "inTheMoney": false
-            },
-            {
-              "strike": 271,
-              "lastPrice": 0.01,
-              "bid": null,
-              "ask": 0.02,
-              "volume": 2306,
-              "openInterest": 1998,
-              "inTheMoney": false
-            }
-          ],
-          "puts": [
-            {
-              "strike": 245,
-              "lastPrice": 0.02,
-              "bid": 0.01,
-              "ask": 0.03,
-              "volume": 893,
-              "openInterest": 969,
-              "inTheMoney": false
-            },
-            {
-              "strike": 246,
-              "lastPrice": null,
-              "bid": null,
-              "ask": 0.03,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": false
-            },
-            {
-              "strike": 247,
-              "lastPrice": null,
-              "bid": null,
-              "ask": 0.03,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": false
-            },
-            {
-              "strike": 247.5,
-              "lastPrice": 0.03,
-              "bid": 0.01,
-              "ask": 0.06,
-              "volume": 2803,
-              "openInterest": 1317,
-              "inTheMoney": false
-            },
-            {
-              "strike": 248,
-              "lastPrice": null,
-              "bid": null,
-              "ask": 0.03,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": false
-            },
-            {
-              "strike": 249,
-              "lastPrice": null,
-              "bid": null,
-              "ask": 0.03,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": false
-            },
-            {
-              "strike": 250,
-              "lastPrice": 0.06,
-              "bid": 0.01,
-              "ask": 0.03,
-              "volume": 3997,
-              "openInterest": 2876,
-              "inTheMoney": false
-            },
-            {
-              "strike": 251,
-              "lastPrice": 0.11,
-              "bid": 0.01,
-              "ask": 0.04,
-              "volume": 3162,
-              "openInterest": 1520,
-              "inTheMoney": false
-            },
-            {
-              "strike": 252,
-              "lastPrice": 0.13,
-              "bid": 0.01,
-              "ask": 0.05,
-              "volume": 3022,
-              "openInterest": 1592,
-              "inTheMoney": false
-            },
-            {
-              "strike": 253,
-              "lastPrice": 0.19,
-              "bid": 0.03,
-              "ask": 0.06,
-              "volume": 2575,
-              "openInterest": 1418,
-              "inTheMoney": false
-            },
-            {
-              "strike": 254,
-              "lastPrice": 0.27,
-              "bid": 0.01,
-              "ask": 0.08,
-              "volume": 3213,
-              "openInterest": 1050,
-              "inTheMoney": false
-            },
-            {
-              "strike": 255,
-              "lastPrice": 0.4,
-              "bid": 0.08,
-              "ask": 0.11,
-              "volume": 7045,
-              "openInterest": 2074,
-              "inTheMoney": false
-            },
-            {
-              "strike": 256,
-              "lastPrice": 0.55,
-              "bid": 0.1,
-              "ask": 0.24,
-              "volume": 7661,
-              "openInterest": 1874,
-              "inTheMoney": false
-            },
-            {
-              "strike": 257,
-              "lastPrice": 0.79,
-              "bid": 0.14,
-              "ask": 0.36,
-              "volume": 5844,
-              "openInterest": 1561,
-              "inTheMoney": false
-            },
-            {
-              "strike": 258,
-              "lastPrice": 1.13,
-              "bid": 0.23,
-              "ask": 0.41,
-              "volume": 5334,
-              "openInterest": 1533,
-              "inTheMoney": false
-            },
-            {
-              "strike": 259,
-              "lastPrice": 1.54,
-              "bid": 0.5,
-              "ask": 0.6,
-              "volume": 3134,
-              "openInterest": 1133,
-              "inTheMoney": true
-            },
-            {
-              "strike": 260,
-              "lastPrice": 2.11,
-              "bid": 0.83,
-              "ask": 0.95,
-              "volume": 2286,
-              "openInterest": 2412,
-              "inTheMoney": true
-            },
-            {
-              "strike": 261,
-              "lastPrice": 2.96,
-              "bid": 1.13,
-              "ask": 1.52,
-              "volume": 192,
-              "openInterest": 428,
-              "inTheMoney": true
-            },
-            {
-              "strike": 262,
-              "lastPrice": 3.36,
-              "bid": 1.52,
-              "ask": 2.32,
-              "volume": 146,
-              "openInterest": 392,
-              "inTheMoney": true
-            },
-            {
-              "strike": 263,
-              "lastPrice": 4.19,
-              "bid": 2.23,
-              "ask": 3.19,
-              "volume": 122,
-              "openInterest": 787,
-              "inTheMoney": true
-            },
-            {
-              "strike": 264,
-              "lastPrice": 5.26,
-              "bid": 2.97,
-              "ask": 4.14,
-              "volume": 30,
-              "openInterest": 687,
-              "inTheMoney": true
-            },
-            {
-              "strike": 265,
-              "lastPrice": 6.55,
-              "bid": 3.89,
-              "ask": 5.12,
-              "volume": 10,
-              "openInterest": 1107,
-              "inTheMoney": true
-            },
-            {
-              "strike": 266,
-              "lastPrice": 6.73,
-              "bid": 4.87,
-              "ask": 6.1,
-              "volume": 20,
-              "openInterest": 104,
-              "inTheMoney": true
-            },
-            {
-              "strike": 267,
-              "lastPrice": 8.08,
-              "bid": 5.86,
-              "ask": 7.09,
-              "volume": 6,
-              "openInterest": 64,
-              "inTheMoney": true
-            },
-            {
-              "strike": 268,
-              "lastPrice": 7.62,
-              "bid": 6.86,
-              "ask": 8.09,
-              "volume": null,
-              "openInterest": 41,
-              "inTheMoney": true
-            },
-            {
-              "strike": 269,
-              "lastPrice": 9.7,
-              "bid": 7.85,
-              "ask": 9.09,
-              "volume": null,
-              "openInterest": 98,
-              "inTheMoney": true
-            },
-            {
-              "strike": 270,
-              "lastPrice": 10.77,
-              "bid": 8.85,
-              "ask": 10.09,
-              "volume": 2,
-              "openInterest": 173,
-              "inTheMoney": true
-            },
-            {
-              "strike": 271,
-              "lastPrice": 12.06,
-              "bid": 9.85,
-              "ask": 11.09,
-              "volume": 264,
-              "openInterest": null,
-              "inTheMoney": true
-            }
-          ]
-        },
-        {
-          "date": "2026-12-18",
-          "calls": [
-            {
-              "strike": 245,
-              "lastPrice": 11.05,
-              "bid": 15.03,
-              "ask": 16.29,
-              "volume": 2,
-              "openInterest": 1993,
-              "inTheMoney": true
-            },
-            {
-              "strike": 246,
-              "lastPrice": 15.69,
-              "bid": 14.03,
-              "ask": 15.3,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": true
-            },
-            {
-              "strike": 247,
-              "lastPrice": 14.29,
-              "bid": 13.04,
-              "ask": 14.3,
-              "volume": null,
-              "openInterest": 1,
-              "inTheMoney": true
-            },
-            {
-              "strike": 248,
-              "lastPrice": 8.4,
-              "bid": 12.05,
-              "ask": 13.32,
-              "volume": 18,
-              "openInterest": 18,
-              "inTheMoney": true
-            },
-            {
-              "strike": 249,
-              "lastPrice": 7.76,
-              "bid": 11.06,
-              "ask": 12.33,
-              "volume": 1,
-              "openInterest": 2,
-              "inTheMoney": true
-            },
-            {
-              "strike": 250,
-              "lastPrice": 9.02,
-              "bid": 10.07,
-              "ask": 11.35,
-              "volume": 20,
-              "openInterest": 420,
-              "inTheMoney": true
-            },
-            {
-              "strike": 251,
-              "lastPrice": 8.3,
-              "bid": 9.09,
-              "ask": 10.38,
-              "volume": 40,
-              "openInterest": 34,
-              "inTheMoney": true
-            },
-            {
-              "strike": 252,
-              "lastPrice": 6.15,
-              "bid": 8.14,
-              "ask": 9.41,
-              "volume": 51,
-              "openInterest": 44,
-              "inTheMoney": true
-            },
-            {
-              "strike": 253,
-              "lastPrice": 6.71,
-              "bid": 7.19,
-              "ask": 8.44,
-              "volume": 120,
-              "openInterest": 118,
-              "inTheMoney": true
-            },
-            {
-              "strike": 254,
-              "lastPrice": 5.49,
-              "bid": 6.28,
-              "ask": 7.49,
-              "volume": 116,
-              "openInterest": 130,
-              "inTheMoney": true
-            },
-            {
-              "strike": 255,
-              "lastPrice": 4.62,
-              "bid": 5.39,
-              "ask": 6.57,
-              "volume": 562,
-              "openInterest": 2813,
-              "inTheMoney": true
-            },
-            {
-              "strike": 256,
-              "lastPrice": 3.89,
-              "bid": 4.55,
-              "ask": 5.65,
-              "volume": 2415,
-              "openInterest": 1125,
-              "inTheMoney": true
-            },
-            {
-              "strike": 257,
-              "lastPrice": 3.17,
-              "bid": 3.77,
-              "ask": 4.77,
-              "volume": 3670,
-              "openInterest": 2639,
-              "inTheMoney": true
-            },
-            {
-              "strike": 258,
-              "lastPrice": 2.52,
-              "bid": 3.06,
-              "ask": 3.55,
-              "volume": 14059,
-              "openInterest": 5075,
-              "inTheMoney": true
-            },
-            {
-              "strike": 259,
-              "lastPrice": 1.98,
-              "bid": 2.44,
-              "ask": 3.08,
-              "volume": 6168,
-              "openInterest": 4779,
-              "inTheMoney": false
-            },
-            {
-              "strike": 260,
-              "lastPrice": 1.5,
-              "bid": 1.98,
-              "ask": 2.28,
-              "volume": 16446,
-              "openInterest": 24995,
-              "inTheMoney": false
-            },
-            {
-              "strike": 261,
-              "lastPrice": 1.11,
-              "bid": 1.42,
-              "ask": 1.65,
-              "volume": 3171,
-              "openInterest": 4860,
-              "inTheMoney": false
-            },
-            {
-              "strike": 262,
-              "lastPrice": 0.78,
-              "bid": 0.97,
-              "ask": 1.28,
-              "volume": 5148,
-              "openInterest": 5508,
-              "inTheMoney": false
-            },
-            {
-              "strike": 263,
-              "lastPrice": 0.51,
-              "bid": 0.69,
-              "ask": 0.91,
-              "volume": 1459,
-              "openInterest": 4820,
-              "inTheMoney": false
-            },
-            {
-              "strike": 264,
-              "lastPrice": 0.33,
-              "bid": 0.43,
-              "ask": 0.63,
-              "volume": 3063,
-              "openInterest": 3807,
-              "inTheMoney": false
-            },
-            {
-              "strike": 265,
-              "lastPrice": 0.21,
-              "bid": 0.3,
-              "ask": 0.4,
-              "volume": 21601,
-              "openInterest": 45292,
-              "inTheMoney": false
-            },
-            {
-              "strike": 266,
-              "lastPrice": 0.13,
-              "bid": 0.14,
-              "ask": 0.23,
-              "volume": 3137,
-              "openInterest": 5702,
-              "inTheMoney": false
-            },
-            {
-              "strike": 267,
-              "lastPrice": 0.08,
-              "bid": 0.1,
-              "ask": 0.14,
-              "volume": 4506,
-              "openInterest": 18830,
-              "inTheMoney": false
-            },
-            {
-              "strike": 268,
-              "lastPrice": 0.06,
-              "bid": 0.06,
-              "ask": 0.09,
-              "volume": 1541,
-              "openInterest": 5298,
-              "inTheMoney": false
-            },
-            {
-              "strike": 269,
-              "lastPrice": 0.04,
-              "bid": 0.03,
-              "ask": 0.07,
-              "volume": 1149,
-              "openInterest": 3755,
-              "inTheMoney": false
-            },
-            {
-              "strike": 270,
-              "lastPrice": 0.03,
-              "bid": 0.03,
-              "ask": 0.1,
-              "volume": 757,
-              "openInterest": 41324,
-              "inTheMoney": false
-            },
-            {
-              "strike": 271,
-              "lastPrice": 0.04,
-              "bid": 0.01,
-              "ask": 0.1,
-              "volume": 42,
-              "openInterest": 4989,
-              "inTheMoney": false
-            },
-            {
-              "strike": 272,
-              "lastPrice": 0.03,
-              "bid": 0.01,
-              "ask": 0.09,
-              "volume": 503,
-              "openInterest": 11625,
-              "inTheMoney": false
-            }
-          ],
-          "puts": [
-            {
-              "strike": 245,
-              "lastPrice": 0.08,
-              "bid": 0.02,
-              "ask": 0.06,
-              "volume": 16618,
-              "openInterest": 48694,
-              "inTheMoney": false
-            },
-            {
-              "strike": 246,
-              "lastPrice": 0.09,
-              "bid": 0.03,
-              "ask": 0.07,
-              "volume": 1643,
-              "openInterest": 10877,
-              "inTheMoney": false
-            },
-            {
-              "strike": 247,
-              "lastPrice": 0.1,
-              "bid": 0.04,
-              "ask": 0.07,
-              "volume": 5777,
-              "openInterest": 14097,
-              "inTheMoney": false
-            },
-            {
-              "strike": 248,
-              "lastPrice": 0.14,
-              "bid": 0.04,
-              "ask": 0.15,
-              "volume": 1643,
-              "openInterest": 16317,
-              "inTheMoney": false
-            },
-            {
-              "strike": 249,
-              "lastPrice": 0.2,
-              "bid": 0.06,
-              "ask": 0.17,
-              "volume": 21505,
-              "openInterest": 28197,
-              "inTheMoney": false
-            },
-            {
-              "strike": 250,
-              "lastPrice": 0.21,
-              "bid": 0.08,
-              "ask": 0.11,
-              "volume": 8327,
-              "openInterest": 65952,
-              "inTheMoney": false
-            },
-            {
-              "strike": 251,
-              "lastPrice": 0.27,
-              "bid": 0.1,
-              "ask": 0.22,
-              "volume": 27196,
-              "openInterest": 34028,
-              "inTheMoney": false
-            },
-            {
-              "strike": 252,
-              "lastPrice": 0.34,
-              "bid": 0.04,
-              "ask": 0.26,
-              "volume": 31752,
-              "openInterest": 49124,
-              "inTheMoney": false
-            },
-            {
-              "strike": 253,
-              "lastPrice": 0.46,
-              "bid": 0.08,
-              "ask": 0.32,
-              "volume": 17894,
-              "openInterest": 55943,
-              "inTheMoney": false
-            },
-            {
-              "strike": 254,
-              "lastPrice": 0.59,
-              "bid": 0.13,
-              "ask": 0.37,
-              "volume": 8500,
-              "openInterest": 47827,
-              "inTheMoney": false
-            },
-            {
-              "strike": 255,
-              "lastPrice": 0.77,
-              "bid": 0.21,
-              "ask": 0.45,
-              "volume": 27871,
-              "openInterest": 93040,
-              "inTheMoney": false
-            },
-            {
-              "strike": 256,
-              "lastPrice": 1.01,
-              "bid": 0.35,
-              "ask": 0.59,
-              "volume": 10012,
-              "openInterest": 61337,
-              "inTheMoney": false
-            },
-            {
-              "strike": 257,
-              "lastPrice": 1.31,
-              "bid": 0.54,
-              "ask": 0.8,
-              "volume": 9390,
-              "openInterest": 54961,
-              "inTheMoney": false
-            },
-            {
-              "strike": 258,
-              "lastPrice": 1.7,
-              "bid": 0.71,
-              "ask": 0.92,
-              "volume": 6137,
-              "openInterest": 49411,
-              "inTheMoney": false
-            },
-            {
-              "strike": 259,
-              "lastPrice": 2.24,
-              "bid": 1,
-              "ask": 1.29,
-              "volume": 2937,
-              "openInterest": 34528,
-              "inTheMoney": true
-            },
-            {
-              "strike": 260,
-              "lastPrice": 2.65,
-              "bid": 1.32,
-              "ask": 1.67,
-              "volume": 12919,
-              "openInterest": 106474,
-              "inTheMoney": true
-            },
-            {
-              "strike": 261,
-              "lastPrice": 3.46,
-              "bid": 1.78,
-              "ask": 2.16,
-              "volume": 208,
-              "openInterest": 24926,
-              "inTheMoney": true
-            },
-            {
-              "strike": 262,
-              "lastPrice": 4.1,
-              "bid": 2.33,
-              "ask": 2.7,
-              "volume": 187,
-              "openInterest": 52489,
-              "inTheMoney": true
-            },
-            {
-              "strike": 263,
-              "lastPrice": 4.94,
-              "bid": 2.72,
-              "ask": 3.63,
-              "volume": 3303,
-              "openInterest": 51536,
-              "inTheMoney": true
-            },
-            {
-              "strike": 264,
-              "lastPrice": 5.03,
-              "bid": 3.38,
-              "ask": 4.42,
-              "volume": 76,
-              "openInterest": 33737,
-              "inTheMoney": true
-            },
-            {
-              "strike": 265,
-              "lastPrice": 6.23,
-              "bid": 4.11,
-              "ask": 5.32,
-              "volume": 9631,
-              "openInterest": 67740,
-              "inTheMoney": true
-            },
-            {
-              "strike": 266,
-              "lastPrice": 7.3,
-              "bid": 4.97,
-              "ask": 6.23,
-              "volume": 1431,
-              "openInterest": 22770,
-              "inTheMoney": true
-            },
-            {
-              "strike": 267,
-              "lastPrice": 8.27,
-              "bid": 5.88,
-              "ask": 7.19,
-              "volume": 16,
-              "openInterest": 41263,
-              "inTheMoney": true
-            },
-            {
-              "strike": 268,
-              "lastPrice": 9.27,
-              "bid": 6.85,
-              "ask": 8.17,
-              "volume": 165,
-              "openInterest": 20908,
-              "inTheMoney": true
-            },
-            {
-              "strike": 269,
-              "lastPrice": 10,
-              "bid": 7.84,
-              "ask": 9.14,
-              "volume": 8,
-              "openInterest": 2781,
-              "inTheMoney": true
-            },
-            {
-              "strike": 270,
-              "lastPrice": 11.81,
-              "bid": 8.83,
-              "ask": 10.12,
-              "volume": 497,
-              "openInterest": 24442,
-              "inTheMoney": true
-            },
-            {
-              "strike": 271,
-              "lastPrice": 13.66,
-              "bid": 9.83,
-              "ask": 11.11,
-              "volume": 163,
-              "openInterest": 4790,
-              "inTheMoney": true
-            },
-            {
-              "strike": 272,
-              "lastPrice": 13.28,
-              "bid": 10.83,
-              "ask": 12.11,
-              "volume": 20,
-              "openInterest": 1940,
-              "inTheMoney": true
-            }
-          ]
-        },
-        {
-          "date": "2026-12-21",
-          "calls": [
-            {
-              "strike": 245,
-              "lastPrice": 19.78,
-              "bid": 15.09,
-              "ask": 16.47,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": true
-            },
-            {
-              "strike": 246,
-              "lastPrice": null,
-              "bid": 12.79,
-              "ask": 16.67,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": true
-            },
-            {
-              "strike": 247,
-              "lastPrice": null,
-              "bid": 11.8,
-              "ask": 15.68,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": true
-            },
-            {
-              "strike": 247.5,
-              "lastPrice": 13.51,
-              "bid": 12.62,
-              "ask": 13.93,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": true
-            },
-            {
-              "strike": 248,
-              "lastPrice": null,
-              "bid": 10.82,
-              "ask": 14.7,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": true
-            },
-            {
-              "strike": 249,
-              "lastPrice": null,
-              "bid": 9.84,
-              "ask": 13.72,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": true
-            },
-            {
-              "strike": 250,
-              "lastPrice": 11.02,
-              "bid": 10.2,
-              "ask": 11.49,
-              "volume": null,
-              "openInterest": 2,
-              "inTheMoney": true
-            },
-            {
-              "strike": 251,
-              "lastPrice": 10,
-              "bid": 9.26,
-              "ask": 10.53,
-              "volume": null,
-              "openInterest": 3,
-              "inTheMoney": true
-            },
-            {
-              "strike": 252,
-              "lastPrice": 6.49,
-              "bid": 8.34,
-              "ask": 9.58,
-              "volume": 4,
-              "openInterest": 19,
-              "inTheMoney": true
-            },
-            {
-              "strike": 253,
-              "lastPrice": 6.99,
-              "bid": 7.44,
-              "ask": 8.66,
-              "volume": 12,
-              "openInterest": 32,
-              "inTheMoney": true
-            },
-            {
-              "strike": 254,
-              "lastPrice": 6,
-              "bid": 6.56,
-              "ask": 7.75,
-              "volume": 76,
-              "openInterest": 114,
-              "inTheMoney": true
-            },
-            {
-              "strike": 255,
-              "lastPrice": 5.39,
-              "bid": 5.73,
-              "ask": 6.84,
-              "volume": 49,
-              "openInterest": 515,
-              "inTheMoney": true
-            },
-            {
-              "strike": 256,
-              "lastPrice": 4.13,
-              "bid": 4.94,
-              "ask": 5.97,
-              "volume": 68,
-              "openInterest": 442,
-              "inTheMoney": true
-            },
-            {
-              "strike": 257,
-              "lastPrice": 3.6,
-              "bid": 4.19,
-              "ask": 5.15,
-              "volume": 464,
-              "openInterest": 730,
-              "inTheMoney": true
-            },
-            {
-              "strike": 258,
-              "lastPrice": 2.94,
-              "bid": 3.51,
-              "ask": 4.34,
-              "volume": 326,
-              "openInterest": 744,
-              "inTheMoney": true
-            },
-            {
-              "strike": 259,
-              "lastPrice": 2.45,
-              "bid": 3.11,
-              "ask": 3.43,
-              "volume": 566,
-              "openInterest": 245,
-              "inTheMoney": false
-            },
-            {
-              "strike": 260,
-              "lastPrice": 1.93,
-              "bid": 2.54,
-              "ask": 2.8,
-              "volume": 320,
-              "openInterest": 227,
-              "inTheMoney": false
-            },
-            {
-              "strike": 261,
-              "lastPrice": 1.31,
-              "bid": 1.93,
-              "ask": 2.18,
-              "volume": 352,
-              "openInterest": 722,
-              "inTheMoney": false
-            },
-            {
-              "strike": 262,
-              "lastPrice": 1.12,
-              "bid": 1.47,
-              "ask": 1.7,
-              "volume": 391,
-              "openInterest": 397,
-              "inTheMoney": false
-            },
-            {
-              "strike": 263,
-              "lastPrice": 0.84,
-              "bid": 1.07,
-              "ask": 1.29,
-              "volume": 510,
-              "openInterest": 454,
-              "inTheMoney": false
-            },
-            {
-              "strike": 264,
-              "lastPrice": 0.61,
-              "bid": 0.74,
-              "ask": 0.96,
-              "volume": 96,
-              "openInterest": 193,
-              "inTheMoney": false
-            },
-            {
-              "strike": 265,
-              "lastPrice": 0.42,
-              "bid": 0.55,
-              "ask": 0.69,
-              "volume": 628,
-              "openInterest": 973,
-              "inTheMoney": false
-            },
-            {
-              "strike": 266,
-              "lastPrice": 0.31,
-              "bid": 0.36,
-              "ask": 0.45,
-              "volume": 218,
-              "openInterest": 189,
-              "inTheMoney": false
-            },
-            {
-              "strike": 267,
-              "lastPrice": 0.18,
-              "bid": 0.24,
-              "ask": 0.31,
-              "volume": 210,
-              "openInterest": 450,
-              "inTheMoney": false
-            },
-            {
-              "strike": 268,
-              "lastPrice": 0.16,
-              "bid": 0.08,
-              "ask": 0.25,
-              "volume": 384,
-              "openInterest": 663,
-              "inTheMoney": false
-            },
-            {
-              "strike": 269,
-              "lastPrice": 0.13,
-              "bid": 0.1,
-              "ask": 0.15,
-              "volume": 117,
-              "openInterest": 624,
-              "inTheMoney": false
-            },
-            {
-              "strike": 270,
-              "lastPrice": 0.09,
-              "bid": 0.09,
-              "ask": 0.12,
-              "volume": 62,
-              "openInterest": 511,
-              "inTheMoney": false
-            },
-            {
-              "strike": 271,
-              "lastPrice": 0.05,
-              "bid": 0.05,
-              "ask": 0.09,
-              "volume": 9,
-              "openInterest": 309,
-              "inTheMoney": false
-            }
-          ],
-          "puts": [
-            {
-              "strike": 245,
-              "lastPrice": 0.17,
-              "bid": 0.06,
-              "ask": 0.14,
-              "volume": 152,
-              "openInterest": 861,
-              "inTheMoney": false
-            },
-            {
-              "strike": 246,
-              "lastPrice": null,
-              "bid": 0.07,
-              "ask": 0.16,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": false
-            },
-            {
-              "strike": 247,
-              "lastPrice": null,
-              "bid": 0.02,
-              "ask": 0.17,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": false
-            },
-            {
-              "strike": 247.5,
-              "lastPrice": 0.26,
-              "bid": 0.1,
-              "ask": 0.15,
-              "volume": 40,
-              "openInterest": 437,
-              "inTheMoney": false
-            },
-            {
-              "strike": 248,
-              "lastPrice": null,
-              "bid": 0.03,
-              "ask": 0.2,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": false
-            },
-            {
-              "strike": 249,
-              "lastPrice": null,
-              "bid": 0.05,
-              "ask": 0.23,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": false
-            },
-            {
-              "strike": 250,
-              "lastPrice": 0.38,
-              "bid": 0.17,
-              "ask": 0.23,
-              "volume": 359,
-              "openInterest": 8702,
-              "inTheMoney": false
-            },
-            {
-              "strike": 251,
-              "lastPrice": 0.47,
-              "bid": 0.12,
-              "ask": 0.32,
-              "volume": 1226,
-              "openInterest": 1231,
-              "inTheMoney": false
-            },
-            {
-              "strike": 252,
-              "lastPrice": 0.66,
-              "bid": 0.17,
-              "ask": 0.38,
-              "volume": 208,
-              "openInterest": 781,
-              "inTheMoney": false
-            },
-            {
-              "strike": 253,
-              "lastPrice": 0.71,
-              "bid": 0.25,
-              "ask": 0.47,
-              "volume": 168,
-              "openInterest": 179,
-              "inTheMoney": false
-            },
-            {
-              "strike": 254,
-              "lastPrice": 0.81,
-              "bid": 0.35,
-              "ask": 0.58,
-              "volume": 130,
-              "openInterest": 201,
-              "inTheMoney": false
-            },
-            {
-              "strike": 255,
-              "lastPrice": 1.28,
-              "bid": 0.54,
-              "ask": 0.72,
-              "volume": 647,
-              "openInterest": 618,
-              "inTheMoney": false
-            },
-            {
-              "strike": 256,
-              "lastPrice": 1.42,
-              "bid": 0.68,
-              "ask": 0.89,
-              "volume": 603,
-              "openInterest": 827,
-              "inTheMoney": false
-            },
-            {
-              "strike": 257,
-              "lastPrice": 1.74,
-              "bid": 0.9,
-              "ask": 1.1,
-              "volume": 355,
-              "openInterest": 490,
-              "inTheMoney": false
-            },
-            {
-              "strike": 258,
-              "lastPrice": 2.1,
-              "bid": 1.16,
-              "ask": 1.37,
-              "volume": 213,
-              "openInterest": 434,
-              "inTheMoney": false
-            },
-            {
-              "strike": 259,
-              "lastPrice": 2.56,
-              "bid": 1.49,
-              "ask": 1.69,
-              "volume": 137,
-              "openInterest": 235,
-              "inTheMoney": true
-            },
-            {
-              "strike": 260,
-              "lastPrice": 3.16,
-              "bid": 1.87,
-              "ask": 2.07,
-              "volume": 238,
-              "openInterest": 3341,
-              "inTheMoney": true
-            },
-            {
-              "strike": 261,
-              "lastPrice": 3.45,
-              "bid": 2.25,
-              "ask": 2.52,
-              "volume": 41,
-              "openInterest": 170,
-              "inTheMoney": true
-            },
-            {
-              "strike": 262,
-              "lastPrice": 4.3,
-              "bid": 2.78,
-              "ask": 3.04,
-              "volume": 19,
-              "openInterest": 1076,
-              "inTheMoney": true
-            },
-            {
-              "strike": 263,
-              "lastPrice": 5.3,
-              "bid": 3.35,
-              "ask": 3.63,
-              "volume": 8,
-              "openInterest": 353,
-              "inTheMoney": true
-            },
-            {
-              "strike": 264,
-              "lastPrice": 5.54,
-              "bid": 3.71,
-              "ask": 4.71,
-              "volume": 20,
-              "openInterest": 115,
-              "inTheMoney": true
-            },
-            {
-              "strike": 265,
-              "lastPrice": 8.87,
-              "bid": 4.4,
-              "ask": 5.5,
-              "volume": 1,
-              "openInterest": 444,
-              "inTheMoney": true
-            },
-            {
-              "strike": 266,
-              "lastPrice": 9.95,
-              "bid": 5.14,
-              "ask": 6.39,
-              "volume": 3,
-              "openInterest": 168,
-              "inTheMoney": true
-            },
-            {
-              "strike": 267,
-              "lastPrice": 9.3,
-              "bid": 6,
-              "ask": 7.28,
-              "volume": 1,
-              "openInterest": 88,
-              "inTheMoney": true
-            },
-            {
-              "strike": 268,
-              "lastPrice": 12.51,
-              "bid": 6.9,
-              "ask": 8.23,
-              "volume": 2,
-              "openInterest": 135,
-              "inTheMoney": true
-            },
-            {
-              "strike": 269,
-              "lastPrice": 11.61,
-              "bid": 7.85,
-              "ask": 9.19,
-              "volume": 1,
-              "openInterest": 45,
-              "inTheMoney": true
-            },
-            {
-              "strike": 270,
-              "lastPrice": 11.24,
-              "bid": 8.83,
-              "ask": 10.17,
-              "volume": 19,
-              "openInterest": 156,
-              "inTheMoney": true
-            },
-            {
-              "strike": 271,
-              "lastPrice": 10.75,
-              "bid": 9.82,
-              "ask": 11.14,
-              "volume": null,
-              "openInterest": null,
-              "inTheMoney": true
-            }
-          ]
-        }
-      ]
+      "model": {
+        "asOf": "2026-12-18",
+        "spot": 266.81,
+        "vol": 0.2206,
+        "rate": 0,
+        "dividendYield": 0,
+        "method": "Black-Scholes",
+        "scenarios": [
+          {
+            "days": 7,
+            "rows": [
+              {
+                "strike": 240,
+                "call": 26.8105,
+                "put": 0.0005
+              },
+              {
+                "strike": 245,
+                "call": 21.8161,
+                "put": 0.0061
+              },
+              {
+                "strike": 251,
+                "call": 15.8772,
+                "put": 0.0672
+              },
+              {
+                "strike": 256,
+                "call": 11.1338,
+                "put": 0.3238
+              },
+              {
+                "strike": 261,
+                "call": 6.922,
+                "put": 1.112
+              },
+              {
+                "strike": 267,
+                "call": 3.1587,
+                "put": 3.3487
+              },
+              {
+                "strike": 272,
+                "call": 1.3202,
+                "put": 6.5102
+              },
+              {
+                "strike": 277,
+                "call": 0.4408,
+                "put": 10.6308
+              },
+              {
+                "strike": 283,
+                "call": 0.0862,
+                "put": 16.2762
+              },
+              {
+                "strike": 288,
+                "call": 0.0169,
+                "put": 21.2069
+              },
+              {
+                "strike": 293,
+                "call": 0.0026,
+                "put": 26.1926
+              }
+            ]
+          },
+          {
+            "days": 30,
+            "rows": [
+              {
+                "strike": 240,
+                "call": 27.1213,
+                "put": 0.3113
+              },
+              {
+                "strike": 245,
+                "call": 22.4734,
+                "put": 0.6634
+              },
+              {
+                "strike": 251,
+                "call": 17.2642,
+                "put": 1.4542
+              },
+              {
+                "strike": 256,
+                "call": 13.3606,
+                "put": 2.5506
+              },
+              {
+                "strike": 261,
+                "call": 9.9616,
+                "put": 4.1516
+              },
+              {
+                "strike": 267,
+                "call": 6.6385,
+                "put": 6.8285
+              },
+              {
+                "strike": 272,
+                "call": 4.5139,
+                "put": 9.7039
+              },
+              {
+                "strike": 277,
+                "call": 2.9341,
+                "put": 13.1241
+              },
+              {
+                "strike": 283,
+                "call": 1.6464,
+                "put": 17.8364
+              },
+              {
+                "strike": 288,
+                "call": 0.9664,
+                "put": 22.1564
+              },
+              {
+                "strike": 293,
+                "call": 0.5415,
+                "put": 26.7315
+              }
+            ]
+          },
+          {
+            "days": 90,
+            "rows": [
+              {
+                "strike": 240,
+                "call": 29.2672,
+                "put": 2.4572
+              },
+              {
+                "strike": 245,
+                "call": 25.303,
+                "put": 3.493
+              },
+              {
+                "strike": 251,
+                "call": 20.9254,
+                "put": 5.1154
+              },
+              {
+                "strike": 256,
+                "call": 17.6263,
+                "put": 6.8163
+              },
+              {
+                "strike": 261,
+                "call": 14.6639,
+                "put": 8.8539
+              },
+              {
+                "strike": 267,
+                "call": 11.5634,
+                "put": 11.7534
+              },
+              {
+                "strike": 272,
+                "call": 9.3537,
+                "put": 14.5437
+              },
+              {
+                "strike": 277,
+                "call": 7.4693,
+                "put": 17.6593
+              },
+              {
+                "strike": 283,
+                "call": 5.606,
+                "put": 21.796
+              },
+              {
+                "strike": 288,
+                "call": 4.3521,
+                "put": 25.5421
+              },
+              {
+                "strike": 293,
+                "call": 3.3362,
+                "put": 29.5262
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

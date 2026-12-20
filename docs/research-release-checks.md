@@ -66,3 +66,11 @@ git diff --stat
 ```
 
 The six group names match the workflow filenames without the extension. The Tracker market refresh may also supply a separate fallback bumble-feed artifact. Select that group only once. The collector calls GET endpoints, verifies provenance, expiry, archive digest, revision, paths, payload checksums and date regressions, then writes only selected files locally. Inspect the diff, provider rights and source dates. Run the full gate, submit one reviewed PR and follow the same approved publication path. No new write token or privileged bot exception is needed. If unchanged, skip the PR.
+
+### Analysis and Tracker dates
+
+The last completed SPY session anchors the 760-calendar-day Analysis window. The build checks paired returns independently. A repeat for the same session must agree apart from generation time. Review any vendor revision or method change separately and document the reason for the change before accepting it.
+
+After collecting a new Analysis snapshot, run `node scripts/update-market-data.mjs --model-only` before the local quality checks. This offline command updates the three examples from the reviewed closing prices and volatilities. It retains previously verified quotes only while their source timestamps and contracts pass the same checks. The full market workflow also tries the providers and refreshes macro data. Check the per-fund warnings. A successful computation can contain zero market quotes.
+
+The options file records its build time in `updatedAt`. Its `asof` field gives the Analysis input date. Each optional quote has a separate source timestamp. A download, underlying price or last trade does not establish when bid and ask prices were quoted. If the provider omits an unambiguous timestamp or expiration, use the model. Only future calendar dates and paired, uncrossed bids and asks from the last 36 hours qualify. Review data rights before enabling additional sources.

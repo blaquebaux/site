@@ -60,6 +60,8 @@ h2{font-size:30px;letter-spacing:.06em;font-weight:400;margin:0 0 6px}
 .intel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.intel-card{border:1px solid var(--line);background:var(--panel);padding:18px}.intel-card h3{font-size:16px;font-weight:500;margin:8px 0}.intel-card p{font-size:12px;line-height:1.55;color:var(--muted);margin:0}.fixture-banner{border:1px solid var(--red);color:var(--red);font:10px "IBM Plex Mono";letter-spacing:.12em;padding:10px 12px;margin:16px 0}.network-list{display:grid;gap:8px;margin-top:14px}.network-edge{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;border-top:1px solid var(--line);padding-top:8px;font:10px/1.5 "IBM Plex Mono"}.network-edge .arrow{color:var(--gold)}.consequence{border-left:2px solid var(--line);padding:8px 12px;margin-top:8px;font-size:12px;line-height:1.5}.consequence.pos{border-color:var(--green)}.consequence.neg{border-color:var(--red)}.meta-line{color:var(--muted);font:9px/1.6 "IBM Plex Mono";margin-top:6px}.product-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.product-links a{border:1px solid var(--line);padding:8px 10px;color:var(--gold);font:9px "IBM Plex Mono";letter-spacing:.08em;text-transform:uppercase}.coverage-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:14px}.coverage-cell{background:var(--panel);padding:14px}.coverage-cell b{display:block;font:500 18px "IBM Plex Mono"}.coverage-cell span{display:block;color:var(--muted);font-size:10px;line-height:1.45;margin-top:5px}.disclosure-state{display:inline-block;padding:3px 6px;border:1px solid var(--gold);color:var(--gold);font:8px "IBM Plex Mono";letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
 .coverage-roster{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:14px}.coverage-row{display:grid;grid-template-columns:72px 1fr;gap:12px;border:1px solid var(--line);background:var(--panel);padding:12px}.coverage-row b{font:500 13px "IBM Plex Mono"}.coverage-row span{font:9px/1.5 "IBM Plex Mono";color:var(--muted)}.coverage-row.reviewed{border-color:var(--green)}.coverage-row.reviewed span{color:var(--green)}
 .regime{display:inline-block;font:9px "IBM Plex Mono";letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border:1px solid var(--line);border-radius:3px;margin-top:10px}
+.snapshot-note{margin:12px 0;color:var(--deep);font:14px/1.6 "Space Grotesk",sans-serif;max-width:80ch;overflow-wrap:anywhere}
+.snapshot-note summary,.snapshot-note b{color:var(--gold)}.snapshot-note summary{cursor:pointer}
 .note{margin-top:22px;color:#62596a;font:8px/1.7 "IBM Plex Mono";letter-spacing:.08em;text-transform:uppercase}.note a{color:var(--gold)}
 footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;color:#62586a;font:8px "IBM Plex Mono";letter-spacing:.13em;text-transform:uppercase}
 @media(max-width:760px){.shell{width:min(100% - 28px,1480px)}.hero{padding:82px 0 48px}.hero:after{right:-390px}.strip,.intel-grid,.coverage-grid{grid-template-columns:1fr 1fr}.bar{grid-template-columns:74px 1fr 36px}.network-edge{grid-template-columns:1fr}.network-edge .arrow{transform:rotate(90deg);width:max-content}.foot{display:block;line-height:2.1}}
@@ -82,6 +84,11 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;
 
 <section class="panel" id="holdings" style="scroll-margin-top:80px"><div class="shell">
 <div class="micro">Your holdings</div>
+<p id="coverageNote" class="snapshot-note"></p>
+<details class="snapshot-note"><summary>How these prices and estimates are calculated</summary>
+<p>Prices are closing values for the date above. Stocks and ETFs use adjusted closes. Crypto uses daily closes on the same calendar dates, so its closing time can differ. An indicative spot price seen elsewhere can move after the snapshot.</p>
+<p>Beta measures how much a holding tended to move when SPY moved 1%. A beta of 1.2 means about 1.2% in the same direction on average. We compare at least 60 pairs of returns over roughly two years. We skip missing observations, so a shorter history can make an estimate less reliable.</p>
+<p>Returns compare closes 21, 63 and 252 trading sessions apart. Volatility uses the last 63 daily returns, scaled to a year. A missing or short history can leave a measure unavailable (n/a). A portfolio skew tag requires a research classification for every holding. An unclassified holding could still carry substantial risk.</p></details>
 <div style="margin-top:12px"><textarea id="tickers" aria-label="Portfolio tickers" placeholder="Enter tickers: equities, ETFs, crypto. e.g.  AAPL NVDA QQQ TLT GLD BTC"></textarea></div>
 <div class="row">
   <select id="goal" aria-label="Portfolio goal">
@@ -99,7 +106,7 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;
     <b data-ex="VNQ GLD TLT USMV MUB VIXM">a defensive portfolio</b>
   </span>
 </div>
-<div style="margin:16px 0;display:flex;align-items:center;flex-wrap:wrap;gap:12px"><button type="button" id="researchExport" disabled style="border:1px solid #a68957;border-radius:4px;padding:10px 14px;color:#ebd5a0;background:#142123;cursor:pointer;font:500 14px system-ui" data-help="Run Analysis first. Open the local file in BLOCK or Research Replay to test equal-weight SPY beta. Includes holding names and dated estimates.">Export market exposure ↓</button><span style="max-width:640px;font:13px/1.55 system-ui" id="researchStatus" role="status">Run Analysis first. Open the local file in BLOCK or Research Replay to test equal-weight SPY beta. Includes holding names and dated estimates.</span></div>
+<div style="margin:16px 0;display:flex;align-items:center;flex-wrap:wrap;gap:12px"><button type="button" id="researchExport" disabled style="border:1px solid #a68957;border-radius:4px;padding:10px 14px;color:#ebd5a0;background:#142123;cursor:pointer;font:500 14px system-ui" data-help="Open the local file in BLOCK or Research Replay to test equal-weight SPY beta. Includes holding names and dated estimates.">Export market exposure ↓</button><span style="max-width:640px;font:13px/1.55 system-ui" id="researchStatus" role="status">Run Analysis first. Open the local file in BLOCK or Research Replay to test equal-weight SPY beta. Includes holding names and dated estimates.</span></div>
 <script src="/assets/quant/export-research.js"></script>
 </div></section>
 
@@ -134,13 +141,6 @@ const MANDATES={
 };
 const cos=(a,b)=>{let d=0,na=0,nb=0;for(const k in a){d+=(a[k]||0)*(b[k]||0);na+=(a[k]||0)**2;}for(const k in b)nb+=(b[k]||0)**2;return (na>0&&nb>0)?d/Math.sqrt(na*nb):0;};
 
-async function indicativeCrypto(){
- const map={BTC:"BTC-USD",ETH:"ETH-USD",SOL:"SOL-USD"};
- await Promise.all(Object.entries(map).map(async([t,p])=>{
-  try{const r=await fetch("https://api.coinbase.com/v2/prices/"+p+"/spot");const j=await r.json();
-   const px=parseFloat(j.data.amount); if(px&&DATA.stats[t]){DATA.stats[t].px=px;DATA.stats[t].indicative=true;}}catch(e){}
- }));
-}
 function regimeTag(m){const map={2:["risk-on","good"],1:["lean risk-on","good"],0:["neutral",""],[-1]:["lean risk-off","red"],[-2]:["risk-off","red"]};
  const [l,c]=map[m]||["neutral",""];return `<span class="regime" ${c?'style="color:var(--'+c+');border-color:var(--'+c+')"':''}>Market regime: ${l}</span>`;}
 
@@ -153,7 +153,7 @@ function analyze(tks,goalKey){
  const known=[],unknown=[];
  tks.forEach(t=>{const s=DATA.stats[t],m=DATA.meta[t]; (s&&m)?known.push([t,s,m]):unknown.push(t);});
  if(!known.length) return {err:"No priced ticker was recognized in the current snapshot. Active SEC-mapped US equities enter automatically when the market feed has sufficient price history; ETFs, foreign listings, OTC securities and crypto have separate coverage limits.",unknown};
- const fxv=t=>{const o={};DATA.factors.forEach(f=>o[f]=(DATA.stats[t].fx||{})[f]||0);return o;};
+ const fxv=t=>DATA.stats[t].fx;
  // portfolio avg exposure
  const pv={};DATA.factors.forEach(f=>pv[f]=known.reduce((a,[t])=>a+fxv(t)[f],0)/known.length);
  const shares=DATA.factors.map(f=>[f,pv[f]]).filter(x=>Math.abs(x[1])>0.05).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1]));
@@ -161,14 +161,15 @@ function analyze(tks,goalKey){
  const V=known.map(([t])=>fxv(t));let s=0;for(let i=0;i<V.length;i++)for(let j=0;j<V.length;j++)s+=Math.max(0,cos(V[i],V[j]));
  const eff=s>0?(V.length*V.length)/s:1;
  // skew from meta tags
- const sk=known.reduce((a,[,,m])=>a+m.skew,0)/known.length;
+ const tagged=known.filter(([,,m])=>m.classification_state==="curated");
+ const sk=tagged.length===known.length?tagged.reduce((a,[,,m])=>a+m.skew,0)/tagged.length:null;
  const M=MANDATES[goalKey];const fit=cos(pv,M.t);
  // gaps + suggestions
  const mtot=Object.values(M.t).reduce((a,b)=>a+b,0);const gaps=[];
  for(const f in M.t){const want=M.t[f]/mtot; if(want>0.12 && (pv[f]||0) < want*0.6) gaps.push(f);}
  const CANON={MKT:"SPY",RATES:"TLT",CREDIT:"LQD",COMMOD:"DBC",GOLD:"GLD",MOM:"MTUM",VALUE:"VLUE",LOWVOL:"USMV",REALEST:"VNQ",INTL:"EFA",EM:"VWO",CRYPTO:"IBIT",VOL:"VIXM"};
  const used=new Set();
- const suggFor=f=>{const t=CANON[f]; if(!t||tks.includes(t)||used.has(t)||!DATA.meta[t])return null; used.add(t); return [t,DATA.meta[t]];};
+ const suggFor=f=>{const t=CANON[f]; if(!t||tks.includes(t)||used.has(t)||!DATA.stats[t]||!DATA.meta[t])return null; used.add(t); return [t,DATA.meta[t]];};
  const sugg=gaps.map(f=>[f,suggFor(f)]).filter(x=>x[1]);
  return {known,unknown,shares,eff,sk,M,fit,gaps,sugg};
 }
@@ -176,57 +177,70 @@ function analyze(tks,goalKey){
 function registerExposure(make){
  document.dispatchEvent(new CustomEvent('research-ready',{detail:make}));
 }
-document.getElementById('tickers').addEventListener('input',()=>registerExposure(null));
+function invalidateResults(){
+ registerExposure(null);
+ document.getElementById("out").style.display="none";
+}
+document.getElementById('tickers').addEventListener('input',invalidateResults);
+document.getElementById('goal').addEventListener('change',invalidateResults);
 function render(r){
  const records=(r.known||[]).map(([ticker,s])=>({ticker,beta:s.betaSPY}));
  const valid=records.length&&records.length<=500&&!r.unknown.length&&records.every(v=>Number.isFinite(v.beta))&&new Set(records.map(r=>r.ticker)).size===records.length;
  registerExposure(valid?()=>({from:'Analysis',units:'equal-weight SPY beta',asOf:DATA.asof,label:'Recognized holdings',records}):null);
 
  const out=document.querySelector("#out"),sh=out.querySelector(".shell");out.style.display="block";
- if(r.err){sh.innerHTML=`<div class="card"><div class="why">${r.err}</div></div>`;out.scrollIntoView({behavior:"smooth"});return;}
- let h=`<div class="micro">Strategy, exposure, performance and signal by ticker</div><p class="note">Strategy links show which studies relate to a holding. Some ideas are still proposals. Others failed their original test. Open a study to check its status and what the researchers found.</p>`;
+ const excluded=r.unknown.map(t=>{
+  const last=DATA.excluded?.[t]||DATA.stats[t]?.asof;
+  if(t==="PUTW")return "PUTW (now WTPI, check your holding before entering the new symbol)";
+  if(last&&last<DATA.asof)return t+" (last close "+last+")";
+  return t+(last?" (insufficient paired history or incomplete data)":" (no coverage for this symbol)");
+ });
+ const warning=excluded.length?`<p class="snapshot-note" role="status"><b>Excluded from this analysis</b> · ${excluded.join(", ")}. Only holdings with usable data through ${DATA.asof} count toward the results. Remove or correct excluded symbols to export.</p>`:"";
+ if(r.err){sh.innerHTML=warning+`<div class="card"><div class="why">${r.err}</div></div>`;out.scrollIntoView({behavior:"smooth"});return;}
+ let h=warning+`<div class="micro">Strategy, exposure, performance and signal by ticker</div><p class="note">Strategy links show which studies relate to a holding. Some ideas are still proposals. Others failed their original test. Open a study to check its status and what the researchers found.</p>`;
  r.known.forEach(([t,s,m])=>{
   const fx=Object.entries(s.fx||{}).filter(([,v])=>Math.abs(v)>0.08).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,5);
-  const sc=m.skew>0?["convex / positive skew","g"]:m.skew<0?["negative skew / crash-correlated","r"]:["neutral skew",""];
-  const tr=["weak","soft","flat","firm","strong"][s.trend+2]||"flat";
-  const mo=["weak","soft","flat","firm","strong"][s.mom+2]||"flat";
+  const sc=m.classification_state!=="curated"?["skew unclassified",""]:m.skew>0?["convex / positive skew","g"]:m.skew<0?["negative skew / crash-correlated","r"]:["neutral skew",""];
+  const tr=s.trend==null?"n/a":["weak","soft","flat","firm","strong"][s.trend+2]||"flat";
+  const mo=s.mom==null?"n/a":["weak","soft","flat","firm","strong"][s.mom+2]||"flat";
   const filingReady=PUBLIC_NETWORK&&PUBLIC_NETWORK.entities[t];
   const filingLabel=filingReady?(filingReady.review_state==='structured_only'?'XBRL available':'reviewed'):(m.cik?'mapped / filing pending':'not yet available');
-  h+=`<div class="card"><div class="tk"><b>${t}${s.indicative?' <span style="color:var(--green);font-size:9px">&bull; indicative spot</span>':''}</b><span class="cls">${m.n} &middot; ${m.cls} &middot; ${m.sector}</span></div>
+  h+=`<div class="card"><div class="tk"><b>${t}</b><span class="cls">${m.n} &middot; ${m.cls} &middot; ${m.sector}</span></div>
    <div class="sleeve">STRATEGY GROUP: ${slv(m.sleeve)}</div>
    <div class="stats">
      <span class="pill ${filingReady?'g':''}">SEC coverage <b>${filingLabel}</b></span>
-     <span class="pill">px <b>${s.px!=null?s.px:"n/a"}</b></span>
-     <span class="pill ${s.betaSPY>=1.2?'r':''}">mkt beta <b>${s.betaSPY}x</b></span>
-     <span class="pill ${s.r1y>=0?'g':'r'}">1y <b>${pct(s.r1y)}</b></span>
+     <span class="pill">close <b>${s.px!=null?s.px.toLocaleString("en-US",{useGrouping:false,minimumFractionDigits:2,maximumFractionDigits:6}):"n/a"}</b></span>
+     <span class="pill ${s.betaSPY>=1.2?'r':''}">SPY beta <b>${s.betaSPY}x</b></span>
+     <span class="pill">paired returns <b>${s.pairs??"n/a"}</b></span>
+     <span class="pill ${s.r1y==null?'':s.r1y>=0?'g':'r'}">1y <b>${pct(s.r1y)}</b></span>
      <span class="pill">3m <b>${pct(s.r3m)}</b></span>
      <span class="pill">vol <b>${s.vol!=null?(s.vol*100).toFixed(0)+'%':'n/a'}</b></span>
      <span class="pill ${s.dd52<=-0.2?'r':''}">from 52w hi <b>${pct(s.dd52)}</b></span>
-     <span class="pill">RSI <b>${s.rsi}</b></span>
+     <span class="pill">RSI <b>${s.rsi??"n/a"}</b></span>
      <span class="pill ${s.trend>0?'g':s.trend<0?'r':''}">trend <b>${tr}</b></span>
      <span class="pill ${s.mom>0?'g':s.mom<0?'r':''}">momentum <b>${mo}</b></span>
    </div>
    <div class="bars">${fx.map(([f,v])=>barSigned(FNAME[f]||f,v)).join("")}</div>
    <div class="why"><span class="pill ${sc[1]}">${sc[0]}</span> &nbsp;${m.risk}.</div></div>`;
  });
- if(r.unknown.length) h+=`<div class="note">Not priced in the current snapshot (ignored): ${r.unknown.join(", ")}. This can mean insufficient history, an unsupported listing type, a ticker change, or a temporary provider gap.</div>`;
 
  const conc=r.shares[0]||["MKT",0];
  h+=`<div class="micro" style="margin-top:38px">Portfolio: diversification, skew, mandate fit</div>
-  <h2>${r.known.length} holdings &middot; ${r.eff.toFixed(1)} effective bets</h2>
+  <h2>${r.known.length} ${r.known.length===1?"holding":"holdings"} &middot; ${r.eff.toFixed(1)} effective ${r.eff.toFixed(1)==="1.0"?"bet":"bets"}</h2>
   <div class="strip">
    <div class="tile"><b class="${r.eff<2?'red':r.eff>=3?'good':''}">${r.eff.toFixed(1)}</b><span>effective bets (of ${r.known.length} names)</span></div>
    <div class="tile"><b class="${Math.abs(conc[1])>0.6?'red':''}">${conc[1]>=0?'+':''}${conc[1].toFixed(2)}</b><span>exposure to ${FNAME[conc[0]]||conc[0]}, the top factor</span></div>
-   <div class="tile"><b class="${r.sk>0.25?'good':r.sk<-0.25?'red':''}">${r.sk>0?'+':''}${r.sk.toFixed(2)}</b><span>book skew tag</span></div>
+   <div class="tile"><b class="${r.sk>0.25?'good':r.sk<-0.25?'red':''}">${r.sk>0?'+':''}${r.sk==null?"n/a":r.sk.toFixed(2)}</b><span>${r.sk==null?"skew classification incomplete":"book skew tag"}</span></div>
    <div class="tile"><b class="${r.fit>0.6?'good':r.fit<0.35?'red':''}">${(r.fit*100).toFixed(0)}%</b><span>fit to ${r.M.name}</span></div>
   </div>
   <details open class="bb-reading"><summary>What do these scores mean?</summary><div class="bb-columns"><div><strong>Effective bets</strong>Each recognized ticker has equal weight. Similar holdings can move together, so owning ${r.known.length} ${r.known.length===1?"name":"names"} gives about ${r.eff.toFixed(1)} distinct ${r.eff.toFixed(1)==="1.0"?"bet":"bets"} by this measure.${r.unknown.length?" Missing tickers are excluded.":""}</div><div><strong>Read the bars</strong>A factor is a shared influence such as interest rates. Right means the holdings tended to move with it, left means against it. A longer bar means a stronger average relationship.</div><div class="bb-risk"><strong>Watch for</strong>The ${(r.fit*100).toFixed(0)}% fit measures similarity to the goal. It gives no odds of success. The skew tag summarizes whether unusually large moves tend toward gains or losses. Relationships can change.</div></div></details>
   <div class="card"><div class="micro">Aggregate factor exposure (correlation)</div><div class="bars" style="margin-top:12px">${r.shares.slice(0,8).map(([f,v])=>barSigned(FNAME[f]||f,v)).join("")}</div></div>`;
 
  h+=`<div class="gap"><b>Goal: ${r.M.name}.</b> This book fits it <b>${(r.fit*100).toFixed(0)}%</b>. `;
- if(r.eff<2) h+=`It is concentrated (${r.eff.toFixed(1)} effective bets): most names load the same factor, so it is closer to one bet than ${r.known.length}. `;
- if(r.M.wantPos && r.sk<0) h+=`The mandate wants a positive-skew book but yours is negative-skew: it will bleed in the tail you are trying to protect. `;
- if(r.M.wantNeg && r.sk>0) h+=`This mandate earns carry by selling convexity (negative skew); your defensively-skewed book will under-earn the income. `;
+ if(r.known.length===1) h+=`One holding gives you a single source of exposure. `;
+ else if(r.eff<2) h+=`It is concentrated (${r.eff.toFixed(1)} effective bets): most names load the same factor, so it is closer to one bet than ${r.known.length}. `;
+ if(r.M.wantPos && r.sk<0) h+=`The negative skew tag suggests exposure to occasional large losses, which could work against your protection goal. `;
+ if(r.M.wantNeg && r.sk>0) h+=`Your holdings have a positive skew tag. This differs from an income strategy that collects premiums and carries the risk of occasional large losses. `;
  h+=`The matching capstone is <a href="/corpus/#research-${r.M.cap}" style="color:var(--gold)">${r.M.cap}</a>.</div>`;
 
  if(r.sugg.length) h+=`<div class="gap"><b>Examples of holdings with exposure to factors missing from this portfolio</b><br>`+r.sugg.map(([f,[t,m]])=>`&bull; <b>${t}</b> (${m.n}) for ${FNAME[f]||f} exposure &rarr; sleeve ${slv(m.sleeve)}`).join("<br>")+`</div>`;
@@ -238,7 +252,7 @@ function render(r){
  const structured=requested.filter(x=>x.record&&x.record.review_state==='structured_only').length;
  h+=`<details open class="bb-reading"><summary>How to read the company links</summary><div class="bb-columns"><div><strong>Start with the filing</strong>Check the date and review status before relying on the names. Structured filings can provide numbers without identifying customers.</div><div><strong>Trace the arrows</strong>Follow each relationship in the direction shown. A withheld identity leaves a gap. A second step depends on the first link holding.</div><div class="bb-risk"><strong>Watch for</strong>A potential effect on a supplier or customer is a hypothesis. Check its conditions and source before drawing a conclusion.</div></div></details><div class="card"><div class="micro">Security intelligence / SEC filing coverage</div><h2>${available.length} of ${requested.length} holdings have prepared filing intelligence</h2><div class="why">${reviewed} filing record${reviewed===1?' is':'s are'} reviewed and ${structured} ${structured===1?'has':'have'} an automated SEC XBRL snapshot. SEC identity mapping does not imply that narrative disclosures or economic relationships have been reviewed.</div><div class="coverage-roster">${requested.map(x=>`<div class="coverage-row ${x.record?'reviewed':''}"><b>${x.ticker}</b><span>${x.record?(x.record.review_state==='structured_only'?`${x.record.source_form} XBRL snapshot &middot; period ${x.record.source_period} &middot; relationships not reviewed`:`${x.record.source_form} reviewed &middot; period ${x.record.source_period}`):x.cik?`SEC mapped &middot; <a href="https://www.sec.gov/edgar/browse/?CIK=${x.cik}&owner=exclude" target="_blank" rel="noopener">open issuer filings ↗</a> &middot; intelligence preparation pending`:'SEC intelligence not yet available'}</span></div>`).join("")}</div></div>`;
  if(available.length) h+=available.map(t=>renderPublicNetwork(PUBLIC_NETWORK.entities[t])).join("");
- h+=`<div class="note">Factor exposures are estimated trailing correlations and betas from daily data to <b style="color:var(--gold)">${DATA.asof}</b> (crypto spot is indicative where shown); the estimates of independent positions and skew are illustrative. The rules come from the BLAQUE BAUX research catalog. Research only. Not investment advice. See the <a href="/corpus/">corpus</a> for each sleeve's evidence and the <a href="/capstone/">capstones</a> for the mandate books.</div>`;
+ h+=`<div class="note">Factor exposures are estimated trailing correlations and betas from daily data to <b style="color:var(--gold)">${DATA.asof}</b> using only returns with both closing prices on consecutive SPY sessions. The estimates of independent positions and skew are illustrative. The rules come from the BLAQUE BAUX research catalog. Research only. Not investment advice. See the <a href="/corpus/">corpus</a> for each sleeve's evidence and the <a href="/capstone/">capstones</a> for the mandate books.</div>`;
  sh.innerHTML=h;out.scrollIntoView({behavior:"smooth"});
 }
 
@@ -254,16 +268,27 @@ function renderPublicNetwork(e){
 }
 
 function go(){if(!DATA){return;}const tks=document.querySelector("#tickers").value.toUpperCase().split(/[^A-Z0-9.-]+/).filter(Boolean).map(t=>t.replace(/-/g,"."));
- render(analyze(tks,document.querySelector("#goal").value));}
+ render(analyze([...new Set(tks)],document.querySelector("#goal").value));}
 
 document.querySelector("#run").addEventListener("click",go);
 document.querySelector("#run-aapl").addEventListener("click",()=>{document.querySelector("#tickers").value="AAPL";go();});
 document.querySelectorAll("[data-ex]").forEach(b=>b.addEventListener("click",()=>{document.querySelector("#tickers").value=b.dataset.ex;go();}));
 
-fetch("data.json"+location.search).then(r=>r.json()).then(async d=>{DATA=d;
+fetch("data.json"+location.search).then(r=>r.json()).then(d=>{
+ if(!d.stats||!d.excluded||!(Date.parse(d.asof)<=Date.now())||d.method!=="paired-sessions-v1")throw Error("Unrecognized market snapshot");
+ for(const [t,row] of Object.entries(d.stats)){
+  if(row.asof!==d.asof || !(row.pairs>=60) || !(row.px>0) || !d.meta[t] ||
+     !Number.isFinite(row.betaSPY) || !d.factors.every(f=>Number.isFinite(row.fx?.[f]))){
+   d.excluded[t]=row.asof;
+   delete d.stats[t];
+  }
+ }
+ DATA=d;
+ d.n=Object.keys(d.stats).length;
  const ageDays=Math.floor((Date.now()-Date.parse(d.asof+"T23:59:59Z"))/86400000),freshness=ageDays>3?`<b style="color:var(--red)">stale snapshot / ${ageDays} days old</b>`:"daily snapshot";
  document.querySelector("#asof").innerHTML=`Data as of <b>${d.asof}</b> &middot; ${freshness} &middot; ${d.n} priced instruments &middot; `+regimeTag(d.macro);
- try{await indicativeCrypto();}catch(e){}
+ const omitted=Object.values(d.excluded),older=omitted.filter(day=>day&&day<d.asof).length;
+ document.querySelector("#coverageNote").textContent=`Each ticker counts once. Across the full list, ${older} symbols had an older close and ${omitted.length-older} lacked enough usable data. Both groups are excluded.`;
 }).catch(e=>{document.querySelector("#asof").textContent="Data file unavailable; try again shortly.";});
 fetch("public-source-network.json"+location.search).then(r=>r.json()).then(d=>{PUBLIC_NETWORK=d;}).catch(()=>{PUBLIC_NETWORK=null;});
 </script>

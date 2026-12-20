@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Tracker | Simulated Portfolio Comparisons | BLAQUE BAUX</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Compare 14 simulated portfolios with stock market benchmarks over the same period. Explore market charts, economic indicators and indicative options quotes.">
+<meta name="description" content="Compare 14 simulated portfolios with stock market benchmarks over the same period. Explore market charts, economic indicators and options pricing examples and dated quotes when available.">
 <link rel="canonical" href="https://www.blaquebaux.com/tracker/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/navigation.css">
@@ -158,9 +158,12 @@ nav{position:sticky; top:0; z-index:30; background:rgba(223,234,221,.92); backdr
 .macro-stat .change.rise{color:#e8cb62}.macro-stat .change.fall{color:#8fc4d7}
 
 .option-controls{display:flex;align-items:end;gap:20px;margin-bottom:22px}.option-controls select{min-width:190px}.option-spot{margin-left:auto;text-align:right}.option-spot span{display:block;font:500 28px var(--mono);color:#f0f4f1}.option-spot small{display:block;margin-top:5px;color:#82978a;font:9px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.pricing-note{color:#cbd7cf;font-size:14px;line-height:1.6;max-width:94ch;margin:12px 0 22px;border-left:2px solid #e8cb62;padding-left:14px}
 .option-wrap{overflow:auto;border:1px solid #3a5544;max-height:620px}
 .option-table{width:100%;border-collapse:collapse;min-width:760px}
+.option-table.model{min-width:0;table-layout:fixed}.option-table.model th,.option-table.model td{text-align:center;padding:11px 3px;overflow-wrap:anywhere}.option-table.model th{color:#cedbd0}
 .option-table thead{position:sticky;top:0;z-index:2;background:#0c1a12}.option-table th{padding:11px 13px;border-right:1px solid #294334;border-bottom:1px solid #3a5544;color:#82978a;text-align:right;font:9px var(--mono);letter-spacing:.09em;text-transform:uppercase}.option-table th:first-child{text-align:left}.option-table td{padding:11px 13px;border-right:1px solid #21392c;border-bottom:1px solid #21392c;color:#bdcbc2;text-align:right;font:12px var(--mono)}
+.option-table.model thead th{color:#cddbd1;text-align:center;font-size:11px}
 .option-table .strike-head,.option-table .strike{background:#102219;color:#f1f5f2;text-align:center;font-weight:500}.option-table tr.atm td{background:rgba(232,203,98,.07)}.option-table tr.atm .strike{color:#e8cb62}.option-table td.itm{color:#69d3a0;background:rgba(105,211,160,.035)}
 
 .controls{display:flex; flex-wrap:wrap; gap:20px 30px; align-items:end; margin-bottom:30px}
@@ -301,11 +304,11 @@ footer{border-top:1px solid var(--line); padding:26px 0 40px}
     </div>
 
     <div class="terminal-panel" id="panel-options" role="tabpanel" aria-labelledby="tab-options" hidden>
-    <details open class="bb-reading"><summary>How to read an options chain</summary><div class="bb-columns"><div><strong>Start here</strong>Choose the expiry date first. Each row pairs a call, the right to buy, with a put, the right to sell, at the same strike price.</div><div><strong>Compare</strong>Bid is what a buyer offers. Ask is what a seller requests. A wider gap can make a round trip more expensive. Open interest counts outstanding contracts.</div><div class="bb-risk"><strong>Watch for</strong>Open interest gives no direction by itself. Missing or delayed prices may be unusable. Check contract size before translating a quote into dollars.</div></div></details>
-      <div class="data-panel-head"><div><p class="terminal-note">Instrument structure / routes to BLOCK</p><h3>Options chain</h3></div><a class="terminal-action" href="/block/">Open BLOCK →</a></div>
+    <details open class="bb-reading"><summary>How to read an options chain</summary><div class="bb-columns"><div><strong>Start here</strong>Choose a fund and a time to expiry. At each strike a call gives the holder the right to buy and a put gives the right to sell. Prices are in dollars per share.</div><div><strong>Compare</strong>The highlighted strike is closest to the fund price. As the strike rises, calls generally cost less and puts cost more. Compare the same strike across time periods to see what extra time can cost.</div><div class="bb-risk"><strong>Watch for</strong>Check the heading before reading the table. Model prices illustrate how options work. They cannot tell you what a buyer or seller will pay. Market quotes may also be delayed.</div></div></details>
+      <div class="data-panel-head"><div aria-live="polite"><p class="terminal-note">Options · USD per share</p><h3 id="optionTitle">Checking prices</h3></div><a class="terminal-action" href="/block/">Open BLOCK →</a></div>
       <div class="option-controls"><div class="ctl"><label for="optionSymbol">Underlying</label><select id="optionSymbol"></select></div><div class="ctl"><label for="optionExpiry">Expiration</label><select id="optionExpiry"></select></div><div class="option-spot"><span id="optionSpot">—</span><small id="optionSource">Loading snapshot</small></div></div>
-      <div class="option-wrap"><table class="option-table"><thead><tr><th colspan="3">Calls</th><th class="strike-head">Strike</th><th colspan="3">Puts</th></tr><tr><th>Bid</th><th>Ask</th><th>Open int.</th><th class="strike-head">Price</th><th>Bid</th><th>Ask</th><th>Open int.</th></tr></thead><tbody id="optionBody"></tbody></table></div>
-      <p class="terminal-note data-footnote">Nasdaq is queried first, with Yahoo Finance as fallback. Delayed, indicative, and incomplete values must not be used for execution or investment decisions.</p>
+      <p id="optionNote" class="pricing-note" aria-live="polite"></p>
+      <div class="option-wrap"><table class="option-table" aria-labelledby="optionTitle" aria-describedby="optionNote"><thead id="optionHead"></thead><tbody id="optionBody"></tbody></table></div>
     </div>
     <div class="terminal-panel-credit terminal-note" style="padding:0 30px 24px">Interaction model adapted from <a href="https://github.com/ErTasselli/OpenTerminal" target="_blank" rel="noopener">OpenTerminal ↗</a>, MIT licensed. Market context is informational and not execution-grade.</div>
   </div>
@@ -429,34 +432,90 @@ footer{border-top:1px solid var(--line); padding:26px 0 40px}
     }catch(error){status.textContent='FRED snapshot unavailable';stats.innerHTML='<div class="crypto-empty">Macro observations are temporarily unavailable.</div>';console.error('macro load failed',error);}
   }
 
-  let optionSnapshot=null;
-  const optionNumber=value=>value===null||value===undefined?'—':Number(value).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
-  const optionInteger=value=>value===null||value===undefined?'—':Number(value).toLocaleString('en-US');
-  function renderOptionExpiry(){
-    const symbol=document.getElementById('optionSymbol').value,chain=optionSnapshot.chains.find(item=>item.symbol===symbol),expirySelect=document.getElementById('optionExpiry');
-    expirySelect.textContent='';chain.expirations.forEach(function(expiry){const option=document.createElement('option');option.value=expiry.date;option.textContent=new Date(expiry.date+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});expirySelect.appendChild(option);});
-    renderOptions();
+  const symbolSelect=document.getElementById('optionSymbol'),expirySelect=document.getElementById('optionExpiry');
+  const optionBody=document.getElementById('optionBody'),optionHead=document.getElementById('optionHead');
+  const optionSource=document.getElementById('optionSource'),optionSpot=document.getElementById('optionSpot');
+  const optionNote=document.getElementById('optionNote'),optionTitle=document.getElementById('optionTitle');
+  const dollars=v=>'$'+v.toFixed(2);
+  const value=v=>v>0&&v<0.005?'<$0.01':dollars(v);
+  let chains=[],lastView='';
+  function freshExpirations(q){
+    const age=Date.now()-Date.parse(q?.asOf);
+    if(!q||!['Nasdaq','Yahoo Finance'].includes(q.source)||!(age>=0&&age<=36*3600000)||!/T.*(Z|[+-]\d\d:\d\d)$/.test(q.asOf)||
+       !Number.isFinite(q.underlyingPrice)||q.underlyingPrice<=0||!Array.isArray(q.expirations))return [];
+    const today=new Date().toISOString().slice(0,10);
+    const good=s=>s&&Number.isFinite(s.strike)&&s.strike>0&&Number.isFinite(s.bid)&&s.bid>=0&&Number.isFinite(s.ask)&&s.ask>0&&s.ask>=s.bid;
+    return q.expirations.filter(e=>/^\d{4}-\d\d-\d\d$/.test(e?.date)&&e.date>today&&Number.isFinite(Date.parse(e.date))&&
+      new Date(e.date).toISOString().slice(0,10)===e.date&&Array.isArray(e.calls)&&e.calls.length&&Array.isArray(e.puts)&&
+      e.calls.length===e.puts.length&&e.calls.every((c,i)=>good(c)&&good(e.puts[i])&&c.strike===e.puts[i].strike));
   }
-  function renderOptions(){
-    if(!optionSnapshot)return;
-    const symbol=document.getElementById('optionSymbol').value,expiryDate=document.getElementById('optionExpiry').value,chain=optionSnapshot.chains.find(item=>item.symbol===symbol),expiry=chain.expirations.find(item=>item.date===expiryDate)||chain.expirations[0];
-    const callMap=new Map(expiry.calls.map(item=>[item.strike,item])),putMap=new Map(expiry.puts.map(item=>[item.strike,item])),strikes=[...new Set([...callMap.keys(),...putMap.keys()])].filter(value=>value!==null).sort((a,b)=>a-b);
-    if(!strikes.length){document.getElementById('optionBody').innerHTML='<tr><td colspan="7">No strikes are available for this expiration.</td></tr>';return;}
-    const spot=chain.underlyingPrice??strikes[Math.floor(strikes.length/2)],atm=strikes.reduce((best,value)=>Math.abs(value-spot)<Math.abs(best-spot)?value:best,strikes[0]);
-    document.getElementById('optionSpot').textContent=chain.symbol+' / '+optionNumber(chain.underlyingPrice);
-    document.getElementById('optionSource').textContent=snapshotLabel(chain.source,optionSnapshot.updatedAt,36);
-    document.getElementById('optionBody').innerHTML=strikes.map(function(strike){
-      const call=callMap.get(strike)||{},put=putMap.get(strike)||{};
-      return '<tr class="'+(strike===atm?'atm':'')+'"><td class="'+(call.inTheMoney?'itm':'')+'">'+optionNumber(call.bid)+'</td><td class="'+(call.inTheMoney?'itm':'')+'">'+optionNumber(call.ask)+'</td><td>'+optionInteger(call.openInterest)+'</td><td class="strike">'+optionNumber(strike)+'</td><td class="'+(put.inTheMoney?'itm':'')+'">'+optionNumber(put.bid)+'</td><td class="'+(put.inTheMoney?'itm':'')+'">'+optionNumber(put.ask)+'</td><td>'+optionInteger(put.openInterest)+'</td></tr>';
-    }).join('');
+  function row(target,values,closest){
+    const tr=target.insertRow();
+    if(closest)tr.className='atm';
+    values.forEach((v,i)=>{
+      const cell=document.createElement(target===optionHead?'th':'td');
+      cell.textContent=v;
+      if(target===optionHead)cell.scope='col';
+      if(i===Math.floor(values.length/2))cell.className=target===optionHead?'strike-head':'strike';
+      tr.append(cell);
+    });
+  }
+  function unavailable(){
+    optionBody.replaceChildren();optionHead.replaceChildren();expirySelect.replaceChildren();
+    optionTitle.textContent='Options unavailable';optionSpot.textContent='';
+    optionSource.textContent='No usable data';optionNote.textContent='We could not verify prices or load the model inputs. Try again later.';
+    expirySelect.disabled=true;lastView='';
+  }
+  function renderOptions(force=true){
+    const chain=chains.find(item=>item.symbol===symbolSelect.value);
+    if(!chain)return;
+    const q=chain.quote,expirations=q?.symbol===chain.symbol?freshExpirations(q):[],quoted=expirations.length>0,m=chain.model;
+    const view=chain.symbol+':'+expirations.map(e=>e.date).join(',');
+    if(!force&&view===lastView)return;
+    if(!quoted&&(!m||!Number.isFinite(m.vol)||m.vol<=0||!Number.isFinite(m.spot)||m.spot<=0||
+       !/^\d{4}-\d\d-\d\d$/.test(m.asOf)||!(Date.parse(m.asOf)<=Date.now())||
+       m.method!=='Black-Scholes'||m.rate!==0||m.dividendYield!==0||!Array.isArray(m.scenarios)||!m.scenarios.length||!m.scenarios.every(s=>s.rows?.length&&s.rows.every(r=>[r.strike,r.call,r.put].every(v=>Number.isFinite(v)&&v>=0)))))return unavailable();
+    optionHead.replaceChildren();optionBody.replaceChildren();expirySelect.disabled=false;
+    if(view!==lastView){
+      expirySelect.replaceChildren();
+      document.querySelector('label[for="optionExpiry"]').textContent=quoted?'Expiration':'Time to expiry';
+      for(const e of quoted?expirations:m.scenarios)expirySelect.add(new Option(quoted?e.date:e.days+' days',quoted?e.date:String(e.days)));
+      lastView=view;
+    }
+    const spot=quoted?q.underlyingPrice:m.spot;
+    optionSpot.textContent=chain.symbol+' / '+dollars(spot);
+    const closest=rows=>rows.reduce((a,b)=>Math.abs(a.strike-spot)<=Math.abs(b.strike-spot)?a:b);
+    document.querySelector('.option-table').classList.toggle('model',!quoted);
+    if(quoted){
+      optionTitle.textContent='Indicative options quotes';
+      optionSource.textContent=q.source+' · '+new Date(q.asOf).toISOString().slice(0,16).replace('T',' ')+' UTC';
+      optionNote.textContent='Quotes may be delayed. The bid is what a buyer offers and the ask is what a seller requests. A wider gap makes trading more expensive. Open interest counts outstanding contracts and gives no direction by itself.';
+      row(optionHead,['Call bid','Call ask','Open int.','Strike','Put bid','Put ask','Open int.']);
+      const e=expirations[expirySelect.selectedIndex],atm=closest(e.calls);
+      const oi=s=>Number.isInteger(s.openInterest)&&s.openInterest>=0?s.openInterest.toLocaleString('en-US'):'N/A';
+      e.calls.forEach((c,i)=>{const p=e.puts[i];row(optionBody,[dollars(c.bid),dollars(c.ask),oi(c),dollars(c.strike),dollars(p.bid),dollars(p.ask),oi(p)],c===atm);});
+    }else{
+      optionTitle.textContent='Illustrative model prices';
+      optionSource.textContent=(Date.now()-Date.parse(m.asOf+'T23:59:59Z')>3*86400000?'Historical inputs · ':'Close on ')+m.asOf;
+      optionNote.textContent='No verified quotes are available. These estimates use the '+m.asOf+' adjusted close and '+(m.vol*100).toFixed(2)+'% annualized volatility from 63 daily returns. The Black-Scholes model assumes European exercise, constant volatility, zero interest and no dividends. Actual ETF options can be exercised early. Strikes and time periods are hypothetical. These values cannot be traded.';
+      row(optionHead,['Call model','Strike','Put model']);
+      const rows=m.scenarios[expirySelect.selectedIndex].rows,atm=closest(rows);
+      rows.forEach(r=>row(optionBody,[value(r.call),dollars(r.strike),value(r.put)],r===atm));
+    }
   }
   async function loadOptions(){
     try{
-      const response=await fetch('options.json',{cache:'no-store'});if(!response.ok)throw new Error('options snapshot '+response.status);
-      optionSnapshot=await response.json();const symbolSelect=document.getElementById('optionSymbol');
-      optionSnapshot.chains.forEach(function(chain){const option=document.createElement('option');option.value=chain.symbol;option.textContent=chain.symbol;symbolSelect.appendChild(option);});
-      symbolSelect.addEventListener('change',renderOptionExpiry);document.getElementById('optionExpiry').addEventListener('change',renderOptions);renderOptionExpiry();
-    }catch(error){document.getElementById('optionSource').textContent='Options snapshot unavailable';document.getElementById('optionBody').innerHTML='<tr><td colspan="7">Options data are temporarily unavailable.</td></tr>';console.error('options load failed',error);}
+      const response=await fetch('options.json',{cache:'no-store'});
+      if(!response.ok)throw Error('Unavailable');
+      chains=(await response.json()).chains;
+      if(!chains?.length)throw Error('Empty snapshot');
+      chains.forEach(c=>symbolSelect.add(new Option(c.symbol,c.symbol)));
+      symbolSelect.addEventListener('change',()=>renderOptions());
+      expirySelect.addEventListener('change',()=>renderOptions());
+      document.addEventListener('visibilitychange',()=>renderOptions(false));
+      setInterval(()=>renderOptions(false),30000);
+      renderOptions();
+    }catch{unavailable();}
   }
   loadMacro();loadOptions();
 

@@ -36,6 +36,7 @@ journeys() {
   node tests/release/interactions.cjs
   node tests/release/positions.cjs
   node tests/release/guides.cjs
+  node tests/release/market.cjs
   node tests/review/browser.cjs
 }
 reference >"$out/reference.log" 2>&1 & a=$!
