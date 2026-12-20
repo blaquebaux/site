@@ -1,3 +1,4 @@
+import { buildOptions } from "./options.mjs";
 import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -19,7 +20,7 @@ async function request(url, options = {}) {
       headers: { "User-Agent": UA, Accept: "text/csv,text/plain,application/json;q=0.9,*/*;q=0.8", ...(options.headers || {}) },
       signal: controller.signal,
     });
-    if (!response.ok) throw new Error(`${response.status} ${url}`);
+    if (!response.ok) throw new Error(`${response.status} ${new URL(url).hostname}`);
     return response;
   } finally {
     clearTimeout(timer);
@@ -28,7 +29,7 @@ async function request(url, options = {}) {
 
 function number(value) {
   if (typeof value === "number") return Number.isFinite(value) ? value : null;
-  if (typeof value !== "string" || value === "--") return null;
+  if (typeof value !== "string" || !value.trim() || value === "--") return null;
   const parsed = Number(value.replace(/[$,%+,]/g, ""));
   return Number.isFinite(parsed) ? parsed : null;
 }
@@ -106,13 +107,6 @@ async function buildMacro() {
   return { updatedAt: now.toISOString(), source: "FRED", observations };
 }
 
-function normalizeExpiry(label) {
-  const candidate = new Date(`${label}, ${now.getUTCFullYear()} 12:00:00 UTC`);
-  if (Number.isNaN(candidate.getTime())) return label;
-  if (candidate.getTime() < now.getTime() - 21 * 86_400_000) candidate.setUTCFullYear(candidate.getUTCFullYear() + 1);
-  return candidate.toISOString().slice(0, 10);
-}
-
 function optionSide(row, prefix) {
   return {
     strike: number(row.strike),
@@ -144,13 +138,13 @@ async function nasdaqOptions(symbol) {
   const expirations = expiryLabels.map((label) => {
     const expiryRows = rows.filter((row) => row.expiryDate === label);
     return {
-      date: normalizeExpiry(label),
+      date: expiryRows[0].expiryISO ?? label,
       calls: trimAroundSpot(expiryRows.map((row) => optionSide(row, "c")), underlyingPrice),
       puts: trimAroundSpot(expiryRows.map((row) => optionSide(row, "p")), underlyingPrice),
     };
   });
   if (!expirations.length) throw new Error(`Nasdaq returned no expirations for ${symbol}`);
-  return { symbol, underlyingPrice, source: "Nasdaq", expirations };
+  return { symbol, underlyingPrice, source: "Nasdaq", asOf: data.table.quoteTimestamp, expirations };
 }
 
 let yahooSession;
@@ -169,10 +163,9 @@ async function yahooAuth() {
   return yahooSession;
 }
 
-async function yahooOptionRequest(symbol, date) {
+async function yahooOptionRequest(symbol) {
   const auth = await yahooAuth();
   const params = new URLSearchParams({ crumb: auth.crumb });
-  if (date) params.set("date", String(date));
   const response = await request(`https://query2.finance.yahoo.com/v7/finance/options/${encodeURIComponent(symbol)}?${params}`, { headers: { "User-Agent": UA, Accept: "application/json", Cookie: auth.cookie } });
   const result = (await response.json())?.optionChain?.result?.[0];
   if (!result) throw new Error(`Yahoo returned no option chain for ${symbol}`);
@@ -188,51 +181,26 @@ function yahooSide(option) {
 
 async function yahooOptions(symbol) {
   const first = await yahooOptionRequest(symbol);
-  const dates = (first.expirationDates ?? []).slice(0, 3);
-  const results = await Promise.all(dates.map((date, index) => index === 0 ? first : yahooOptionRequest(symbol, date)));
   const spot = number(first.quote?.regularMarketPrice);
-  const expirations = results.map((result, index) => {
-    const chain = result.options?.[0] ?? { calls: [], puts: [] };
-    return {
-      date: new Date((chain.expirationDate ?? dates[index]) * 1000).toISOString().slice(0, 10),
-      calls: trimAroundSpot((chain.calls ?? []).map(yahooSide), spot),
-      puts: trimAroundSpot((chain.puts ?? []).map(yahooSide), spot),
-    };
-  });
-  return { symbol, underlyingPrice: spot, source: "Yahoo Finance", expirations };
+  const expirations = (first.options ?? []).slice(0,1).map(chain=>({
+    date: new Date(chain.expirationDate * 1000).toISOString().slice(0, 10),
+    calls: trimAroundSpot((chain.calls ?? []).map(yahooSide), spot),
+    puts: trimAroundSpot((chain.puts ?? []).map(yahooSide), spot),
+  }));
+  return { symbol, underlyingPrice: spot, source: "Yahoo Finance", asOf: first.options?.[0]?.quoteTimestamp, expirations };
 }
 
-async function buildOptions() {
-  const symbols = ["SPY", "QQQ", "IWM"];
-  const chains = [];
-  for (const symbol of symbols) {
-    try {
-      chains.push(await nasdaqOptions(symbol));
-    } catch (nasdaqError) {
-      console.warn(`Nasdaq failed for ${symbol}; trying Yahoo Finance`, nasdaqError.message);
-      chains.push(await yahooOptions(symbol));
-    }
-  }
-  return { updatedAt: now.toISOString(), providerOrder: ["Nasdaq", "Yahoo Finance"], chains };
+const data = JSON.parse(await readFile(resolve(root, "analysis/data.json"), "utf8"));
+const offline = process.argv.includes("--model-only");
+const prior = JSON.parse(await readFile(resolve(outDir, "options.json"), "utf8"));
+// Never re-date a saved quote. The same quote-age and expiry tests apply to it.
+const saved = async symbol => prior.chains?.find(c=>c.symbol===symbol)?.quote;
+const options = await buildOptions(data, offline ? [saved] : [nasdaqOptions, yahooOptions, saved], now);
+await mkdir(outDir, {recursive:true});
+if (!offline) {
+  const macro = await buildMacro();
+  await writeFile(resolve(outDir, "macro.json"), JSON.stringify(macro, null, 2)+"\n");
 }
-
-await mkdir(outDir, { recursive: true });
-// Build independently so a failure in one source never blocks writing the other.
-const [macroRes, optionsRes] = await Promise.allSettled([buildMacro(), buildOptions()]);
-const writes = [];
-if (macroRes.status === "fulfilled") {
-  writes.push(writeFile(resolve(outDir, "macro.json"), `${JSON.stringify(macroRes.value, null, 2)}\n`));
-} else {
-  console.error("macro update failed:", macroRes.reason?.message ?? macroRes.reason);
-}
-if (optionsRes.status === "fulfilled") {
-  writes.push(writeFile(resolve(outDir, "options.json"), `${JSON.stringify(optionsRes.value, null, 2)}\n`));
-} else {
-  console.error("options update failed:", optionsRes.reason?.message ?? optionsRes.reason);
-}
-await Promise.all(writes);
-if (!writes.length) {
-  console.error("Both macro and options updates failed; leaving snapshots unchanged.");
-  process.exit(1);
-}
-console.log(`Wrote ${writes.length} snapshot file(s): ${macroRes.status === "fulfilled" ? "macro" : "(macro skipped)"}, ${optionsRes.status === "fulfilled" ? "options" : "(options skipped)"}.`);
+await writeFile(resolve(outDir, "options.json"), JSON.stringify(options, null, 2)+"\n");
+const count = options.chains.filter(c=>c.quote).length;
+console.log(`Options coverage: ${count} dated chains, ${options.chains.length-count} illustrative examples.`);

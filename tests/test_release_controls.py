@@ -177,6 +177,26 @@ class Refresh(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     snap.read_snapshot(group, bundle(raw), 'wrong')
 
+    def test_same_session_revision_requires_review(self):
+        with TemporaryDirectory() as d:
+            group, name = 'analysis-data', 'analysis/data.json'
+            files = sample(group, Path(d) / 'data')
+            original = files[name]
+            data = json.loads(original)
+            data['generated'] = '2026-12-20T16:00:00Z'
+            for change in [False, True]:
+                if change:
+                    data['stats']['SPY']['betaSPY'] = 1.01
+                files[name] = json.dumps(data).encode()
+                manifest = json.loads(files['refresh.json'])
+                manifest['files'][name] = hashlib.sha256(files[name]).hexdigest()
+                files['refresh.json'] = json.dumps(manifest).encode()
+                if change:
+                    with self.assertRaisesRegex(ValueError, 'Same-session'):
+                        snap.read_snapshot(group, bundle(files), 'abc')
+                else:
+                    self.assertEqual(snap.read_snapshot(group, bundle(files), 'abc')[name], original)
+
     def test_reject_invalid_run_or_older_snapshot(self):
         run = dict(head_branch='main', head_sha='abc', head_repository=dict(full_name='blaquebaux/site'),
                    event='schedule', path='.github/workflows/bumble-feed.yml',
