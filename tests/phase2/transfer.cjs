@@ -66,16 +66,57 @@ const {chromium}=require('playwright'),fs=require('node:fs'),path=require('node:
  await get('#template').selectOption('reverse_convertible');await get('#contractCanvas').scrollIntoViewIfNeeded();
  await shot('phase3-note');await visit('tracker','Applications/tracker');
  await p.waitForFunction(()=>document.querySelector('#sel').options.length>2);
- await get('#sel').selectOption({index:2});
- const t=await save(),snapshot2=JSON.parse(fs.readFileSync(path.join(root,'tracker/performance.json')));
- assert.equal(t.records.length,snapshot2.dates.length-1);
- for(const [i,row] of t.records.entries()){
-  assert.equal(row.date,snapshot2.dates[i+1]);
-  for(const [j,k] of [['return',t.label],['benchmark','SPY']]){
-   const values=snapshot2.series[k].equity;
-   assert.ok(Math.abs(values[i]*(1+row[j])-values[i+1])<1e-7);
+ const snapshot2=JSON.parse(fs.readFileSync(path.join(root,'tracker/performance.json')));
+ const rows=await get('#screenerBody tr').all(),tiles=await get('#heatmapGrid .heat-tile').all();
+ const sleeves=Object.keys(snapshot2.series).filter(k=>snapshot2.series[k].kind==='capstone');
+ assert.equal(sleeves.length,14);assert.equal(rows.length,sleeves.length);
+ assert.equal(tiles.length,Object.keys(snapshot2.series).length);
+ const ytd=k=>(snapshot2.series[k].equity.at(-1)-100000)/1000;
+ const asPct=x=>(x>=0?'+':'')+x.toFixed(1)+'%';
+ const dollars=x=>'$'+Math.round(x).toLocaleString('en-US');
+ for(const tile of tiles){
+  const symbol=await tile.locator('.heat-symbol').textContent();
+  const key=Object.keys(snapshot2.series).find(k=>k.toUpperCase()===symbol);
+  assert.equal(await tile.locator('.heat-return').textContent(),asPct(ytd(key)));
+ }
+ // Inspect every prepared record and exercise the actual download once.
+ await p.evaluate(()=>document.addEventListener('research-ready',e=>{window.trackerFile=e.detail();}));
+ let t;
+ for(const row of rows){
+  const key=await row.locator('button').getAttribute('data-key');
+  assert.ok(sleeves.includes(key));
+  const closes=snapshot2.series[key].equity,expectedReturn=ytd(key);
+  const values=await row.locator('td').allTextContents();
+  assert.equal(values[1],asPct(expectedReturn));
+  assert.equal(values[4],asPct(expectedReturn-ytd('SPY')));
+  assert.equal(values[5],dollars(closes.at(-1)));
+  await get('#sel').selectOption(key);
+  assert.equal(await get('#heroVal').textContent(),dollars(closes.at(-1)));
+  assert.equal(await get('#heroRet').textContent(),asPct(expectedReturn)+' YTD');
+  assert.ok((await get('#bb-relative').textContent()).includes(expectedReturn.toFixed(2)+'% versus '+ytd('SPY').toFixed(2)+'%'));
+  assert.equal(await get('#quoteValue').textContent(),dollars(closes.at(-1)));
+  assert.equal(await get('#quoteStats .v').first().textContent(),asPct(expectedReturn));
+  const paths=await get('#chart path[fill="none"]').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('d')));
+  assert.equal(paths.length,3);assert.equal(new Set(paths.map(p=>p.split(' L')[0])).size,1);
+  assert.ok(paths.every(p=>p.split(' L').length===snapshot2.dates.length+1));
+  const file=await p.evaluate(()=>window.trackerFile);
+  assert.equal(file.label,key);assert.equal(file.records.length,snapshot2.dates.length);
+  for(const [field,id] of [['return',key],['benchmark','SPY']]){
+   let value=100000;
+   for(const [i,record] of file.records.entries()){
+    assert.equal(record.date,snapshot2.dates[i]);
+    value*=1+record[field];
+    assert.ok(Math.abs(value-snapshot2.series[id].equity[i])<1e-6);
+   }
+  }
+  if(key==='bossy'){
+   t=await save();
+   assert.deepEqual(t.records,file.records);
+   assert.equal(t.label,key);
   }
  }
+ assert.ok(t);
+ console.log('All 19 heatmap returns, 14 chart and quote comparisons, screener values and compounded exports verified.');
  await visit('toolkit/replay','Research-Replay');
  assert.doesNotMatch(await get('body').textContent(),/Phase\s+(?:III|3)\b/i);
  await send('#input',t);
