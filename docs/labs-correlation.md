@@ -4,7 +4,7 @@ Labs fetches one static file after a portfolio is opened. The request does not c
 
 ## Sample
 
-The initial sample comes from published Analysis closes. [The snapshot index](labs-snapshots.json) pins the revisions and lists the Tracker trading dates used as a calendar. For each revision, save its public `analysis/data.json` as `<sha>.json` in an external folder. Run `python3 analysis/labs_history.py FOLDER` on the initial revision to reproduce the file. Do not stage that archive. Never use future closes or substitute another session for a stale symbol.
+The initial sample comes from published Analysis closes. [The snapshot index](labs-snapshots.json) pins the revisions and lists the Tracker trading dates used as a calendar. For each revision, save its public `analysis/data.json` as `<sha>.json` in an external folder. Run `python3 analysis/labs_history.py FOLDER` with the reviewed December 18 universe to reproduce the corrected file. Do not stage that archive. Never use future closes or substitute another session for a stale symbol.
 
 The first new trading date in the Analysis refresh uses up to 64 consecutive benchmark session closes already loaded by the builder. Stocks and ETFs use adjusted prices. Crypto is sampled on the same dates and can have different closing times. Refresh review stages Analysis and Labs together. The collector rejects inconsistent dates and changes to a reviewed same-date history. The published artifact contains centered unit vectors rounded to millionths and missing markers. Their scale and level are removed. It does not contain raw bars.
 
@@ -21,3 +21,13 @@ Multiply each coefficient by both annual volatility estimates from Analysis. Ris
 ## Independent checks
 
 Run `python3 tests/release/verify_correlation.py` for a separate Pearson calculation and exhaustive enumeration of active bounds on small portfolios. Run `node tests/release/correlation.test.mjs` for missing dates, direction, invalid data, ordering and a 500-name optimality check. The full release checks also exercise the data builder and browser workflow. These tests verify arithmetic and behavior. They do not establish future investment outcomes or data redistribution rights.
+
+## Reviewed symbol corrections for December 18, 2026
+
+The [Nasdaq change notice](https://nasdaqtrader.com/TraderNews.aspx?id=ECA2026-910) identifies December 8 as the first session under OMSW. OMH and OMSW are two symbols for the same issuer in this snapshot. Keep the separately priced OMSW row. Exclude OMH, including its old Labs flag. Do not silently translate positions, duplicate their weights or splice the two price series. Check the brokerage record before re-entering a position.
+
+[Crown Reserve's filing](https://www.sec.gov/Archives/edgar/data/2070887/000121390025108750/ea026485001ex99-2_crown1.htm) dates the first trade in CRACU units to November 7, 2025. Only 290 weekdays elapsed through December 18, 2026. The earlier 395-pair estimate cannot describe this unit alone. The repeat feed supplied no usable bars for it. The correction withdraws its estimates and Labs series. CRAC shares, rights and warrants are separate instruments. A missing price history does not establish delisting.
+
+For a new session, require an active, tradable CRACU listing matching the issuer and request the unit independently. Use the [provider's exact symbol option](https://docs.alpaca.markets/us/reference/stockbars) and start no earlier than the listing date. Retry a missing final close once. Never substitute a different security or carry a prior close forward. Current eligibility still requires a fresh positive price, enough paired returns and variation. Labs independently tests whether the shorter correlation sample is usable.
+
+A repeated benchmark date validates and preserves both reviewed files. A correction to that date requires a separate reviewed change. On a new date, derive the two datasets together. Staging and collection check dates, membership, disjoint flags and normalized interval vectors. A priced holding can lack usable history. Every measured or flagged holding must be priced. Replay of the initial archive uses the corrected universe to avoid restoring withdrawn observations.

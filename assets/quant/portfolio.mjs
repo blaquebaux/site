@@ -38,6 +38,19 @@ export function parsePortfolio(text,requireCSV=false){
  ensure(positions.every(p=>p.weight>0),'A holding is too small to represent.');
  return {positions,basis:dollars?'value':weighted?'percent':'equal',amount:dollars?total:null};
 }
+// Saved portfolios can still contain a retired symbol or a withdrawn estimate.
+export function securityNotice(ticker,asOf){
+ if(ticker==='OMH'&&asOf>='2026-12-08')return 'OMH changed to OMSW on December 8, 2026. Check your holding before entering OMSW. Do not count both symbols.';
+ if(ticker==='CRACU'&&asOf<='2026-12-18')return 'CRACU is a unit, separate from CRAC shares. Its price history could not be verified for this snapshot. No substitute was used.';
+ return '';
+}
+export class SecurityNotice extends Error {}
+export function checkSecurities(records,asOf){
+ for(const row of records){
+  const message=securityNotice(row.ticker,asOf);
+  if(message)throw new SecurityNotice(message+' Create a new export in Analysis.');
+ }
+}
 export function readPortfolio(file){
  const bad='Invalid Analysis portfolio. Check the date, holdings, weights and units.';
  const hasScenario=file&&Object.hasOwn(file,'scenario');
@@ -58,6 +71,7 @@ export function readPortfolio(file){
   Number.isFinite(r.beta)&&Math.abs(r.beta)<=100&&(r.volatility===null||Number.isFinite(r.volatility)&&r.volatility>=0&&r.volatility<=100)&&
   (basis!=='equal'||Math.abs(r.weight-1/records.length)<1e-12))&&
   new Set(records.map(r=>r.ticker)).size===records.length&&Math.abs(sum(records.map(r=>r.weight))-1)<1e-9,bad);
+ checkSecurities(records,asOf);
  const beta=sum(records.map(r=>r.beta*r.weight));
  const source='Analysis · '+records.length+' '+(basis==='equal'?'equal-weight':basis==='scenario'?(file.scenario?.edited?'edited scenario':'scenario'):'weighted')+' holdings · '+(file.scenario?'Labs '+file.scenario.asOf+' · '+(file.scenario.inputBasis==='unknown'?'original input convention unknown':'original '+file.scenario.inputBasis+' inputs')+' · ':'')+goals[file.goal]+' · SPY beta '+Number(beta.toFixed(6))+' · '+asOf+' · exported '+generatedUTC+' · unverified';
  return {records,beta,source,amount};

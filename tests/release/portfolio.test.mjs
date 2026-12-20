@@ -57,3 +57,18 @@ test('future, undated, expired, malformed and missing news cannot masquerade as 
  const f=mentions(['AAPL'],{generated_at:'2029-01-01',events:[event('x','AAPL')]},null,now);
  assert.ok(!f.signals&&!f.articles&&!f.items.length);
 });
+
+test('retired and withdrawn holdings cannot be reused as current beta inputs',()=>{
+ const asOf='2026-12-18',generatedUTC=asOf+'T18:00:00.000Z';
+ const file={...portfolio,asOf,generatedUTC};
+ for(const [ticker,reason] of [['OMH',/OMSW/],['CRACU',/unit/]]){
+  const records=[{...file.records[0],ticker},file.records[1]];
+  assert.throws(()=>readPortfolio({...file,records}),reason);
+  assert.throws(()=>exchange.read({...file,records}),reason);
+  const {basis,goal,amount,...old}=file;
+  assert.throws(()=>exchange.read({...old,units:'equal-weight SPY beta',records:[{ticker,beta:1}]}),reason);
+ }
+ const before={...file,asOf:'2026-12-07',records:[{...file.records[0],ticker:'OMH'},file.records[1]]};
+ assert.ok(readPortfolio(before));
+ assert.ok(readPortfolio({...file,records:[{...file.records[0],ticker:'CRAC'},{...file.records[1],ticker:'OMSW'}]}));
+});

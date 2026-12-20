@@ -165,7 +165,7 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;
 <footer><div class="shell foot"><span>BLAQUE BAUX / ANALYSIS</span><span>A CARTER WARRENS COMPANY</span><span>CLASSIFY &middot; DIVERSIFY &middot; ALIGN</span></div></footer>
 
 <script type="module">
-import {parsePortfolio,portfolioText} from '../assets/quant/portfolio.mjs';
+import {parsePortfolio,portfolioText,securityNotice} from '../assets/quant/portfolio.mjs';
 import {receivePortfolio,acceptLocalPortfolio} from '../assets/quant/connect.mjs';
 import {connect,clearConnections} from './connect.mjs';
 let DATA=null;
@@ -257,11 +257,14 @@ function render(r){
  const out=document.querySelector("#out"),sh=out.querySelector(".shell");out.style.display="block";
  const excluded=r.unknown.map(t=>{
   const last=DATA.excluded?.[t]||DATA.stats[t]?.asof;
+  const notice=securityNotice(t,DATA.asof);
+  if(notice)return notice;
+  if(t==='CRACU')return 'CRACU is a unit, separate from CRAC shares. This snapshot lacks a verified close or enough usable history for the unit.';
   if(t==="PUTW")return "PUTW (now WTPI, check your holding before entering the new symbol)";
   if(last&&last<DATA.asof)return t+" (last close "+last+")";
   return t+(last?" (insufficient paired history or incomplete data)":" (no coverage for this symbol)");
  });
- const warning=excluded.length?`<p class="snapshot-note" role="status"><b>Excluded from this analysis</b> · ${excluded.join(", ")}. Only holdings with usable data through ${DATA.asof} count toward the results. ${r.coverage?'They represent '+(100*r.coverage).toFixed(2)+'% of the entered portfolio. The calculations rescale this portion to 100%.':''} Remove or correct excluded symbols to export.</p>`:"";
+ const warning=excluded.length?`<p class="snapshot-note" role="status"><b>Excluded from this analysis</b> · ${excluded.map(message=>message.replace(/\.$/,"")).join(". ")}. Only holdings with usable data through ${DATA.asof} count toward the results. ${r.coverage?'They represent '+(100*r.coverage).toFixed(2)+'% of the entered portfolio. The calculations rescale this portion to 100%.':''} Remove or correct excluded symbols to export.</p>`:"";
  if(r.err){sh.innerHTML=warning+`<div class="card"><div class="why">${r.err}</div></div>`;out.scrollIntoView({behavior:"smooth"});return;}
  registerExposure(connect(r,r.goalKey,DATA.asof));
  let h=warning+`<div class="micro">Strategy, exposure, performance and signal by ticker</div><p class="note">Strategy links show which studies relate to a holding. Some ideas are still proposals. Others failed their original test. Open a study to check its status and what the researchers found.</p>`;
@@ -390,7 +393,7 @@ document.querySelectorAll("[data-ex]").forEach(b=>b.addEventListener("click",()=
 const ready=fetch("data.json"+location.search).then(r=>r.json()).then(d=>{
  if(!d.stats||!d.excluded||!(Date.parse(d.asof)<=Date.now())||d.method!=="paired-sessions-v1")throw Error("Unrecognized market snapshot");
  for(const [t,row] of Object.entries(d.stats)){
-  if(row.asof!==d.asof || !(row.pairs>=60) || !(row.px>0) || !d.meta[t] ||
+  if(securityNotice(t,d.asof) || row.asof!==d.asof || !(row.pairs>=60) || !(row.px>0) || !d.meta[t] ||
      !Number.isFinite(row.betaSPY) || !d.factors.every(f=>Number.isFinite(row.fx?.[f]))){
    d.excluded[t]=row.asof;
    delete d.stats[t];

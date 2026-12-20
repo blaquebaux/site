@@ -1,4 +1,4 @@
-import {units,hedgeInput} from './portfolio.mjs';
+import {units,hedgeInput,checkSecurities} from './portfolio.mjs';
 // Small local exchange format. Only holdings with estimated betas or aligned
 // returns may cross applications. Never reuse a price grid as a daily series.
 export const exchange=(()=>{
@@ -16,6 +16,7 @@ export const exchange=(()=>{
   if(record.from==='Analysis'&&record.units==='equal-weight SPY beta'&&record.label==='Recognized holdings'){
    if(!r.length||r.length>500||new Set(r.map(v=>v?.ticker)).size!==r.length||
     !r.every(v=>exact(v,['ticker','beta'])&&typeof v.ticker==='string'&&/^[A-Z0-9.-]{1,20}$/.test(v.ticker)&&Number.isFinite(v.beta)&&Math.abs(v.beta)<=100))stop();
+   checkSecurities(r,record.asOf);
    const beta=r.reduce((a,v)=>a+v.beta,0)/r.length;
    if(beta<0||beta>3)throw Error('Portfolio beta falls outside the supported range of 0 to 3. No hedge was estimated.');
    return {beta,source:'Analysis · '+r.length+' equal-weight holdings · SPY beta '+Number(beta.toFixed(6))+' · '+record.asOf+' · exported '+record.generatedUTC+' · unverified'};
