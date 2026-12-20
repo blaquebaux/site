@@ -29,7 +29,7 @@ assert abs((datetime.now(timezone.utc)-datetime.fromisoformat(meta['generated_at
 assert meta['registry']['entries']==len(json.loads((dest/'research-registry.json').read_text())['entries'])
 assert all((dest/n).is_file() and v['timestamp'] for n,v in meta['data_artifacts'].items())
 site='https://'+(dest/'CNAME').read_text().strip()
-for route in ['/start/', '/toolkit/', '/toolkit/tests/', '/toolkit/audit/', '/toolkit/replay/', '/block/',
+for route in ['/analysis/', '/corpus/', '/start/', '/toolkit/', '/toolkit/tests/', '/toolkit/audit/', '/toolkit/replay/', '/block/',
               '/block/builder/', '/block/derivatives-honesty.html', '/capstone/', '/labs/']:
     url=site+route
     page=dest/route[1:]
