@@ -274,7 +274,7 @@ class SiteContractTests(unittest.TestCase):
             manifest = json.loads(output.read_text())
         self.assertRegex(manifest["site_commit"], r"^[0-9a-f]{40}$")
         self.assertEqual(133, manifest["registry"]["entries"])
-        expected = {"research-registry.json", "evidence-readiness.json", "analysis/data.json", "analysis/public-source-network.json", "bumble/feed.json", "bumble/briefings.json", "tracker/performance.json", "tracker/macro.json", "tracker/options.json"}
+        expected = {"research-registry.json", "evidence-readiness.json", "analysis/data.json", "labs/history.json", "analysis/public-source-network.json", "bumble/feed.json", "bumble/briefings.json", "tracker/performance.json", "tracker/macro.json", "tracker/options.json"}
         self.assertEqual(expected, set(manifest["data_artifacts"]))
         self.assertTrue(all(item["timestamp"] for item in manifest["data_artifacts"].values()))
         self.assertIn("not verified actual performance", manifest["performance_note"])
@@ -360,7 +360,8 @@ class SiteContractTests(unittest.TestCase):
             self.assertIn(phrase, spec)
         self.assertNotIn("OPEN AN-211 PREVIEW", analysis)
         self.assertNotIn("Fictional Manufacturer A", analysis)
-        self.assertIn("Run verified AAPL network", analysis)
+        self.assertIn("Check AAPL filing coverage", analysis)
+        self.assertNotIn("Run verified AAPL network", analysis)
         self.assertIn("Verified anonymous", analysis)
         self.assertIn("Coverage gap", analysis)
         for destination in ("/bumble/", "/corpus/", "/capstone/"):
@@ -416,7 +417,7 @@ class SiteContractTests(unittest.TestCase):
         self.assertTrue((ROOT / "analysis/universe.py").exists())
         self.assertIn("PUBLIC SEC FILINGS", analysis)
         self.assertIn("open EDGAR source", analysis)
-        self.assertIn('fetch("public-source-network.json"+location.search)', analysis)
+        self.assertIn('fetch("public-source-network.json"+location.search,{signal:AbortSignal.timeout(10000)})', analysis)
         self.assertIn("FILING DATA ONLY / WRITTEN DISCLOSURES AWAIT REVIEW", analysis)
         self.assertIn("relationships not reviewed", analysis)
         self.assertIn("No relationship conclusion", analysis)

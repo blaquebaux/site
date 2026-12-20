@@ -30,6 +30,8 @@
 <header class="headline"><div><h1>Research Replay</h1><p>Change one assumption. Follow the dates, the decisions and the difference in results.</p></div>
 <div class="actions"><button id="open">Open CSV or JSON</button><input type="file" accept=".csv,.json" id="input" aria-label="Import daily CSV or research file" hidden><button id="save" class="primary">Export study ↓</button></div></header>
 <div class="row"><p class="note" id="privacy"></p><button id="redact" class="subtle" hidden>Export without holdings</button></div>
+<div id="portfolioSource" class="note" style="overflow-wrap:anywhere;line-height:1.75" hidden></div>
+<p id="portfolioNotice" class="note" role="status"></p>
 <noscript>Enable JavaScript for these local tools.</noscript>
 <div class="lab-menu"><label for="researchList">Choose a study</label><select id="researchList"></select><span>31 studies · 3 examples each</span></div>
 <div class="inst-row"><span>Institutional review</span><a href="#cascade">Margin cascade</a><a href="#netting">Counterparties</a><a href="#valuation">Valuation</a><a href="#release">Research changes</a><a href="#settlement">FX settlement</a><a href="#prepayment">Mortgages</a><a href="#dependence">Credit hedges</a><a href="#controls">Control room ↘</a></div>
@@ -42,6 +44,7 @@
 <section class="card stack">
 <div class="between"><h2>Assumptions</h2><button class="subtle" id="reset">Reset inputs ↺</button></div>
 <div id="params" class="fieldrow"></div>
+<p id="positionNote" class="note" role="status" hidden></p>
 <div class="hr"></div>
 <div class="lesson explanation"><h3>What it tests</h3><p id="what"></p><h3>When to use it</h3><p id="when"></p></div>
 <div class="caution"><h3>What can go wrong</h3><p id="risk"></p></div>
@@ -54,7 +57,7 @@
 <label for="cursor" id="focusText" class="readout"></label><input type="range" id="cursor" min="0" step="1" aria-label="Inspect a point">
 <div class="answer"><h3>Why this matters</h3><p id="result" role="status" aria-atomic="true"></p></div>
 <div class="explanation"><h3>How to read the chart</h3><p id="chartText"></p></div>
-<p class="note">Each example resets all assumptions for this study and keeps the current source.</p><div class="row" id="examples"></div>
+<p class="note" id="presetNote"></p><div class="row" id="examples"></div>
 </section>
 </div>
 <section class="card block-row" id="folds">
@@ -89,5 +92,5 @@
 <button id="downloadSample">Download example CSV ↓</button></details>
 </section>
 </main>
-<footer><span>BLAQUE BAUX &nbsp; / &nbsp; Build. Validate. Integrate.</span><div class="links"><a href="/toolkit/audit/">Backtest Audit</a><a href="/block/builder/?strategy=double_calendar">BLOCK research previews →</a></div></footer>
+<footer><span>BLAQUE BAUX &nbsp; / &nbsp; Build. Validate. Integrate.</span><div class="links"><a href="/toolkit/tests/?mode=blind#blind">Blind test</a><a href="/toolkit/audit/">Backtest Audit</a><a href="/block/builder/?strategy=double_calendar">BLOCK research previews →</a></div></footer>
 <script type="module" src="./app.mjs"></script></body></html>

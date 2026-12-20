@@ -19,6 +19,10 @@ for testfile in tests/*.test.mjs tests/*/*.test.mjs; do
   node "$testfile"
 done
 python3 tests/release/verify_methods.py
+python3 tests/release/verify_portfolio.py "$out/allocations.json"
+python3 tests/release/verify_correlation.py "$out/correlation.json"
+python3 tests/release/verify_capstone.py "$out/capstone.json"
+python3 tests/release/verify_validation.py "$out/validation.json"
 node tests/release/collect.mjs "$out"
 python3 tests/release/verify_positions.py "$out"
 reference() {
@@ -37,6 +41,11 @@ journeys() {
   node tests/release/positions.cjs
   node tests/release/guides.cjs
   node tests/release/market.cjs
+  node tests/release/blind.cjs
+  node tests/release/portfolio.cjs
+  node tests/release/capstone.cjs
+  node tests/release/labs.cjs
+  python3 tests/release/verify_labs.py "$out/labs-${TEST_ENGINE:-chromium}-readings.json" "$out/labs.json"
   node tests/review/browser.cjs
 }
 reference >"$out/reference.log" 2>&1 & a=$!

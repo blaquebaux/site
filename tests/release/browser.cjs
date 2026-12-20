@@ -190,7 +190,11 @@ const server=spawn('python3',['-u','-m','http.server','0','--bind','127.0.0.1','
    const links=panels.flatMap(x=>[...x.querySelectorAll('a[href^="/corpus/#"]')].map(a=>a.hash));
    expect(panels.length===25,'panel count');
    const move=(el,v)=>{el.value=v;el.dispatchEvent(new Event('input',{bubbles:true}))};
-   for(const el of document.querySelectorAll('input[type=range]')){
+   // The portfolio sliders need an imported book. portfolio.cjs sweeps both
+   // controls after transfer. Keep strict inventory and all 30 study checks.
+   const special=[...document.querySelectorAll('input[type=range]:not(.labpanel input)')];
+   expect(special.map(x=>x.id).sort().join(',')==='labBlend,labShock','unexpected Labs sliders');
+   for(const el of document.querySelectorAll('.labpanel input[type=range]')){
      const id=el.id,initial=el.value,group=el.closest('.labpanel'),label=el.labels[0],states=new Set();
      expect(label&&group&&el.oninput,id+' control');
      let n=0;
@@ -209,8 +213,8 @@ const server=spawn('python3',['-u','-m','http.server','0','--bind','127.0.0.1','
        if(id==='boroughTax')check('boroughTEY',210/(100-v));
        if(id==='boER')expect(get('bounceState').textContent.includes(v<35?'ACTIVE':'FLAT'),id);
        if(id==='beyondH')expect(get('beyondMode').textContent.includes(v<=10?'reversal':v<20?'transition':'momentum'),id);
-       if(id==='broadT'){height('broadTrend',42+1.8*v);height('broadVol',88-2*v)}
-       if(id==='boomC')height('boomCapped',30+1.6*v);
+       if(id==='broadT'){height('broadTrend',80);height('broadVol',Math.min(5*v,80));height('broadRegime',Math.max(0,80-5*v))}
+       if(id==='boomC')height('boomCapped',Math.min(v,25)*3.2);
      }
      expect(states.size>1,id+' did not update label');move(el,initial);
      checks[id]=n;
@@ -291,7 +295,13 @@ const server=spawn('python3',['-u','-m','http.server','0','--bind','127.0.0.1','
        reset();choices()[j].click();const target=snapshot();
        for(let i=0;i<n;i++){
          choices()[i].click();choices()[j].click();
-         if(snapshot()!==target||choices()[j].getAttribute('aria-pressed')!=='true'||document.querySelector('#save').disabled)throw Error(o.value+' '+i+' => '+j);
+         // Match beta deliberately preserves the sector shock and all edited settings.
+         const dynamic=o.value==='stress'&&choices()[j].textContent==='Match beta';
+         if(dynamic){
+           const val=k=>+document.querySelector('#param-'+k).value;
+           if(val('hedge')!==Math.round(val('beta')*100)||val('basis')!==(i===2?-20:-5))throw Error('Match beta changed other assumptions');
+         }
+         if((!dynamic&&snapshot()!==target)||choices()[j].getAttribute('aria-pressed')!=='true'||document.querySelector('#save').disabled)throw Error(o.value+' '+i+' => '+j);
          pairs++;
        }
      }

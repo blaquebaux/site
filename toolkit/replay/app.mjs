@@ -1,7 +1,9 @@
+import {exchange} from '../../assets/quant/exchange.mjs';
+import {receivePortfolio,holdingDetails,acceptLocalPortfolio} from '../../assets/quant/connect.mjs';
 import {mountControls} from './controls.mjs';
 import {tape} from './fixtures.mjs';
 import {$,money,pct,download,panel,context,line,label,dot} from '../../assets/quant/common.mjs';
-import {tools,replay,defaults,exampleHistory,parseHistory,loadResearch,REPLAY_VERSION,PANEL_VERSION,PANEL} from './engine.mjs';
+import {tools,replay,matchBeta,defaults,exampleHistory,parseHistory,loadResearch,REPLAY_VERSION,PANEL_VERSION,PANEL} from './engine.mjs';
 import {readings,points,bpText} from './readings.mjs';
 
 const put=(id,value)=>{$(id).textContent=value;};
@@ -11,6 +13,23 @@ let historyFile=null,stressFile=null,stressSource='',omitted=false,current,input
 const historyStudy=()=>tools[current].kind==='history';
 const starting=id=>({...defaults(id),...(id==='stress'&&stressFile?loadResearch(stressFile).inputs:{}),...(id==='walk'?{cost:defaultCost}:{})});
 const selected=()=>readings[current];
+const exampleInputs=([,preset,action])=>action==='matchBeta'?matchBeta(inputs):{...starting(current),...preset};
+function describePosition(){
+ const stress=current==='stress',unknown=historyStudy()&&defaultCost===null;
+ show('positionNote',stress||unknown);
+ if(!stress){
+  put('positionNote',unknown?'This history has no saved trading cost. Enter the cost in Walk-forward before comparing results. Enter 0 only if you intend to exclude costs.':'');
+  return;
+ }
+ const {beta,hedge}=inputs;
+ if(!Number.isFinite(beta)||!Number.isFinite(hedge)){put('positionNote','Set a valid beta and index short to compare exposures.');return}
+ const residual=Number((beta-hedge/100).toFixed(5));
+ const amount=stressFile?.amount;
+ const example=amount!=null?' ('+money(amount*hedge/100)+')':'';
+ const limit=beta>2?' Matching requires '+Math.round(beta*100)+'% of wealth. The 200% limit leaves at least '+Number((beta-2).toFixed(5))+' beta exposed.':'';
+ put('positionNote',(stressFile?'Source beta '+Number(exchange.read(stressFile).beta.toFixed(6))+' · ':'')+'Modeled beta '+beta.toFixed(2)+' · Index short '+hedge+'% of starting wealth'+example+' · Remaining beta '+residual+'.'+limit+
+  ' BLOCK measures coverage as a share of beta exposure. Reset inputs restores '+(stressFile?'the imported beta and example hedge settings.':'the example settings.'));
+}
 const show=(id,visible)=>{$(id).hidden=!visible;};
 function problem(message){
  result=null;renderDesk();put('error',message);show('error',true);
@@ -86,14 +105,17 @@ function refresh(){
  request++;
  show('resume',false);
  const holds=current==='stress'&&!!stressFile;
+ holdingDetails($('portfolioSource'),holds?stressFile:null);
  show('redact',holds);
- put('privacy',holds?'Full export includes all imported tickers and individual betas. The smaller copy retains the tested beta and settings only, without source records.':
+ put('privacy',holds?'Full export includes the original file, including any weights and supplied value. The smaller copy retains the tested beta and settings only, without source records.':
  historyStudy()?'Export includes every dated input row. Audit imports start a new study without the loss budget. Only Walk-forward applies additional trading costs.':'Export includes the example assumptions and calculated results.');
  const spec=tools[current],g=selected(),history=historyStudy();
  const gaps=history?historyRows.filter((r,i)=>i&&Date.parse(r.date)-Date.parse(historyRows[i-1].date)>4*86400000).length:0;
  const warning=history?(gaps?' · '+gaps+' gaps over four days':'')+(historyRows.length<60?' · Short sample':''):'';
  put('stamp',history?source+' · '+historyRows.length+' rows · '+historyRows[0].date+' to '+historyRows.at(-1).date+warning:
     spec.dataset?'Illustrative records · March 2025 · Institutional review v1 · No live feed':spec.kind==='lab'?'Illustrative data · Fictional 2025 records · v1 · No live feed'+(current==='monitor'&&tape.daily[inputs.asof-1]?' · Review through '+tape.daily[inputs.asof-1].date+' 21:00 UTC':''):spec.kind==='panel'?'Fictional panel · 6 closes · March 2025':stressSource||'Modeled shocks · No market data');
+ describePosition();
+ if(current==='walk'&&inputs.cost===null){problem('Enter a trading cost in basis points to run Walk-forward.');return}
  try{result=replay(current,inputs,historyRows);}
  catch(err){problem(err.message);return;}
  $('save').disabled=false;$('keep').disabled=false;$('redact').disabled=false;show('error',false);
@@ -111,8 +133,8 @@ function refresh(){
   $('fold').replaceChildren(...result.windows.map((w,i)=>new Option('Test '+(i+1)+' · '+w.pick,i)));
   timeline();
  }
- for(const [j,[,preset]] of g.examples.entries()){
-  $('examples').children[j].setAttribute('aria-pressed',Object.entries({...starting(current),...preset}).every(([k,v])=>inputs[k]===v));
+ for(const [j,item] of g.examples.entries()){
+  $('examples').children[j].setAttribute('aria-pressed',Object.entries(exampleInputs(item)).every(([k,v])=>inputs[k]===v));
  }
  page=0;tableView();plot();if(spec.dataset)renderDesk();
 }
@@ -139,14 +161,21 @@ function activate(id,settings=starting(id)){
    field.id='param-'+key;
    if(f.choices)f.choices.forEach((s,i)=>field.add(new Option(s,i)));
    else{field.type='number';field.min=f.min;field.max=f.max;field.step=f.step||'any';}
-   field.value=inputs[key];
-   field.oninput=()=>{inputs[key]=f.choices?Number(field.value):field.valueAsNumber;refresh();};
+   field.value=inputs[key]??'';
+   field.oninput=()=>{
+    inputs[key]=f.choices?Number(field.value):field.valueAsNumber;
+    if(id==='walk'&&key==='cost'&&field.value!==''&&field.validity.valid)defaultCost=inputs.cost;
+    refresh();
+   };
    l.append(field);return l;
  }));
- $('examples').replaceChildren(...g.examples.map(([name,preset])=>{
-   const button=node('button',name);
+ put('presetNote',id==='stress'?'Match beta adjusts only the short, up to 200% of wealth. The other examples restore starting assumptions before applying the change.':'Each example resets all assumptions for this study and keeps the current source.');
+ $('examples').replaceChildren(...g.examples.map(item=>{
+   const button=node('button',item[0]);
    button.onclick=()=>{
-    for(const [k,v] of Object.entries({...starting(current),...preset})){inputs[k]=v;$('param-'+k).value=v;}
+    let next;
+    try{next=exampleInputs(item)}catch(e){problem(e.message);return}
+    for(const [k,v] of Object.entries(next)){inputs[k]=v;$('param-'+k).value=v??'';}
     refresh();
    };
    return button;
@@ -188,7 +217,8 @@ function exportStudy(redacted){
  if(!result)return;
  const id=current,kind=tools[id].kind,history=historyStudy(),g=selected();
  const data={version:REPLAY_VERSION,id,dataset:history?'daily/1':kind==='lab'?tools[id].dataset||'illustrative/1':kind==='panel'?PANEL_VERSION:'shock-grid/1',
-  generatedUTC:new Date().toISOString(),origin:history?origin:'example',source:$('stamp').textContent,inputs,
+  generatedUTC:new Date().toISOString(),origin:history?origin:id==='stress'&&stressFile?'imported':'example',
+  historyCost:history?(id==='walk'?inputs.cost:defaultCost):undefined,source:$('stamp').textContent,inputs,
   transfer:history?historyFile||undefined:id==='stress'?stressFile||undefined:undefined,definitions:tools[id],review:tools[id].dataset?JSON.stringify([id,tools[id].dataset,inputs]):undefined,fixture:kind==='lab'?tools[id].fixture||tape:undefined,rows:history?historyRows:undefined,panel:kind==='panel'?PANEL:undefined,
   units:'Returns are decimals. Displayed percent, percentage points and basis points follow the column headings. Chart values use the displayed axis units.',
   result,guide:{...g,explanation:g.explain(result,inputs)}};
@@ -214,15 +244,7 @@ $('input').onchange=async e=>{
    const rows=parseHistory(text);
    loaded={rows,source:'User CSV · unverified',id:'benchmark' in rows[0]&&rows.length>63?'walk':'stale',cost:0};
   }else loaded=loadResearch(JSON.parse(text));
-  if(loaded.rows.length){
-   historyFile=loaded.transfer??null;historyRows=loaded.rows;source=loaded.source;origin='imported';defaultCost=loaded.cost??loaded.inputs?.cost??0;
-  }
-  if(loaded.id==='stress'){
-   stressFile=loaded.transfer??null;
-   omitted=!stressFile&&loaded.omitted===true;
-   stressSource=stressFile?loaded.source:omitted?'Imported settings · source holdings omitted · unverified':'';
-  }
-  activate(loaded.id,loaded.inputs);location.hash=current;
+  applyResearch(loaded);acceptLocalPortfolio();
  }catch(err){
   if(ticket===request){
    problem((err instanceof SyntaxError?'Invalid JSON.':err.message)+' No data was replaced. Return to your previous inputs or open another file.');
@@ -255,3 +277,17 @@ for(const action of ['keep','recall','erase'])$(action).onclick=()=>{
   activate('monitor',loadResearch(data).inputs);put('savedState','Recalculated from checkpoint saved '+data.generatedUTC+'.');
  }catch{put('savedState','Local storage is unavailable or the checkpoint is invalid. Use the file export instead.');}
 };
+
+function applyResearch(loaded){
+
+  if(loaded.rows.length){
+   historyFile=loaded.transfer??null;historyRows=loaded.rows;source=loaded.source;origin='imported';defaultCost=loaded.cost;
+  }
+  if(loaded.id==='stress'){
+   stressFile=loaded.transfer??null;
+   omitted=!stressFile&&loaded.omitted===true;
+   stressSource=stressFile?loaded.source:omitted?'Imported settings · source holdings omitted · unverified':'';
+  }
+  activate(loaded.id,loaded.inputs);location.hash=current;
+}
+receivePortfolio('replay',data=>applyResearch(loadResearch(data)),text=>put('portfolioNotice',text+' The current example has no imported portfolio.'));

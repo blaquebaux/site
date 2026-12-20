@@ -11,7 +11,8 @@ from zipfile import ZipFile
 ROOT = Path(__file__).resolve().parents[1]
 REPO = 'blaquebaux/site'
 GROUPS = {
-    'analysis-data': {'analysis/data.json': ('asof', 'stats', dict)},
+    'analysis-data': {'analysis/data.json': ('asof', 'stats', dict),
+                      'labs/history.json': ('asof', 'series', dict)},
     'analysis-network': {'analysis/public-source-network.json': ('refreshed_at', 'entities', dict)},
     'briefings': {'bumble/briefings.json': (None, 'articles', list)},
     'bumble-feed': {'bumble/feed.json': ('generated_at', 'events', list)},
@@ -96,12 +97,16 @@ def read_snapshot(group, binary, head):
             check(inspect(raw, schema) >= inspect(path.read_bytes(), schema), 'Older data refused')
             if group == 'analysis-data':
                 old, new = json.loads(path.read_bytes()), json.loads(raw)
-                if old.get('method') and old['asof'] == new['asof']:
+                if (old.get('method') or name == 'labs/history.json') and old['asof'] == new['asof']:
                     old.pop('generated', None)
                     new.pop('generated', None)
                     check(old == new, 'Same-session Analysis revision requires separate review')
                     raw = path.read_bytes()
             pending[name] = raw
+        if group == 'analysis-data':
+            analysis, history = (json.loads(pending[name]) for name in ('analysis/data.json', 'labs/history.json'))
+            check(analysis['asof'] == history['asof'] == history['sessions'][-1]
+                  and set(history['series']) <= set(analysis['stats']), 'Inconsistent Labs history')
         return pending
 
 

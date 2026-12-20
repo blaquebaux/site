@@ -22,7 +22,8 @@ define('blind','BLIND','Entry (0 or 1)|Asset return (%)',pairs,'Cost per entry (
  'Shifting keeps the entry pattern but wraps the last observation to the first. Persistent trends can distort this comparison. This one-period test does not estimate independent multi-day trades or certify an edge.',
  'Average the selected returns after subtracting the entry cost. Shift the signal one row at a time, keeping the number of trades fixed. Count the original shift and all ties in the upper tail.',
  (a,c)=>{
- const s=col(a,0),r=col(a,1),n=sum(s);check(s.every(x=>x===0||x===1)&&n>0&&n<a.length,'Enter 0 or 1 with at least one trade and one skipped period.');
+ const s=col(a,0),r=col(a,1),n=sum(s);check(r.every(x=>x>=-100),'An asset return cannot be below −100%. Enter 1% as 1.');
+ check(s.every(x=>x===0||x===1)&&n>0&&n<a.length,'Enter 0 or 1 with at least one trade and one skipped period.');
  const v=a.map((_,i)=>sum(s.map((x,j)=>x*r[(j+i)%a.length]))/n-c/100);
  const count=v.filter(x=>x>=v[0]-1e-12).length;
  return result([['Original mean',v[0],'%'],['All dates',mean(r)-c/100,'%'],['As good or better',100*count/v.length,'%'],['Entries',n,'']], 'Mean per entry (%)',v.map((x,i)=>[i?'Shift '+i:'Original',x]),

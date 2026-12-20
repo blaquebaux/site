@@ -14,7 +14,6 @@
 <meta property="og:type" content="website"><meta property="og:url" content="https://www.blaquebaux.com/bumble/">
 <meta property="og:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png"><meta name="theme-color" content="#050608">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@300;400;500;600&display=swap');
 :root{--bg:#050608;--fg:#f4f4f1;--muted:#858b91;--line:#252b32;--green:#35e38a;--red:#ff5d6c;--amber:#d3b85f;--screen:#0a1410;--screenglow:#0d1a14}
 *{box-sizing:border-box}
 body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#0d1016,#050608 60%);color:var(--fg);font-family:"Space Grotesk",sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:30px 16px 60px}
@@ -76,6 +75,7 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#0d1016,#05060
 <link rel="stylesheet" href="/assets/navigation.css">
 <script src="/assets/navigation.js" defer></script>
 <link rel="stylesheet" href="/assets/reading.css">
+<link rel="stylesheet" href="/assets/type/research.css">
 </head>
 <body class="bb-terminal-page">
 <nav class="bb-site-nav" aria-label="Site navigation"><div class="bb-nav-inner"><a class="bb-wordmark" href="/">BLAQUE BAUX</a><span class="bb-positioning">Quantitative Intelligence for Finance</span><details class="bb-menu"><summary>Explore</summary><div class="bb-menu-panel"><a href="/">Home</a><a href="/analysis/">Analysis</a><a href="/start/">Start here</a><a href="/#system">System</a><a href="/corpus/">Corpus</a><a href="/labs/">Labs</a><a href="/capstone/">Capstone</a><a href="/block/">Block</a><a href="/tracker/">Tracker</a><a href="/toolkit/">Toolkit</a><a href="/bumble/" aria-current="page">Bumble</a><a href="/about/">About</a><a href="/evidence/">Data & evidence</a><a href="/engage/">Engage</a><a href="https://github.com/blaquebaux" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></details></div></nav>
@@ -162,6 +162,11 @@ function showArticle(a){
   apphead.innerHTML=`<button class="back" onclick="goBack()" aria-label="Back to feed">‹</button> BUMBLE<span class="sub">// ${esc(a.kind)} brief</span>`;
 }
 function route(){
+  if(location.hash.startsWith('#event/')){
+    const key=location.hash.slice(7),index=ITEMS.findIndex(x=>!x.article&&x.id===key);
+    if(index>=0){openDetail(index);return}
+    goBack();feedEl.insertAdjacentHTML("afterbegin", '<div class="empty">This signal is no longer on the current feed.</div>');return;
+  }
   const id = location.hash.replace(/^#brief\//, "");
   const a = articles.find(x=>x.id===id);
   if(a) showArticle(a); else {goBack(); if(id) feedEl.insertAdjacentHTML("afterbegin", '<div class="empty">Article unavailable</div>');}

@@ -18,7 +18,8 @@ for n in names:
     file = dest/n
     assert file.resolve() == file and file.read_bytes() == (root/n).read_bytes(), n
     assert not re.search(r'(^|/)(api|scripts|docs|\.git|review|roles|tests)(/|$)|\.(db|sqlite|key|pem)|-(risk|operations|analyst|admin)\.txt$', n) or n in {
-        'toolkit/tests/index.html','toolkit/tests/engine.mjs','toolkit/tests/app.mjs'}, n
+        'toolkit/tests/index.html','toolkit/tests/engine.mjs','toolkit/tests/app.mjs',
+        'toolkit/tests/validation.css','toolkit/tests/validation.mjs'}, n
     if file.suffix in {'.html','.mjs','.js'}:
         assert not re.search(r'api/local-desk|api/review|Local role file|scripts/review|id="signIn"',file.read_text()), n
 meta=json.loads((dest/'release-manifest.json').read_text())
@@ -28,7 +29,7 @@ assert abs((datetime.now(timezone.utc)-datetime.fromisoformat(meta['generated_at
 assert meta['registry']['entries']==len(json.loads((dest/'research-registry.json').read_text())['entries'])
 assert all((dest/n).is_file() and v['timestamp'] for n,v in meta['data_artifacts'].items())
 site='https://'+(dest/'CNAME').read_text().strip()
-for route in ['/start/', '/toolkit/', '/toolkit/tests/', '/toolkit/audit/', '/toolkit/replay/', '/block/',
+for route in ['/analysis/', '/corpus/', '/start/', '/toolkit/', '/toolkit/tests/', '/toolkit/audit/', '/toolkit/replay/', '/block/',
               '/block/builder/', '/block/derivatives-honesty.html', '/capstone/', '/labs/']:
     url=site+route
     page=dest/route[1:]
