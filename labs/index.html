@@ -286,12 +286,14 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
   .control input:focus-visible{outline:3px solid #285371;outline-offset:4px}.labpanel:focus-within{opacity:1;transform:none}
   @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}</style><style>.labpanel[id]{scroll-margin-top:82px}</style>
 <link rel="stylesheet" href="/assets/quant/portfolios.css">
+<link rel="stylesheet" href="./study-tests.css">
 </head>
 <body>
 <nav class="bb-site-nav" aria-label="Site navigation"><div class="bb-nav-inner"><a class="bb-wordmark" href="/">BLAQUE BAUX</a><span class="bb-positioning">Quantitative Intelligence for Finance</span><details class="bb-menu"><summary>Explore</summary><div class="bb-menu-panel"><a href="/">Home</a><a href="/analysis/">Analysis</a><a href="/start/">Start here</a><a href="/#system">System</a><a href="/corpus/">Corpus</a><a href="/labs/" aria-current="page">Labs</a><a href="/capstone/">Capstone</a><a href="/block/">Block</a><a href="/tracker/">Tracker</a><a href="/toolkit/">Toolkit</a><a href="/bumble/">Bumble</a><a href="/about/">About</a><a href="/evidence/">Data & evidence</a><a href="/engage/">Engage</a><a href="https://github.com/blaquebaux" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></details></div></nav>
 <header class="hero"><div class="shell hero-inner">
 <div class="micro">Interactive research</div><h1>LABS</h1>
 <p>Explore 25 research studies. Status reflects the research process, not live performance. Each control changes an illustration while the reported research finding stays fixed.</p>
+<a id="lxJump" href="#study-tests" hidden>Test a study ↓</a>
 <div class="statusline"><span><i class="dot"></i>1 core model</span><span><i class="dot"></i>5 strategy components</span><span><i class="dot"></i>3 portfolio models</span><span>16 studies under evaluation</span><span>25 interactive studies</span></div>
 </div></header>
 <section id="portfolio" aria-labelledby="labTitle"><div class="shell">
@@ -366,6 +368,57 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
  <p id="labStatus" role="status"></p>
 </div></section>
 <script type="module" src="./portfolio.mjs"></script>
+<section id="study-tests" aria-labelledby="lxTitle" hidden>
+ <div class="shell">
+  <div class="lx-head">
+   <div><div class="lx-label">Study tests &nbsp; / &nbsp; 25 experiments</div>
+    <h2 id="lxTitle">What would change the result?</h2></div>
+   <p>Set a limit before seeing a second scenario. Both examples use <strong>illustrative data</strong> and start separately from the study sliders and your portfolio.</p>
+  </div>
+  <div class="lx-layout">
+   <div class="lx-controls">
+    <label for="lxStudy">Choose a study</label>
+    <select id="lxStudy"></select>
+    <h3 id="lxQuestion"></h3>
+    <div class="lx-fields">
+     <div><label for="lxValue" id="lxLever"></label><input type="number" id="lxValue" aria-describedby="lxBounds"><small id="lxBounds"></small></div>
+     <div><label for="lxTarget" id="lxLimit"></label><input type="number" id="lxTarget" min="-500" max="500" step="0.001" aria-describedby="lxMetric"><small id="lxMetric"></small></div>
+    </div>
+    <div id="lxError" role="alert"></div>
+    <div class="lx-actions"><button id="lxLock" type="button">Lock settings</button><button id="lxReset" type="button">Reset</button></div>
+    <p id="lxHint"></p>
+    <div class="lx-files">
+     <button type="button" id="lxSave">Save plan</button>
+     <button type="button" id="lxLoad">Open file</button>
+     <input type="file" id="lxFile" accept=".json,application/json" hidden>
+    </div>
+    <small id="lxStatus" role="status"></small>
+    <div class="lx-links"><a id="lxStudyLink" href="#base-explorer">View study ↓</a><a id="lxEvidence" href="/corpus/#research-base">Evidence record ↗</a></div>
+   </div>
+   <div class="lx-panel">
+    <div id="lxLive" role="status" aria-atomic="true"></div>
+    <div id="lxBody">
+     <div class="lx-cases">
+      <div><div class="lx-label">01 &nbsp; First scenario</div><strong id="lxOne"></strong><p id="lxSetup"></p></div>
+      <div><div class="lx-label">02 &nbsp; Second scenario</div><strong id="lxTwo"></strong><p id="lxCheck"></p></div>
+     </div>
+     <div class="lx-plot">
+      <div class="lx-header"><b id="lxAxis"></b><span id="lxKey"></span></div>
+      <div id="lxChart" role="img"></div>
+      <div id="lxRange"></div>
+     </div>
+     <div class="lx-notes"><b>Why it matters</b><p id="lxWhy"></p></div>
+     <details id="lxDetails"><summary>How to read the chart and check the math</summary>
+      <p id="lxGuide"></p><p id="lxFormula"></p>
+      <p>These fixed examples are visible in the page code. Locking keeps the inputs steady for a practice comparison. Two outcomes cannot establish how often a rule works or verify a reported study.</p>
+      <div class="lx-scroll" tabindex="0" role="region" aria-label="All tested settings"><table id="lxTable"></table></div>
+     </details>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+<script type="module" src="./study-tests.mjs"></script>
 <section class="section" id="featured"><div class="shell row"><div class="idx">02</div><div class="content">
 <div class="feature-head reveal"><div><div class="micro">Featured interactive studies</div><h2>What changes when you move a slider?</h2></div><p>Each slider changes an example. Compare your result with the original finding to see how the assumption affects the outcome. For early ideas and unsuccessful tests, browse the <a href="/corpus/">Corpus</a>.</p></div><div class="study-guide reveal">
 <div>
@@ -428,7 +481,7 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="legend"><span>red / hypothetical loss</span><span>green / hypothetical gain</span><span>record remains fixed</span></div></div>
 </div>
 
-<div class="labpanel reveal" id="brics-explorer">
+<div class="labpanel reveal lx-facts" id="brics-explorer">
 <div class="labcopy">
 <div class="tag">LAB 002 / STRATEGY COMPONENT</div><h3>BRICS</h3><div class="sub">A basket of Gulf markets that adjusts exposure as the US dollar changes.</div>
 <div class="finding"><b>Reported finding:</b> the tradable BRICS core is the Gulf pocket—Saudi Arabia, UAE, and Qatar. The dollar-regime overlay improves reported Sharpe from +0.48 to +0.51 while reducing max drawdown from −35% to −20%. Trades are simulated.</div>
@@ -444,7 +497,7 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="labpanel reveal" id="bonds-explorer">
 <div class="labcopy">
 <div class="tag">LAB 003 / STRATEGY COMPONENT</div><h3>BONDS</h3><div class="sub">A rule that adjusts risk as the relationship between bonds and stocks changes.</div>
-<div class="finding"><b>Reported finding:</b> the bond–equity relationship is useful as a governed regime control rather than a static correlation claim. The model identifies the current market conditions. Research tests reports a 41% reduction in full-cycle equity drawdown with the overlay active.</div>
+<div class="finding"><b>Reported finding:</b> the bond–equity relationship is useful as a governed regime control rather than a static correlation claim. The study reports a 41% reduction in full-cycle equity drawdown with the overlay active.</div>
 <details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Switch the bond overlay and watch how much equity risk remains.</div><div class="bb-risk"><strong>Watch for</strong>Reducing exposure can soften a joint selloff but miss part of a recovery.</div></div></details>
 <div class="control"><label for="bondsO"><span>Overlay state</span><span id="bondsOv">On</span></label><input id="bondsO" max="1" min="0" type="range" value="1"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-bonds">Evidence record →</a></div>
@@ -462,9 +515,9 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="control"><label for="broadT"><span>Risk target</span><span id="broadTv">10%</span></label><input id="broadT" max="18" min="5" type="range" value="10"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-broad">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Trend / volatility / regime controls</div><div class="vizstate good"><i class="passdot"></i>STRATEGY COMPONENT</div>
-<div class="splitviz"><div class="statcol"><div class="statbar neutralbar" id="broadTrend"></div><div class="statlabel">Trend<br/>signal</div></div><div class="statcol"><div class="statbar goodbar" id="broadVol"></div><div class="statlabel">Volatility<br/>target</div></div><div class="statcol"><div class="statbar neutralbar" id="broadRegime"></div><div class="statlabel">Bond regime<br/>marginal</div></div></div>
-<div class="legend"><span>QQQ exposure</span><span>leverage wrapper rejected</span><span>simulated trading</span></div></div>
+<div class="viz"><div class="vizlabel">Illustrative QQQ exposure and cash</div><div class="vizstate good"><i class="passdot"></i>STRATEGY COMPONENT</div>
+<div class="splitviz"><div class="statcol"><div class="statbar neutralbar" id="broadTrend"></div><div class="statlabel">Starting<br/>100%</div></div><div class="statcol"><div class="statbar goodbar" id="broadVol"></div><div class="statlabel"><span id="broadQL">QQQ</span></div></div><div class="statcol"><div class="statbar neutralbar" id="broadRegime"></div><div class="statlabel"><span id="broadCL">Cash</span></div></div></div>
+<div class="legend"><span>Volatility estimate 16%</span><span>Exposure = target ÷ estimate</span><span>100% cap</span></div></div>
 </div>
 
 <div class="labpanel reveal" id="boom-explorer">
@@ -475,9 +528,9 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="control"><label for="boomC"><span>Per-name cap</span><span id="boomCv">15%</span></label><input id="boomC" max="30" min="5" type="range" value="15"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-boom">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Momentum concentration / position limit</div><div class="vizstate good"><i class="passdot"></i>STRATEGY COMPONENT</div>
-<div class="bars"><div class="barwrap"><div class="bar badbar" id="boomRaw"></div><div class="barlabel">Uncapped<br/>concentration</div></div><div class="barwrap"><div class="bar goodbar" id="boomCapped"></div><div class="barlabel" id="boomCappedL">Capped<br/>15% / name</div></div></div>
-<div class="legend"><span>mega-cap momentum</span><span>volatility target</span><span>regime overlay off</span></div></div>
+<div class="viz"><div class="vizlabel">Illustrative concentration / position limit</div><div class="vizstate good"><i class="passdot"></i>STRATEGY COMPONENT</div>
+<div class="bars"><div class="barwrap"><div class="bar badbar" id="boomRaw"></div><div class="barlabel">Starting<br/>25%</div></div><div class="barwrap"><div class="bar goodbar" id="boomCapped"></div><div class="barlabel" id="boomCappedL">Capped<br/>15% / name</div></div></div>
+<div class="legend"><span>Illustrative holding</span><span>The lower weight applies</span><span>No leverage</span></div></div>
 </div>
 
 <div class="labpanel reveal" id="benchmark-explorer">
@@ -493,7 +546,7 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="legend"><span>current market conditions</span><span>volatility timing</span><span>risk adjustment</span></div></div>
 </div>
 
-<div class="labpanel reveal" id="bull-explorer">
+<div class="labpanel reveal lx-facts" id="bull-explorer">
 <div class="labcopy">
 <div class="tag">LAB 007 / PORTFOLIO MODEL</div><h3>BULL</h3><div class="sub">A growth portfolio that adjusts exposure when interest rates change.</div>
 <div class="finding"><b>Reported finding:</b> a naive equal-weight QQQ / VUG / XLK growth book becomes more ownable when the validated rate-regime overlay de-risks during rising rates. Reported Sharpe improves from +0.96 to +1.04, max drawdown contracts from −35% to −30%, and roughly 90% of the return is retained.</div>
@@ -503,10 +556,10 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 </div>
 <div class="viz"><div class="vizlabel">Growth book / rising-rate risk control</div><div class="vizstate good"><i class="passdot"></i>PORTFOLIO MODEL</div>
 <div class="bars"><div class="barwrap"><div class="bar neutralbar" id="bullSharpe"></div><div class="barlabel" id="bullSharpeL">Sharpe<br/>+1.04</div></div><div class="barwrap"><div class="bar goodbar" id="bullDD"></div><div class="barlabel" id="bullDDL">Max DD<br/>−30%</div></div><div class="barwrap"><div class="bar goodbar" id="bullKeep"></div><div class="barlabel" id="bullKeepL">Return kept<br/>90%</div></div></div>
-<div class="legend"><span>QQQ / VUG / XLK</span><span>rate regime on</span><span>growth stocks with risk limits</span></div></div>
+<div class="legend"><span>QQQ / VUG / XLK</span><span>rate adjustment</span><span>growth stocks with risk limits</span></div></div>
 </div>
 
-<div class="labpanel reveal" id="bridgewater-explorer">
+<div class="labpanel reveal lx-facts" id="bridgewater-explorer">
 <div class="labcopy">
 <div class="tag">LAB 008 / PORTFOLIO MODEL</div><h3>BRIDGEWATER</h3><div class="sub">Static All-Seasons risk-parity book with its bonds-regime overlay held off.</div>
 <div class="finding"><b>Reported finding:</b> the replicable All-Weather book is a low-volatility risk-parity compounder, but it closely resembles the BASE portfolio with reported correlation of 0.96. Its bonds-regime overlay targets the right 2022 weakness yet fails the full-cycle bar because the book already self-diversifies, so the overlay remains off.</div>
@@ -516,10 +569,10 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 </div>
 <div class="viz"><div class="vizlabel">All-Seasons / diversification versus overlay</div><div class="vizstate good"><i class="passdot"></i>PORTFOLIO MODEL</div>
 <div class="splitviz"><div class="statcol"><div class="statbar goodbar" id="bridgeDiversify"></div><div class="statlabel">Self<br/>diversification</div></div><div class="statcol"><div class="statbar neutralbar" id="bridgeCorr"></div><div class="statlabel">BASE corr.<br/>0.96</div></div><div class="statcol"><div class="statbar neutralbar" id="bridgeOverlay"></div><div class="statlabel" id="bridgeOverlayL">Overlay<br/>off</div></div></div>
-<div class="legend"><span>static All-Seasons</span><span>2022 weakness mapped</span><span>overlay fails full-cycle bar</span></div></div>
+<div class="legend"><span>static All-Seasons</span><span>bonds and stocks fell together in 2022</span><span>adjustment did not help over the full period</span></div></div>
 </div>
 
-<div class="labpanel reveal" id="blackstone-explorer">
+<div class="labpanel reveal lx-facts" id="blackstone-explorer">
 <div class="labcopy">
 <div class="tag">LAB 009 / PORTFOLIO MODEL</div><h3>BLACKSTONE</h3><div class="sub">Listed private-equity factor book with the market-regime overlay on.</div>
 <div class="finding"><b>Reported finding:</b> listed private-equity managers behave as a levered pro-cyclical market and credit factor rather than a diversifier. BLACKSTONE is the first consumer sleeve to earn BENCHMARK's market-regime overlay: reported Sharpe improves from +0.76 to +0.95 and max drawdown contracts from −45% to −31%.</div>
@@ -529,7 +582,7 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 </div>
 <div class="viz"><div class="vizlabel">Private-equity beta / drawdown limit</div><div class="vizstate good"><i class="passdot"></i>PORTFOLIO MODEL</div>
 <div class="bars"><div class="barwrap"><div class="bar neutralbar" id="blackSharpe"></div><div class="barlabel" id="blackSharpeL">Sharpe<br/>+0.95</div></div><div class="barwrap"><div class="bar goodbar" id="blackDD"></div><div class="barlabel" id="blackDDL">Max DD<br/>−31%</div></div></div>
-<div class="legend"><span>BX / KKR / APO / CG / ARES</span><span>pro-cyclical factor</span><span>market regime on</span></div></div>
+<div class="legend"><span>BX / KKR / APO / CG / ARES</span><span>pro-cyclical factor</span><span>market adjustment</span></div></div>
 </div>
 
 <div class="labpanel reveal" id="brash-explorer">
@@ -541,7 +594,7 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="control"><label for="brEdge"><span>Edge quality</span><span id="brEdgeV">0.72</span></label><input id="brEdge" max="100" min="-30" type="range" value="72"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-brash">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Conceptual growth / ruin frontier</div><div class="vizstate">[ UNDER EVALUATION ]</div><canvas id="brashCanvas"></canvas><div class="legend"><span>← conservative</span><span>leverage / edge interaction</span><span>aggressive →</span></div></div>
+<div class="viz"><div class="vizlabel">Illustrative growth and leverage risk</div><div class="vizstate">[ UNDER EVALUATION ]</div><canvas id="brashCanvas"></canvas><div class="legend"><span>← conservative</span><span>Solid shows growth. Dashes show pressure from leverage. Both use illustrative scores.</span><span>aggressive →</span></div></div>
 </div><div class="labpanel reveal" id="bounce-explorer">
 <div class="labcopy">
 <div class="tag">LAB 011 / UNDER EVALUATION</div><h3>BOUNCE</h3><div class="sub">Conditional diversifier sleeve with approximately zero beta.</div>
@@ -551,12 +604,12 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="control"><label for="boH"><span>Reversal horizon</span><span id="boHV">10d</span></label><input id="boH" max="20" min="1" type="range" value="10"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-bounce">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Choppy markets / recent losers and winners</div><div class="vizstate" id="bounceState">[ ACTIVE / CHOP ]</div><canvas id="bounceCanvas"></canvas><div class="legend"><span>10d losers / long</span><span>β ≈ 0</span><span>10d winners / short</span></div></div>
+<div class="viz"><div class="vizlabel">Choppy markets / recent losers and winners</div><div class="vizstate" id="bounceState">[ ACTIVE / CHOP ]</div><canvas id="bounceCanvas"></canvas><div class="legend"><span id="boLong">10d losers / long</span><span>Illustrative signal</span><span id="boShort">10d winners / short</span></div></div>
 </div><div class="labpanel reveal" id="blue-explorer">
 <div class="labcopy">
 <div class="tag">LAB 012 / PAIRED STUDY UNDER EVALUATION</div><h3>BLUE / BROWN</h3><div class="sub">Paired camp-rotation sleeves spanning growth and real-asset regimes.</div>
 <div class="finding"><b>Reported finding:</b> the static Brown−Blue spread is not alpha; the study retained rotation. The first pass reports spread trend at +0.73 Sharpe and camp rotation at +0.85 versus +0.72 hold.</div>
-<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Move the tilt and compare the balance between growth stocks and real assets.</div><div class="bb-risk"><strong>Watch for</strong>One side may look better in a particular period because of rates or style exposure. The ranking can reverse.</div></div></details>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Move the tilt to change the regime label. The three Sharpe ratios stay fixed because they summarize the original study.</div><div class="bb-risk"><strong>Watch for</strong>One side may look better in a particular period because of rates or style exposure. The ranking can reverse.</div></div></details>
 <div class="control"><label for="bb"><span>Regime tilt</span><span id="bbV">Growth</span></label><input id="bb" max="100" min="-100" type="range" value="-40"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-blue">Blue ↗</a><a class="btn" href="/corpus/#research-brown">Brown ↗</a></div>
 </div>
@@ -571,7 +624,7 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="control"><label for="bdView"><span>View</span><span id="bdViewV">Max drawdown</span></label><input id="bdView" max="1" min="0" type="range" value="0"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-bitdollar">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Validated rail / BTC + ETH</div><div class="vizstate">[ UNDER EVALUATION ]</div>
+<div class="viz"><div class="vizlabel">Reported BTC and ETH comparison</div><div class="vizstate">[ UNDER EVALUATION ]</div>
 <div class="bars"><div class="barwrap"><div class="bar badbar" id="bhBar"></div><div class="barlabel" id="bhLbl">Buy &amp; hold<br/>−76%</div></div><div class="barwrap"><div class="bar goodbar" id="govBar"></div><div class="barlabel" id="govLbl">Trend rule<br/>−12%</div></div></div>
 <div class="legend"><span>Buy &amp; hold</span><span id="bdMetric">Max drawdown</span><span>Trend + vol target</span></div></div>
 </div><div class="labpanel reveal" id="brown-explorer">
@@ -595,7 +648,7 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 </div>
 <div class="viz"><div class="vizlabel">Cap ladder / edge versus friction</div><div class="vizstate">[ UNDER EVALUATION ]</div>
 <div class="bars"><div class="barwrap"><div class="bar goodbar" id="btLarge"></div><div class="barlabel" id="btLargeL">Large<br/>+0.52</div></div><div class="barwrap"><div class="bar neutralbar" id="btSmall"></div><div class="barlabel" id="btSmallL">Small<br/>+0.45</div></div><div class="barwrap"><div class="bar badbar" id="btMicro"></div><div class="barlabel" id="btMicroL">True bottom<br/>unreliable</div></div></div>
-<div class="legend"><span>cleaner / liquid</span><span>cost + survivorship matter</span><span>noisy / illiquid</span></div></div>
+<div class="legend"><span>easier to trade</span><span>costs and failed companies matter</span><span>harder to trade</span></div></div>
 </div><div class="labpanel reveal" id="bore-explorer">
 <div class="labcopy">
 <div class="tag">LAB 016 / UNDER EVALUATION</div><h3>BORE</h3><div class="sub">Beta-hedged cross-sectional momentum sleeve.</div>
@@ -616,8 +669,8 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="buttons"><a class="btn" href="/corpus/#research-blunt">Evidence record →</a></div>
 </div>
 <div class="viz"><div class="vizlabel">Lead / lag / next-session refiner response</div><div class="vizstate">[ UNDER EVALUATION ]</div><canvas id="bluntCanvas"></canvas>
-<div class="legend"><span>t0 crude signal</span><span>1-day lag</span><span>t+1 refiner exposure</span></div></div>
-</div><div class="labpanel reveal" id="bleed-explorer">
+<div class="legend"><span>crude move today</span><span>illustrative timing only</span><span id="bluntAction">refiner exposure tomorrow</span></div></div>
+</div><div class="labpanel reveal lx-facts" id="bleed-explorer">
 <div class="labcopy">
 <div class="tag">LAB 018 / UNDER EVALUATION</div><h3>BLEED</h3><div class="sub">Two-flavour crash-insurance and tail-hedge sleeve.</div>
 <div class="finding"><b>Reported finding:</b> no single hedge covers both deflation and inflation crises. The study retained a diversified basket: 40% TLT / 30% GLD / 20% DBC / 10% VIXY. Validation passes on insurance criteria: on SPY's worst-5% days the sleeve returns +79% while SPY returns −82%, with corr-SPY −0.29.</div>
@@ -625,9 +678,9 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="control"><label for="bleedR"><span>Crisis regime</span><span id="bleedRv">Sharp / deflation</span></label><input id="bleedR" max="1" min="0" type="range" value="0"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-bleed">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Crisis regime / hedge complementarity</div><div class="vizstate"><span class="good">[ VALIDATION / INSURANCE PASS ]</span></div>
+<div class="viz"><div class="vizlabel">Crisis regime / hedge complementarity</div><div class="vizstate"><span class="good">[ REPORTED HEDGE COMPARISON ]</span></div>
 <div class="bars"><div class="barwrap"><div class="bar neutralbar" id="bleedBond"></div><div class="barlabel" id="bleedBondL">Bonds<br/>+14%</div></div><div class="barwrap"><div class="bar neutralbar" id="bleedComm"></div><div class="barlabel" id="bleedCommL">Commodities<br/>—</div></div><div class="barwrap"><div class="bar goodbar" id="bleedBasket"></div><div class="barlabel" id="bleedBasketL">Basket<br/>+15%</div></div></div>
-<div class="legend"><span>deflation hedge</span><span>anti-correlated ingredients</span><span>inflation hedge</span></div></div>
+<div class="legend"><span>deflation hedge</span><span>Results vary by crisis</span><span>inflation hedge</span></div></div>
 </div><div class="labpanel reveal" id="beyond-explorer">
 <div class="labcopy">
 <div class="tag">LAB 019 / UNDER EVALUATION</div><h3>BEYOND</h3><div class="sub">Cross-section reversal-to-momentum sleeve.</div>
@@ -638,20 +691,20 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 </div>
 <div class="viz"><div class="vizlabel">Cross-sectional sign by horizon</div><div class="vizstate">[ UNDER EVALUATION ]</div><canvas id="beyondCanvas"></canvas>
 <div class="legend"><span>reversal ≤10d</span><span id="beyondMode">transition / 20d</span><span>momentum ≥20d</span></div></div>
-</div><div class="labpanel reveal" id="apac-explorer">
+</div><div class="labpanel reveal lx-facts" id="apac-explorer">
 <div class="labcopy">
 <div class="tag">LAB 020 / UNDER EVALUATION</div><h3>APAC</h3><div class="sub">An Asia-Pacific strategy that may work under specific conditions.</div>
-<div class="finding"><b>Reported finding:</b> directional APAC is mostly US beta and contains only ~2.5 effective bets across 12 ETFs. But APAC is the one region with a positive country-rotation pulse (+0.30 long-short). The research also records severe FX drag in Japan: EWJ +138% versus currency-hedged DXJ +367%.</div>
+<div class="finding"><b>Reported finding:</b> directional APAC is mostly US beta and contains only ~2.5 effective bets across 12 ETFs. But APAC is the one region with a positive country-rotation pulse (+0.30 long-short). The study reports +138% for EWJ and +367% for currency-hedged DXJ. Their holdings differ, so this gap cannot isolate the effect of currency.</div>
 <details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Switch views to separate a broad regional move from the choice of markets within the region.</div><div class="bb-risk"><strong>Watch for</strong>Shared US market exposure and currency changes can overwhelm differences between funds.</div></div></details>
 <div class="control"><label for="apacV"><span>View</span><span id="apacVv">Regional rotation</span></label><input id="apacV" max="1" min="0" type="range" value="0"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-apac">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Relative strength / FX drag</div><div class="vizstate">[ VALIDATION / QUALIFIED NULL ]</div>
+<div class="viz"><div class="vizlabel">Regional rotation / fund return gap</div><div class="vizstate">[ MIXED RESULTS ]</div>
 <div class="bars"><div class="barwrap"><div class="bar goodbar" id="ap1"></div><div class="barlabel" id="ap1l">APAC LS<br/>+0.30</div></div><div class="barwrap"><div class="bar badbar" id="ap2"></div><div class="barlabel" id="ap2l">EMEA LS<br/>−0.23</div></div><div class="barwrap"><div class="bar badbar" id="ap3"></div><div class="barlabel" id="ap3l">LATAM LS<br/>−0.04</div></div></div>
 <div class="legend"><span id="apLeft">country dispersion</span><span id="apMid">relative strength, not beta</span><span id="apRight">FX matters</span></div></div>
 </div>
 
-<div class="labpanel reveal" id="bankroll-explorer">
+<div class="labpanel reveal lx-facts" id="bankroll-explorer">
 <div class="labcopy">
 <div class="tag">LAB 021 / UNDER EVALUATION</div><h3>BANKROLL</h3><div class="sub">An options income strategy for calmer markets.</div>
 <div class="finding"><b>Reported finding:</b> naive always-write funds trail after risk adjustment, while selective active writing survives. DIVO reports +1.18 Sharpe and −14% max drawdown versus SPY +1.06 / −24%; calm-regime gating also clears the index hurdle while writing into rich volatility does not.</div>
@@ -659,9 +712,9 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="control"><label for="bankrollView"><span>Scorecard view</span><span id="bankrollViewV">Sharpe</span></label><input id="bankrollView" max="1" min="0" type="range" value="0"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-bankroll">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Options income / selectivity versus blanket writing</div><div class="vizstate">[ VALIDATION / CONDITIONAL RESULT ]</div>
+<div class="viz"><div class="vizlabel">Options income / selectivity versus blanket writing</div><div class="vizstate">[ DEPENDS ON THE PORTFOLIO ]</div>
 <div class="bars"><div class="barwrap"><div class="bar neutralbar" id="bankrollSpy"></div><div class="barlabel" id="bankrollSpyL">SPY<br/>+1.06</div></div><div class="barwrap"><div class="bar goodbar" id="bankrollDivo"></div><div class="barlabel" id="bankrollDivoL">DIVO<br/>+1.18</div></div><div class="barwrap"><div class="bar badbar" id="bankrollNaive"></div><div class="barlabel" id="bankrollNaiveL">Naive write<br/>0.7–1.0</div></div></div>
-<div class="legend"><span>index hurdle</span><span>selective / calm only</span><span>always-write drag</span></div></div>
+<div class="legend"><span>index comparison</span><span>selective calls</span><span>calls written every period</span></div></div>
 </div>
 
 <div class="labpanel reveal" id="borough-explorer">
@@ -672,22 +725,22 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="control"><label for="boroughTax"><span>Marginal tax rate</span><span id="boroughTaxV">37%</span></label><input id="boroughTax" max="50" min="0" type="range" value="37"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-borough">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Tax-aware carry / holder-specific economics</div><div class="vizstate">[ VALIDATION / TAXABLE CAPITAL ]</div>
+<div class="viz"><div class="vizlabel">Yield before tax needed to match a tax-exempt bond</div><div class="vizstate">[ TAXABLE ACCOUNT ]</div>
 <div class="center-readout"><b id="boroughTEY">+3.3%</b><span>Tax-equivalent annual carry</span></div>
-<div class="legend"><span>muni carry +2.1%</span><span id="boroughTaxL">37% marginal rate</span><span>MUB Sharpe +0.46</span></div></div>
+<div class="legend"><span>tax-exempt yield 2.1%</span><span id="boroughTaxL">37% marginal rate</span><span>MUB Sharpe +0.46</span></div></div>
 </div>
 
-<div class="labpanel reveal" id="brier-explorer">
+<div class="labpanel reveal lx-facts" id="brier-explorer">
 <div class="labcopy">
 <div class="tag">LAB 023 / UNDER EVALUATION</div><h3>BRIER</h3><div class="sub">Prediction-market order flow with observable 0/1 ground truth.</div>
-<div class="finding"><b>Reported finding:</b> each simulated contract settles at 0 or 1. When the imbalance between buy and sell orders (OFI) affected prices, the rule beat random entry in both test cases (p≈0.000). With random noise alone, the difference was inconclusive (p≈0.68). Testing whether this works in actual trading requires additional market data.</div>
+<div class="finding"><b>Reported finding:</b> each simulated contract settles at 0 or 1. When the imbalance between buy and sell orders (OFI) affected prices, the rule beat random entry in both test cases (p &lt; 0.001). With random noise alone, the difference was inconclusive (p≈0.68). Testing whether this works in actual trading requires additional market data.</div>
 <details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Switch the impact assumption and compare the simulated signal with the settled yes-or-no result.</div><div class="bb-risk"><strong>Watch for</strong>An accurate directional call can lose money if the price paid or the trading cost is too high.</div></div></details>
 <div class="control"><label for="brierRegime"><span>Impact regime</span><span id="brierRegimeV">High impact</span></label><input id="brierRegime" max="2" min="0" step="1" type="range" value="0"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-brier">Evidence record →</a></div>
 </div>
 <div class="viz"><div class="vizlabel">Order flow compared with random entry</div><div class="vizstate" id="brierState">[ DIFFERENCE DETECTED ]</div>
-<div class="splitviz"><div class="statcol"><div class="statbar goodbar" id="brierR2"></div><div class="statlabel" id="brierR2L">OFI → move<br/>R² 97.9%</div></div><div class="statcol"><div class="statbar goodbar" id="brierGate"></div><div class="statlabel" id="brierGateL">Test p<br/>≈0.000</div></div><div class="statcol"><div class="statbar goodbar" id="brierScore"></div><div class="statlabel" id="brierScoreL">Brier<br/>0.228</div></div></div>
-<div class="legend"><span>known signal</span><span>random-entry specificity</span><span>resolved 0 / 1 truth</span></div></div>
+<div class="splitviz"><div class="statcol"><div class="statbar goodbar" id="brierR2"></div><div class="statlabel" id="brierR2L">OFI → move<br/>R² 97.9%</div></div><div class="statcol"><div class="statbar goodbar" id="brierGate"></div><div class="statlabel" id="brierGateL">Test p<br/>&lt;0.001</div></div><div class="statcol"><div class="statbar goodbar" id="brierScore"></div><div class="statlabel" id="brierScoreL">Brier<br/>0.228</div></div></div>
+<div class="legend"><span>simulated order flow</span><span>compared with random entry</span><span>binary outcomes</span></div></div>
 </div>
 
 <div class="labpanel reveal" id="binnacle-explorer">
@@ -698,12 +751,12 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="control"><label for="binnacleBook"><span>Asset book</span><span id="binnacleBookV">Duration matched</span></label><input id="binnacleBook" max="3" min="0" step="1" type="range" value="0"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-binnacle">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Asset / liability mismatch spectrum</div><div class="vizstate">[ VALIDATION / IMMUNIZATION ]</div>
+<div class="viz"><div class="vizlabel">Assets compared with future obligations</div><div class="vizstate">[ DURATION MATCHING ]</div>
 <div class="splitviz"><div class="statcol"><div class="statbar goodbar" id="binnacleVol"></div><div class="statlabel" id="binnacleVolL">Surplus vol<br/>0.0%</div></div><div class="statcol"><div class="statbar neutralbar" id="binnacleRet"></div><div class="statlabel" id="binnacleRetL">Surplus ret<br/>0.0%</div></div><div class="statcol"><div class="statbar goodbar" id="binnacleDD"></div><div class="statlabel" id="binnacleDDL">FR maxDD<br/>0%</div></div></div>
-<div class="legend"><span>match, don't beat</span><span id="binnacleMode">TLT / TLT reference</span><span>funded-ratio lens</span></div></div>
+<div class="legend"><span>asset mix</span><span id="binnacleMode">TLT / TLT reference</span><span>funding risk</span></div></div>
 </div>
 
-<div class="labpanel reveal" id="barbell-explorer">
+<div class="labpanel reveal lx-facts" id="barbell-explorer">
 <div class="labcopy">
 <div class="tag">LAB 025 / UNDER EVALUATION</div><h3>BARBELL</h3><div class="sub">Safe core plus a small convex-risk wing.</div>
 <div class="finding"><b>Reported finding:</b> the two-wing 85% BIL / 7.5% UPRO / 7.5% VIXM barbell beats the 60/40 on Sharpe, Calmar, skew, and drawdown, but consciously gives up absolute return. The higher-return cousin is a 90% SPY / 10% VIXM overlay rather than a preservation barbell.</div>
@@ -711,9 +764,9 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="control"><label for="barbellBook"><span>Book</span><span id="barbellBookV">Two-wing barbell</span></label><input id="barbellBook" max="2" min="0" step="1" type="range" value="1"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-barbell">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Preservation / middle / growth-overlay comparison</div><div class="vizstate">[ VALIDATION / CONDITIONAL RESULT ]</div>
+<div class="viz"><div class="vizlabel">Preservation / middle / growth-overlay comparison</div><div class="vizstate">[ DEPENDS ON THE PORTFOLIO ]</div>
 <div class="splitviz"><div class="statcol"><div class="statbar goodbar" id="barbellSharpe"></div><div class="statlabel" id="barbellSharpeL">Sharpe<br/>+1.58</div></div><div class="statcol"><div class="statbar goodbar" id="barbellDD"></div><div class="statlabel" id="barbellDDL">Max DD<br/>−4%</div></div><div class="statcol"><div class="statbar neutralbar" id="barbellCagr"></div><div class="statlabel" id="barbellCagrL">CAGR<br/>+4.2%</div></div></div>
-<div class="legend"><span>risk-adjusted shape</span><span id="barbellMode">85 BIL / 7.5 UPRO / 7.5 VIXM</span><span>mandate decides</span></div></div>
+<div class="legend"><span>risk and return</span><span id="barbellMode">85 BIL / 7.5 UPRO / 7.5 VIXM</span><span>compare with your objective</span></div></div>
 </div>
 
 <div class="note">The original study supplies the reported figures. Unless a chart identifies a reported value, its curves and controls illustrate how the rule works. They do not repeat the full backtest.</div>
@@ -769,9 +822,15 @@ const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.targ
 
 document.querySelectorAll('.labpanel canvas').forEach(canvas=>{
  const panel=canvas.closest('.labpanel'),title=panel.querySelector('h3').textContent;
- const describe=()=>{canvas.setAttribute('role','img');canvas.setAttribute('aria-label',title+' · '+panel.querySelector('.vizlabel').textContent+' · '+[...panel.querySelectorAll('.control label')].map(l=>l.innerText.replaceAll('\n',' ')).join(' · '));};
+ const describe=()=>{canvas.setAttribute('role','img');canvas.setAttribute('aria-label',title+' · '+panel.querySelector('.vizlabel').textContent+' · '+[...panel.querySelectorAll('.control label')].map(l=>[...l.children].map(n=>n.textContent).join(' ')).join(' · '));};
  panel.addEventListener('input',describe);window.addEventListener('load',describe);
 });
+// A number alone does not describe a choice between research cases.
+for (const slider of document.querySelectorAll('.labpanel:not(.base-panel) input[type="range"]')) {
+ const describe = () => slider.setAttribute('aria-valuetext',slider.labels[0].lastElementChild.textContent);
+ slider.addEventListener('input',describe);
+ window.addEventListener('load',describe);
+}
 /* semantic helpers */
 function setBarSemantic(el,kind){
   el.classList.remove("goodbar","badbar","neutralbar");
@@ -787,20 +846,25 @@ const bc=document.getElementById("brashCanvas"),bx=bc.getContext("2d");let lev=1
 function sizeCanvas(c,x){let r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);c.width=r.width*d;c.height=r.height*d;x.setTransform(d,0,0,d,0,0);return[r.width,r.height]}
 function drawBrash(){let [w,h]=sizeCanvas(bc,bx);bx.clearRect(0,0,w,h);bx.strokeStyle="#d7dadd";bx.lineWidth=1;for(let i=1;i<5;i++){bx.beginPath();bx.moveTo(40,i*h/5);bx.lineTo(w-30,i*h/5);bx.stroke()}
 let pts=[];for(let i=0;i<=120;i++){let L=.5+i/120*5.5;let growth=(edge*1.25*L)-(0.26*L*L);let ruin=Math.max(0,(L-1.3-edge*1.2));pts.push([L,growth,ruin])}
-function path(idx,alpha){bx.beginPath();pts.forEach((p,i)=>{let X=40+(p[0]-.5)/5.5*(w-70);let Y=h*.58-p[idx]*52;if(i)bx.lineTo(X,Y);else bx.moveTo(X,Y)});bx.strokeStyle=idx===1?`rgba(53,227,138,${alpha})`:`rgba(255,93,108,${alpha*.82})`;bx.lineWidth=1.2;bx.stroke()}
-path(1,.78);bx.setLineDash([4,5]);path(2,.36);bx.setLineDash([]);let X=40+(lev-.5)/5.5*(w-70),mobile=w<=500,top=mobile?108:50,bottom=mobile?h-112:h-45;bx.strokeStyle="rgba(17,19,21,.86)";bx.beginPath();bx.moveTo(X,top);bx.lineTo(X,bottom);bx.stroke();bx.fillStyle="#555c63";bx.font="10px IBM Plex Mono";bx.fillText(`${lev.toFixed(1)}×`,Math.min(w-42,X+7),top+14)}
-function setBrash(){lev=+brLev.value/100;edge=+brEdge.value/100;brLevV.textContent=lev.toFixed(1)+"×";brEdgeV.textContent=edge.toFixed(2);drawBrash()}brLev.oninput=brEdge.oninput=setBrash;setBrash();
+const floor=Math.min(...pts.map(p=>p[1])),ceiling=Math.max(...pts.map(p=>p[2]),...pts.map(p=>p[1]));
+const pad=w<=500?108:58,project=v=>pad+(ceiling-v)/(ceiling-floor)*(h-2*pad);
+bx.beginPath();bx.moveTo(40,project(0));bx.lineTo(w-30,project(0));bx.strokeStyle="#737b80";bx.stroke();
+bx.fillStyle="#555c63";bx.font="10px IBM Plex Mono";bx.fillText("0",24,project(0)+3);
+function path(idx,alpha){bx.beginPath();pts.forEach((p,i)=>{let X=40+(p[0]-.5)/5.5*(w-70);let Y=project(p[idx]);if(i)bx.lineTo(X,Y);else bx.moveTo(X,Y)});bx.strokeStyle=idx===1?`rgba(9,97,58,${alpha})`:`rgba(157,44,55,${alpha})`;bx.lineWidth=1.2;bx.stroke()}
+path(1,.78);bx.setLineDash([4,5]);path(2,.85);bx.setLineDash([]);let X=40+(lev-.5)/5.5*(w-70),mobile=w<=500,top=mobile?108:50,bottom=mobile?h-112:h-45;bx.strokeStyle="rgba(17,19,21,.86)";bx.beginPath();bx.moveTo(X,top);bx.lineTo(X,bottom);bx.stroke();bx.fillStyle="#555c63";bx.font="10px IBM Plex Mono";bx.fillText(`${lev.toFixed(2)}×`,Math.min(w-52,X+7),top+14)}
+function setBrash(){lev=+brLev.value/100;edge=+brEdge.value/100;brLevV.textContent=lev.toFixed(2)+"×";brEdgeV.textContent=edge.toFixed(2);drawBrash()}brLev.oninput=brEdge.oninput=setBrash;setBrash();
 
 /* BOUNCE conceptual regime */
 const boc=document.getElementById("bounceCanvas"),box=boc.getContext("2d");let er=.28,hor=10;
-function drawBounce(){let [w,h]=sizeCanvas(boc,box);box.clearRect(0,0,w,h);let active=er<.35;bounceState.textContent=active?"[ ACTIVE / CHOP ]":"[ FLAT / TREND ]"; bounceState.className="vizstate "+(active?"good":"bad");for(let i=0;i<12;i++){let base=h*.5+(i-5.5)*12;box.beginPath();for(let j=0;j<100;j++){let xx=j/99*w;let wave=Math.sin(j*.17+i*.7)*18*(active?1:.45)+Math.sin(j*.045+i)*9;let yy=base+wave; if(j)box.lineTo(xx,yy);else box.moveTo(xx,yy)}box.strokeStyle=`rgba(17,19,21,${active?.10:.045})`;box.stroke()}box.strokeStyle=active?"rgba(11,122,69,.88)":"rgba(196,58,73,.55)";box.beginPath();for(let j=0;j<100;j++){let xx=j/99*w;let yy=h*.5+Math.sin(j*.16)*22*(active?1:.3);if(j)box.lineTo(xx,yy);else box.moveTo(xx,yy)}box.stroke();box.fillStyle="#555c63";box.font="10px IBM Plex Mono";box.fillText(`ER ${er.toFixed(2)} / gate 0.35 / horizon ${hor}d`,18,w<=500?h-112:h-58)}
-function setBounce(){er=+boER.value/100;hor=+boH.value;boERV.textContent=er.toFixed(2);boHV.textContent=hor+"d";drawBounce()}boER.oninput=boH.oninput=setBounce;setBounce();
+function drawBounce(){let [w,h]=sizeCanvas(boc,box);box.clearRect(0,0,w,h);let active=er<.35;bounceState.textContent=active?"[ ACTIVE / CHOP ]":"[ FLAT / TREND ]"; bounceState.className="vizstate "+(active?"good":"bad");for(let i=0;i<12;i++){let base=h*.5+(i-5.5)*12;box.beginPath();for(let j=0;j<100;j++){let xx=j/99*w;let wave=Math.sin(j*.17+i*.7)*18*(active?1:.45)+Math.sin(j*.045+i)*9;let yy=base+wave; if(j)box.lineTo(xx,yy);else box.moveTo(xx,yy)}box.strokeStyle=`rgba(17,19,21,${active?.10:.045})`;box.stroke()}box.strokeStyle=active?"rgba(11,122,69,.88)":"rgba(196,58,73,.55)";box.beginPath();for(let j=0;j<100;j++){let xx=j/99*w;let yy=h*.5+Math.sin(j*1.6/hor)*22*(active?1:.3);if(j)box.lineTo(xx,yy);else box.moveTo(xx,yy)}box.stroke();box.fillStyle="#555c63";box.font="10px IBM Plex Mono";box.fillText(`ER ${er.toFixed(2)} / gate 0.35 / horizon ${hor}d`,18,w<=500?h-112:h-58)}
+function setBounce(){er=+boER.value/100;hor=+boH.value;boERV.textContent=er.toFixed(2);boHV.textContent=hor+"d";boLong.textContent=activeLabel("losers / long");boShort.textContent=activeLabel("winners / short");drawBounce();
+function activeLabel(side){return er<.35?hor+"d "+side:"No "+side.split(" / ")[1]+" trade"}}boER.oninput=boH.oninput=setBounce;setBounce();
 
 /* BLUE BROWN */
-function setBB(){let v=+bb.value;bbV.textContent=v<0?"Growth":v>0?"Inflation / value":"Neutral";bbRegime.textContent="Regime: "+bbV.textContent.toLowerCase();holdBar.style.height=(42+Math.abs(v)*.08)+"%";spreadBar.style.height=(48+Math.abs(v)*.12)+"%";rotateBar.style.height=(64+Math.abs(v)*.16)+"%";setBarSemantic(holdBar,"neutral");setBarSemantic(spreadBar,"neutral");setBarSemantic(rotateBar,"good")}bb.oninput=setBB;setBB();
+function setBB(){let v=+bb.value;bbV.textContent=v<0?"Growth":v>0?"Inflation / value":"Neutral";bbRegime.textContent="Regime: "+bbV.textContent.toLowerCase();holdBar.style.height="72%";spreadBar.style.height="73%";rotateBar.style.height="85%";setBarSemantic(holdBar,"neutral");setBarSemantic(spreadBar,"neutral");setBarSemantic(rotateBar,"good")}bb.oninput=setBB;setBB();
 
 /* BITDOLLAR actual reported metrics */
-function setBD(){let sharpe=+bdView.value===1;bdViewV.textContent=sharpe?"Sharpe":"Max drawdown";bdMetric.textContent=bdViewV.textContent;if(sharpe){bhBar.style.height="34%";govBar.style.height="84%";bhLbl.innerHTML="Buy & hold<br>0.29";govLbl.innerHTML="Trend rule<br>0.72";setBarSemantic(bhBar,"neutral");setBarSemantic(govBar,"good")}else{bhBar.style.height="92%";govBar.style.height="18%";bhLbl.innerHTML="Buy & hold<br>−76%";govLbl.innerHTML="Trend rule<br>−12%";setBarSemantic(bhBar,"bad");setBarSemantic(govBar,"good")}}bdView.oninput=setBD;setBD();
+function setBD(){let sharpe=+bdView.value===1;bdViewV.textContent=sharpe?"Sharpe":"Max drawdown";bdMetric.textContent=bdViewV.textContent;if(sharpe){bhBar.style.height="29%";govBar.style.height="72%";bhLbl.innerHTML="Buy & hold<br>0.29";govLbl.innerHTML="Trend rule<br>0.72";setBarSemantic(bhBar,"neutral");setBarSemantic(govBar,"good")}else{bhBar.style.height="76%";govBar.style.height="12%";bhLbl.innerHTML="Buy & hold<br>−76%";govLbl.innerHTML="Trend rule<br>−12%";setBarSemantic(bhBar,"bad");setBarSemantic(govBar,"good")}}bdView.oninput=setBD;setBD();
 
 /* BASE */
 function scenarioPct(v){return(v>0?"+":"")+v.toFixed(1)+"%"}
@@ -828,48 +892,48 @@ setBase();
 for(const input of baseControls)input.setAttribute('aria-valuetext',input.value+'%');
 
 /* BROWN */
-function setBrown(){let v=+brownR.value;if(v<0){brownRv.textContent="Growth";brownSpread.textContent="−35%";brownReg.textContent="Growth regime / 2020–21 analogue";setReadoutSemantic(brownSpread,"bad")}else{brownRv.textContent="Inflation / value";brownSpread.textContent="+40%";brownReg.textContent="Inflation regime / 2022 analogue";setReadoutSemantic(brownSpread,"good")}}brownR.oninput=setBrown;setBrown();
+function setBrown(){let v=+brownR.value;if(v===0){brownRv.textContent="Neutral";brownSpread.textContent="N/A";brownReg.textContent="No analogue selected";setReadoutSemantic(brownSpread,"neutral")}else if(v<0){brownRv.textContent="Growth";brownSpread.textContent="−35%";brownReg.textContent="Growth regime / 2020–21 analogue";setReadoutSemantic(brownSpread,"bad")}else{brownRv.textContent="Inflation / value";brownSpread.textContent="+40%";brownReg.textContent="Inflation regime / 2022 analogue";setReadoutSemantic(brownSpread,"good")}}brownR.oninput=setBrown;setBrown();
 
 /* BOTTOM */
-function setBottom(){let cap=+bottomView.value===1;bottomViewV.textContent=cap?"Index Sharpe":"Bounce after cost";if(cap){btLarge.style.height="88%";btSmall.style.height="58%";btMicro.style.height="55%";btLargeL.innerHTML="SPY<br>+0.88";btSmallL.innerHTML="IWM<br>+0.58";btMicroL.innerHTML="IWC<br>+0.55";setBarSemantic(btLarge,"good");setBarSemantic(btSmall,"neutral");setBarSemantic(btMicro,"bad")}else{btLarge.style.height="70%";btSmall.style.height="61%";btMicro.style.height="18%";btLargeL.innerHTML="Large<br>+0.52";btSmallL.innerHTML="Small<br>+0.45";btMicroL.innerHTML="True bottom<br>unreliable";setBarSemantic(btLarge,"good");setBarSemantic(btSmall,"neutral");setBarSemantic(btMicro,"bad")}}bottomView.oninput=setBottom;setBottom();
+function setBottom(){let cap=+bottomView.value===1;bottomViewV.textContent=cap?"Index Sharpe":"Bounce after cost";if(cap){btLarge.style.height="88%";btSmall.style.height="58%";btMicro.style.height="55%";btLargeL.innerHTML="SPY<br>+0.88";btSmallL.innerHTML="IWM<br>+0.58";btMicroL.innerHTML="IWC<br>+0.55";setBarSemantic(btLarge,"good");setBarSemantic(btSmall,"neutral");setBarSemantic(btMicro,"bad")}else{btLarge.style.height="52%";btSmall.style.height="45%";btMicro.style.height="0%";btLargeL.innerHTML="Large<br>+0.52";btSmallL.innerHTML="Small<br>+0.45";btMicroL.innerHTML="True bottom<br>unreliable";setBarSemantic(btLarge,"good");setBarSemantic(btSmall,"neutral");setBarSemantic(btMicro,"bad")}}bottomView.oninput=setBottom;setBottom();
 
 /* BORE */
-function setBore(){let h=+boreH.value/100;let beta=.20+(-.24*h);boreHv.textContent=Math.round(h*100)+"%";boreBeta.textContent=(beta>=0?"+":"")+beta.toFixed(2);boreAlpha.textContent=h>.95?"alpha +3.5% / yr at full hedge":"beta tailwind still present";setReadoutSemantic(boreBeta,Math.abs(beta)<=.05?"good":"bad")}boreH.oninput=setBore;setBore();
+function setBore(){let h=+boreH.value/100;let beta=.20+(-.24*h);boreHv.textContent=Math.round(h*100)+"%";boreBeta.textContent=(beta>=0?"+":"")+beta.toFixed(4);boreAlpha.textContent=h===1?"Reported alpha at full hedge +3.5% / yr":beta>0?"Positive market exposure":"Negative market exposure";setReadoutSemantic(boreBeta,Math.abs(beta)<=.05?"good":"bad")}boreH.oninput=setBore;setBore();
 
 /* BLUNT */
 const blc=document.getElementById("bluntCanvas"),blx=blc.getContext("2d");let bluntShock=1.2;
 function drawBlunt(){let [w,h]=sizeCanvas(blc,blx);blx.clearRect(0,0,w,h);let mid=h*.53,amp=Math.min(80,Math.abs(bluntShock)*26);blx.strokeStyle="#c5c9cd";blx.beginPath();blx.moveTo(35,mid);blx.lineTo(w-35,mid);blx.stroke();let x0=w*.36,x1=w*.62;blx.strokeStyle="rgba(17,19,21,.82)";blx.lineWidth=1.3;blx.beginPath();blx.moveTo(40,mid);blx.lineTo(x0-15,mid);blx.lineTo(x0,mid-(bluntShock>=0?amp:-amp));blx.lineTo(x0+30,mid-(bluntShock>=0?amp:-amp)*.7);blx.stroke();blx.setLineDash([4,5]);blx.strokeStyle="rgba(17,19,21,.42)";blx.beginPath();blx.moveTo(x0+30,mid);blx.lineTo(x1,mid);blx.stroke();blx.setLineDash([]);blx.strokeStyle=bluntShock>0?"rgba(11,122,69,.82)":"rgba(196,58,73,.52)";blx.beginPath();blx.moveTo(x1,mid);blx.lineTo(x1,mid-(bluntShock>0?amp*.55:0));blx.lineTo(w-40,mid-(bluntShock>0?amp*.45:0));blx.stroke();blx.fillStyle="#555c63";blx.font="10px IBM Plex Mono";blx.fillText("CRUDE / t0",x0-34,h-34);blx.fillText("REFINER / t+1",x1-40,h-34)}
-function setBlunt(){bluntShock=+bluntS.value/100;bluntSv.textContent=(bluntShock>=0?"+":"")+bluntShock.toFixed(1)+"%";drawBlunt()}bluntS.oninput=setBlunt;setBlunt();
+function setBlunt(){bluntShock=+bluntS.value/100;bluntAction.textContent=bluntShock>0?"Refiner exposure tomorrow":"No trade tomorrow";bluntSv.textContent=(bluntShock>=0?"+":"")+bluntShock.toFixed(2)+"%";drawBlunt()}bluntS.oninput=setBlunt;setBlunt();
 
 /* BLEED */
-function setBleed(){let infl=+bleedR.value===1;bleedRv.textContent=infl?"Sustained / inflation":"Sharp / deflation";if(infl){bleedBond.style.height="18%";bleedComm.style.height="72%";bleedBasket.style.height="34%";bleedBondL.innerHTML="Bonds<br>−29%";bleedCommL.innerHTML="Commodities<br>+21%";bleedBasketL.innerHTML="Basket<br>−7%";setBarSemantic(bleedBond,"bad");setBarSemantic(bleedComm,"good");setBarSemantic(bleedBasket,"neutral")}else{bleedBond.style.height="62%";bleedComm.style.height="28%";bleedBasket.style.height="66%";bleedBondL.innerHTML="Bonds<br>+14%";bleedCommL.innerHTML="Commodities<br>mixed";bleedBasketL.innerHTML="Basket<br>+15%";setBarSemantic(bleedBond,"good");setBarSemantic(bleedComm,"neutral");setBarSemantic(bleedBasket,"good")}}bleedR.oninput=setBleed;setBleed();
+function setBleed(){let infl=+bleedR.value===1;bleedRv.textContent=infl?"Sustained / inflation":"Sharp / deflation";if(infl){bleedBondL.innerHTML="Bonds<br>−29%";bleedCommL.innerHTML="Commodities<br>+21%";bleedBasketL.innerHTML="Basket<br>−7%";setBarSemantic(bleedBond,"bad");setBarSemantic(bleedComm,"good");setBarSemantic(bleedBasket,"neutral")}else{bleedBondL.innerHTML="Bonds<br>+14%";bleedCommL.innerHTML="Commodities<br>mixed";bleedBasketL.innerHTML="Basket<br>+15%";setBarSemantic(bleedBond,"good");setBarSemantic(bleedComm,"neutral");setBarSemantic(bleedBasket,"good")}}bleedR.oninput=setBleed;setBleed();
 
 /* BEYOND */
 const bec=document.getElementById("beyondCanvas"),bex=bec.getContext("2d");let beyondHorizon=20;
-function drawBeyond(){let [w,h]=sizeCanvas(bec,bex);bex.clearRect(0,0,w,h);let mid=h*.54;bex.strokeStyle="#c5c9cd";bex.beginPath();bex.moveTo(40,mid);bex.lineTo(w-30,mid);bex.stroke();for(let seg=0;seg<2;seg++){bex.beginPath();for(let i=0;i<=100;i++){let d=2+i/100*78;if((seg===0&&d>17)||(seg===1&&d<17))continue;let sig=Math.tanh((d-17)/10)*.72;let X=40+i/100*(w-70);let Y=mid-sig*(h*.31);if(bex.currentX)bex.lineTo(X,Y);else{bex.moveTo(X,Y);bex.currentX=1}}bex.currentX=0;bex.strokeStyle=seg===0?"rgba(196,58,73,.82)":"rgba(11,122,69,.82)";bex.lineWidth=1.5;bex.stroke();}let X=40+(beyondHorizon-2)/78*(w-70);bex.strokeStyle="#111315";bex.beginPath();bex.moveTo(X,45);bex.lineTo(X,h-42);bex.stroke();bex.fillStyle="#555c63";bex.font="10px IBM Plex Mono";bex.fillText(beyondHorizon+"d",X+7,58)}
+function drawBeyond(){let [w,h]=sizeCanvas(bec,bex);bex.clearRect(0,0,w,h);let mid=h*.54;bex.strokeStyle="#c5c9cd";bex.beginPath();bex.moveTo(40,mid);bex.lineTo(w-30,mid);bex.stroke();for(let seg=0;seg<2;seg++){bex.beginPath();for(let i=0;i<=100;i++){let d=2+i/100*78;if((seg===0&&d>17)||(seg===1&&d<17))continue;let sig=Math.tanh((d-17)/10)*.72;let X=40+i/100*(w-70);let Y=mid-sig*(h*.31);if(bex.currentX)bex.lineTo(X,Y);else{bex.moveTo(X,Y);bex.currentX=1}}bex.currentX=0;bex.strokeStyle=seg===0?"rgba(196,58,73,.82)":"rgba(11,122,69,.82)";bex.lineWidth=1.5;bex.stroke();}let X=40+(beyondHorizon-2)/78*(w-70);bex.strokeStyle="#111315";bex.beginPath();bex.moveTo(X,45);bex.lineTo(X,h-42);bex.stroke();bex.fillStyle="#555c63";bex.font="10px IBM Plex Mono";bex.fillText(beyondHorizon+"d",Math.min(w-34,X+7),58)}
 function setBeyond(){beyondHorizon=+beyondH.value;beyondHv.textContent=beyondHorizon+"d";beyondMode.textContent=beyondHorizon<=10?"reversal / "+beyondHorizon+"d":beyondHorizon<20?"transition / "+beyondHorizon+"d":"momentum / "+beyondHorizon+"d";drawBeyond()}beyondH.oninput=setBeyond;setBeyond();
 
 /* APAC */
-function setApac(){let fx=+apacV.value===1;apacVv.textContent=fx?"Japan FX drag":"Regional rotation";if(fx){ap1.style.height="38%";ap2.style.height="92%";ap3.style.height="55%";ap1l.innerHTML="EWJ<br>+138%";ap2l.innerHTML="DXJ<br>+367%";ap3l.innerHTML="FX drag<br>−229%";apLeft.textContent="unhedged Japan";apMid.textContent="currency-hedged Japan";apRight.textContent="documented FX tax";setBarSemantic(ap1,"neutral");setBarSemantic(ap2,"good");setBarSemantic(ap3,"bad")}else{ap1.style.height="72%";ap2.style.height="20%";ap3.style.height="30%";ap1l.innerHTML="APAC LS<br>+0.30";ap2l.innerHTML="EMEA LS<br>−0.23";ap3l.innerHTML="LATAM LS<br>−0.04";apLeft.textContent="country dispersion";apMid.textContent="relative strength, not beta";apRight.textContent="FX matters";setBarSemantic(ap1,"good");setBarSemantic(ap2,"bad");setBarSemantic(ap3,"bad")}}apacV.oninput=setApac;setApac();
+function setApac(){let fx=+apacV.value===1;apacVv.textContent=fx?"Japan return gap":"Regional rotation";if(fx){ap1l.innerHTML="EWJ<br>+138%";ap2l.innerHTML="DXJ<br>+367%";ap3l.innerHTML="EWJ less DXJ<br>−229 pp";apLeft.textContent="unhedged Japan";apMid.textContent="currency-hedged Japan";apRight.textContent="gap in percentage points";setBarSemantic(ap1,"neutral");setBarSemantic(ap2,"good");setBarSemantic(ap3,"bad")}else{ap1l.innerHTML="APAC LS<br>+0.30";ap2l.innerHTML="EMEA LS<br>−0.23";ap3l.innerHTML="LATAM LS<br>−0.04";apLeft.textContent="country dispersion";apMid.textContent="relative strength, not beta";apRight.textContent="FX matters";setBarSemantic(ap1,"good");setBarSemantic(ap2,"bad");setBarSemantic(ap3,"bad")}}apacV.oninput=setApac;setApac();
 
 /* NEW LIVE PATHS */
-function setBrics(){let on=+bricsR.value===1;bricsRv.textContent=on?"Overlay on":"Overlay off";bricsSharpe.style.height=on?"58%":"52%";bricsDD.style.height=on?"36%":"70%";bricsSharpeL.innerHTML=`Sharpe<br>${on?"+0.51":"+0.48"}`;bricsDDL.innerHTML=`Max DD<br>${on?"−20%":"−35%"}`;setBarSemantic(bricsSharpe,on?"good":"neutral");setBarSemantic(bricsDD,on?"good":"bad")}bricsR.oninput=setBrics;setBrics();
-function setBonds(){let on=+bondsO.value===1;bondsOv.textContent=on?"On":"Off";bondsRaw.style.height="82%";bondsGate.style.height=on?"48%":"82%";bondsGateL.innerHTML=on?"Overlay<br>41% lower":"Overlay off<br>raw risk";setBarSemantic(bondsRaw,"bad");setBarSemantic(bondsGate,on?"good":"bad")}bondsO.oninput=setBonds;setBonds();
-function setBroad(){let t=+broadT.value;broadTv.textContent=t+"%";broadTrend.style.height=(42+t*1.8)+"%";broadVol.style.height=(88-t*2)+"%";broadRegime.style.height="28%";setBarSemantic(broadTrend,"neutral");setBarSemantic(broadVol,"good");setBarSemantic(broadRegime,"neutral")}broadT.oninput=setBroad;setBroad();
-function setBoom(){let c=+boomC.value;boomCv.textContent=c+"%";boomRaw.style.height="88%";boomCapped.style.height=(30+c*1.6)+"%";boomCappedL.innerHTML=`Capped<br>${c}% / name`;setBarSemantic(boomRaw,"bad");setBarSemantic(boomCapped,"good")}boomC.oninput=setBoom;setBoom();
-function setBenchmark(){let on=+benchG.value===1;benchGv.textContent=on?"On":"Off";benchRaw.style.height="58%";benchGate.style.height=on?"82%":"58%";benchGateL.innerHTML=on?"Rule on<br>+1.11":"Rule off<br>+0.87";setBarSemantic(benchRaw,"neutral");setBarSemantic(benchGate,on?"good":"neutral")}benchG.oninput=setBenchmark;setBenchmark();
+function setBrics(){let on=+bricsR.value===1;bricsRv.textContent=on?"Overlay on":"Overlay off";bricsSharpeL.innerHTML=`Sharpe<br>${on?"+0.51":"+0.48"}`;bricsDDL.innerHTML=`Max DD<br>${on?"−20%":"−35%"}`;setBarSemantic(bricsSharpe,on?"good":"neutral");setBarSemantic(bricsDD,on?"good":"bad")}bricsR.oninput=setBrics;setBrics();
+function setBonds(){let on=+bondsO.value===1;bondsOv.textContent=on?"On":"Off";bondsRaw.style.height="82%";bondsGate.style.height=on?"48.38%":"82%";bondsGateL.innerHTML=on?"Overlay<br>41% lower":"Overlay off<br>raw risk";setBarSemantic(bondsRaw,"bad");setBarSemantic(bondsGate,on?"good":"bad")}bondsO.oninput=setBonds;setBonds();
+function setBroad(){let t=+broadT.value;broadTv.textContent=t+"%";const exposure=Math.min(100,t*100/16);broadTrend.style.height="80%";broadVol.style.height=exposure*.8+"%";broadRegime.style.height=(100-exposure)*.8+"%";broadQL.innerHTML="QQQ<br>"+exposure+"%";broadCL.innerHTML="Cash<br>"+(100-exposure)+"%";setBarSemantic(broadTrend,"neutral");setBarSemantic(broadVol,"good");setBarSemantic(broadRegime,"neutral")}broadT.oninput=setBroad;setBroad();
+function setBoom(){let c=+boomC.value;boomCv.textContent=c+"%";const actual=Math.min(c,25);boomRaw.style.height="80%";boomCapped.style.height=actual*3.2+"%";boomCappedL.innerHTML=`After cap<br>${actual}%`;setBarSemantic(boomRaw,"bad");setBarSemantic(boomCapped,"good")}boomC.oninput=setBoom;setBoom();
+function setBenchmark(){let on=+benchG.value===1;benchGv.textContent=on?"On":"Off";benchRaw.style.height="58%";benchGate.style.height=on?"74%":"58%";benchGateL.innerHTML=on?"Rule on<br>+1.11":"Rule off<br>+0.87";setBarSemantic(benchRaw,"neutral");setBarSemantic(benchGate,on?"good":"neutral")}benchG.oninput=setBenchmark;setBenchmark();
 
 /* NEW LIVE DRIVERS */
-function setBull(){let on=+bullO.value===1;bullOv.textContent=on?"On":"Off";bullSharpe.style.height=on?"82%":"74%";bullDD.style.height=on?"52%":"68%";bullKeep.style.height=on?"90%":"100%";bullSharpeL.innerHTML=`Sharpe<br>${on?"+1.04":"+0.96"}`;bullDDL.innerHTML=`Max DD<br>${on?"−30%":"−35%"}`;bullKeepL.innerHTML=`Return kept<br>${on?"90%":"100%"}`;setBarSemantic(bullSharpe,on?"good":"neutral");setBarSemantic(bullDD,on?"good":"bad");setBarSemantic(bullKeep,"good")}bullO.oninput=setBull;setBull();
-function setBridgewater(){let on=+bridgeO.value===1;bridgeOv.textContent=on?"On / exploratory":"Off / study setting";bridgeDiversify.style.height="86%";bridgeCorr.style.height="92%";bridgeOverlay.style.height=on?"66%":"22%";bridgeOverlayL.innerHTML=on?"Overlay<br>exploratory":"Overlay<br>off";setBarSemantic(bridgeDiversify,"good");setBarSemantic(bridgeCorr,"neutral");setBarSemantic(bridgeOverlay,on?"bad":"neutral")}bridgeO.oninput=setBridgewater;setBridgewater();
-function setBlackstone(){let on=+blackO.value===1;blackOv.textContent=on?"On":"Off";blackSharpe.style.height=on?"80%":"63%";blackDD.style.height=on?"54%":"88%";blackSharpeL.innerHTML=`Sharpe<br>${on?"+0.95":"+0.76"}`;blackDDL.innerHTML=`Max DD<br>${on?"−31%":"−45%"}`;setBarSemantic(blackSharpe,on?"good":"neutral");setBarSemantic(blackDD,on?"good":"bad")}blackO.oninput=setBlackstone;setBlackstone();
+function setBull(){let on=+bullO.value===1;bullOv.textContent=on?"On":"Off";bullSharpeL.innerHTML=`Sharpe<br>${on?"+1.04":"+0.96"}`;bullDDL.innerHTML=`Max DD<br>${on?"−30%":"−35%"}`;bullKeepL.innerHTML=`Return kept<br>${on?"90%":"100%"}`;setBarSemantic(bullSharpe,on?"good":"neutral");setBarSemantic(bullDD,on?"good":"bad");setBarSemantic(bullKeep,"good")}bullO.oninput=setBull;setBull();
+function setBridgewater(){let on=+bridgeO.value===1;bridgeOv.textContent=on?"On / exploratory":"Off / study setting";bridgeOverlayL.innerHTML=on?"Overlay<br>exploratory":"Overlay<br>off";setBarSemantic(bridgeDiversify,"good");setBarSemantic(bridgeCorr,"neutral");setBarSemantic(bridgeOverlay,on?"bad":"neutral")}bridgeO.oninput=setBridgewater;setBridgewater();
+function setBlackstone(){let on=+blackO.value===1;blackOv.textContent=on?"On":"Off";blackSharpeL.innerHTML=`Sharpe<br>${on?"+0.95":"+0.76"}`;blackDDL.innerHTML=`Max DD<br>${on?"−31%":"−45%"}`;setBarSemantic(blackSharpe,on?"good":"neutral");setBarSemantic(blackDD,on?"good":"bad")}blackO.oninput=setBlackstone;setBlackstone();
 
 /* COMPLETING VALIDATION LABS */
-function setBankroll(){let dd=+bankrollView.value===1;bankrollViewV.textContent=dd?"Max drawdown":"Sharpe";if(dd){bankrollSpy.style.height="86%";bankrollDivo.style.height="50%";bankrollNaive.style.height="72%";bankrollSpyL.innerHTML="SPY<br>−24%";bankrollDivoL.innerHTML="DIVO<br>−14%";bankrollNaiveL.innerHTML="Naive write<br>−19 to −25%";setBarSemantic(bankrollSpy,"bad");setBarSemantic(bankrollDivo,"good");setBarSemantic(bankrollNaive,"bad")}else{bankrollSpy.style.height="76%";bankrollDivo.style.height="88%";bankrollNaive.style.height="62%";bankrollSpyL.innerHTML="SPY<br>+1.06";bankrollDivoL.innerHTML="DIVO<br>+1.18";bankrollNaiveL.innerHTML="Naive write<br>0.7–1.0";setBarSemantic(bankrollSpy,"neutral");setBarSemantic(bankrollDivo,"good");setBarSemantic(bankrollNaive,"bad")}}bankrollView.oninput=setBankroll;setBankroll();
-function setBorough(){let rate=+boroughTax.value/100,tey=2.1/(1-rate);boroughTaxV.textContent=Math.round(rate*100)+"%";boroughTaxL.textContent=Math.round(rate*100)+"% marginal rate";boroughTEY.textContent="+"+tey.toFixed(1)+"%";setReadoutSemantic(boroughTEY,rate>0?"good":"neutral")}boroughTax.oninput=setBorough;setBorough();
-function setBrier(){let i=+brierRegime.value,names=["High impact","Low impact","Pure noise"],r2=[97.9,65.2,0],p=["≈0.000","≈0.000","≈0.68"],score=[.228,.238,.268];brierRegimeV.textContent=names[i];brierR2.style.height=(18+r2[i]*.72)+"%";brierGate.style.height=i===2?"18%":"86%";brierScore.style.height=i===2?"34%":"70%";brierR2L.innerHTML=`OFI → move<br>R² ${r2[i].toFixed(1)}%`;brierGateL.innerHTML=`Test p<br>${p[i]}`;brierScoreL.innerHTML=`Brier<br>${score[i].toFixed(3)}`;brierState.textContent=i===2?"[ NO CLEAR DIFFERENCE ]":"[ DIFFERENCE DETECTED ]";setBarSemantic(brierR2,i===2?"bad":"good");setBarSemantic(brierGate,i===2?"neutral":"good");setBarSemantic(brierScore,i===2?"bad":"good")}brierRegime.oninput=setBrier;setBrier();
-function setBinnacle(){let i=+binnacleBook.value,books=[{n:"Duration matched",m:"TLT / TLT reference",v:0,r:0,d:0},{n:"Under-hedged",m:"IEF / long liability",v:9.2,r:1.1,d:21},{n:"Growth hybrid",m:"40 SPY / 60 TLT",v:9.8,r:6.2,d:21},{n:"Equity",m:"SPY / long liability",v:24.5,r:15.4,d:48}],b=books[i];binnacleBookV.textContent=b.n;binnacleMode.textContent=b.m;binnacleVol.style.height=(18+b.v*2.7)+"%";binnacleRet.style.height=(18+Math.max(0,b.r)*4.2)+"%";binnacleDD.style.height=(18+b.d*1.55)+"%";binnacleVolL.innerHTML=`Surplus vol<br>${b.v.toFixed(1)}%`;binnacleRetL.innerHTML=`Surplus ret<br>${b.r>=0?"+":""}${b.r.toFixed(1)}%`;binnacleDDL.innerHTML=`FR maxDD<br>−${b.d}%`;setBarSemantic(binnacleVol,i===0?"good":i===3?"bad":"neutral");setBarSemantic(binnacleRet,b.r>0?"good":"neutral");setBarSemantic(binnacleDD,i===0?"good":i===3?"bad":"neutral")}binnacleBook.oninput=setBinnacle;setBinnacle();
-function setBarbell(){let i=+barbellBook.value,books=[{n:"60 / 40 middle",m:"60 SPY / 40 IEF",s:.93,d:21,c:9.7},{n:"Two-wing barbell",m:"85 BIL / 7.5 UPRO / 7.5 VIXM",s:1.58,d:4,c:4.2},{n:"Growth overlay",m:"90 SPY / 10 VIXM",s:.98,d:25,c:13.1}],b=books[i];barbellBookV.textContent=b.n;barbellMode.textContent=b.m;barbellSharpe.style.height=(24+b.s*42)+"%";barbellDD.style.height=(18+b.d*2.4)+"%";barbellCagr.style.height=(20+b.c*5)+"%";barbellSharpeL.innerHTML=`Sharpe<br>+${b.s.toFixed(2)}`;barbellDDL.innerHTML=`Max DD<br>−${b.d}%`;barbellCagrL.innerHTML=`CAGR<br>+${b.c.toFixed(1)}%`;setBarSemantic(barbellSharpe,i===1?"good":"neutral");setBarSemantic(barbellDD,i===1?"good":"bad");setBarSemantic(barbellCagr,i===2?"good":"neutral")}barbellBook.oninput=setBarbell;setBarbell();
+function setBankroll(){let dd=+bankrollView.value===1;bankrollViewV.textContent=dd?"Max drawdown":"Sharpe";if(dd){bankrollSpyL.innerHTML="SPY<br>−24%";bankrollDivoL.innerHTML="DIVO<br>−14%";bankrollNaiveL.innerHTML="Naive write<br>−19 to −25%";setBarSemantic(bankrollSpy,"bad");setBarSemantic(bankrollDivo,"good");setBarSemantic(bankrollNaive,"bad")}else{bankrollSpyL.innerHTML="SPY<br>+1.06";bankrollDivoL.innerHTML="DIVO<br>+1.18";bankrollNaiveL.innerHTML="Naive write<br>0.7–1.0";setBarSemantic(bankrollSpy,"neutral");setBarSemantic(bankrollDivo,"good");setBarSemantic(bankrollNaive,"bad")}}bankrollView.oninput=setBankroll;setBankroll();
+function setBorough(){let rate=+boroughTax.value/100,tey=2.1/(1-rate);boroughTaxV.textContent=Math.round(rate*100)+"%";boroughTaxL.textContent=Math.round(rate*100)+"% marginal rate";boroughTEY.textContent="+"+tey.toFixed(2)+"%";setReadoutSemantic(boroughTEY,rate>0?"good":"neutral")}boroughTax.oninput=setBorough;setBorough();
+function setBrier(){let i=+brierRegime.value,names=["High impact","Low impact","Pure noise"],r2=[97.9,65.2,0],p=["&lt;0.001","&lt;0.001","≈0.68"],score=[.228,.238,.268];brierRegimeV.textContent=names[i];brierR2L.innerHTML=`OFI → move<br>R² ${r2[i].toFixed(1)}%`;brierGateL.innerHTML=`Test p<br>${p[i]}`;brierScoreL.innerHTML=`Brier<br>${score[i].toFixed(3)}`;brierState.textContent=i===2?"[ NO CLEAR DIFFERENCE ]":"[ DIFFERENCE DETECTED ]";setBarSemantic(brierR2,i===2?"bad":"good");setBarSemantic(brierGate,i===2?"neutral":"good");setBarSemantic(brierScore,i===2?"bad":"good")}brierRegime.oninput=setBrier;setBrier();
+function setBinnacle(){let i=+binnacleBook.value,books=[{n:"Duration matched",m:"TLT / TLT reference",v:0,r:0,d:0},{n:"Under-hedged",m:"IEF / long liability",v:9.2,r:1.1,d:21},{n:"Growth hybrid",m:"40 SPY / 60 TLT",v:9.8,r:6.2,d:21},{n:"Equity",m:"SPY / long liability",v:24.5,r:15.4,d:48}],b=books[i];binnacleBookV.textContent=b.n;binnacleMode.textContent=b.m;binnacleVol.style.height=b.v*1.8+"%";binnacleRet.style.height=b.r*1.8+"%";binnacleDD.style.height=b.d*1.8+"%";binnacleVolL.innerHTML=`Surplus vol<br>${b.v.toFixed(1)}%`;binnacleRetL.innerHTML=`Surplus ret<br>${b.r>=0?"+":""}${b.r.toFixed(1)}%`;binnacleDDL.innerHTML=`FR maxDD<br>${b.d?"−":""}${b.d}%`;setBarSemantic(binnacleVol,i===0?"good":i===3?"bad":"neutral");setBarSemantic(binnacleRet,b.r>0?"good":"neutral");setBarSemantic(binnacleDD,i===0?"good":i===3?"bad":"neutral")}binnacleBook.oninput=setBinnacle;setBinnacle();
+function setBarbell(){let i=+barbellBook.value,books=[{n:"60 / 40 middle",m:"60 SPY / 40 IEF",s:.93,d:21,c:9.7},{n:"Two-wing barbell",m:"85 BIL / 7.5 UPRO / 7.5 VIXM",s:1.58,d:4,c:4.2},{n:"Growth overlay",m:"90 SPY / 10 VIXM",s:.98,d:25,c:13.1}],b=books[i];barbellBookV.textContent=b.n;barbellMode.textContent=b.m;barbellSharpeL.innerHTML=`Sharpe<br>+${b.s.toFixed(2)}`;barbellDDL.innerHTML=`Max DD<br>−${b.d}%`;barbellCagrL.innerHTML=`CAGR<br>+${b.c.toFixed(1)}%`;setBarSemantic(barbellSharpe,i===1?"good":"neutral");setBarSemantic(barbellDD,i===1?"good":"bad");setBarSemantic(barbellCagr,i===2?"good":"neutral")}barbellBook.oninput=setBarbell;setBarbell();
 
 
 addEventListener("resize",()=>{drawBrash();drawBounce();drawBlunt();drawBeyond()});

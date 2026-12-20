@@ -44,6 +44,8 @@ journeys() {
   node tests/release/blind.cjs
   node tests/release/portfolio.cjs
   node tests/release/capstone.cjs
+  node tests/release/labs.cjs
+  python3 tests/release/verify_labs.py "$out/labs-${TEST_ENGINE:-chromium}-readings.json" "$out/labs.json"
   node tests/review/browser.cjs
 }
 reference >"$out/reference.log" 2>&1 & a=$!

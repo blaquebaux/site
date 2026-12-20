@@ -213,8 +213,8 @@ const server=spawn('python3',['-u','-m','http.server','0','--bind','127.0.0.1','
        if(id==='boroughTax')check('boroughTEY',210/(100-v));
        if(id==='boER')expect(get('bounceState').textContent.includes(v<35?'ACTIVE':'FLAT'),id);
        if(id==='beyondH')expect(get('beyondMode').textContent.includes(v<=10?'reversal':v<20?'transition':'momentum'),id);
-       if(id==='broadT'){height('broadTrend',42+1.8*v);height('broadVol',88-2*v)}
-       if(id==='boomC')height('boomCapped',30+1.6*v);
+       if(id==='broadT'){height('broadTrend',80);height('broadVol',Math.min(5*v,80));height('broadRegime',Math.max(0,80-5*v))}
+       if(id==='boomC')height('boomCapped',Math.min(v,25)*3.2);
      }
      expect(states.size>1,id+' did not update label');move(el,initial);
      checks[id]=n;
