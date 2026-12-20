@@ -84,6 +84,31 @@ const report={engine:name,widths:[1440,1024,768,390,320],axe:{},routes:[]};
  assert.equal(await l.locator('#labRows tr').count(),5);
  const inverse=expected.map(t=>1/market.stats[t].vol),s=inverse.reduce((a,b)=>a+b);
  const init=await download(l,'labSave');init.records.forEach((r,i)=>near(r.weight,inverse[i]/s));
+ const sweep=await l.evaluate(()=>{
+  const states={};
+  for(const id of ['labBlend','labShock']){
+   const el=document.getElementById(id),start=el.value;
+   const change=value=>{el.value=value;el.dispatchEvent(new Event('input',{bubbles:true}))};
+   if(!el.labels.length||!el.oninput)throw Error('Missing portfolio control '+id);
+   states[id]=[];
+   for(let x=+el.min;x<=+el.max;x+=+el.step){
+    change(x);
+    const values=[...document.querySelectorAll('#labScores b')].map(el=>parseFloat(el.textContent));
+    if(values.some(v=>!Number.isFinite(v))||!el.labels[0].textContent.includes(x+'%'))throw Error('Invalid output '+id);
+    states[id].push([x,values]);
+   }
+   change(start);
+  }
+  return states;
+ });
+ assert.equal(sweep.labBlend.length,21);assert.equal(sweep.labShock.length,81);
+ for(const [step,values] of sweep.labBlend){
+  const mix=w.map((v,i)=>v+(inverse[i]/s-v)*step/100);
+  assert.ok(Math.abs(values[1]-beta(mix))<.00051);
+  assert.ok(Math.abs(values[0]-Math.max(...mix)*100)<.00051);
+ }
+ for(const [move,values] of sweep.labShock)assert.ok(Math.abs(values[2]-beta(inverse.map(x=>x/s))*move)<.00051);
+ report.portfolioSliderPositions=sweep.labBlend.length+sweep.labShock.length;
  await l.selectOption('#labMethod','variance');await l.fill('#labCap','19');
  assert.ok(await l.isHidden('#labResults'));assert.match(await l.textContent('#labError'),/at least/);
  await l.fill('#labCap','30');

@@ -190,7 +190,11 @@ const server=spawn('python3',['-u','-m','http.server','0','--bind','127.0.0.1','
    const links=panels.flatMap(x=>[...x.querySelectorAll('a[href^="/corpus/#"]')].map(a=>a.hash));
    expect(panels.length===25,'panel count');
    const move=(el,v)=>{el.value=v;el.dispatchEvent(new Event('input',{bubbles:true}))};
-   for(const el of document.querySelectorAll('input[type=range]')){
+   // The portfolio sliders need an imported book. portfolio.cjs sweeps both
+   // controls after transfer. Keep strict inventory and all 30 study checks.
+   const special=[...document.querySelectorAll('input[type=range]:not(.labpanel input)')];
+   expect(special.map(x=>x.id).sort().join(',')==='labBlend,labShock','unexpected Labs sliders');
+   for(const el of document.querySelectorAll('.labpanel input[type=range]')){
      const id=el.id,initial=el.value,group=el.closest('.labpanel'),label=el.labels[0],states=new Set();
      expect(label&&group&&el.oninput,id+' control');
      let n=0;
