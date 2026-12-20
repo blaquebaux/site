@@ -19,6 +19,7 @@ for testfile in tests/*.test.mjs tests/*/*.test.mjs; do
   node "$testfile"
 done
 python3 tests/release/verify_methods.py
+python3 tests/release/verify_validation.py "$out/validation.json"
 node tests/release/collect.mjs "$out"
 python3 tests/release/verify_positions.py "$out"
 reference() {
@@ -37,6 +38,7 @@ journeys() {
   node tests/release/positions.cjs
   node tests/release/guides.cjs
   node tests/release/market.cjs
+  node tests/release/blind.cjs
   node tests/review/browser.cjs
 }
 reference >"$out/reference.log" 2>&1 & a=$!

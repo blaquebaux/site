@@ -34,15 +34,97 @@ h1{margin:5px 0 9px}.intro select{font-size:16px}.question{font-size:clamp(24px,
 #guide summary{font-size:18px}#guide p{max-width:88ch;margin:13px 0}#guide ul{line-height:1.9}#code{font:12px var(--mono);color:var(--gold)}.explain{margin-top:15px}
 #limit{color:#fcc1b1}.hint{margin-top:8px}.tools{margin:0 0 18px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.tools .note{flex:1 1 230px}
 @media(max-width:800px){.intro,.workspace{grid-template-columns:minmax(0,1fr)}.intro{margin:14px 0 18px}.bar{grid-template-columns:29% 1fr 25%;gap:6px}#stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#stats>div{padding:0;border:0}.card{padding:15px}#chart{max-height:340px}}
-</style></head><body>
+</style><link rel="stylesheet" href="./validation.css"></head><body>
 <nav class="bb-site-nav" aria-label="Site navigation"><div class="bb-nav-inner"><a class="bb-wordmark" href="/">BLAQUE BAUX</a><span class="bb-positioning">Quantitative Intelligence for Finance</span><details class="bb-menu"><summary>Explore</summary><div class="bb-menu-panel"><a href="/">Home</a><a href="/analysis/">Analysis</a><a href="/start/">Start here</a><a href="/#system">System</a><a href="/corpus/">Corpus</a><a href="/labs/">Labs</a><a href="/capstone/">Capstone</a><a href="/block/">Block</a><a href="/tracker/">Tracker</a><a href="/toolkit/" aria-current="page">Toolkit</a><a href="/bumble/">Bumble</a><a href="/about/">About</a><a href="/evidence/">Data & evidence</a><a href="/engage/">Engage</a><a href="https://github.com/blaquebaux" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></details></div></nav>
 <main>
 <div class="between"><div class="eyebrow"><a href="/toolkit/">← Toolkit</a> &nbsp; / &nbsp; Validation tests</div><div class="stamp" id="stamp">Illustrative data · Local session</div></div>
-<div class="intro"><div><h1 id="name">Validation tests</h1><p class="note">Test one claim at a time. Change the data or the assumption to see what moves.</p></div>
+<div class="intro"><div><h1 id="name">Validation tests</h1><p class="note">Explore one sample or set a rule before looking at a second one.</p></div>
 <label>Choose a test <span id="code"></span><select id="method"></select></label></div>
 <noscript>Enable JavaScript to run local calculations.</noscript>
-<div class="tools"><button id="open">Open CSV or JSON</button><input hidden id="file" type="file" accept=".csv,.json" aria-label="Open data or saved test">
-<button id="save" class="primary">Export test ↓</button><p class="note">JSON includes all input rows and assumptions. Files stay on this device. Switching tests opens a fresh example. Export first to keep your work.</p></div>
+<div id="modes" class="between">
+  <div class="segment" role="group" aria-label="Test mode">
+    <button id="explore" aria-pressed="true">Explore inputs</button>
+    <button id="challenge" aria-pressed="false">Blind test</button>
+  </div>
+  <span class="note" id="modeHelp">Change the inputs to see the result update.</span>
+</div>
+<section id="trial" hidden aria-labelledby="trialHeading">
+  <div class="between progress-head">
+    <h2 id="trialHeading">Will the result hold up?</h2>
+    <ol id="steps" aria-label="Blind test progress">
+      <li aria-current="step">Set a target</li><li>Lock the plan</li><li>Reveal</li>
+    </ol>
+  </div>
+  <div class="trial-grid">
+    <div class="plan-side card">
+      <div class="between"><h3 id="planHeading">Your test plan</h3><span class="eyebrow" id="lockState">Editable</span></div>
+      <label>How to test
+        <select id="mode">
+          <option value="practice">Try two illustrative samples</option>
+          <option value="separate">Use a separate CSV after locking</option>
+          <option value="dated">Reserve later dates from one CSV</option>
+        </select>
+      </label>
+      <p class="note" id="sampleTip"></p>
+      <p class="note" id="researchNote" hidden></p>
+      <div id="dates" hidden>
+        <div class="fieldrow">
+          <label>Reserve (%)<input id="percent" type="number" value="30" min="10" max="50" step="1"></label>
+          <label>Gap (rows)<input id="gap" type="number" value="1" min="0" max="100" step="1"></label>
+        </div>
+        <div class="row"><button id="takeDated">Open dated CSV</button><button id="template" class="subtle">Get example CSV ↓</button></div>
+        <div class="note" id="dateInfo"></div>
+        <details><summary>File format and split rules</summary>
+          <p>Use a header of <code>date,entry,return_pct</code> followed by rows such as <code>2025-02-03,1,0.6</code>. That means an entry before a 0.6% return. Use unique dates in ascending order. Use 0 for skipped periods. The first and last samples each need a trade and a skip.</p>
+          <p>The final share of rows is rounded up. The gap drops rows immediately before that share to reduce overlap. A one-row gap skips one observation, even across a weekend. Choose it before opening the file. The gap cannot correct a signal built with future information. Files may contain up to 1,000 rows.</p>
+        </details>
+      </div>
+      <label id="targetLabel"><span id="criterion"></span><input id="target" type="number" step="any" aria-describedby="ruleHelp"></label>
+      <p class="note" id="ruleHelp"></p>
+      <p id="frozenSetting"></p>
+      <button id="lock" class="primary">Lock test plan →</button>
+      <button id="resume" class="subtle">Open saved plan or comparison</button>
+      <input type="file" id="savedFile" hidden accept=".json" aria-label="Open saved plan or comparison">
+      <div id="locked" hidden>
+        <button id="takeSecond">Load second CSV</button>
+        <input type="file" id="secondFile" hidden accept=".csv" aria-label="Second sample CSV">
+        <p id="secondState" role="status"></p>
+        <button id="reveal" class="primary">Reveal result →</button>
+        <button id="savePlan">Save plan ↓</button>
+        <button id="saveReview" hidden>Export comparison ↓</button>
+        <button id="restart" class="subtle">Start a new plan</button>
+      </div>
+      <input type="file" id="datedFile" hidden accept=".csv" aria-label="Dated BLIND CSV">
+      <p class="note" id="privacy">Files stay on this device. The browser hides the second result until reveal. It cannot tell whether you saw the data elsewhere. A local plan is editable outside this page.</p>
+    </div>
+    <div class="trial-result card">
+      <div class="between"><div class="eyebrow" id="scoreLabel"></div><span class="note" id="scoreUnit"></span></div>
+      <h2 id="verdict" tabindex="-1" role="status"></h2>
+      <div id="comparison" aria-label="Score compared with target" role="list"></div>
+      <p class="note" id="compareGuide"></p>
+      <p id="decision"></p>
+      <div class="reason"><h3>Why this matters</h3><p id="meaning"></p></div>
+      <div id="after" hidden>
+        <h3>What to check next</h3><p id="next"></p>
+        <div id="secondReading"></div>
+        <details id="compareDetails"><summary>Compare all measures and inspect the second sample</summary>
+          <div class="trial-scroll" tabindex="0" role="region" aria-label="Score details"><table><thead><tr><th>Measure</th><th>First</th><th>Second</th></tr></thead><tbody id="allMetrics"></tbody></table></div>
+          <h3 id="testAxis"></h3><p class="note">Bars start at zero. Values to the left are negative. Read the labels in the units above.</p>
+          <div id="otherChart" role="list" tabindex="0" aria-label="Second sample results"></div>
+          <p id="testRead"></p>
+          <h3>Second sample inputs</h3><pre id="secondInputs" tabindex="0" aria-label="Second sample observations"></pre>
+        </details>
+      </div>
+      <div class="row" id="jump"><a href="#firstSample" id="firstLink">Inspect first sample and assumptions ↓</a></div>
+    </div>
+  </div>
+  <p id="trialStatus" role="status"></p>
+  <div class="error" id="trialError" role="alert" hidden></div>
+</section>
+<section id="firstSample" aria-label="Sample and method details">
+<div class="between" id="firstHeader" hidden><h2 id="firstHeading">First sample</h2><button class="subtle" id="backPlan">Return to test plan ↑</button></div>
+<div class="tools"><button id="open">Open CSV or saved test</button><input hidden id="file" type="file" accept=".csv,.json" aria-label="Open data or saved test">
+<button id="save" class="primary">Export test ↓</button><p class="note">A test includes just the first sample and assumptions. Use Open to restore tests, plans or comparisons. Files stay on this device. Switching tests opens a fresh example. Export first to keep your work.</p></div>
 <div id="error" class="error" role="alert" hidden></div>
 <h2 id="question" class="question"></h2>
 <dl id="stats" class="metrics"></dl>
@@ -57,8 +139,21 @@ h1{margin:5px 0 9px}.intro select{font-size:16px}.question{font-size:clamp(24px,
 <h3>How to read the result</h3><p id="read" role="status" aria-atomic="true"></p><h3>How it is calculated</h3><p id="formula"></p>
 <details><summary>Check the numbers</summary><div class="scroll-ledger"><table><thead><tr><th>Comparison</th><th id="units">Value</th></tr></thead><tbody id="rows"></tbody></table></div></details>
 </section></div>
+</section>
+<section id="checks" class="card" aria-labelledby="checkTitle">
+<h2 id="checkTitle">What could change the conclusion?</h2>
+<p id="whyCheck"></p><p id="whatNext" class="note"></p>
+<div id="timingChecks" class="check-grid"></div>
+<details id="omit"><summary>Check dependence on individual observations</summary>
+<p id="omitHelp"></p><button id="measure">Run sensitivity check</button>
+<div id="sensitivity" hidden><p id="impact" role="status"></p>
+<div class="trial-scroll" tabindex="0" role="region" aria-label="Sensitivity results"><table><thead><tr><th>Omitted</th><th id="impactUnit"></th><th>Decision changed?</th></tr></thead><tbody id="impactRows"></tbody></table></div>
+</div></details>
+</section>
 <section id="guide"><details id="methods"><summary>Method notes and scope</summary>
 <p>These 16 tests use simplified examples to explain a research question. The private research software can use different methods and more data. A result here cannot validate a complete strategy or establish investment performance.</p>
+<p>In a blind test the first sample stays visible. Lock the setting and a minimum or maximum before viewing the second score. Equality meets the target. A change in a percentage is shown in percentage points. Targets are editable illustrations, not industry standards.</p>
+<p>Practice uses a fixed second example. For your own test, ask someone else to keep the second CSV until you have saved the plan. A second sample can be unrepresentative, or overlap the first. Trying several plans on the same data turns a confirmation into exploration.</p>
 <p>BLIND uses every circular shift of one-period entry flags. For multi-period positions you would also need overlap-adjusted trade counts. Validation uses four blocks and average returns. Mirage tests intercept sensitivity. The Sharpe haircut uses a simplified noise allowance. A formal statistical review requires the original trials, data and specification.</p>
 <p>Custom inputs apply only to the selected test. Switching tests opens a fresh example. Export your work first to keep it. Reopening a test recalculates the numbers and ignores stored answers.</p>
 <ul><li><a href="https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf">Bailey and colleagues on backtest overfitting</a></li><li><a href="https://academic.oup.com/jrsssb/article/57/1/289/7035855">Benjamini and Hochberg on false discovery rates</a></li></ul>
