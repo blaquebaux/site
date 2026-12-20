@@ -4,6 +4,7 @@ from datetime import datetime, timezone
 import hashlib
 import io
 import json
+import tarfile
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
@@ -95,9 +96,45 @@ class Settings(unittest.TestCase):
                 self.assertIn("github.ref == 'refs/heads/main'", content)
         text = (workflows / 'site-quality.yml').read_text()
         self.assertEqual(text.count("github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish"), 2)
-        for literal in ('default: false', 'needs: quality-gate', 'name: github-pages', 'candidate/artifact.tar',
-                        'test "$APPROVED" = "$GITHUB_SHA"', '/commits/main', 'actions/deploy-pages@v4'):
+        for literal in ('default: false', 'needs: quality-gate', 'name: github-pages', 'actions/upload-pages-artifact@',
+                        'pages_archive.py --verify', '"$RUNNER_TEMP/artifact.tar"',
+                        'test "$APPROVED" = "$GITHUB_SHA"', '/commits/main', 'actions/deploy-pages@'):
             self.assertIn(literal, text)
+
+    def test_official_pages_layout_and_tampering(self):
+        with TemporaryDirectory() as d:
+            root = Path(d) / 'public'
+            root.mkdir()
+            names = (ROOT / 'scripts/public-files.txt').read_text().splitlines() + ['release-manifest.json']
+            for name in names:
+                path = root / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(name)
+            dest = Path(d) / 'artifact.tar'
+            pages_archive.pack(root, dest)
+            with tarfile.open(dest) as archive:
+                self.assertTrue(archive.getmember('.').isdir())
+                self.assertTrue(archive.getmember('./toolkit').isdir())
+                self.assertIn('./.nojekyll', archive.getnames())
+            (root / 'index.html').write_text('wrong.html')
+            with self.assertRaisesRegex(ValueError, 'Changed file'):
+                pages_archive.verify(root, dest)
+            (root / 'index.html').write_text('index.html')
+            for suffix in ('duplicate', 'escape', 'link', 'missing'):
+                damaged = Path(d) / (suffix + '.tar')
+                with tarfile.open(damaged, 'w:') as z:
+                    if suffix == 'missing':
+                        z.add(root / 'index.html', arcname='./index.html')
+                    else:
+                        z.add(root, arcname='.')
+                        if suffix == 'link':
+                            item = tarfile.TarInfo('./alias')
+                            item.type, item.linkname = tarfile.SYMTYPE, './index.html'
+                            z.addfile(item)
+                        else:
+                            z.add(root / 'index.html', arcname='../index.html' if suffix == 'escape' else 'index.html')
+                with self.assertRaises(ValueError):
+                    pages_archive.verify(root, damaged)
 
     def test_fail_on_unknown_files_or_links(self):
         with TemporaryDirectory() as d:
