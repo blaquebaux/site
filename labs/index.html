@@ -825,12 +825,6 @@ document.querySelectorAll('.labpanel canvas').forEach(canvas=>{
  const describe=()=>{canvas.setAttribute('role','img');canvas.setAttribute('aria-label',title+' · '+panel.querySelector('.vizlabel').textContent+' · '+[...panel.querySelectorAll('.control label')].map(l=>[...l.children].map(n=>n.textContent).join(' ')).join(' · '));};
  panel.addEventListener('input',describe);window.addEventListener('load',describe);
 });
-// A number alone does not describe a choice between research cases.
-for (const slider of document.querySelectorAll('.labpanel:not(.base-panel) input[type="range"]')) {
- const describe = () => slider.setAttribute('aria-valuetext',slider.labels[0].lastElementChild.textContent);
- slider.addEventListener('input',describe);
- window.addEventListener('load',describe);
-}
 /* semantic helpers */
 function setBarSemantic(el,kind){
   el.classList.remove("goodbar","badbar","neutralbar");
@@ -936,5 +930,11 @@ function setBinnacle(){let i=+binnacleBook.value,books=[{n:"Duration matched",m:
 function setBarbell(){let i=+barbellBook.value,books=[{n:"60 / 40 middle",m:"60 SPY / 40 IEF",s:.93,d:21,c:9.7},{n:"Two-wing barbell",m:"85 BIL / 7.5 UPRO / 7.5 VIXM",s:1.58,d:4,c:4.2},{n:"Growth overlay",m:"90 SPY / 10 VIXM",s:.98,d:25,c:13.1}],b=books[i];barbellBookV.textContent=b.n;barbellMode.textContent=b.m;barbellSharpeL.innerHTML=`Sharpe<br>+${b.s.toFixed(2)}`;barbellDDL.innerHTML=`Max DD<br>−${b.d}%`;barbellCagrL.innerHTML=`CAGR<br>+${b.c.toFixed(1)}%`;setBarSemantic(barbellSharpe,i===1?"good":"neutral");setBarSemantic(barbellDD,i===1?"good":"bad");setBarSemantic(barbellCagr,i===2?"good":"neutral")}barbellBook.oninput=setBarbell;setBarbell();
 
 
+// A number alone does not describe a choice between research cases.
+for (const slider of document.querySelectorAll('.labpanel:not(.base-panel) input[type="range"]')) {
+ const describe = () => slider.setAttribute('aria-valuetext',slider.labels[0].lastElementChild.textContent);
+ slider.addEventListener('input',describe);
+ window.addEventListener('load',describe);
+}
 addEventListener("resize",()=>{drawBrash();drawBounce();drawBlunt();drawBeyond()});
 </script></body></html>
