@@ -274,7 +274,7 @@ class SiteContractTests(unittest.TestCase):
             manifest = json.loads(output.read_text())
         self.assertRegex(manifest["site_commit"], r"^[0-9a-f]{40}$")
         self.assertEqual(133, manifest["registry"]["entries"])
-        expected = {"research-registry.json", "evidence-readiness.json", "analysis/data.json", "analysis/public-source-network.json", "bumble/feed.json", "bumble/briefings.json", "tracker/performance.json", "tracker/macro.json", "tracker/options.json"}
+        expected = {"research-registry.json", "evidence-readiness.json", "analysis/data.json", "labs/history.json", "analysis/public-source-network.json", "bumble/feed.json", "bumble/briefings.json", "tracker/performance.json", "tracker/macro.json", "tracker/options.json"}
         self.assertEqual(expected, set(manifest["data_artifacts"]))
         self.assertTrue(all(item["timestamp"] for item in manifest["data_artifacts"].values()))
         self.assertIn("not verified actual performance", manifest["performance_note"])

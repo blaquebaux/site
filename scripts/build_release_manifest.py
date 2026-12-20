@@ -12,7 +12,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-ARTIFACTS = ["research-registry.json", "evidence-readiness.json", "analysis/data.json", "analysis/public-source-network.json", "bumble/feed.json", "bumble/briefings.json", "tracker/performance.json", "tracker/macro.json", "tracker/options.json"]
+ARTIFACTS = ["research-registry.json", "evidence-readiness.json", "analysis/data.json", "labs/history.json", "analysis/public-source-network.json", "bumble/feed.json", "bumble/briefings.json", "tracker/performance.json", "tracker/macro.json", "tracker/options.json"]
 
 
 def timestamp(path: Path) -> str | None:

@@ -298,12 +298,16 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
  <div class="pf-kicker">Portfolio experiment</div>
  <div class="pf-news-head"><h2 id="labTitle" tabindex="-1">What if you changed the weights?</h2>
  <div class="pf-tools"><a href="/analysis/#holdings">Start in Analysis ↗</a><button id="labOpen">Open portfolio JSON</button><input id="labFile" type="file" hidden accept=".json" aria-label="Open portfolio from Analysis"></div></div>
- <p class="pf-help">Bring your portfolio from Analysis to compare allocations across the same holdings. This experiment is separate from the 25 research studies below.</p>
+ <p class="pf-help">Bring your portfolio from Analysis to see which holdings move together and compare the risk of different allocations. This experiment is separate from the 25 research studies below.</p>
  <div id="labContent" hidden>
   <div class="pf-news-head"><b id="labMeta"></b><div class="pf-tools"><button id="labReset">Reset settings</button><button id="labClear">Clear portfolio</button></div></div>
-  <p id="labCoverage"></p>
+  <div class="pf-coverage">
+   <b id="labBasis"></b><span id="labDates"></span>
+   <p id="labCoverage"></p>
+   <details id="labExceptions"><summary id="labMissing"></summary><ul id="labReasons"></ul></details>
+  </div>
   <div class="pf-settings">
-   <label>Target allocation<select id="labMethod"><option value="equal">Equal weights</option><option value="inverse">Inverse volatility</option><option value="variance">Minimum variance if uncorrelated</option></select></label>
+   <label>Target allocation<select id="labMethod"><option value="equal">Equal weights</option><option value="inverse">Inverse volatility</option><option value="variance">Inverse variance</option><option value="minimum">Minimum variance</option></select></label>
    <label>Maximum target weight (%)<input type="number" min="0" max="100" step="any" id="labCap" value="100"></label>
    <label>Move toward target <b id="blendLabel"></b><input type="range" id="labBlend" min="0" max="100" step="5" value="100"></label>
    <label>SPY move <b id="shockLabel"></b><input type="range" id="labShock" min="-40" max="40" step="1" value="-10"></label>
@@ -311,22 +315,52 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
   <p id="labError" role="alert"></p>
   <div id="labResults" hidden>
    <div id="labScores"></div>
+   <p id="labRiskReading" role="status"></p>
    <p id="labReading" role="status"></p>
+   <section id="labPairs" aria-labelledby="labPairTitle">
+    <div>
+     <div class="pf-kicker">Correlation</div>
+     <h3 id="labPairTitle">Do these holdings move together?</h3>
+     <div class="pf-settings">
+      <label>First holding<select id="labLeft"></select></label>
+      <label>Second holding<select id="labRight"></select></label>
+     </div>
+     <div id="labPairDetail" role="status">
+      <strong id="labPairValue"></strong>
+      <div class="pf-scale" aria-hidden="true"><i id="labMarker"></i></div>
+      <div class="pf-ends" aria-hidden="true"><span>−1 · Opposite</span><span>0</span><span>+1 · Together</span></div>
+      <p id="labPairReading"></p>
+     </div>
+    </div>
+    <div>
+     <div class="pf-kicker">Risk estimate</div>
+     <h3>Why does the connection matter?</h3>
+     <p>Two large positions that often fall together can leave you less diversified than their names suggest. Opposite moves can cushion swings. A value near zero means little linear connection, even if both could fall in a crisis.</p>
+     <p id="labBaseline"></p>
+     <details id="labDetails"><summary>How Labs estimates correlations</summary>
+      <p id="labWindow"></p>
+      <p>Labs compares daily percentage changes using Pearson correlation, a measure of how closely two sets of returns move together. It starts with the most complete histories and keeps at least 20 shared daily returns with SPY. If a holding leaves too few shared dates or a constant series, Labs uses an illustration for that holding. A daily move of 50% or more puts that holding aside for review.</p>
+      <p>For a missing history, Labs uses half the holding’s SPY beta, limited to ±0.80, as an illustrative market sensitivity. For a covered holding, it uses the observed correlation with SPY. Multiplying these sensitivities gives an illustrative estimate for any pair missing a history.</p>
+      <p>Labs reduces every pair estimate by 10% toward zero to limit the influence of a short sample. It combines these correlations with the annualized volatilities from Analysis to estimate the size of portfolio swings. The adjustment and the fallback are modeling choices. Neither predicts how markets will behave under stress.</p>
+     </details>
+    </div>
+   </section>
    <p class="pf-help">The gray bar shows the current weight. The green bar shows the scenario. Both use the largest position as their scale. Change is in percentage points (pp).</p>
    <div class="pf-list" tabindex="0" role="region" aria-label="Allocation comparison">
     <table><thead><tr><th>Holding</th><th>Current</th><th>Weight comparison</th><th>Scenario</th><th>Change</th><th id="dollarHead">Scenario USD</th></tr></thead><tbody id="labRows"></tbody></table>
    </div>
    <div class="pf-guide">
-    <div><h3>How weights are chosen</h3><p>Equal weights divide the portfolio evenly. Inverse volatility gives less to holdings that moved more. Minimum variance divides by squared volatility and assumes all pairs are uncorrelated. Each method redistributes excess above the cap, then moves the chosen distance toward the target.</p></div>
-    <div><h3>What could change the result?</h3><p>The volatility estimate uses 63 daily returns per holding and assumes zero correlations. Shared losses can make it too low. The SPY scenario multiplies beta by the market move. It leaves out company events, changes in beta, fees and taxes. It gives no probability of a loss.</p></div>
+    <div><h3>How weights are chosen</h3><p id="labMethodNote"></p><p>The cap applies to the full target. A partial move can leave an existing holding above it. The other figures reflect the move you selected.</p></div>
+    <div><h3>What could change the result?</h3><p>Analysis measures each holding’s volatility over 63 daily returns. Correlations can change quickly, especially during selloffs. A lower estimate can still come with deeper losses.</p><p>The SPY scenario multiplies market beta by your chosen move. It leaves out company events, changes in beta, costs and taxes. It gives no probability of a loss.</p></div>
    </div>
    <div class="pf-tools">
     <button class="pf-accent" id="labAnalysis">Recheck in Analysis ↗</button>
     <button id="labBlock">Hedge in BLOCK ↗</button>
     <button id="labStress">Stress in Replay ↗</button>
     <button id="labSave">Save scenario weights ↓</button>
+    <button id="labReport">Save risk review ↓</button>
    </div>
-   <p class="pf-help">Each destination opens a new tab with the scenario weights, holdings, goal, market estimates and any supplied value. Analysis uses its current snapshot. A saved file contains the revised portfolio and estimates. It omits the slider settings.</p>
+   <p class="pf-help">Each destination opens a new tab with the scenario weights, holdings, goal, market estimates and any supplied value. Analysis uses its current snapshot. Save the weights to reopen a scenario. The separate risk review includes your holdings, amounts, assumptions, settings, sample dates and pair estimates. Keep both files private.</p>
   </div>
  </div>
  <p id="labStatus" role="status"></p>

@@ -20,6 +20,7 @@ for testfile in tests/*.test.mjs tests/*/*.test.mjs; do
 done
 python3 tests/release/verify_methods.py
 python3 tests/release/verify_portfolio.py "$out/allocations.json"
+python3 tests/release/verify_correlation.py "$out/correlation.json"
 python3 tests/release/verify_validation.py "$out/validation.json"
 node tests/release/collect.mjs "$out"
 python3 tests/release/verify_positions.py "$out"

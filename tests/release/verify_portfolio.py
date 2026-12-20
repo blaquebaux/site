@@ -45,7 +45,11 @@ def check(inp, out):
         beta = math.fsum(q * r["beta"] for q, r in zip(w, records))
         facts = dict(beta=beta, shock=move*beta, largest=max(w),
                      count=1/math.fsum(q*q for q in w),
-                     volatility=math.sqrt(math.fsum((q*v)**2 for q, v in zip(w, vols))))
+                     independent=math.hypot(*(q*v for q,v in zip(w,vols))))
+        # Without a history file, the fallback is a single market factor plus
+        # independent residuals. Verify it without constructing a matrix.
+        factors = [q*v*max(-.8,min(.8,.5*r["beta"])) for q,v,r in zip(w,vols,records)]
+        facts["volatility"] = math.sqrt(facts["independent"]**2 + .9*(math.fsum(factors)**2-math.fsum(f*f for f in factors)))
         for field, value in facts.items():
             close(out[k][field], value)
     close(out["turnover"], math.fsum(max(0, x-y) for x,y in zip(original, scenario)))

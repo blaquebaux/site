@@ -1,3 +1,4 @@
+import {buildRisk,minimumRisk,riskMetrics} from './correlation.mjs';
 // All weights are fractions on the wire. CSV weight_pct is in percentage points.
 export const goals={balanced:'Balanced',aggressive:'Aggressive growth',preservation:'Capital preservation',income:'Income / carry',liability:'Liability-matched'};
 export const units='portfolio weights and SPY beta';
@@ -64,32 +65,36 @@ export function portfolioText(file){
  const dollars=file.amount!==null;
  return 'ticker,'+(dollars?'value_usd':'weight_pct')+'\n'+file.records.map(r=>r.ticker+','+Number((r.weight*(dollars?file.amount:100)).toPrecision(14))).join('\n');
 }
-// With zero correlations, minimizing sum(volatility² * weight²) gives
-// inverse-variance weights on free names. The cap binds the other names.
-export function allocation(file,method,cap,blend,shock){
+export function allocation(file,method,cap,blend,shock,model){
  const {records}=readPortfolio(file),n=records.length;
- ensure(['equal','inverse','variance'].includes(method),'Select an allocation method.');
+ ensure(['equal','inverse','variance','minimum'].includes(method),'Select an allocation method.');
  ensure(Number.isFinite(cap)&&cap>=1/n-1e-12&&cap<=1,'This cap leaves part of the portfolio unallocated. Choose at least '+Math.ceil(100/n)+'%.');
  ensure(Number.isFinite(blend)&&blend>=0&&blend<=1&&Number.isFinite(shock)&&Math.abs(shock)<=.4,'Check the adjustment and market move.');
  ensure(method==='equal'||records.every(r=>r.volatility>0),'A holding lacks positive volatility. Choose equal weights to compare all holdings.');
- const relative=records.map(r=>method==='equal'?1:1/(r.volatility**(method==='inverse'?1:2)));
- ensure(relative.every(Number.isFinite),'Volatility is too small for a stable comparison.');
- // Capped proportional allocation. Freeze bound names and redistribute the rest.
- let pool=relative.map((_,i)=>i),residual=1;
- const target=Array(n);
- while(pool.length){
-  const total=sum(pool.map(i=>relative[i]));
-  ensure(total>0&&Number.isFinite(total),'Unstable volatility inputs. Try equal weights.');
-  const high=pool.filter(i=>residual*relative[i]/total>cap+1e-13);
-  if(!high.length){for(const i of pool)target[i]=residual*relative[i]/total;break}
-  for(const i of high)target[i]=cap;
-  residual-=high.length*cap;pool=pool.filter(i=>target[i]===undefined);
+ model??=buildRisk(file,null);
+ ensure(model.records===records&&model.asOf===file.asOf,'Reload this portfolio to update the correlations.');
+ let target;
+ if(method==='minimum')target=minimumRisk(model,cap);
+ else {
+  const relative=records.map(r=>method==='equal'?1:1/(r.volatility**(method==='inverse'?1:2)));
+  ensure(relative.every(Number.isFinite),'Volatility is too small for a stable comparison.');
+  // Capped proportional allocation. Freeze bound names and redistribute the rest.
+  let pool=relative.map((_,i)=>i),residual=1;
+  target=Array(n);
+  while(pool.length){
+   const total=sum(pool.map(i=>relative[i]));
+   ensure(total>0&&Number.isFinite(total),'Unstable volatility inputs. Try equal weights.');
+   const high=pool.filter(i=>residual*relative[i]/total>cap+1e-13);
+   if(!high.length){for(const i of pool)target[i]=residual*relative[i]/total;break}
+   for(const i of high)target[i]=cap;
+   residual-=high.length*cap;pool=pool.filter(i=>target[i]===undefined);
+  }
  }
  const now=records.map(r=>r.weight),next=now.map((x,i)=>(1-blend)*x+blend*target[i]);
  function metrics(w){
   const beta=sum(w.map((v,i)=>v*records[i].beta));
   return {beta,shock:beta*shock,largest:Math.max(...w),count:1/sum(w.map(x=>x*x)),
-   volatility:records.every(r=>r.volatility>0)?Math.hypot(...w.map((v,i)=>v*records[i].volatility)):null};
+   ...riskMetrics(records,w,model)};
  }
  const scenario={...file,basis:'scenario',generatedUTC:new Date().toISOString(),records:records.map((r,i)=>({...r,weight:next[i]}))};
  readPortfolio(scenario);

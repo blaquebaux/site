@@ -10,6 +10,7 @@
 # =============================================================================
 import os, json, math, urllib.request, urllib.parse, datetime, time
 import numpy as np
+from labs_history import history, save
 from universe import discover_sec_alpaca_universe
 
 def fetch(u, tries=6):
@@ -339,5 +340,11 @@ for t in tickers:
 out=dict(method=METHOD, window_start=START, session_count=len(spd), excluded=excluded, asof=spd[-1], macro=macro, factors=FKEYS, meta=meta, stats=tickers,
          n=len(tickers), generated=datetime.datetime.utcnow().isoformat()+"Z",
          universe_note="Active SEC-mapped US equities with sufficient Alpaca price history, plus curated ETFs and crypto. Automated additions remain unclassified until research review.")
+# A same-session rebuild must preserve the reviewed correlation sample.
+history_path = os.path.join(os.path.dirname(__file__), "..", "labs", "history.json")
+with open(history_path) as f:
+    previous = json.load(f)
+if previous["asof"] != out["asof"]:
+    save(history(PX, spd, tickers, "adjusted-closes"))
 json.dump(out, open(os.path.join(os.path.dirname(__file__),"data.json"),"w"), allow_nan=False, sort_keys=True, separators=(",",":"))
 print(f"wrote data.json: {len(tickers)} tickers, asof {spd[-1]}, macro {macro}")
