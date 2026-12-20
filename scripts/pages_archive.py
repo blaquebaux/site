@@ -1,27 +1,51 @@
-"""Package the exact tested static directory in the GitHub Pages tar format."""
+"""Verify a GitHub Pages directory archive against the exact tested public files."""
+import argparse
 import hashlib
 from pathlib import Path
-import sys
 import tarfile
 
 
-def pack(root, dest):
+def inventory(root):
     names = (Path(__file__).parent / 'public-files.txt').read_text().splitlines() + ['release-manifest.json']
-    if (len(set(names)) != len(names) or root.is_symlink()
-            or any(f.is_symlink() for f in root.rglob('*'))
-            or {str(f.relative_to(root)) for f in root.rglob('*') if f.is_file()} != set(names)):
+    files = set(names)
+    folders = {str(parent) for name in names for parent in Path(name).parents}
+    if (len(files) != len(names) or root.is_symlink() or not root.is_dir()
+            or any(not p.is_file() and not p.is_dir() or p.is_symlink() for p in root.rglob('*'))
+            or {str(p.relative_to(root)) for p in root.rglob('*')} != (files | folders) - {'.'}):
         raise ValueError('Unapproved public inventory')
-    with tarfile.open(dest, 'x:', dereference=True) as out:
-        for name in names:
-            out.add(root / name, arcname=name, recursive=False)
+    return files, folders
+
+
+def verify(root, dest):
+    files, folders = inventory(root)
     with tarfile.open(dest, 'r:') as archive:
-        if archive.getnames() != names:
-            raise ValueError('Unexpected archive paths')
         for entry in archive:
-            if not entry.isfile() or archive.extractfile(entry).read() != (root / entry.name).read_bytes():
-                raise ValueError('Changed bytes or non-regular file in archive')
-    print(f'{len(names)} public files verified in Pages tar. SHA-256 {hashlib.sha256(dest.read_bytes()).hexdigest()}')
+            name = entry.name.removeprefix('./')
+            if entry.isdir() and name in folders:
+                folders.remove(name)
+            elif entry.isfile() and name in files:
+                path = root / name
+                if entry.size != path.stat().st_size or archive.extractfile(entry).read() != path.read_bytes():
+                    raise ValueError('Changed file in archive')
+                files.remove(name)
+            else:
+                raise ValueError('Unexpected path, duplicate entry or link in archive')
+    if files or folders:
+        raise ValueError('Incomplete archive')
+    print(f'Pages directory tree and file contents verified. SHA-256 {hashlib.sha256(dest.read_bytes()).hexdigest()}')
+
+
+def pack(root, dest):
+    inventory(root)
+    with tarfile.open(dest, 'x:', format=tarfile.GNU_FORMAT, dereference=True) as archive:
+        archive.add(root, arcname='.')
+    verify(root, dest)
 
 
 if __name__ == '__main__':
-    pack(Path(sys.argv[1]), Path(sys.argv[2]))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('root', type=Path)
+    parser.add_argument('archive', type=Path)
+    parser.add_argument('--verify', action='store_true', help='Inspect the existing Pages archive without writing')
+    args = parser.parse_args()
+    (verify if args.verify else pack)(args.root, args.archive)

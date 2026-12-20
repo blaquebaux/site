@@ -53,13 +53,17 @@ jobs:
 
       - name: Stage a Pages artifact only for an explicit main release
         if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish
-        # Keep .nojekyll and verify the complete tar before upload.
-        uses: actions/upload-artifact@v4
+        id: pages
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           name: github-pages
-          path: ${{ runner.temp }}/candidate/artifact.tar
-          if-no-files-found: error
+          path: ${{ runner.temp }}/candidate/public
+          include-hidden-files: true
           retention-days: 1
+
+      - name: Verify the exact Pages archive before deployment
+        if: steps.pages.outcome == 'success'
+        run: python3 scripts/pages_archive.py --verify "$RUNNER_TEMP/candidate/public" "$RUNNER_TEMP/artifact.tar"
 
   publish:
     if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish
@@ -82,4 +86,4 @@ jobs:
         run: test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
       - name: Publish the tested artifact
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
