@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),{pathToFileURL}=require('node:url');
 const engines=require('playwright'),name=process.env.TEST_ENGINE||'chromium',base='http://127.0.0.1:8875';
 const root=process.env.PUBLIC_BUILD,images=process.env.IMAGE_DIR,offline=process.env.TEST_OFFLINE;
-const log={engine:name,offline:!!offline,widths:[1440,1024,900,768,390,320],axe:{}};
+const log={engine:name,offline:!!offline,widths:[1440,1024,1001,980,900,768,660,650,540,390,320],axe:{}};
 const file=(source,fn)=>({name:fn,mimeType:fn.endsWith('.csv')?'text/csv':'application/json',
  buffer:Buffer.from(typeof source==='string'?source:JSON.stringify(source))});
 (async()=>{
@@ -37,6 +37,22 @@ const file=(source,fn)=>({name:fn,mimeType:fn.endsWith('.csv')?'text/csv':'appli
    await p.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
    const issues=await p.evaluate(()=>[document.documentElement,...document.querySelectorAll('#study-tests,.lx-layout,.lx-panel,.lx-controls,.lx-cases,#lxChart,#lxTarget,#lxValue')].filter(n=>n.clientWidth>0&&n.scrollWidth>n.clientWidth+2).map(n=>[n.className||n.tagName,n.scrollWidth-n.clientWidth]));
    assert.deepEqual(issues,[],stage+' '+width+' '+JSON.stringify(issues));
+   if(stage==='practice'){
+    const collisions=await p.evaluate(()=>{
+     const overlaps=(a,b)=>{
+       if(!a||!b)return false;
+       const x=a.getBoundingClientRect(),y=b.getBoundingClientRect();
+       return Math.min(x.bottom,y.bottom)-Math.max(x.top,y.top)>1&&Math.min(x.right,y.right)-Math.max(x.left,y.left)>1;
+     };
+     return [...document.querySelectorAll('.labpanel')].filter(panel=>{
+       const q=s=>panel.querySelector(s);
+       return overlaps(q('.vizlabel'),q('.vizstate'))||overlaps(q('.lx-reading'),q('.legend'))||
+        [...panel.querySelectorAll('.statlabel,.barlabel')].some(el=>overlaps(el,q('.lx-reading'))||
+          overlaps(el,q('.legend'))||el.scrollWidth>el.clientWidth+2);
+     }).map(panel=>panel.id);
+    });
+    assert.deepEqual(collisions,[],width+' study labels overlap '+collisions);
+   }
    if(width===390||width===1440)await shot('#study-tests',stage+'-'+width);
   }
   await p.setViewportSize({width:1440,height:990});

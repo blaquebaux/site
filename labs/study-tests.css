@@ -105,3 +105,7 @@
  .lx-facts :is(.statlabel,.barlabel){width:100%;padding:5px;font-size:14px}
  .lx-facts :is(.barwrap,.statcol){flex:0 0 auto;width:100%}
 }
+@media(min-width:651px){
+ .labpanel .vizlabel{max-width:52%;line-height:1.5}
+ .labpanel .vizstate{max-width:38%;text-align:right;line-height:1.5}
+}
