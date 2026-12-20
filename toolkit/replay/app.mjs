@@ -1,3 +1,4 @@
+import {exchange} from '../../assets/quant/exchange.mjs';
 import {receivePortfolio,holdingDetails,acceptLocalPortfolio} from '../../assets/quant/connect.mjs';
 import {mountControls} from './controls.mjs';
 import {tape} from './fixtures.mjs';
@@ -17,7 +18,7 @@ function describePosition(){
  const stress=current==='stress',unknown=historyStudy()&&defaultCost===null;
  show('positionNote',stress||unknown);
  if(!stress){
-  put('positionNote',unknown?'This older history has no saved trading cost. Enter the cost in Walk-forward before comparing results. Enter 0 only if you intend to exclude costs.':'');
+  put('positionNote',unknown?'This history has no saved trading cost. Enter the cost in Walk-forward before comparing results. Enter 0 only if you intend to exclude costs.':'');
   return;
  }
  const {beta,hedge}=inputs;
@@ -26,7 +27,7 @@ function describePosition(){
  const amount=stressFile?.amount;
  const example=amount!=null?' ('+money(amount*hedge/100)+')':'';
  const limit=beta>2?' Matching requires '+Math.round(beta*100)+'% of wealth. The 200% limit leaves at least '+Number((beta-2).toFixed(5))+' beta exposed.':'';
- put('positionNote','Modeled beta '+beta.toFixed(2)+' · Index short '+hedge+'% of starting wealth'+example+' · Remaining beta '+residual+'.'+limit+
+ put('positionNote',(stressFile?'Source beta '+Number(exchange.read(stressFile).beta.toFixed(6))+' · ':'')+'Modeled beta '+beta.toFixed(2)+' · Index short '+hedge+'% of starting wealth'+example+' · Remaining beta '+residual+'.'+limit+
   ' BLOCK measures coverage as a share of beta exposure. Reset inputs restores '+(stressFile?'the imported beta and example hedge settings.':'the example settings.'));
 }
 const show=(id,visible)=>{$(id).hidden=!visible;};

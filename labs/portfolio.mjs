@@ -121,7 +121,7 @@ async function apply(file,signal){
  const cancel=()=>{if(ticket===serial)clear()};
  signal?.addEventListener('abort',cancel,{once:true});
  let data=null;
- say('Checking shared return dates…');
+ say(signal?'Receiving the portfolio and checking shared return dates…':'Checking shared return dates…');
  try{
   const response=await fetch('./history.json',{signal:controller.signal,credentials:'omit'});
   if(response.ok)data=await response.json();
@@ -137,6 +137,7 @@ async function apply(file,signal){
   (amount!==null?' · '+money(amount):'')+' · '+(file.basis==='scenario'?'Imported scenario':'Analysis snapshot')+' · Unverified');
 
  $('labContent').hidden=false;change();
+ if(!result)return 'failed';
  $('portfolio').scrollIntoView();$('labTitle').focus({preventScroll:true});
 }
 $('labOpen').onclick=()=>$('labFile').click();

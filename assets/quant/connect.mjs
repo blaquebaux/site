@@ -101,6 +101,7 @@ export function receivePortfolio(to,apply,problem){
  const timer=setTimeout(fail,20000);
  if(!parent||parent===window){fail();return}
  if(to==='block'||to==='replay')problem('Waiting for the portfolio. Exports are paused.');
+ else if(to==='labs')problem('Waiting for the portfolio from Analysis…');
  async function receive(e){
   if(e.origin!==here()||e.source!==parent||e.data?.type!==intent||e.data.to!==to)return;
   if(e.data.state==='cancel'){finish('cancelled','Transfer canceled in the original tab. No portfolio arrived.');return}

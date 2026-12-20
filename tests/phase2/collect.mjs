@@ -34,7 +34,10 @@ for(const [id,tool] of Object.entries(tools)){
   cases.push({t,size,result:replay(id,t,rows.slice(0,size))});
  };
  run();
- readings[id].examples.forEach(([,p])=>run(p));
+ // The browser resets before each example. Derive the expected matched short
+ // from that starting beta independently of the application click handler.
+ readings[id].examples.forEach(([,p,action])=>run(action==='matchBeta'
+  ?{hedge:Math.min(200,Math.round(100*defaults(id).beta))}:p));
  for(const [key,v] of Object.entries(tool.params)){
   for(const n of new Set([v.min,v.max,Math.min(v.max,v.value+(v.step||.125))])){
    if(id==='walk'&&key==='train'&&n>250||id==='drift'&&n>200&&key!=='limit')continue;

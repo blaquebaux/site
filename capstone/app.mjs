@@ -226,6 +226,7 @@ $('ctPlan').onclick=()=>{if(plan&&!outcome)download('capstone-'+plan.settings.sl
 $('ctSave').onclick=()=>{if(outcome)download('capstone-'+plan.settings.slug+'-review.json',JSON.stringify(outcome))};
 $('ctOpen').onclick=()=>$('ctReview').click();
 async function openRecord(data,current,frozen=false){
+ if(!data||typeof data!=='object')throw Error('Choose a Capstone plan or review.');
  const s=data.settings;
  if(data.version==='capstone-plan/1')throw Error('This older plan cannot verify the hidden observations. Start a new test with the original series.');
  if(!['capstone-test/1','capstone-plan/2'].includes(data.version)||!s||Object.keys(s).sort().join()!=='bench,cost,gap,reserve,slug,source,target,test')throw Error('Choose a Capstone plan or review.');
@@ -236,7 +237,15 @@ async function openRecord(data,current,frozen=false){
  }
  if(pending&&!expected)throw Error(s.source==='csv'?'Choose Your daily CSV, load the matching observations, then open this plan again.':'This snapshot is unavailable. Reopen the original snapshot or start a new test.');
  const input=pending?expected:data.rows;
- const restored=pending?await restorePlan(data,input):await lock(input,s);
+ let restored;
+ try{restored=pending?await restorePlan(data,input):await lock(input,s)}
+ catch(e){
+  if(pending&&s.source==='tracker'&&Array.isArray(data.remainingDates)){
+   const savedThrough=data.remainingDates.at(-1);
+   throw Error(e.message+' The plan ends on '+savedThrough+' and Tracker ends on '+input.at(-1)[0]+'. A plan alone cannot recover the withheld returns.');
+  }
+  throw e;
+ }
  if(!current())return;
  const mismatch=!pending&&s.source!=='csv'&&JSON.stringify(expected)!==JSON.stringify(input);
  if(mismatch&&!frozen){

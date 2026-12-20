@@ -49,7 +49,7 @@ export function readPortfolio(file){
  if(hasScenario){
   const detail=file.scenario;
   ensure(basis==='scenario'&&exact(detail,'asOf,edited,inputBasis')&&typeof detail.edited==='boolean'&&
-    ['equal','percent','value'].includes(detail.inputBasis)&&typeof detail.asOf==='string'&&
+    ['equal','percent','value','unknown'].includes(detail.inputBasis)&&typeof detail.asOf==='string'&&
     stamp(detail.asOf+'T00:00:00.000Z')&&detail.asOf<=generatedUTC.slice(0,10),bad);
  }
  ensure((amount===null?basis!=='value':['value','scenario'].includes(basis)&&Number.isFinite(amount)&&amount>0&&amount<=1e12),bad);
@@ -59,7 +59,7 @@ export function readPortfolio(file){
   (basis!=='equal'||Math.abs(r.weight-1/records.length)<1e-12))&&
   new Set(records.map(r=>r.ticker)).size===records.length&&Math.abs(sum(records.map(r=>r.weight))-1)<1e-9,bad);
  const beta=sum(records.map(r=>r.beta*r.weight));
- const source='Analysis · '+records.length+' '+(basis==='equal'?'equal-weight':basis==='scenario'?(file.scenario?.edited?'edited scenario':'scenario'):'weighted')+' holdings · '+(file.scenario?'Labs '+file.scenario.asOf+' · original '+file.scenario.inputBasis+' inputs · ':'')+goals[file.goal]+' · SPY beta '+Number(beta.toFixed(6))+' · '+asOf+' · exported '+generatedUTC+' · unverified';
+ const source='Analysis · '+records.length+' '+(basis==='equal'?'equal-weight':basis==='scenario'?(file.scenario?.edited?'edited scenario':'scenario'):'weighted')+' holdings · '+(file.scenario?'Labs '+file.scenario.asOf+' · '+(file.scenario.inputBasis==='unknown'?'original input convention unknown':'original '+file.scenario.inputBasis+' inputs')+' · ':'')+goals[file.goal]+' · SPY beta '+Number(beta.toFixed(6))+' · '+asOf+' · exported '+generatedUTC+' · unverified';
  return {records,beta,source,amount};
 }
 export function hedgeInput(file){
@@ -104,7 +104,7 @@ export function allocation(file,method,cap,blend,shock,model){
    ...riskMetrics(records,w,model)};
  }
  const scenario={...file,basis:'scenario',
-  scenario:file.scenario||{inputBasis:file.basis==='scenario'?(file.amount===null?'percent':'value'):file.basis,asOf:file.asOf,edited:false},
+  scenario:file.scenario||{inputBasis:file.basis==='scenario'?'unknown':file.basis,asOf:file.asOf,edited:false},
   generatedUTC:new Date().toISOString(),records:records.map((r,i)=>({...r,weight:next[i]}))};
  readPortfolio(scenario);
  return {before:metrics(now),after:metrics(next),target,scenario,turnover:sum(next.map((w,i)=>Math.abs(w-now[i])))/2};

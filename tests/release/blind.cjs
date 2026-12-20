@@ -143,6 +143,9 @@ const write=(filename,content)=>({name:filename,mimeType:filename.endsWith('.csv
  assert.ok(await $('firstSample').isHidden()&&await $('checks').isHidden()&&await $('save').isDisabled());
  await load('datedFile',dated);await has('trialError','already shown');
  assert.ok(await $('lock').isDisabled());
+ await $('percent').fill('49');await $('percent').fill('50');
+ await load('datedFile',dated.replaceAll('\n','\r\n'));await has('trialError','already shown in this tab');
+ assert.ok(await $('lock').isDisabled()&&await $('savePlan').isDisabled());
  await $('percent').fill('30');
  await $('gap').fill('2');assert.ok(await $('lock').isDisabled());
  await load('datedFile',dated);await has('trialStatus','Only the first');
@@ -159,6 +162,9 @@ const write=(filename,content)=>({name:filename,mimeType:filename.endsWith('.csv
  assert.ok((await txt('secondInputs')).includes('17.12345'));
  const final=await save('saveReview');
  assert.equal(final.lockedAtUTC,datedPlan.lockedAtUTC);
+ assert.equal(final.secondDates.length,5);
+ await load('originalCSV',dated);await has('originalStatus','Both samples and dates match');
+ await load('originalCSV',dated.replace('17.12345','16'));await has('originalStatus','does not match');
  assert.equal(final.timing.second.matched,2);
  assert.deepEqual(final.second,[[0,.4],[1,.5],[0,.6],[1,17.12345],[0,.8]]);
  assert.ok(Math.abs(final.result.metrics[0][1]-8.791725)<1e-9);

@@ -196,8 +196,8 @@ export function loadResearch(data){
  if(data.version===AUDIT_VERSION){
   insist(Array.isArray(data.rows),'Audit exports must contain structured daily rows.');
   const rows=parseHistory(data.rows),t=defaults('walk');
-  t.cost='turnover' in rows[0]?data.assumptions?.bps??data.result?.bps??0:0;
-  insist(Number.isFinite(t.cost)&&t.cost>=0&&t.cost<=500,'Invalid cost setting in the audit.');
+  t.cost='turnover' in rows[0]?data.assumptions?.bps??data.result?.bps??null:0;
+  insist(t.cost===null||(Number.isFinite(t.cost)&&t.cost>=0&&t.cost<=500),'Invalid cost setting in the audit.');
   return {id:'benchmark' in rows[0]&&rows.length>t.train+t.gap?'walk':'stale',rows,cost:t.cost,source:data.source==='Fictional example'?'Imported audit · labeled fictional':'Imported audit · unverified rows'};
  }
  insist(data.version===REPLAY_VERSION&&own(tools,data.id),'Open a Research Replay file or a Backtest Audit 1.1 export. A price or payoff grid cannot serve as history.');

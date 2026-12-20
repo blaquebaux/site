@@ -188,7 +188,8 @@ function updatePlan(){
  $('mode').querySelector('[value="practice"]').disabled=source!=='Illustrative';
  if(!blindMode)return;
  show('dates',dated);show('locked',locked);show('lock',!locked);show('after',done);
- show('savePlan',!done);show('saveReview',done);show('reveal',!done);
+ $('savePlan').disabled=!locked||done;
+ show('savePlan',locked&&!done);show('saveReview',done);show('reveal',!done);
  const mode=$('mode').value,w=plan?.window||split?.window;
  show('checkOriginal',!!(done&&dated));
  if(!done||!dated)put('originalStatus','');

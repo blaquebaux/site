@@ -63,8 +63,8 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid
 <nav class="bb-site-nav" aria-label="Site navigation"><div class="bb-nav-inner"><a class="bb-wordmark" href="/">BLAQUE BAUX</a><span class="bb-positioning">Quantitative Intelligence for Finance</span><details class="bb-menu"><summary>Explore</summary><div class="bb-menu-panel"><a href="/">Home</a><a href="/analysis/">Analysis</a><a href="/start/">Start here</a><a href="/#system">System</a><a href="/corpus/">Corpus</a><a href="/labs/">Labs</a><a href="/capstone/" aria-current="page">Capstone</a><a href="/block/">Block</a><a href="/tracker/">Tracker</a><a href="/toolkit/">Toolkit</a><a href="/bumble/">Bumble</a><a href="/about/">About</a><a href="/evidence/">Data & evidence</a><a href="/engage/">Engage</a><a href="https://github.com/blaquebaux" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></details></div></nav>
 <header class="hero"><div class="shell hero-inner"><div class="micro">Portfolio construction / research examples</div><h1>CAPSTONE</h1><p>Explore 14 portfolio designs and 18 BLOCK studies. Test simulated returns against a benchmark, compare reported findings or change the assumptions in an illustrative stress test.</p><div class="statusline"><span><i class="dot"></i>14 portfolio designs</span><span><i class="dot"></i>18 BLOCK studies</span><span>32 interactive comparisons</span></div><div class="ct-links"><a href="#test-design">Test a portfolio ↓</a><a href="#allocators">Compare studies</a><a href="#variations">Stress a contract</a></div></div></header>
 
-<p class="shell" id="ctRouteNotice" role="status" hidden>We could not find that design. BREAKTHROUGH is shown as a starting example. Choose a design below before testing.</p>
 <section id="test-design" aria-labelledby="testTitle">
+<p class="shell" id="ctRouteNotice" role="status" hidden>We could not find that design. BREAKTHROUGH is shown as a starting example. Choose a design below before testing.</p>
  <div class="shell">
   <div class="ct-intro">
    <div><div class="ct-tag">Portfolio test</div><h2 id="testTitle" tabindex="-1">Does the result hold up?</h2></div>
@@ -236,7 +236,11 @@ const prompts=[
 function renderBlockOption(){let b=blocks[blockIndex],n=+$('blockControl').value;$('blockOption').textContent=b.o[n];$('blockControl').setAttribute('aria-valuetext',b.o[n]);$('variantNote').textContent=b.o[n]+' · '+prompts[blockIndex][n];$('tailText').textContent=b.t;$('markText').textContent=b.m;$('fundText').textContent=b.u;['riskTail','riskMark','riskFunding'].forEach(x=>$(x).classList.remove('on'));let target=b.risk==='tail'?'riskTail':b.risk==='mark'?'riskMark':'riskFunding';$(target).classList.add('on');document.dispatchEvent(new Event('variant-choice'))}
 $('capControl').oninput=renderCapOption;$('blockControl').oninput=renderBlockOption;renderCapCatalog();
 const requestedStudy = new URLSearchParams(location.search).get('study');
-document.getElementById('ctRouteNotice').hidden=requestedStudy===null||capstones.some(s=>s.slug===requestedStudy);
+const routeNotice=document.getElementById('ctRouteNotice');
+if(requestedStudy!==null&&!capstones.some(s=>s.slug===requestedStudy)){
+ if(location.hash==='#allocators')document.querySelector('#allocators .shell').prepend(routeNotice);
+ routeNotice.hidden=false;
+}
 const initialStudy = Math.max(0,capstones.findIndex(study=>study.slug===requestedStudy));
 selectCap(initialStudy,$('capCatalog').children[initialStudy]);
 renderBlockCatalog();selectBlock(0,document.querySelector('.block-item'));
