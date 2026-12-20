@@ -91,3 +91,17 @@
  html{scroll-behavior:auto}
  .labpanel,.labpanel *{transition:none!important}
 }
+.lx-facts :is(.bars,.splitviz){align-content:center}
+.lx-facts .lx-reading{position:absolute;top:calc(50% + 82px);left:50%;transform:translateX(-50%);width:min(82%,58ch);margin:0;text-align:center;font:400 16px/1.55 'Space Grotesk',sans-serif;color:#43554b}
+.lx-facts :is(.statlabel,.barlabel){width:96%;background:#eef4ef;padding:24px 10px}
+.lx-facts .barwrap{flex:1 1 0}
+@media(max-width:1000px){
+ .lx-facts .lx-reading{font-size:14px;top:calc(50% + 78px)}
+}
+@media(max-width:650px){
+ .lx-facts .viz{min-height:555px}
+ .lx-facts .lx-reading{top:auto;bottom:105px;width:90%;font-size:14px;line-height:1.4}
+ .lx-facts :is(.bars,.splitviz){display:flex;flex-direction:column;justify-content:center;inset:98px 16px 206px;gap:6px}
+ .lx-facts :is(.statlabel,.barlabel){width:100%;padding:5px;font-size:14px}
+ .lx-facts :is(.barwrap,.statcol){flex:0 0 auto;width:100%}
+}
