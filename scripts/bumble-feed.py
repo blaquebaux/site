@@ -120,22 +120,22 @@ TABLE = json.load(open(os.path.join(OUT, "sleeve_exposure.json")))
 CIK2TK = {int(v["cik_str"]): v["ticker"] for v in _getj("https://www.sec.gov/files/company_tickers.json").values()}
 
 # ---------------------------------------------------------------- Sleeve Fit router
-CRED = {"live", "keeper", "validation"}
+# Ranking weights preserve the curated feed order independently of catalog labels.
 NONEQUITY = {"muni", "credit", "commodity", "rates", "fx", "crypto", "em_intl"}
 def _route(asset, factors, max_each=5):
     with_, against, na = [], [], []
     for name, v in TABLE.items():
-        a, styles, role, status = v["asset_class"], set(v["styles"]), v["role"], v["status"]
+        a, styles, role = v["asset_class"], set(v["styles"]), v["role"]
         if role == "capstone/allocator": continue
         is_hedge = role == "hedge/short" or "tail/hedge" in styles
-        cred = 2 if status in CRED else 0
+        priority = v["routing_priority"]
         if asset == "equity":
-            if a == "equity" and role == "long-beta" and not is_hedge: with_.append((sum(f in styles for f in factors) + cred, name))
-            elif is_hedge and a in ("equity", "vol_options"): against.append((cred + ("tail/hedge" in styles), name))
+            if a == "equity" and role == "long-beta" and not is_hedge: with_.append((sum(f in styles for f in factors) + priority, name))
+            elif is_hedge and a in ("equity", "vol_options"): against.append((priority + ("tail/hedge" in styles), name))
             elif a in NONEQUITY: na.append((0, name))
         else:
-            if a == asset and not is_hedge: with_.append((sum(f in styles for f in factors) + cred, name))
-            elif a == asset and is_hedge: against.append((cred, name))
+            if a == asset and not is_hedge: with_.append((sum(f in styles for f in factors) + priority, name))
+            elif a == asset and is_hedge: against.append((priority, name))
             else: na.append((0, name))
     pick = lambda L: [n for _, n in sorted(L, key=lambda x: -x[0])[:max_each]]
     return pick(with_), pick(against), pick(na)

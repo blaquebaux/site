@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toolkit / Research Replay | BLAQUE BAUX</title>
+<link rel="stylesheet" href="/assets/type/research.css">
+<link rel="canonical" href="https://www.blaquebaux.com/toolkit/replay/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BLAQUE BAUX">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A geometric market model above a wave of data points">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Toolkit / Research Replay | BLAQUE BAUX">
+<meta name="twitter:description" content="Test timing, historical membership, walk-forward rules, stress and drift using local data and transparent examples.">
+<meta name="twitter:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png">
+<meta name="twitter:image:alt" content="A geometric market model above a wave of data points">
+<meta property="og:url" content="https://www.blaquebaux.com/toolkit/replay/"><meta property="og:title" content="Toolkit / Research Replay | BLAQUE BAUX">
+<meta property="og:description" content="Test timing, historical membership, walk-forward rules, stress and drift using local data and transparent examples."><meta property="og:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png">
+<meta name="description" content="Test timing, historical membership, walk-forward rules, stress and drift using local data and transparent examples.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/navigation.css">
+<link rel="stylesheet" href="/assets/quant/workspace.css">
+<link rel="stylesheet" href="./replay.css">
+<script src="/assets/navigation.js" defer></script>
+</head>
+<body class="replay">
+<nav class="bb-site-nav" aria-label="Site navigation"><div class="bb-nav-inner"><a class="bb-wordmark" href="/">BLAQUE BAUX</a><span class="bb-positioning">Quantitative Intelligence for Finance</span><details class="bb-menu"><summary>Explore</summary><div class="bb-menu-panel"><a href="/">Home</a><a href="/analysis/">Analysis</a><a href="/start/">Start here</a><a href="/#system">System</a><a href="/corpus/">Corpus</a><a href="/labs/">Labs</a><a href="/capstone/">Capstone</a><a href="/block/">Block</a><a href="/tracker/">Tracker</a><a href="/toolkit/" aria-current="page">Toolkit</a><a href="/bumble/">Bumble</a><a href="/about/">About</a><a href="/evidence/">Data & evidence</a><a href="/engage/">Engage</a><a href="https://github.com/blaquebaux" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></details></div></nav>
+<main>
+<div class="between"><div class="eyebrow"><a href="/toolkit/">← Toolkit</a> &nbsp; / &nbsp; Research examples</div><div class="stamp">Local session · Research preview</div></div>
+<header class="headline"><div><h1>Research Replay</h1><p>Change one assumption. Follow the dates, the decisions and the difference in results.</p></div>
+<div class="actions"><button id="open">Open CSV or JSON</button><input type="file" accept=".csv,.json" id="input" aria-label="Import daily CSV or research file" hidden><button id="save" class="primary">Export study ↓</button></div></header>
+<div class="row"><p class="note" id="privacy"></p><button id="redact" class="subtle" hidden>Export without holdings</button></div>
+<noscript>Enable JavaScript for these local tools.</noscript>
+<div class="lab-menu"><label for="researchList">Choose a study</label><select id="researchList"></select><span>31 studies · 3 examples each</span></div>
+<div class="inst-row"><span>Institutional review</span><a href="#cascade">Margin cascade</a><a href="#netting">Counterparties</a><a href="#valuation">Valuation</a><a href="#release">Research changes</a><a href="#settlement">FX settlement</a><a href="#prepayment">Mortgages</a><a href="#dependence">Credit hedges</a><a href="#controls">Control room ↘</a></div>
+<div id="tools" role="group" aria-label="Research tools"></div>
+<div class="between sub"><div><h2 id="question"></h2><p class="note" id="stamp"></p></div>
+<label class="explain-toggle"><input type="checkbox" id="explain" checked>Show explanations</label></div>
+<button id="resume" hidden>Return to previous inputs</button><div id="error" class="error" hidden role="alert"></div>
+<dl class="metrics" id="metrics"><div id="s0"></div><div id="s1"></div><div id="s2"></div><div id="s3"></div></dl>
+<div class="workspace">
+<section class="card stack">
+<div class="between"><h2>Assumptions</h2><button class="subtle" id="reset">Reset inputs ↺</button></div>
+<div id="params" class="fieldrow"></div>
+<div class="hr"></div>
+<div class="lesson explanation"><h3>What it tests</h3><p id="what"></p><h3>When to use it</h3><p id="when"></p></div>
+<div class="caution"><h3>What can go wrong</h3><p id="risk"></p></div>
+<details class="lesson explanation" id="vocab" hidden><summary>Key terms in plain English</summary><p id="definitions"></p></details>
+</section>
+<section class="card chart" id="graphic">
+<div class="charthead"><h2 id="plotTitle"></h2><button id="print" class="subtle">Print study</button></div>
+<div class="legend"><span><i></i><span id="keyA"></span></span><span><i id="keyIcon" class="dash"></i><span id="keyB"></span></span></div>
+<figure><canvas id="history" role="img" aria-label="Comparison chart" aria-describedby="chartText focusText"></canvas></figure>
+<label for="cursor" id="focusText" class="readout"></label><input type="range" id="cursor" min="0" step="1" aria-label="Inspect a point">
+<div class="answer"><h3>Why this matters</h3><p id="result" role="status" aria-atomic="true"></p></div>
+<div class="explanation"><h3>How to read the chart</h3><p id="chartText"></p></div>
+<p class="note">Each example resets all assumptions for this study and keeps the current source.</p><div class="row" id="examples"></div>
+</section>
+</div>
+<section class="card block-row" id="folds">
+<div class="between"><h2>Window schedule</h2><label>Inspect a window <select id="fold"></select></label></div>
+<div class="legend"><span>01 &nbsp; Training</span><span>02 &nbsp; Purge</span><span>03 &nbsp; Test</span><span>04 &nbsp; Embargo</span></div>
+<div id="strip" aria-hidden="true"></div><p id="foldText"></p></section>
+<section id="evidence" class="card block-row">
+<div class="between"><h2 id="tableHeading">Check the numbers</h2><div class="row" id="paging"><button id="previous">Previous</button><span id="page"></span><button id="next">Next</button></div></div>
+<p id="basis" class="note"></p>
+<div tabindex="0" class="scroll-ledger" role="region" aria-labelledby="tableHeading"><table><thead><tr id="columns"></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="empty" class="note" hidden></p>
+</section>
+<section class="card block-row stack" id="controls" aria-labelledby="deskHeading" hidden>
+<div class="between"><div class="eyebrow">Local exercise &nbsp; / &nbsp; Fictional workspace · Elm</div><button id="deskClear" class="subtle">Reset exercise</button></div>
+<div class="between"><h2 id="deskHeading">Control room</h2><span class="stamp" id="deskState"></span></div>
+<p class="note">Test who can review this study and what happens after a failure. These roles are fictional. Switching roles changes the exercise only. Nothing is sent or saved.</p>
+<details><summary>What can a reviewer verify?</summary><p>The seven institutional examples here and the 27 institutional studies in Strategy Builder can be checked with the separate Review Desk. It recalculates the saved example and compares it with an independent calculation. Uploaded return histories are excluded.</p><p>If your team has the Review Desk, choose Export study and open the saved file there. The buttons below let you practice approval decisions. They cannot approve a real study.</p></details>
+<div class="row"><button id="drill-review">Approval and denial</button><button id="drill-barrier">Information barriers</button><button id="drill-restore">Recovery drill</button></div>
+<p class="note">Each drill starts a new exercise. Read the log from the bottom up. Then try an action yourself or change a study input and request access again.</p>
+<div class="desk-form"><label>Act as<select id="deskActor"><option value="analyst">Elm · Analyst</option><option value="reviewer">Elm · Risk reviewer</option><option value="operator">Elm · Operations</option><option value="outside">Bay · Other workspace</option></select></label><label>Action<select id="deskAction"></select></label><button id="deskRun" class="primary">Run check</button></div>
+<p id="deskTime" class="note"></p><p class="answer" id="deskDecision" role="status"></p>
+<div class="scroll-ledger" tabindex="0" role="region" aria-label="Exercise history"><table><thead><tr><th>Step</th><th>Time</th><th>Actor</th><th>Action</th><th>Decision</th><th>Reason</th></tr></thead><tbody id="deskLog"></tbody></table></div>
+<details><summary>Why a request can be blocked</summary><p>Freeze an illustration as the analyst. Only the risk reviewer can approve it. An input change requires new review. A single exception can release a redacted status. Portfolio and training use stay blocked. Other workspaces have no access.</p><p>Illustrative limits are three reads, source age up to 15 minutes, access for less than 60 minutes and retention of 120 minutes. During an outage, risk must approve a status update before operations can log a simulated notice. Operations may recover within 30 minutes from a backup no more than 10 minutes old at failure. A rollback invalidates approvals and recovery copies. Deletion clears review records but leaves the local decision log until reset.</p><p>These exercises cover policy decisions. They do not deliver messages, deploy code, recover real services or apply controls to a production API.</p></details>
+</section>
+<section class="card block-row stack" id="archive" hidden><h2>Private review checkpoint</h2><p class="note">Save one fictional review on this browser. Anyone using this profile can reopen it. A new save replaces the previous checkpoint. No daily uploads, account information or notifications are included.</p><div class="row"><button id="keep">Save on this device</button><button id="recall">Reopen checkpoint</button><button id="erase">Delete checkpoint</button></div><p role="status" id="savedState"></p></section>
+<section class="card block-row stack"><div class="between"><h2>Data and limits</h2><button class="subtle" id="sample">Restore fictional history</button></div>
+<p class="note" id="limits"></p>
+<details><summary>File formats and privacy</summary>
+<p>Open an Analysis exposure file to set the initial beta for reverse stress, rounded to 0.05. Tracker files provide simulated returns against SPY, with no turnover column. Both retain their original data in any onward export. Walk-forward, stale returns and drift accept daily CSV or a Backtest Audit 1.1 export. Include date and return. Optional columns are benchmark and turnover. Dates must increase, one row per day. Use decimal or explicit percentage returns consistently by column. Benchmark returns must cover the same dates. One-way turnover of 0.5 means half of opening wealth traded. A change of 1 percentage point is 100 basis points (bp).</p>
+<p>Open a study JSON to recalculate it. Supplied answers and commentary are ignored. CSV is limited to 2 MiB and 20,000 rows. JSON imports are limited to 16 MiB. A trade, price snapshot or payoff grid cannot be used as a return series. The additional studies use fixed fictional panels. A supplied result or panel never replaces the built-in data. Reverse stress uses only its shock grid.</p>
+<p>Data stays in this tab until you export or explicitly save an alert review. A saved history contains the input rows, assumptions, dates and calculated outputs. Treat the file as private. A source label cannot establish data rights or verify a return history.</p>
+<button id="downloadSample">Download example CSV ↓</button></details>
+</section>
+</main>
+<footer><span>BLAQUE BAUX &nbsp; / &nbsp; Build. Validate. Integrate.</span><div class="links"><a href="/toolkit/audit/">Backtest Audit</a><a href="/block/builder/?strategy=double_calendar">BLOCK research previews →</a></div></footer>
+<script type="module" src="./app.mjs"></script></body></html>

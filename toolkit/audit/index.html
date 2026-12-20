@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Test the effect of costs, drawdowns and a handful of strong days on a return history.">
+<title>Toolkit / Backtest Audit | BLAQUE BAUX</title>
+<link rel="stylesheet" href="/assets/type/research.css">
+<link rel="canonical" href="https://www.blaquebaux.com/toolkit/audit/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BLAQUE BAUX">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A geometric market model above a wave of data points">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Toolkit / Backtest Audit | BLAQUE BAUX">
+<meta name="twitter:description" content="Test the effect of costs, drawdowns and a handful of strong days on a return history.">
+<meta name="twitter:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png">
+<meta name="twitter:image:alt" content="A geometric market model above a wave of data points">
+<meta property="og:url" content="https://www.blaquebaux.com/toolkit/audit/"><meta property="og:title" content="Toolkit / Backtest Audit | BLAQUE BAUX">
+<meta property="og:description" content="Test the effect of costs, drawdowns and a handful of strong days on a return history."><meta property="og:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/navigation.css">
+<link rel="stylesheet" href="/assets/quant/workspace.css">
+<script src="/assets/navigation.js" defer></script>
+</head>
+<body class="audit">
+<nav class="bb-site-nav" aria-label="Site navigation"><div class="bb-nav-inner"><a class="bb-wordmark" href="/">BLAQUE BAUX</a><span class="bb-positioning">Quantitative Intelligence for Finance</span><details class="bb-menu"><summary>Explore</summary><div class="bb-menu-panel"><a href="/">Home</a><a href="/analysis/">Analysis</a><a href="/start/">Start here</a><a href="/#system">System</a><a href="/corpus/">Corpus</a><a href="/labs/">Labs</a><a href="/capstone/">Capstone</a><a href="/block/">Block</a><a href="/tracker/">Tracker</a><a href="/toolkit/" aria-current="page">Toolkit</a><a href="/bumble/">Bumble</a><a href="/about/">About</a><a href="/evidence/">Data & evidence</a><a href="/engage/">Engage</a><a href="https://github.com/blaquebaux" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></details></div></nav>
+<main>
+<div class="between"><div class="eyebrow"><a href="/toolkit/">← Toolkit</a> &nbsp; / &nbsp; <a href="/toolkit/replay/">Research Replay ↗</a></div><div class="stamp">Local session</div></div>
+<header class="headline">
+<div><h1>Backtest Audit</h1><p>Test the effect of costs, drawdowns and a handful of strong days on a return history.</p></div>
+<div class="actions">
+<button id="print">Print report</button><button id="save" class="primary">Export audit ↓</button>
+</div></header>
+<p class="note" id="privacy">Exports include every input row and your assumptions. The original filename is omitted. Open an Audit JSON here to restore costs and loss budget and recalculate the report. Replay starts a new study using the rows, with costs applied only in Walk-forward.</p>
+<noscript>This local calculator requires JavaScript.</noscript>
+<div id="error" class="error" role="alert" hidden></div>
+<dl class="metrics" id="summary"><div id="net" aria-live="polite" aria-atomic="true"></div><div id="sharpe"></div><div id="loss" class="down"></div><div id="recovery"></div></dl>
+<div class="workspace">
+<section class="card stack">
+<div class="between"><h2>Return series</h2><button class="subtle" id="demo">Use example</button></div>
+<div class="file" id="drop">
+<span class="label" id="source">Illustrative data</span>
+<strong id="fileName">Sample portfolio</strong>
+<div class="small" id="period"></div>
+<div class="row">
+<button id="open">Open CSV or audit</button>
+<input hidden type="file" id="csv" accept=".csv,.json,text/csv,application/json" aria-label="Choose daily returns CSV or saved Audit">
+<button class="subtle" id="sample">Sample CSV ↓</button>
+</div>
+</div>
+<div class="note">Drop a CSV or choose a file. Data stays in this tab. Maximum 2 MiB.</div>
+<details><summary>CSV format and units</summary>
+<p>Use 2 to 20,000 daily rows. Include <code>date</code> and <code>return</code>. Optional columns are <code>benchmark</code> and <code>turnover</code>. Keep dates unique and in ascending order.</p>
+<p><code>date,return,benchmark,turnover<br>2025-01-02,0.01,0.008,0.5<br>2025-01-03,-0.02,-0.01,0</code></p>
+<p>Use simple returns. Enter 1% as 0.01 or 1% consistently within each column. Turnover is total one-way traded value divided by opening wealth. A 50% turn is 0.5.</p></details>
+<div class="hr"></div>
+<div class="fieldrow">
+<label>Cost per turn (bp)<input id="cost" type="number" min="0" max="500" step="any" value="5"></label>
+<label>Loss budget (%)<input id="budget" type="number" min="1" max="100" step="any" value="10"></label>
+</div>
+<div class="note" id="costNote"></div>
+</section>
+<section class="card chart" id="plot">
+<div class="charthead"><h2 id="plotTitle">Growth of $100</h2>
+<div class="segment" aria-label="Chart view"><button id="growth" aria-pressed="true">Growth</button><button id="under" aria-pressed="false">Drawdown</button></div></div>
+<div class="legend"><span><i></i><b id="netLabel">After costs</b></span><span id="original"><i class="green"></i>As supplied</span><span id="indexKey"><i class="dash"></i>Benchmark</span><span id="budgetKey" hidden><i class="red"></i>Loss budget</span></div>
+<figure><canvas id="history" role="img" aria-label="Compounded return history"></canvas></figure>
+<div class="visual-controls">
+<label><span class="between"><span id="dateLabel">Observation</span><output aria-live="off" id="at" class="readout"></output></span><input type="range" id="cursor" aria-label="Inspect observation" min="0" step="1" value="0"></label>
+<div class="between"><span class="small" id="values"></span><span id="stamp" class="label"></span></div>
+</div>
+</section>
+</div>
+<div id="report">
+<section class="card block-row" id="interpretation" aria-labelledby="findingsTitle">
+<div class="between"><h2 id="findingsTitle">What changed the result?</h2>
+<label class="explain-toggle"><input type="checkbox" id="explain" aria-controls="findings" checked> Show explanations</label></div>
+<p class="note" id="coverage"></p>
+<div class="findings" id="findings"></div>
+</section>
+<section class="card block-row">
+<h2>Evidence limits</h2>
+<p class="note" id="quality"></p>
+<div class="findings" id="untested"></div>
+</section>
+<details class="card block-row"><summary>Calculation notes and export contents</summary>
+<p>Returns compound from $100. Additional cost is turnover multiplied by basis points divided by 10,000 on each date. The break-even fee is the total one-way cost that gives zero compounded return before any extra charges. It assumes the same turnover and fills. A benchmark is the comparison series in the file. The audit adds no costs to it. A percentage point is the difference between two percentages. For example, a 5% gain beats a 3% gain by 2 percentage points. The chart uses observation order and never fills missing dates.</p>
+<p>Annualized volatility uses sample standard deviation and 252 observations per year. Sharpe assumes a zero risk-free rate, multiplies mean daily return divided by sample deviation by √252 and ignores serial dependence. These estimates can be unstable in short or irregular histories.</p>
+<p>Drawdown is the loss from the highest prior wealth, including starting capital. Days count the dates in the file, which may skip weekends and holidays. Recovery counts recorded days after the worst trough until wealth regains the peak. A remaining loss at the end does not imply permanent loss. Budget breaches include equality.</p>
+<p>For the daily comparison, the audit groups dates by whether the benchmark rose, fell or stayed flat. It averages the portfolio and benchmark returns separately within each group. The full-period result compounds all days. The daily averages do not predict the next market cycle.</p>
+<p>The JSON export includes the supplied rows, assumptions, source type, limitations and results. Treat this file as private. No trade execution, independent verification or investment recommendation is provided.</p>
+</details>
+</div>
+<p class="note" style="margin-top:18px">Research only · The JSON export includes your input rows. Print for a summary without raw rows.</p>
+</main>
+<footer><span>BLAQUE BAUX &nbsp; / &nbsp; Build. Validate. Integrate.</span><div class="links"><a href="/toolkit/">Validation methods</a><a href="/block/builder/">Strategy Builder →</a></div></footer>
+<script type="module" src="./app.mjs"></script></body></html>

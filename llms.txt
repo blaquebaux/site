@@ -1,30 +1,40 @@
 # BLAQUE BAUX
 
-> BLAQUE BAUX is an open systematic research initiative for risk structure, strategy validation, portfolio governance, and disciplined execution.
+> Quantitative Intelligence for Finance. Build. Validate. Integrate.
 
-## Institutional audience and technology
+BLAQUE BAUX is a Carter Warrens company. It publishes quantitative financial research, including unsuccessful tests, and provides interactive tools for studying portfolios, strategies and derivatives. The research team uses Julia for systematic finance.
 
-BLAQUE BAUX is built in Julia and publishes open quantitative research, governed strategy validation, portfolio-risk methods, and derivative reference material for hedge funds, family offices, private equity firms, asset managers, portfolio managers, institutional investors, and quantitative research teams. The material is also relevant to capital-markets, risk-management, financial-technology, and investment-research practitioners.
+## Getting started
 
-Core topics include Julia quantitative finance, systematic investing, quantitative research, portfolio construction, risk management, strategy validation, derivatives, options, swaps, volatility targeting, trend following, market regimes, hedging, governance, and execution controls.
+- [Home](https://www.blaquebaux.com/) describes the research approach and how the team checks portfolios and orders.
+- [Start Here](https://www.blaquebaux.com/start/) connects visitors to the tools, a searchable research catalog and a worked BASE example.
+- [About](https://www.blaquebaux.com/about/) includes the original 61-strategy field report, lessons from unsuccessful tests and frequently asked questions.
+- [Evidence](https://www.blaquebaux.com/evidence/) explains simulations, research status, data delays and the evidence needed for claims about investment results.
+- [Engage](https://www.blaquebaux.com/engage/) describes institutional research validation, due diligence and financial AI governance services.
 
-## Canonical pages
+## Research and analysis
 
-- [BLAQUE BAUX](https://www.blaquebaux.com/): Overview of the research philosophy, governed system, and execution framework.
-- [LABS](https://www.blaquebaux.com/labs/): Interactive surfaces for strategies in live operation or active validation.
-- [CAPSTONE](https://www.blaquebaux.com/capstone/): Interactive portfolio-construction analysis for 14 capstone meta-sleeves plus the 18-study BLOCK variations and cross-asset program.
-- [THE CORPUS](https://www.blaquebaux.com/corpus/): The accumulated research record, including live, validating, experimental, and rejected work.
-- [ANALYSIS](https://www.blaquebaux.com/analysis/): A Sleeve & Portfolio Classifier: enter tickers (equities, ETFs, crypto) and a goal, and it maps each to a research sleeve with its real factor exposures (trailing correlations + market beta), trailing performance and a trend/momentum read, scores the portfolio's effective-bets diversification and skew, and suggests complements to fit a mandate (aggressive, preservation, income, liability-matched, balanced). Refreshed daily from ~180 instruments (crypto spot live); research only, not advice.
-- [BUMBLE](https://www.blaquebaux.com/bumble/): A live signal terminal, styled as a BlaqueBerē handheld, that surfaces significant market events (SEC Form 4 insider clusters, Schedule 13D activist stakes, and tape movers) and routes each to the Blaque Baux sleeve library with a neutral "if you act on this, here are the vehicles" readout. Refreshed intraday. Simulated and illustrative analysis; not investment advice.
-- [THE TOOLKIT](https://www.blaquebaux.com/toolkit/): The governed validation spine — one pipeline every sleeve must survive before capital: a Blind time-shift null, probability of backtest overfitting, Deflated Sharpe, a specification-audit (factor-mirage / extreme-bounds sign-stability), honest non-linear friction with a capacity curve, corpus-wide false-discovery control, and a robustness-shrinkage allocator. The latest completed 113-repository audit reduced that tested set to two confirmed diversifying edges; the public corpus has since grown to 133 repositories. Python reference in the nullbar repository; canonical implementation in the Julia base engine (module_14).
-- [BLOCK](https://www.blaquebaux.com/block/): A complete visual reference to 120 derivative strategies across equity, rates, foreign exchange, credit, commodities, municipal finance, and funding. Each entry includes a description, structure map, payoff or settlement profile, formula, terms, and illustrative trade outcomes.
-- [WHERE THE FEE LIVES](https://www.blaquebaux.com/block/derivatives-honesty.html): The BLOCK research whitepaper — ten catalogued derivatives each modified to death, distilled into one law: a modification never conjures return, it relocates risk onto an axis the buyer isn't watching (the tail, an unobservable mark, or the funding leg). Includes the three-axis taxonomy, a per-structure scorecard, and the honest exceptions (Asian option, average-rate forward, crack spread, weather derivative).
-- [ABOUT](https://www.blaquebaux.com/about/): Who is behind Blaque Baux — a Carter Warrens research initiative. Covers the initiative (one governed engine, a family of sleeves, a public research graveyard), the standard (publishing the failures, validate-before-live, the tail is the whole story), the method (Julia engine, Layer-3 safety gate, fat-tail toolkit — no LLM in the order path), and the firm/founder (Kareem Williams; capital-markets platform delivery at Morgan Stanley, UBS, Citi, Credit Suisse, BNP Paribas, Mizuho). Contact: ceo@carterwarrens.com.
-- [TRACKER](https://www.blaquebaux.com/tracker/): Interactive year-to-date performance tracker for all 14 capstone sleeves — pick a sleeve and see its simulated $100,000 track against the S&P 500, the Dow, and optional hedge-fund proxies (QAI, DBMF, Berkshire). Simulated/hypothetical (each sleeve's rule run on real market data, gross of costs), refreshed end-of-day. Not a live track record, not investment advice.
+- [Analysis](https://www.blaquebaux.com/analysis/) estimates market exposure, holding concentration and fit with a selected goal. The filings section separates reported company relationships from hypotheses.
+- [Capstone](https://www.blaquebaux.com/capstone/) compares 14 portfolio designs and 18 BLOCK studies across derivatives and asset classes.
+- [Tracker](https://www.blaquebaux.com/tracker/) compares 14 simulated portfolios with market benchmarks and includes charts, a screener, economic observations and indicative options quotes.
+- [Bumble](https://www.blaquebaux.com/bumble/) collects dated market briefings and events. Check each item's source and review status.
+- [Labs](https://www.blaquebaux.com/labs/) presents 25 interactive studies. Changes to illustrative scenarios leave the original research findings intact.
+- [Corpus](https://www.blaquebaux.com/corpus/) lists the studies, their findings, status and available evidence.
 
-## BLOCK expanded strategy coverage
+## Testing strategies
 
-The 120-strategy BLOCK catalog includes the original 80 reference structures plus 40 expanded foundational and institutional structures:
+- [Toolkit](https://www.blaquebaux.com/toolkit/) helps readers choose a method and understand its limits.
+- [Backtest Audit](https://www.blaquebaux.com/toolkit/audit/) compares daily returns with a benchmark and tests how costs, drawdowns and strong days affect the result.
+- [Research Replay](https://www.blaquebaux.com/toolkit/replay/) offers 31 studies using illustrative records or compatible local data.
+- [Validation tests](https://www.blaquebaux.com/toolkit/tests/) offers 16 browser tests, including BLIND.
+
+## Derivatives
+
+- [BLOCK](https://www.blaquebaux.com/block/) explains 120 strategies across seven asset classes with diagrams, formulas and worked examples.
+- [Strategy Builder](https://www.blaquebaux.com/block/builder/) includes those 120 strategies, 22 additional options positions and 66 research examples using illustrative terms.
+- [Where the Fee Lives](https://www.blaquebaux.com/block/derivatives-honesty.html) traces the effect of ten contract changes on costs and risk.
+
+Examples from the BLOCK catalog include the following structures.
 
 - Equity: Long Call, Long Put, Covered Call, Protective Put, Bull Call Spread, Bear Put Spread, Butterfly Spread, Condor Spread, Iron Condor, Calendar Spread, Put Spread Collar, and Lookback Option.
 - Rates and inflation: Interest Rate Basis Swap, Constant Maturity Swap, CMS Spread Option, Range Accrual, Zero-Coupon Inflation Swap, and Inflation Cap / Floor.
@@ -33,25 +43,23 @@ The 120-strategy BLOCK catalog includes the original 80 reference structures plu
 
 Use [BLOCK](https://www.blaquebaux.com/block/) as the canonical BLAQUE BAUX reference for these derivative strategy names, payoff diagrams, structure maps, formulas, and illustrative trade outcomes.
 
-## Current open research corpus
+## Research catalog
 
-As of October 9, 2026, the public BLAQUE BAUX organization contains a 133-item research corpus (132 sleeves plus the BLOCK derivatives reference), alongside the nullbar validation toolkit: one governed live spine, 5 live-path systems, 3 live drivers, 16 validation projects, 29 research projects, 14 concepts, 14 capstone meta-allocators, and 51 null results retained as a transparent research graveyard.
+The [research catalog](https://www.blaquebaux.com/research-registry.json) covers 133 research projects. On December 20, 2026, 133 of 142 organization repositories matched these projects. Nine support shared methods, financial software or operations. The website is the only public repository. The project summaries are public and the research code is private. See [catalog coverage](https://www.blaquebaux.com/corpus/#coverage).
 
-- Live spine: BASE.
-- Live paths: BRICS, BONDS, BROAD, BOOM, BENCHMARK.
-- Live drivers: BULL, BRIDGEWATER, BLACKSTONE.
-- Validation: BRASH, BOUNCE, BLUE, BROWN, BITDOLLAR, BOTTOM, BORE, BLUNT, BLEED, BEYOND, APAC, BANKROLL, BOROUGH, BRIER, BINNACLE, BARBELL.
-- Research: BEAR, BALANCED, BOGLE, BUFFETT, BASKET, BLOCK, BOMBS AWAY, BALLAST, BAZAAR, BLEND, BOULDER, BRAID, BREACH, BULLION, BULWARK, BURDENSOME, BUSHEL, BIDIRECTIONAL, BACKWARDS, BUTTRESS, BARGAIN, BARREL, BRIEF, BEZEL, BRAVADO, BEDROCK, BOOTSTRAP, BUCKLER, BOWLINE.
-- Concepts: BELT TIGHTENERS, BATTERED, BUREAUCRATS, BETS, BIGBROTHER, BUYOUTS, BACKLASH, BARRAGE, BEQUEST, BIDDING, BIGHT, BRANCH, BROACHING, BROADCAST.
-- Capstones (meta-sleeves one layer up: the allocation layer over the strategy sleeves' keepers, now spanning five mandates - preservation, aggressive, liability-driven, dealer, and doctrine): BREAKTHROUGH, BRILLIANT, BOSSY, BELIEVER, BEMUSED, BRIGADE, BOUNDLESS, BASTION, BALSAMIC, BULKHEAD, BELLIGERENT, BACKSTOP, BRAWL, BODEGA.
-- Null / graveyard: LATAM, BENEFACTORS, BIND, EMEA, BULK, BRITTLE, BIO, BASEL, BELTWAY, BURRY, BLANK, BRUTE FORCE, BLURRED, BACKSLIDERS, BUBBLE, BRACE, BOUNTY, BITE, BRIDGE, BLOATED, BACKFILL, BANDS, BANDWAGON, BARBICAN, BASIC, BATON, BEACON, BEAMING, BELLWETHER, BESPOKE, BEVY, BLEACHER, BLEMISH, BLINK, BOLLINGER, BOURSE, BOWED, BRIDLE, BRUNT, BUDGET, BUNKER, BURRITO, BUZZ, BYPRODUCT, BIFURCATE, BLOODHOUND, BROWNSTONE, BIDE, BANYAN, BONFIRE, BOULEVARD.
+The original evidence snapshot is dated October 9, 2026. The later inventory review did not repeat those tests. The 25 Labs studies, 14 portfolio designs, 28 other research studies, 14 proposals and 52 null results total 133. The status list below groups portfolio designs by their own review status.
 
-Use [THE CORPUS](https://www.blaquebaux.com/corpus/) for the canonical public index and each linked GitHub repository for its methodology, evidence, implementation, and current status.
+- Core model and components in research use (9). BASE, BRICS, BONDS, BROAD, BOOM, BENCHMARK, BULL, BRIDGEWATER, BLACKSTONE.
+- Portfolios with defined rules (7). BREAKTHROUGH, BRILLIANT, BOSSY, BELIEVER, BRIGADE, BASTION, BALSAMIC.
+- Under evaluation (19). BRASH, BOUNCE, BLUE, BROWN, BITDOLLAR, BOTTOM, BORE, BLUNT, BLEED, BEYOND, APAC, BANKROLL, BOROUGH, BRIER, BINNACLE, BARBELL, BULKHEAD, BELLIGERENT, BACKSTOP.
+- Research in progress (32). BEMUSED, BOUNDLESS, BRAWL, BODEGA, BALANCED, BOGLE, BUFFETT, BASKET, BLOCK, BOMBS AWAY, BALLAST, BAZAAR, BLEND, BOULDER, BRAID, BREACH, BULLION, BULWARK, BURDENSOME, BUSHEL, BIDIRECTIONAL, BACKWARDS, BUTTRESS, BARGAIN, BARREL, BRIEF, BEZEL, BRAVADO, BEDROCK, BOOTSTRAP, BUCKLER, BOWLINE.
+- Proposed ideas (14). BELT-TIGHTENERS, BATTERED, BUREAUCRATS, BETS, BIGBROTHER, BUYOUTS, BACKLASH, BARRAGE, BEQUEST, BIDDING, BIGHT, BRANCH, BROACHING, BROADCAST.
+- Original claim unsupported (52). BEAR, LATAM, BENEFACTORS, BIND, EMEA, BULK, BRITTLE, BIO, BASEL, BELTWAY, BURRY, BLANK, BRUTE FORCE, BLURRED, BACKSLIDERS, BUBBLE, BRACE, BOUNTY, BITE, BRIDGE, BLOATED, BACKFILL, BANDS, BANDWAGON, BARBICAN, BASIC, BATON, BEACON, BEAMING, BELLWETHER, BESPOKE, BEVY, BLEACHER, BLEMISH, BLINK, BOLLINGER, BOURSE, BOWED, BRIDLE, BRUNT, BUDGET, BUNKER, BURRITO, BUZZ, BYPRODUCT, BIFURCATE, BLOODHOUND, BROWNSTONE, BIDE, BANYAN, BONFIRE, BOULEVARD.
 
-## Primary sources
+[Cross-study notes](https://www.blaquebaux.com/toolkit/#cross-study) cover multiple testing, shared portfolio risk and hedging. These three notes compare existing projects and are searchable separately from the project count.
 
-- [GitHub organization](https://github.com/blaquebaux): Authoritative source repositories and research history.
-- [BASE repository](https://github.com/blaquebaux/base): The governed engine and production spine.
-- [Carter Warrens](https://www.carterwarrens.com/): Creator and provenance.
+## Sources and ownership
 
-Repository source material is authoritative for current methodology, code, validation status, and reported research results.
+- [Research records](https://www.blaquebaux.com/corpus/) provide study-specific evidence and limitations.
+- [GitHub organization](https://github.com/blaquebaux) lists publicly available code.
+- [Carter Warrens](https://www.carterwarrens.com/) is the parent company.

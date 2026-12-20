@@ -1,9 +1,19 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-10-13",
+  "reviewed_at": "2026-12-20",
   "release_state": "RESEARCH_ONLY",
-  "public_result_types": ["simulated", "research_finding", "delayed_public_observation", "indicative_public_quote"],
-  "prohibited_without_approval": ["paper_performance", "proprietary_actual_performance", "client_performance", "real_time_market_data"],
+  "public_result_types": [
+    "simulated",
+    "research_finding",
+    "delayed_public_observation",
+    "indicative_public_quote"
+  ],
+  "prohibited_without_approval": [
+    "paper_performance",
+    "proprietary_actual_performance",
+    "client_performance",
+    "real_time_market_data"
+  ],
   "actual_performance_gates": {
     "independent_evidence": false,
     "operational_controls": false,
@@ -25,7 +35,9 @@
     "capstone": "simulated allocation research",
     "tracker": "simulated sleeve history with delayed or indicative public context",
     "bumble": "reviewed editorial and market context",
-    "corpus": "research record and provenance index"
+    "corpus": "research record and provenance index",
+    "toolkit": "Illustrative tests and replay, local user inputs, historical scope without actual performance claims",
+    "block": "Reference diagrams and scenario models using hypothetical contract terms only"
   },
   "authority_note": "This manifest records publication readiness only. False gates must not be interpreted as pending approval or evidence that approval will be granted."
 }

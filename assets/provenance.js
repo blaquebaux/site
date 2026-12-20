@@ -2,8 +2,11 @@
   const root = document.querySelector('[data-provenance-registry]');
   if (!root) return;
 
-  const value = item => item || 'Not pinned for this release.';
-  const row = (label, item) => `<div><dt>${label}</dt><dd>${value(item)}</dd></div>`;
+  function element(tag, text) {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    return node;
+  }
 
   fetch('/research-registry.json')
     .then(response => {
@@ -12,6 +15,13 @@
     })
     .then(registry => {
       const entries = new Map(registry.entries.map(entry => [entry.slug, entry]));
+      function showEvidence(){
+        const card = document.getElementById(location.hash.slice(1));
+        const drawer = card?.nextElementSibling;
+        if (!drawer?.matches('.provenance-drawer')) return;
+        drawer.open = true;
+        card.scrollIntoView({block:'start',behavior:'instant'});
+      }
       root.querySelectorAll('.repo-explained[id^="research-"]').forEach(card => {
         const slug = card.id.replace('research-', '');
         const entry = entries.get(slug);
@@ -19,11 +29,38 @@
         const p = entry.provenance;
         const drawer = document.createElement('details');
         drawer.className = 'provenance-drawer';
-        drawer.innerHTML = `<summary>Evidence record / ${entry.name}</summary><dl>${row('Evidence date', entry.evidence_date)}${row('Data window', p.data_window)}${row('Benchmark', p.benchmark)}${row('Costs', p.costs)}${row('Validation stage', p.validation_stage)}${row('Code commit', p.code_commit)}${row('Limitations', p.limitations)}</dl>`;
+        drawer.append(element('summary', 'Evidence record / ' + entry.name));
+        const info = element('dl');
+        const fields = [
+          ['Evidence snapshot', entry.evidence_date],
+          ['Summary reviewed', entry.summary_reviewed_at],
+          ['Study period', p.data_window], ['Benchmark', p.benchmark], ['Costs', p.costs],
+          ['Research status', entry.status_label], ['Source code', 'Private'],
+          ['Limitations', p.limitations],
+        ];
+        for (const [label, text] of fields) {
+          if (!text) continue;
+          const row = element('div');
+          row.append(element('dt', label), element('dd', text));
+          info.append(row);
+        }
+        drawer.append(info);
+        if (entry.links?.length) {
+          const links = element('div');
+          links.className = 'related-links';
+          for (const {href, label} of entry.links) {
+            if (!/^\/[a-z]/.test(href)) continue;
+            const link = element('a', label + ' →');
+            link.href = href;
+            links.append(link);
+          }
+          drawer.append(links);
+        }
         card.insertAdjacentElement('afterend', drawer);
         card.addEventListener('click', () => { drawer.open = true; });
-        if (location.hash === `#${card.id}`) drawer.open = true;
       });
+      showEvidence();
+      window.addEventListener('hashchange',showEvidence);
     })
     .catch(error => {
       const notice = document.createElement('p');

@@ -2,7 +2,17 @@ name: Site quality and preview artifact
 
 on:
   pull_request:
+  merge_group:
   workflow_dispatch:
+    inputs:
+      approved_commit:
+        description: Full reviewed main SHA, required only for publication
+        type: string
+        required: false
+      publish:
+        description: Publish this tested main commit to the approved Pages environment
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -10,24 +20,66 @@ permissions:
 jobs:
   quality-gate:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
+      - name: Require the reviewed main revision for publication
+        if: github.event_name == 'workflow_dispatch' && inputs.publish
+        env:
+          APPROVED: ${{ inputs.approved_commit }}
+        run: test "$GITHUB_REF" = refs/heads/main && test "$APPROVED" = "$GITHUB_SHA"
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
-      - name: Verify generated contracts
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Prepare local browser checks
         run: |
-          python3 scripts/build_navigation.py --check
-          python3 scripts/build_research_registry.py --check
-      - name: Run site and accessibility tests
-        run: |
-          python3 -m unittest discover -s tests -v
-          python3 scripts/audit_accessibility.py
-      - name: Stamp preview release manifest
-        run: python3 scripts/build_release_manifest.py
-      - name: Package reviewable preview artifact
+          npm install --prefix "$RUNNER_TEMP/browser" --ignore-scripts --no-save --no-audit --no-fund playwright@1.62.1 axe-core@4.10.3
+          echo "NODE_PATH=$RUNNER_TEMP/browser/node_modules" >> "$GITHUB_ENV"
+          echo "CHROME_BIN=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          google-chrome --version
+      - name: Check source, independent results and the staged public directory
+        run: bash tests/release/quality.sh "$RUNNER_TEMP/candidate"
+      - name: Package only the validated public files
         uses: actions/upload-artifact@v4
         with:
           name: site-preview-${{ github.sha }}
-          path: .
+          path: ${{ runner.temp }}/candidate/public
+          include-hidden-files: true
+          if-no-files-found: error
           retention-days: 14
+
+      - name: Stage a Pages artifact only for an explicit main release
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish
+        # Keep .nojekyll and verify the complete tar before upload.
+        uses: actions/upload-artifact@v4
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/candidate/artifact.tar
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish
+    needs: quality-gate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Refuse superseded commits
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+      - name: Publish the tested artifact
+        id: deployment
+        uses: actions/deploy-pages@v4

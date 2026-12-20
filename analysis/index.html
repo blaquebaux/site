@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BLAQUE BAUX / ANALYSIS: Sleeve &amp; Portfolio Classifier</title>
-<meta name="description" content="Enter your tickers and a goal; BLAQUE BAUX classifies each into a research sleeve with estimated trailing factor exposures, historical performance and a trend/momentum read, scores the portfolio's diversification and skew, and suggests complements to fit your mandate. Daily data, research only, not advice.">
+<title>BLAQUE BAUX / ANALYSIS: Portfolio and Company Research</title>
+<meta name="description" content="Explore your holdings, estimated market exposure, diversification and business relationships disclosed in public company filings.">
 <link rel="canonical" href="https://www.blaquebaux.com/analysis/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="Carter Warrens">
-<meta property="og:title" content="BLAQUE BAUX / ANALYSIS: Sleeve &amp; Portfolio Classifier">
-<meta property="og:description" content="Classify your tickers into research sleeves with estimated trailing factor exposures; score diversification and skew; align to a mandate. Daily data, research only.">
+<meta property="og:title" content="BLAQUE BAUX / ANALYSIS: Portfolio and Company Research">
+<meta property="og:description" content="Explore your holdings, estimated market exposure, diversification and business relationships disclosed in public company filings.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.blaquebaux.com/analysis/">
 <meta property="og:site_name" content="BLAQUE BAUX">
@@ -19,11 +19,11 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="BLAQUE BAUX systematic research engine visualization">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="BLAQUE BAUX / ANALYSIS: Sleeve &amp; Portfolio Classifier">
-<meta name="twitter:description" content="Classify your tickers, inspect estimated trailing factor exposures, and test portfolio fit against a stated mandate.">
+<meta name="twitter:title" content="BLAQUE BAUX / ANALYSIS: Portfolio and Company Research">
+<meta name="twitter:description" content="Explore your holdings, estimated market exposure, diversification and business relationships disclosed in public company filings.">
 <meta name="twitter:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png">
 <meta name="theme-color" content="#e8e1ec">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","@id":"https://www.blaquebaux.com/analysis/#webapp","url":"https://www.blaquebaux.com/analysis/","name":"BLAQUE BAUX Analysis — Sleeve & Portfolio Classifier","description":"An interactive research tool that classifies tickers into systematic research sleeves, measures factor exposures and portfolio concentration, and evaluates mandate fit.","applicationCategory":"FinanceApplication","operatingSystem":"Web","isAccessibleForFree":true,"audience":{"@type":"Audience","audienceType":"Portfolio managers, family offices, hedge funds, asset managers, and institutional investors"},"isPartOf":{"@id":"https://www.blaquebaux.com/#website"},"about":{"@id":"https://www.blaquebaux.com/#organization"},"inLanguage":"en-US"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","@id":"https://www.blaquebaux.com/analysis/#webapp","url":"https://www.blaquebaux.com/analysis/","name":"BLAQUE BAUX Analysis — Portfolio and Company Research","description":"Explore your holdings, estimated market exposure, diversification and business relationships disclosed in public company filings.","applicationCategory":"FinanceApplication","operatingSystem":"Web","isAccessibleForFree":true,"audience":{"@type":"Audience","audienceType":"Portfolio managers, family offices, hedge funds, asset managers, and institutional investors"},"isPartOf":{"@id":"https://www.blaquebaux.com/#website"},"about":{"@id":"https://www.blaquebaux.com/#organization"},"inLanguage":"en-US"}</script>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@300;400;500&display=swap');
 :root{--bg:#e8e1ec;--panel:#f3eef5;--fg:#211a26;--muted:#675d6d;--line:#b9aebf;--green:#147553;--red:#a43e52;--gold:#76591a;--deep:#44304f}
@@ -68,6 +68,7 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;
 <link rel="stylesheet" href="/assets/site-wide.css">
 <link rel="stylesheet" href="/assets/navigation.css">
 <script src="/assets/navigation.js" defer></script>
+<link rel="stylesheet" href="/assets/reading.css">
 </head>
 <body>
 <nav class="bb-site-nav" aria-label="Site navigation"><div class="bb-nav-inner"><a class="bb-wordmark" href="/">BLAQUE BAUX</a><span class="bb-positioning">Quantitative Intelligence for Finance</span><details class="bb-menu"><summary>Explore</summary><div class="bb-menu-panel"><a href="/">Home</a><a href="/analysis/" aria-current="page">Analysis</a><a href="/start/">Start here</a><a href="/#system">System</a><a href="/corpus/">Corpus</a><a href="/labs/">Labs</a><a href="/capstone/">Capstone</a><a href="/block/">Block</a><a href="/tracker/">Tracker</a><a href="/toolkit/">Toolkit</a><a href="/bumble/">Bumble</a><a href="/about/">About</a><a href="/evidence/">Data & evidence</a><a href="/engage/">Engage</a><a href="https://github.com/blaquebaux" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></details></div></nav>
@@ -75,18 +76,18 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;
 <header class="hero"><div class="shell">
 <div class="micro">Research / risk / diversification / goal alignment</div>
 <h1>ANALYSIS</h1>
-<p class="lead">Enter your tickers and a goal. BLAQUE BAUX classifies each into a research sleeve with estimated trailing factor exposures, historical performance and a trend / momentum read, scores the portfolio's diversification and skew, and names what is missing to fit your mandate.</p>
+<p class="lead">Enter your holdings and choose a goal. See how each investment has behaved, which holdings tend to move together and where your portfolio may be concentrated. A sleeve is a group of investments with a common strategy.</p>
 <div class="asof" id="asof">Loading market data ...</div>
 </div></header>
 
-<section class="panel"><div class="shell">
-<div class="micro">Your book</div>
+<section class="panel" id="holdings" style="scroll-margin-top:80px"><div class="shell">
+<div class="micro">Your holdings</div>
 <div style="margin-top:12px"><textarea id="tickers" aria-label="Portfolio tickers" placeholder="Enter tickers: equities, ETFs, crypto. e.g.  AAPL NVDA QQQ TLT GLD BTC"></textarea></div>
 <div class="row">
   <select id="goal" aria-label="Portfolio goal">
     <option value="balanced">Goal: Balanced</option>
-    <option value="aggressive">Goal: Aggressive growth (HF)</option>
-    <option value="preservation">Goal: Capital preservation (FO)</option>
+    <option value="aggressive">Goal: Aggressive growth</option>
+    <option value="preservation">Goal: Capital preservation</option>
     <option value="income">Goal: Income / carry</option>
     <option value="liability">Goal: Liability-matched (pension)</option>
   </select>
@@ -94,23 +95,25 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;
   <span class="ex">Try:
     <b data-ex="AAPL MSFT NVDA GOOGL AMZN TSLA">6 mega-caps</b> &middot;
     <b data-ex="SPY QQQ MTUM GLD TLT">a classic mix</b> &middot;
-    <b data-ex="BTC ETH IBIT COIN MSTR">crypto book</b> &middot;
-    <b data-ex="VNQ GLD TLT USMV MUB VIXM">a defensive book</b>
+    <b data-ex="BTC ETH IBIT COIN MSTR">crypto portfolio</b> &middot;
+    <b data-ex="VNQ GLD TLT USMV MUB VIXM">a defensive portfolio</b>
   </span>
 </div>
+<div style="margin:16px 0;display:flex;align-items:center;flex-wrap:wrap;gap:12px"><button type="button" id="researchExport" disabled style="border:1px solid #a68957;border-radius:4px;padding:10px 14px;color:#ebd5a0;background:#142123;cursor:pointer;font:500 14px system-ui" data-help="Run Analysis first. Open the local file in BLOCK or Research Replay to test equal-weight SPY beta. Includes holding names and dated estimates.">Export market exposure ↓</button><span style="max-width:640px;font:13px/1.55 system-ui" id="researchStatus" role="status">Run Analysis first. Open the local file in BLOCK or Research Replay to test equal-weight SPY beta. Includes holding names and dated estimates.</span></div>
+<script src="/assets/quant/export-research.js"></script>
 </div></section>
 
 <section class="panel" aria-labelledby="intelligence-heading"><div class="shell">
-<div class="micro">ANALYSIS v2.0 / company as entry point</div>
-<h2 id="intelligence-heading" style="margin-top:8px">From security to disclosed economic network</h2>
-<p class="lead">A ticker starts the investigation. AN-211 expands only as far as trustworthy sources allow: named counterparties when disclosed, anonymous concentration nodes when identities are withheld, and explicit coverage gaps instead of invented companies.</p>
+<div class="micro">Company filings</div>
+<h2 id="intelligence-heading" style="margin-top:8px;scroll-margin-top:85px">Which companies depend on each other?</h2>
+<p class="lead">Start with a ticker to see what a company reports about its customers, suppliers and lenders. If a filing describes a relationship without naming the other company, the name stays unknown.</p>
 <div class="intel-grid">
-  <article class="intel-card"><div class="micro">01 / Security intelligence</div><h3>Deviation, then context</h3><p>An anomaly is neutral. Buybacks, debt, capex and liquidity changes can be constructive, adverse or indeterminate depending on funding, valuation, maturities, coverage and operating conditions.</p></article>
-  <article class="intel-card"><div class="micro">02 / Network intelligence</div><h3>Disclosure controls the map</h3><p>Named, anonymous and aggregate nodes are visibly different. Missing identities remain coverage gaps; they are never filled by inference.</p></article>
-  <article class="intel-card"><div class="micro">03 / Sleeve intelligence</div><h3>Eligible is not assigned</h3><p>One observation may qualify for several research sleeves. A single assignment exists only when a governed workflow owns the next action.</p></article>
+  <article class="intel-card"><div class="micro">01 / Financial changes</div><h3>What changed?</h3><p>An anomaly is neutral. Buybacks, debt, capex and liquidity changes can be constructive, adverse or indeterminate depending on funding, valuation, maturities, coverage and operating conditions.</p></article>
+  <article class="intel-card"><div class="micro">02 / Business relationships</div><h3>Who is named?</h3><p>The map distinguishes named companies from unnamed customers and groups. It leaves missing names blank.</p></article>
+  <article class="intel-card"><div class="micro">03 / Portfolio research</div><h3>Where might the finding matter?</h3><p>A finding can relate to more than one strategy. The research team reviews it before assigning it to a strategy.</p></article>
 </div>
-<div class="card"><div class="micro">How AN-211 handles incomplete disclosure</div><div class="coverage-grid"><div class="coverage-cell"><b style="color:var(--green)">Verified named</b><span>Shown only when a primary source identifies the counterparty and direction.</span></div><div class="coverage-cell"><b style="color:var(--gold)">Verified anonymous</b><span>Material concentration is shown even when the filing withholds the company name.</span></div><div class="coverage-cell"><b>Coverage gap</b><span>The missing identity and evidence needed to resolve it are displayed, not guessed.</span></div></div><div class="why" style="margin-top:14px">AAPL currently demonstrates the second state: Apple discloses material customer, carrier and manufacturing-counterparty concentrations, but not the individual identities. Run it to see the real filing-backed map.</div><button class="btn go" id="run-aapl" type="button" style="margin-top:14px">Run verified AAPL network</button></div>
-<div class="product-links"><a href="/bumble/">Bumble / event context</a><a href="/corpus/">Corpus / evidence</a><a href="/capstone/">Capstone / mandate research</a><a href="/docs/analysis-intelligence-requirements.md">Requirements / phases</a></div>
+<div class="card"><div class="micro">What if a filing leaves out a name?</div><div class="coverage-grid"><div class="coverage-cell"><b style="color:var(--green)">Verified named</b><span>Shown only when a primary source identifies the counterparty and direction.</span></div><div class="coverage-cell"><b style="color:var(--gold)">Verified anonymous</b><span>Material concentration is shown even when the filing withholds the company name.</span></div><div class="coverage-cell"><b>Coverage gap</b><span>The missing identity and evidence needed to resolve it are displayed, not guessed.</span></div></div><div class="why" style="margin-top:14px">In the Apple example, the filing reports how much the business depends on certain customers, carriers and manufacturers without naming each one. Open the example to see what the filing supports.</div><button class="btn go" id="run-aapl" type="button" style="margin-top:14px">Run verified AAPL network</button></div>
+<div class="product-links"><a href="/bumble/">Market events in Bumble</a><a href="/corpus/">Research evidence in the Corpus</a><a href="/capstone/">Portfolio designs in Capstone</a><a href="/evidence/">How to read the evidence</a></div>
 </div></section>
 
 <section class="panel" id="out" style="display:none" aria-label="Portfolio analysis results" aria-live="polite"><div class="shell"></div></section>
@@ -170,10 +173,18 @@ function analyze(tks,goalKey){
  return {known,unknown,shares,eff,sk,M,fit,gaps,sugg};
 }
 
+function registerExposure(make){
+ document.dispatchEvent(new CustomEvent('research-ready',{detail:make}));
+}
+document.getElementById('tickers').addEventListener('input',()=>registerExposure(null));
 function render(r){
+ const records=(r.known||[]).map(([ticker,s])=>({ticker,beta:s.betaSPY}));
+ const valid=records.length&&records.length<=500&&!r.unknown.length&&records.every(v=>Number.isFinite(v.beta))&&new Set(records.map(r=>r.ticker)).size===records.length;
+ registerExposure(valid?()=>({from:'Analysis',units:'equal-weight SPY beta',asOf:DATA.asof,label:'Recognized holdings',records}):null);
+
  const out=document.querySelector("#out"),sh=out.querySelector(".shell");out.style.display="block";
  if(r.err){sh.innerHTML=`<div class="card"><div class="why">${r.err}</div></div>`;out.scrollIntoView({behavior:"smooth"});return;}
- let h=`<div class="micro">Per ticker: sleeve, exposure, performance, signal</div>`;
+ let h=`<div class="micro">Strategy, exposure, performance and signal by ticker</div><p class="note">Strategy links show which studies relate to a holding. Some ideas are still proposals. Others failed their original test. Open a study to check its status and what the researchers found.</p>`;
  r.known.forEach(([t,s,m])=>{
   const fx=Object.entries(s.fx||{}).filter(([,v])=>Math.abs(v)>0.08).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,5);
   const sc=m.skew>0?["convex / positive skew","g"]:m.skew<0?["negative skew / crash-correlated","r"]:["neutral skew",""];
@@ -182,7 +193,7 @@ function render(r){
   const filingReady=PUBLIC_NETWORK&&PUBLIC_NETWORK.entities[t];
   const filingLabel=filingReady?(filingReady.review_state==='structured_only'?'XBRL available':'reviewed'):(m.cik?'mapped / filing pending':'not yet available');
   h+=`<div class="card"><div class="tk"><b>${t}${s.indicative?' <span style="color:var(--green);font-size:9px">&bull; indicative spot</span>':''}</b><span class="cls">${m.n} &middot; ${m.cls} &middot; ${m.sector}</span></div>
-   <div class="sleeve">SLEEVE: ${slv(m.sleeve)}</div>
+   <div class="sleeve">STRATEGY GROUP: ${slv(m.sleeve)}</div>
    <div class="stats">
      <span class="pill ${filingReady?'g':''}">SEC coverage <b>${filingLabel}</b></span>
      <span class="pill">px <b>${s.px!=null?s.px:"n/a"}</b></span>
@@ -209,6 +220,7 @@ function render(r){
    <div class="tile"><b class="${r.sk>0.25?'good':r.sk<-0.25?'red':''}">${r.sk>0?'+':''}${r.sk.toFixed(2)}</b><span>book skew tag</span></div>
    <div class="tile"><b class="${r.fit>0.6?'good':r.fit<0.35?'red':''}">${(r.fit*100).toFixed(0)}%</b><span>fit to ${r.M.name}</span></div>
   </div>
+  <details open class="bb-reading"><summary>What do these scores mean?</summary><div class="bb-columns"><div><strong>Effective bets</strong>Each recognized ticker has equal weight. Similar holdings can move together, so owning ${r.known.length} ${r.known.length===1?"name":"names"} gives about ${r.eff.toFixed(1)} distinct ${r.eff.toFixed(1)==="1.0"?"bet":"bets"} by this measure.${r.unknown.length?" Missing tickers are excluded.":""}</div><div><strong>Read the bars</strong>A factor is a shared influence such as interest rates. Right means the holdings tended to move with it, left means against it. A longer bar means a stronger average relationship.</div><div class="bb-risk"><strong>Watch for</strong>The ${(r.fit*100).toFixed(0)}% fit measures similarity to the goal. It gives no odds of success. The skew tag summarizes whether unusually large moves tend toward gains or losses. Relationships can change.</div></div></details>
   <div class="card"><div class="micro">Aggregate factor exposure (correlation)</div><div class="bars" style="margin-top:12px">${r.shares.slice(0,8).map(([f,v])=>barSigned(FNAME[f]||f,v)).join("")}</div></div>`;
 
  h+=`<div class="gap"><b>Goal: ${r.M.name}.</b> This book fits it <b>${(r.fit*100).toFixed(0)}%</b>. `;
@@ -217,28 +229,28 @@ function render(r){
  if(r.M.wantNeg && r.sk>0) h+=`This mandate earns carry by selling convexity (negative skew); your defensively-skewed book will under-earn the income. `;
  h+=`The matching capstone is <a href="/corpus/#research-${r.M.cap}" style="color:var(--gold)">${r.M.cap}</a>.</div>`;
 
- if(r.sugg.length) h+=`<div class="gap"><b>To fit the goal, add:</b><br>`+r.sugg.map(([f,[t,m]])=>`&bull; <b>${t}</b> (${m.n}) for ${FNAME[f]||f} exposure &rarr; sleeve ${slv(m.sleeve)}`).join("<br>")+`</div>`;
- else h+=`<div class="gap">No major factor gaps for this goal: the book already spans the mandate's exposures.</div>`;
+ if(r.sugg.length) h+=`<div class="gap"><b>Examples of holdings with exposure to factors missing from this portfolio</b><br>`+r.sugg.map(([f,[t,m]])=>`&bull; <b>${t}</b> (${m.n}) for ${FNAME[f]||f} exposure &rarr; sleeve ${slv(m.sleeve)}`).join("<br>")+`</div>`;
+ else h+=`<div class="gap">The portfolio already covers the main factors associated with this goal.</div>`;
 
  const requested=r.known.map(([t,,m])=>({ticker:t,name:m.n,cik:m.cik,record:PUBLIC_NETWORK&&PUBLIC_NETWORK.entities[t]}));
  const available=requested.filter(x=>x.record).map(x=>x.ticker);
  const reviewed=requested.filter(x=>x.record&&x.record.review_state!=='structured_only').length;
  const structured=requested.filter(x=>x.record&&x.record.review_state==='structured_only').length;
- h+=`<div class="card"><div class="micro">Security intelligence / SEC filing coverage</div><h2>${available.length} of ${requested.length} holdings have prepared filing intelligence</h2><div class="why">${reviewed} filing record${reviewed===1?' is':'s are'} reviewed and ${structured} ${structured===1?'has':'have'} an automated SEC XBRL snapshot. SEC identity mapping does not imply that narrative disclosures or economic relationships have been reviewed.</div><div class="coverage-roster">${requested.map(x=>`<div class="coverage-row ${x.record?'reviewed':''}"><b>${x.ticker}</b><span>${x.record?(x.record.review_state==='structured_only'?`${x.record.source_form} XBRL snapshot &middot; period ${x.record.source_period} &middot; relationships not reviewed`:`${x.record.source_form} reviewed &middot; period ${x.record.source_period}`):x.cik?`SEC mapped &middot; <a href="https://www.sec.gov/edgar/browse/?CIK=${x.cik}&owner=exclude" target="_blank" rel="noopener">open issuer filings ↗</a> &middot; intelligence preparation pending`:'SEC intelligence not yet available'}</span></div>`).join("")}</div></div>`;
+ h+=`<details open class="bb-reading"><summary>How to read the company links</summary><div class="bb-columns"><div><strong>Start with the filing</strong>Check the date and review status before relying on the names. Structured filings can provide numbers without identifying customers.</div><div><strong>Trace the arrows</strong>Follow each relationship in the direction shown. A withheld identity leaves a gap. A second step depends on the first link holding.</div><div class="bb-risk"><strong>Watch for</strong>A potential effect on a supplier or customer is a hypothesis. Check its conditions and source before drawing a conclusion.</div></div></details><div class="card"><div class="micro">Security intelligence / SEC filing coverage</div><h2>${available.length} of ${requested.length} holdings have prepared filing intelligence</h2><div class="why">${reviewed} filing record${reviewed===1?' is':'s are'} reviewed and ${structured} ${structured===1?'has':'have'} an automated SEC XBRL snapshot. SEC identity mapping does not imply that narrative disclosures or economic relationships have been reviewed.</div><div class="coverage-roster">${requested.map(x=>`<div class="coverage-row ${x.record?'reviewed':''}"><b>${x.ticker}</b><span>${x.record?(x.record.review_state==='structured_only'?`${x.record.source_form} XBRL snapshot &middot; period ${x.record.source_period} &middot; relationships not reviewed`:`${x.record.source_form} reviewed &middot; period ${x.record.source_period}`):x.cik?`SEC mapped &middot; <a href="https://www.sec.gov/edgar/browse/?CIK=${x.cik}&owner=exclude" target="_blank" rel="noopener">open issuer filings ↗</a> &middot; intelligence preparation pending`:'SEC intelligence not yet available'}</span></div>`).join("")}</div></div>`;
  if(available.length) h+=available.map(t=>renderPublicNetwork(PUBLIC_NETWORK.entities[t])).join("");
- h+=`<div class="note">Factor exposures are estimated trailing correlations and betas from daily data to <b style="color:var(--gold)">${DATA.asof}</b> (crypto spot is indicative where shown); effective bets and skew are illustrative, not a production risk model. Rule-based from the open BLAQUE BAUX corpus. Research only. Not investment advice. See the <a href="/corpus/">corpus</a> for each sleeve's evidence and the <a href="/capstone/">capstones</a> for the mandate books.</div>`;
+ h+=`<div class="note">Factor exposures are estimated trailing correlations and betas from daily data to <b style="color:var(--gold)">${DATA.asof}</b> (crypto spot is indicative where shown); the estimates of independent positions and skew are illustrative. The rules come from the BLAQUE BAUX research catalog. Research only. Not investment advice. See the <a href="/corpus/">corpus</a> for each sleeve's evidence and the <a href="/capstone/">capstones</a> for the mandate books.</div>`;
  sh.innerHTML=h;out.scrollIntoView({behavior:"smooth"});
 }
 
 function renderPublicNetwork(e){
  const structured=e.review_state==='structured_only';
- const state=structured?'AUTOMATED XBRL SNAPSHOT / NARRATIVE NOT REVIEWED':e.review_state==='current'?'CURRENT / REVIEWED':'NEWER FILING DETECTED / REVIEW REQUIRED';
+ const state=structured?'FILING DATA ONLY / WRITTEN DISCLOSURES AWAIT REVIEW':e.review_state==='current'?'CURRENT / REVIEWED':'NEWER FILING DETECTED / REVIEW REQUIRED';
  const named=e.relationships.filter(x=>x.identity_state==='named').length, anonymous=e.relationships.length-named;
  const obs=e.observations.map(o=>`<div class="consequence"><b>${o.label}: ${o.value}</b> &middot; ${o.detail}<div class="meta-line">${o.classification} &middot; ${o.period} &middot; ${o.source_locator}</div><div class="why">${o.interpretation}</div></div>`).join("");
  const edges=e.relationships.map(x=>`<div class="network-edge"><span><span class="disclosure-state">${x.identity_state==='named'?'verified named':'verified / identity withheld'}</span><br>${x.from_name}</span><span class="arrow">${x.direction} &rarr;</span><span>${x.to_name}</span><div class="meta-line" style="grid-column:1/-1">${x.type} &middot; ${x.metric} &middot; confidence: ${x.confidence} &middot; valid from ${x.valid_from} &middot; substitutability: ${x.substitutability}<br>${x.limitations}</div></div>`).join("");
- const hyp=e.hypotheses.map(x=>`<div class="consequence ${x.polarity==='negative'?'neg':x.polarity==='positive'?'pos':''}"><b>${x.polarity.toUpperCase()} / order ${x.depth}</b> &middot; ${x.affected}: ${x.statement}<div class="meta-line">Conditions: ${x.conditions} &middot; confidence: ${x.confidence}</div></div>`).join("");
- const relationshipPanel=structured?`<div class="card"><div class="micro">AN-211 / relationship coverage</div><h2>Not yet reviewed</h2><div class="gap"><b>No relationship conclusion.</b> SEC Companyfacts contains structured financial facts, not a reliable named customer, supplier, lender, competitor or counterparty graph. Narrative filings and corroborating counterparty filings still require review.</div></div>`:`<div class="card"><div class="micro">AN-211 / relationship coverage</div><div class="coverage-grid"><div class="coverage-cell"><b>${e.relationships.length}</b><span>filing-backed relationship or concentration nodes</span></div><div class="coverage-cell"><b style="color:var(--green)">${named}</b><span>named counterparties disclosed by the cited filing</span></div><div class="coverage-cell"><b style="color:var(--gold)">${anonymous}</b><span>anonymous or aggregate nodes; identity deliberately not inferred</span></div></div><div class="gap"><b>What would unlock names:</b> a primary-source filing that identifies the counterparty, a corroborating counterparty filing that names ${e.name}, or a licensed relationship dataset with applicable rights and review.</div><div class="network-list">${edges}</div></div><div class="card"><div class="micro">Conditional consequences / hypotheses, not filing facts</div>${hyp}</div><div class="card"><div class="micro">Sleeve routing</div><div class="why">Eligible: <b>${e.eligible_sleeves.join(", ")}</b>. Assigned: <b>${e.assigned_sleeve||"none"}</b>.</div><div class="meta-line">Eligibility is not portfolio advice. Assignment requires governed review.</div></div>`;
- return `<div class="fixture-banner" style="border-color:${structured?'var(--gold)':'var(--green)'};color:${structured?'var(--gold)':'var(--green)'}">PUBLIC-SOURCE SEC INTELLIGENCE / ${state} / NOT REAL-TIME</div><div class="card"><div class="micro">Security intelligence / SEC filing</div><h2>${e.name}</h2><div class="meta-line">${e.source_form} for period ${e.source_period} &middot; filed ${e.source_filed} &middot; accession ${e.source_accession} &middot; <a href="${e.source_url}" target="_blank" rel="noopener" style="color:var(--gold)">open EDGAR source ↗</a></div>${structured?`<div class="gap"><b>Automated boundary:</b> ${e.review_note}</div>`:''}${obs}</div>${relationshipPanel}<div class="note">Coverage limitation: ${PUBLIC_NETWORK.coverage_note}</div>`;
+ const hyp=e.hypotheses.map(x=>`<div class="consequence ${x.polarity==='negative'?'neg':x.polarity==='positive'?'pos':''}"><b>${x.polarity.toUpperCase()} / ${['','direct effect','indirect effect','further indirect effect'][x.depth]||'possible effect'}</b> &middot; ${x.affected}: ${x.statement}<div class="meta-line">Conditions: ${x.conditions} &middot; confidence: ${x.confidence}</div></div>`).join("");
+ const relationshipPanel=structured?`<div class="card"><div class="micro">Company relationships</div><h2>Not yet reviewed</h2><div class="gap"><b>No relationship conclusion.</b> SEC Companyfacts provides financial figures. Identifying customers, suppliers, lenders or competitors requires checking the written disclosures and other companies’ filings.</div></div>`:`<div class="card"><div class="micro">Company relationships</div><div class="coverage-grid"><div class="coverage-cell"><b>${e.relationships.length}</b><span>relationships or concentrations reported in the filing</span></div><div class="coverage-cell"><b style="color:var(--green)">${named}</b><span>named counterparties disclosed by the cited filing</span></div><div class="coverage-cell"><b style="color:var(--gold)">${anonymous}</b><span>unnamed companies or groups</span></div></div><div class="gap"><b>How names can be confirmed</b> A filing can identify the other company directly, or the other company’s filing can name ${e.name}. A licensed source also requires permission and review.</div><div class="network-list">${edges}</div></div><div class="card"><div class="micro">Possible effects to investigate beyond the filing</div>${hyp}</div><div class="card"><div class="micro">Related portfolio strategies</div><div class="why">Potential matches include <b>${e.eligible_sleeves.map(s=>s.toUpperCase()).join(", ")||"no identified strategies"}</b>. Current assignment is <b>${e.assigned_sleeve?.toUpperCase()||"pending"}</b>.</div><div class="meta-line">A potential match still requires review. This is not a recommendation.</div></div>`;
+ return `<div class="fixture-banner" style="border-color:${structured?'var(--gold)':'var(--green)'};color:${structured?'var(--gold)':'var(--green)'}">PUBLIC SEC FILINGS / ${state} / NOT REAL-TIME</div><div class="card"><div class="micro">Security intelligence / SEC filing</div><h2>${e.name}</h2><div class="meta-line">${e.source_form} for period ${e.source_period} &middot; filed ${e.source_filed} &middot; accession ${e.source_accession} &middot; <a href="${e.source_url}" target="_blank" rel="noopener" style="color:var(--gold)">open EDGAR source ↗</a></div>${structured?`<div class="gap"><b>Automated boundary:</b> ${e.review_note}</div>`:''}${obs}</div>${relationshipPanel}<div class="note">Coverage limitation: ${PUBLIC_NETWORK.coverage_note}</div>`;
 }
 
 function go(){if(!DATA){return;}const tks=document.querySelector("#tickers").value.toUpperCase().split(/[^A-Z0-9.-]+/).filter(Boolean).map(t=>t.replace(/-/g,"."));

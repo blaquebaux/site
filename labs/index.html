@@ -3,22 +3,23 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
-<title>BLAQUE BAUX LABS — Interactive Systematic Research</title>
+<title>Labs | Interactive Strategy Research | BLAQUE BAUX</title>
+<link rel="stylesheet" href="/assets/type/research.css">
 <link rel="canonical" href="https://www.blaquebaux.com/labs/">
+
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <meta name="author" content="Carter Warrens">
-<meta name="description" content="Explore Julia-based systematic research labs and governed strategy validation for hedge funds, family offices, asset managers, and institutional investment teams.">
-<meta property="og:title" content="BLAQUE BAUX LABS — Interactive Systematic Research">
-<meta property="og:description" content="Interactive Julia research surfaces for governed systematic strategies in live operation or active validation.">
+<meta name="description" content="Change assumptions in 25 interactive studies and compare each scenario with the reported research finding.">
+<meta property="og:title" content="Labs | Interactive Strategy Research | BLAQUE BAUX">
+<meta property="og:description" content="Change assumptions in 25 interactive studies and compare each scenario with the reported research finding.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://www.blaquebaux.com/labs/">
 <meta property="og:site_name" content="BLAQUE BAUX"><meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="BLAQUE BAUX systematic research engine visualization">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="BLAQUE BAUX LABS — Interactive Systematic Research"><meta name="twitter:description" content="Interactive Julia research surfaces for governed systematic strategies in live operation or active validation."><meta name="twitter:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png"><meta name="twitter:image:alt" content="BLAQUE BAUX systematic research engine visualization">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Labs | Interactive Strategy Research | BLAQUE BAUX"><meta name="twitter:description" content="Change assumptions in 25 interactive studies and compare each scenario with the reported research finding."><meta name="twitter:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png"><meta name="twitter:image:alt" content="BLAQUE BAUX systematic research engine visualization">
 <meta name="theme-color" content="#f7f7f4">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","@id":"https://www.blaquebaux.com/labs/#webpage","url":"https://www.blaquebaux.com/labs/","name":"BLAQUE BAUX LABS — Interactive Systematic Research","description":"Interactive Julia research surfaces for governed systematic strategies in live operation or active validation.","keywords":["Julia quantitative finance","systematic research labs","hedge fund research","family office risk management","private equity risk management","asset management","portfolio management","institutional investment","strategy validation"],"audience":{"@type":"Audience","audienceType":"Hedge funds, family offices, private equity firms, asset managers, portfolio managers, and institutional investors"},"isPartOf":{"@id":"https://www.blaquebaux.com/#website"},"about":{"@id":"https://www.blaquebaux.com/#organization"},"inLanguage":"en-US"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","@id":"https://www.blaquebaux.com/labs/#webpage","url":"https://www.blaquebaux.com/labs/","name":"Labs | Interactive Strategy Research | BLAQUE BAUX","description":"Change assumptions in 25 interactive studies and compare each scenario with the reported research finding.","keywords":["Julia quantitative finance","systematic research labs","hedge fund research","family office risk management","private equity risk management","asset management","portfolio management","institutional investment","strategy validation"],"audience":{"@type":"Audience","audienceType":"Hedge funds, family offices, private equity firms, asset managers, portfolio managers, and institutional investors"},"isPartOf":{"@id":"https://www.blaquebaux.com/#website"},"about":{"@id":"https://www.blaquebaux.com/#organization"},"inLanguage":"en-US"}</script>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@300;400;500&display=swap');
 :root{--bg:#f7f7f4;--panel:#fff;--fg:#111315;--muted:#555c63;--dim:#747b83;--line:#d7dadd;--line2:#e8eaec;--green:#0b7a45;--green-soft:rgba(11,122,69,.13);--red:#c43a49;--red-soft:rgba(196,58,73,.12);--amber:#8a6520;--cyan:#16759a}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font-family:"Space Grotesk",sans-serif}
 a{color:inherit;text-decoration:none}.shell{width:min(1480px,calc(100% - 44px));margin:auto}.mono,.micro{font-family:"IBM Plex Mono",monospace}.micro{font-size:9px;letter-spacing:.19em;text-transform:uppercase;color:var(--muted)}
@@ -184,6 +185,7 @@ nav{position:sticky;top:0;z-index:40;background:rgba(247,247,244,.9);backdrop-fi
 .base-panel .scenario-zero{grid-column:1;margin:2px 68px 0 150px}
 .base-panel .scenario-calc{right:34px;bottom:44px}
 .base-panel .legend{bottom:16px}
+.scenario-announcement{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .scenario-summary{grid-column:2;grid-row:1/5;border-left:1px solid var(--line);padding-left:26px;display:flex;flex-direction:column;justify-content:center}
 .scenario-summary span{font:9px/1.5 "IBM Plex Mono";letter-spacing:.13em;text-transform:uppercase;color:var(--dim)}
 .scenario-summary b{display:block;margin:14px 0 12px;font:300 clamp(42px,5vw,72px)/.95 "IBM Plex Mono";letter-spacing:-.06em}
@@ -279,23 +281,27 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 }
 </style><link rel="stylesheet" href="/assets/site-wide.css"><link rel="stylesheet" href="/assets/navigation.css">
 <script src="/assets/navigation.js" defer></script>
+<link rel="stylesheet" href="/assets/reading.css">
+<style>.feature-head p,.feature-head .micro,.study-guide p,.study-guide .neutral,.guide-kicker{color:#39464e!important}.study-guide .good{color:#005334!important}
+  .control input:focus-visible{outline:3px solid #285371;outline-offset:4px}.labpanel:focus-within{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}</style><style>.labpanel[id]{scroll-margin-top:82px}</style>
 </head>
 <body>
 <nav class="bb-site-nav" aria-label="Site navigation"><div class="bb-nav-inner"><a class="bb-wordmark" href="/">BLAQUE BAUX</a><span class="bb-positioning">Quantitative Intelligence for Finance</span><details class="bb-menu"><summary>Explore</summary><div class="bb-menu-panel"><a href="/">Home</a><a href="/analysis/">Analysis</a><a href="/start/">Start here</a><a href="/#system">System</a><a href="/corpus/">Corpus</a><a href="/labs/" aria-current="page">Labs</a><a href="/capstone/">Capstone</a><a href="/block/">Block</a><a href="/tracker/">Tracker</a><a href="/toolkit/">Toolkit</a><a href="/bumble/">Bumble</a><a href="/about/">About</a><a href="/evidence/">Data & evidence</a><a href="/engage/">Engage</a><a href="https://github.com/blaquebaux" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></details></div></nav>
 <header class="hero"><div class="shell hero-inner">
-<div class="micro">Interactive Research / Active Corpus</div><h1>LABS</h1>
-<p>Only repositories designated LIVE, LIVE PATH, or VALIDATION enter the lab. Each surface translates active research into an explorable model without replacing the underlying methodology or source.</p>
-<div class="statusline"><span><i class="dot"></i>1 operational spine</span><span><i class="dot"></i>5 operational paths</span><span><i class="dot"></i>3 operational drivers</span><span>16 validation repositories</span><span>25 active repositories</span></div>
+<div class="micro">Interactive research</div><h1>LABS</h1>
+<p>Explore 25 research studies. Status reflects the research process, not live performance. Each control changes an illustration while the reported research finding stays fixed.</p>
+<div class="statusline"><span><i class="dot"></i>1 core model</span><span><i class="dot"></i>5 strategy components</span><span><i class="dot"></i>3 portfolio models</span><span>16 studies under evaluation</span><span>25 interactive studies</span></div>
 </div></header>
 <section class="section" id="featured"><div class="shell row"><div class="idx">02</div><div class="content">
-<div class="feature-head reveal"><div><div class="micro">Featured interactive studies</div><h2>Only active work enters the lab.</h2></div><p>LABS is the interactive surface of the current BLAQUE BAUX research program. The governed spine, LIVE PATH, LIVE DRIVER, and VALIDATION work appears here; Research, Concept, and Null work remains in the Corpus. Each study exposes the mechanism behind its repository's actual thesis and reported finding without manufacturing new backtest claims.</p></div><div class="study-guide reveal">
+<div class="feature-head reveal"><div><div class="micro">Featured interactive studies</div><h2>What changes when you move a slider?</h2></div><p>Each slider changes an example. Compare your result with the original finding to see how the assumption affects the outcome. For early ideas and unsuccessful tests, browse the <a href="/corpus/">Corpus</a>.</p></div><div class="study-guide reveal">
 <div>
 <span class="guide-kicker">HOW TO READ THE LABS</span>
-<p><b>Finding</b> is what the repository currently reports. <b>Interaction</b> lets you interrogate the mechanism behind that finding. <b>Source</b> remains authoritative for methodology, assumptions, code, and validation.</p>
+<p><b>Finding</b> summarizes what the study reported. <b>Interaction</b> lets you change an assumption. Open the <b>source</b> to check the evidence and limitations.</p>
 </div>
 <div>
 <span class="guide-kicker">STATUS MATTERS</span>
-<p><span class="good">LIVE</span> means the work has graduated into the governed spine, live path, or live driver. <span class="neutral">VALIDATION</span> means the idea has survived enough research to be studied here, but has not earned the production bar.</p>
+<p>The research team uses the core model, five strategy components and three portfolio models. The remaining 16 studies are still under evaluation. These labels describe the work, not returns in client accounts.</p>
 </div>
 </div>
 <!-- BRASH -->
@@ -324,22 +330,24 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 
 <div class="labpanel reveal base-panel" id="base-explorer">
 <div class="labcopy">
-<div class="tag">LAB 001 / LIVE</div><h3>BASE</h3><div class="sub">The Blaque Baux engine and governed spine—a systematic risk-premium platform in Julia.</div>
-<div class="finding"><b>Repository finding:</b> the production spine combines an inverse-vol / equal-risk-contribution base with 12-month time-series trend, volatility-targets each sleeve, blends them, then applies a drawdown regime brake. Reported production profile: ~0.97 Sharpe, ~1.30 Sortino, ~−11% max drawdown.</div>
-<div class="record-lock"><strong>Research record / locked</strong><p>The reported profile above does not change when you move the controls. It remains the repository's documented result.</p></div>
-<div class="scenario-guard"><strong>Scenario explorer / user controlled</strong><p>Supply hypothetical sleeve outcomes and a brake setting. The display performs transparent blend arithmetic only. It is not a new backtest or forecast.</p></div>
-<div class="control"><label><span>Base sleeve</span><span id="baseWv">55%</span></label><input id="baseW" max="90" min="10" type="range" value="55"/></div>
-<div class="control"><label><span>Base scenario</span><span id="baseShockV">−18%</span></label><input id="baseShock" max="20" min="-40" type="range" value="-18"/></div>
-<div class="control"><label><span>Trend scenario</span><span id="trendShockV">+8%</span></label><input id="trendShock" max="30" min="-30" type="range" value="8"/></div>
-<div class="control"><label><span>Regime brake</span><span id="brakeV">0%</span></label><input id="brake" max="60" min="0" type="range" value="0"/></div>
-<div class="buttons"><button class="btn btn-reset" id="baseReset" type="button">Reset scenario</button><a class="btn" href="/corpus/#research-base">Corpus entry ↗</a><a class="btn" href="/corpus/#research-base">Evidence record →</a></div>
+<div class="tag">LAB 001 / CORE MODEL</div><h3>BASE</h3><div class="sub">The core BLAQUE BAUX portfolio model combines diversification and trend following.</div>
+<div class="finding"><b>Reported finding:</b> the BASE model combines an inverse-vol / equal-risk-contribution base with 12-month time-series trend, volatility-targets each sleeve, blends them, then applies a drawdown regime brake. Reported production profile: ~0.97 Sharpe, ~1.30 Sortino, ~−11% max drawdown.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Change one sleeve return, then adjust the brake. Compare the blended number with the unadjusted mix.</div><div class="bb-risk"><strong>Watch for</strong>A brake can soften a loss and also reduce a rebound. The reported study stays fixed.</div></div></details>
+<div class="record-lock"><strong>Original study</strong><p>Moving the controls changes your example. The original results above stay fixed.</p></div>
+<div class="scenario-guard"><strong>Try your own scenario</strong><p>Enter a hypothetical return for each part of the portfolio. The brake reduces both exposures. The example combines your assumptions and cannot predict future returns.</p></div>
+<div class="control"><label for="baseW"><span>Base sleeve</span><span aria-hidden="true" id="baseWv">55%</span></label><input id="baseW" max="90" min="10" type="range" value="55"/></div>
+<div class="control"><label for="baseShock"><span>Base scenario</span><span aria-hidden="true" id="baseShockV">−18%</span></label><input id="baseShock" max="20" min="-40" type="range" value="-18"/></div>
+<div class="control"><label for="trendShock"><span>Trend scenario</span><span aria-hidden="true" id="trendShockV">+8%</span></label><input id="trendShock" max="30" min="-30" type="range" value="8"/></div>
+<div class="control"><label for="brake"><span>Regime brake</span><span aria-hidden="true" id="brakeV">0%</span></label><input id="brake" max="60" min="0" type="range" value="0"/></div>
+<div class="buttons"><button class="btn btn-reset" id="baseReset" type="button">Reset scenario</button><a class="btn" href="/corpus/#research-base">Evidence record →</a></div>
+<div class="scenario-announcement" id="scenarioAnnouncement" role="status" aria-live="polite" aria-atomic="true"></div>
 </div>
-<div class="viz"><div class="vizlabel">User-controlled scenario / transparent arithmetic</div><div class="vizstate neutral">[ NOT RESEARCH OUTPUT ]</div>
-<div class="scenario-viz" aria-live="polite">
-  <div class="scenario-row"><span class="scenario-name">Base contribution</span><span class="scenario-track"><i id="baseContributionBar"></i></span><output class="scenario-value" id="baseContributionV">−9.9%</output></div>
-  <div class="scenario-row"><span class="scenario-name">Trend contribution</span><span class="scenario-track"><i id="trendContributionBar"></i></span><output class="scenario-value" id="trendContributionV">+3.6%</output></div>
-  <div class="scenario-row"><span class="scenario-name">Blended scenario</span><span class="scenario-track"><i id="blendScenarioBar"></i></span><output class="scenario-value" id="blendScenarioV">−6.3%</output></div>
-  <div class="scenario-row"><span class="scenario-name">After brake</span><span class="scenario-track"><i id="brakedScenarioBar"></i></span><output class="scenario-value" id="brakedScenarioV">−6.3%</output></div>
+<div class="viz"><div class="vizlabel">How the two strategies combine</div><div class="vizstate neutral">[ HYPOTHETICAL ]</div>
+<div class="scenario-viz">
+  <div class="scenario-row"><span class="scenario-name">Base contribution</span><span class="scenario-track"><i id="baseContributionBar"></i></span><output aria-live="off" class="scenario-value" id="baseContributionV">−9.9%</output></div>
+  <div class="scenario-row"><span class="scenario-name">Trend contribution</span><span class="scenario-track"><i id="trendContributionBar"></i></span><output aria-live="off" class="scenario-value" id="trendContributionV">+3.6%</output></div>
+  <div class="scenario-row"><span class="scenario-name">Blended scenario</span><span class="scenario-track"><i id="blendScenarioBar"></i></span><output aria-live="off" class="scenario-value" id="blendScenarioV">−6.3%</output></div>
+  <div class="scenario-row"><span class="scenario-name">After brake</span><span class="scenario-track"><i id="brakedScenarioBar"></i></span><output aria-live="off" class="scenario-value" id="brakedScenarioV">−6.3%</output></div>
   <div class="scenario-zero"><span>Loss</span><span>0</span><span>Gain</span></div>
   <div class="scenario-summary"><span>Net hypothetical result</span><b id="scenarioSummaryV">−6.3%</b><small id="scenarioSummaryL">No brake applied</small></div>
 </div>
@@ -347,203 +355,222 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="legend"><span>red / hypothetical loss</span><span>green / hypothetical gain</span><span>record remains fixed</span></div></div>
 </div>
 
-<div class="labpanel reveal">
+<div class="labpanel reveal" id="brics-explorer">
 <div class="labcopy">
-<div class="tag">LAB 002 / LIVE PATH</div><h3>BRICS</h3><div class="sub">Gulf-pocket EM diversifier with a validated dollar-regime overlay.</div>
-<div class="finding"><b>Repository finding:</b> the tradable BRICS core is the Gulf pocket—Saudi Arabia, UAE, and Qatar. The dollar-regime overlay improves reported Sharpe from +0.48 to +0.51 while reducing max drawdown from −35% to −20%. The governed driver remains paper / dry-run.</div>
-<div class="control"><label><span>Dollar regime</span><span id="bricsRv">Overlay on</span></label><input id="bricsR" max="1" min="0" type="range" value="1"/></div>
+<div class="tag">LAB 002 / STRATEGY COMPONENT</div><h3>BRICS</h3><div class="sub">A basket of Gulf markets that adjusts exposure as the US dollar changes.</div>
+<div class="finding"><b>Reported finding:</b> the tradable BRICS core is the Gulf pocket—Saudi Arabia, UAE, and Qatar. The dollar-regime overlay improves reported Sharpe from +0.48 to +0.51 while reducing max drawdown from −35% to −20%. Trades are simulated.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Switch the dollar regime and compare exposure to the same group of markets.</div><div class="bb-risk"><strong>Watch for</strong>Several countries can still share one currency risk. A changed allocation cannot prove a currency forecast.</div></div></details>
+<div class="control"><label for="bricsR"><span>Dollar regime</span><span id="bricsRv">Overlay on</span></label><input id="bricsR" max="1" min="0" type="range" value="1"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-brics">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Gulf basket / dollar-regime overlay</div><div class="vizstate good"><i class="passdot"></i>LIVE PATH</div>
+<div class="viz"><div class="vizlabel">Gulf basket / dollar-regime overlay</div><div class="vizstate good"><i class="passdot"></i>STRATEGY COMPONENT</div>
 <div class="bars"><div class="barwrap"><div class="bar neutralbar" id="bricsSharpe"></div><div class="barlabel" id="bricsSharpeL">Sharpe<br/>+0.51</div></div><div class="barwrap"><div class="bar goodbar" id="bricsDD"></div><div class="barlabel" id="bricsDDL">Max DD<br/>−20%</div></div></div>
-<div class="legend"><span>KSA / UAE / QAT</span><span>dollar regime emitted</span><span>paper / dry-run</span></div></div>
+<div class="legend"><span>KSA / UAE / QAT</span><span>US dollar conditions</span><span>simulated trading</span></div></div>
 </div>
 
-<div class="labpanel reveal">
+<div class="labpanel reveal" id="bonds-explorer">
 <div class="labcopy">
-<div class="tag">LAB 003 / LIVE PATH</div><h3>BONDS</h3><div class="sub">Bond–equity regime overlay and governed regime-signal emitter.</div>
-<div class="finding"><b>Repository finding:</b> the bond–equity relationship is useful as a governed regime control rather than a static correlation claim. The live driver publishes a regime signal; repository validation reports a 41% reduction in full-cycle equity drawdown with the overlay active.</div>
-<div class="control"><label><span>Overlay state</span><span id="bondsOv">On</span></label><input id="bondsO" max="1" min="0" type="range" value="1"/></div>
+<div class="tag">LAB 003 / STRATEGY COMPONENT</div><h3>BONDS</h3><div class="sub">A rule that adjusts risk as the relationship between bonds and stocks changes.</div>
+<div class="finding"><b>Reported finding:</b> the bond–equity relationship is useful as a governed regime control rather than a static correlation claim. The model identifies the current market conditions. Research tests reports a 41% reduction in full-cycle equity drawdown with the overlay active.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Switch the bond overlay and watch how much equity risk remains.</div><div class="bb-risk"><strong>Watch for</strong>Reducing exposure can soften a joint selloff but miss part of a recovery.</div></div></details>
+<div class="control"><label for="bondsO"><span>Overlay state</span><span id="bondsOv">On</span></label><input id="bondsO" max="1" min="0" type="range" value="1"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-bonds">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Equity risk / bond-regime brake</div><div class="vizstate good"><i class="passdot"></i>LIVE PATH</div>
+<div class="viz"><div class="vizlabel">Equity risk / bond-regime brake</div><div class="vizstate good"><i class="passdot"></i>STRATEGY COMPONENT</div>
 <div class="bars"><div class="barwrap"><div class="bar badbar" id="bondsRaw"></div><div class="barlabel">Raw equity<br/>drawdown</div></div><div class="barwrap"><div class="bar goodbar" id="bondsGate"></div><div class="barlabel" id="bondsGateL">Overlay<br/>41% lower</div></div></div>
-<div class="legend"><span>bond/equity state</span><span>market_regime input</span><span>paper / dry-run</span></div></div>
+<div class="legend"><span>bond/equity state</span><span>market conditions</span><span>simulated trading</span></div></div>
 </div>
 
-<div class="labpanel reveal">
+<div class="labpanel reveal" id="broad-explorer">
 <div class="labcopy">
-<div class="tag">LAB 004 / LIVE PATH</div><h3>BROAD</h3><div class="sub">Managed QQQ trend and volatility-target keeper.</div>
-<div class="finding"><b>Repository finding:</b> the leverage wrapper was rejected; the keeper is managed QQQ exposure using trend and volatility targeting. The governed driver consumes the BONDS regime overlay as a marginal, secondary control and remains paper / dry-run.</div>
-<div class="control"><label><span>Risk target</span><span id="broadTv">10%</span></label><input id="broadT" max="18" min="5" type="range" value="10"/></div>
+<div class="tag">LAB 004 / STRATEGY COMPONENT</div><h3>BROAD</h3><div class="sub">QQQ exposure adjusted for price trends and volatility.</div>
+<div class="finding"><b>Reported finding:</b> the study rejected extra leverage. The simulation adjusts QQQ exposure using price trends and volatility, with a smaller adjustment based on the BONDS study.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Raise the risk target and compare the resulting exposure with the starting value.</div><div class="bb-risk"><strong>Watch for</strong>A higher target allows larger swings. A sudden move can exceed the target before the next adjustment.</div></div></details>
+<div class="control"><label for="broadT"><span>Risk target</span><span id="broadTv">10%</span></label><input id="broadT" max="18" min="5" type="range" value="10"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-broad">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Trend / volatility / regime controls</div><div class="vizstate good"><i class="passdot"></i>LIVE PATH</div>
+<div class="viz"><div class="vizlabel">Trend / volatility / regime controls</div><div class="vizstate good"><i class="passdot"></i>STRATEGY COMPONENT</div>
 <div class="splitviz"><div class="statcol"><div class="statbar neutralbar" id="broadTrend"></div><div class="statlabel">Trend<br/>signal</div></div><div class="statcol"><div class="statbar goodbar" id="broadVol"></div><div class="statlabel">Volatility<br/>target</div></div><div class="statcol"><div class="statbar neutralbar" id="broadRegime"></div><div class="statlabel">Bond regime<br/>marginal</div></div></div>
-<div class="legend"><span>QQQ exposure</span><span>leverage wrapper rejected</span><span>paper / dry-run</span></div></div>
+<div class="legend"><span>QQQ exposure</span><span>leverage wrapper rejected</span><span>simulated trading</span></div></div>
 </div>
 
-<div class="labpanel reveal">
+<div class="labpanel reveal" id="boom-explorer">
 <div class="labcopy">
-<div class="tag">LAB 005 / LIVE PATH</div><h3>BOOM</h3><div class="sub">Mega-cap momentum tilt with volatility targeting and per-name caps.</div>
-<div class="finding"><b>Repository finding:</b> the keeper is a mega-cap blue-chip momentum tilt with volatility targeting and per-name caps. The BONDS overlay is wired but remains off because full-cycle validation showed no benefit. The driver remains paper / dry-run.</div>
-<div class="control"><label><span>Per-name cap</span><span id="boomCv">15%</span></label><input id="boomC" max="30" min="5" type="range" value="15"/></div>
+<div class="tag">LAB 005 / STRATEGY COMPONENT</div><h3>BOOM</h3><div class="sub">Mega-cap momentum tilt with volatility targeting and per-name caps.</div>
+<div class="finding"><b>Reported finding:</b> the study retained a mega-cap blue-chip momentum tilt with volatility targeting and per-name caps. The study leaves the BONDS rule off because it did not help over a full market cycle. Trading is simulated.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Tighten the cap per company and look for the largest remaining positions.</div><div class="bb-risk"><strong>Watch for</strong>Smaller individual weights may still move together if the companies depend on the same economic forces.</div></div></details>
+<div class="control"><label for="boomC"><span>Per-name cap</span><span id="boomCv">15%</span></label><input id="boomC" max="30" min="5" type="range" value="15"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-boom">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Momentum concentration / governed cap</div><div class="vizstate good"><i class="passdot"></i>LIVE PATH</div>
+<div class="viz"><div class="vizlabel">Momentum concentration / position limit</div><div class="vizstate good"><i class="passdot"></i>STRATEGY COMPONENT</div>
 <div class="bars"><div class="barwrap"><div class="bar badbar" id="boomRaw"></div><div class="barlabel">Uncapped<br/>concentration</div></div><div class="barwrap"><div class="bar goodbar" id="boomCapped"></div><div class="barlabel" id="boomCappedL">Capped<br/>15% / name</div></div></div>
 <div class="legend"><span>mega-cap momentum</span><span>volatility target</span><span>regime overlay off</span></div></div>
 </div>
 
-<div class="labpanel reveal">
+<div class="labpanel reveal" id="benchmark-explorer">
 <div class="labcopy">
-<div class="tag">LAB 006 / LIVE PATH</div><h3>BENCHMARK</h3><div class="sub">Market internals as a governed risk-regime gate and volatility-timing emitter.</div>
-<div class="finding"><b>Repository finding:</b> market internals coincide with risk rather than lead it, but the composite still improves a cost-adjusted SPY gate. Repository validation reports Sharpe improving from +0.87 to +1.11. The emitted regime is honestly classified as volatility timing, not breadth alpha.</div>
-<div class="control"><label><span>Composite gate</span><span id="benchGv">On</span></label><input id="benchG" max="1" min="0" type="range" value="1"/></div>
+<div class="tag">LAB 006 / STRATEGY COMPONENT</div><h3>BENCHMARK</h3><div class="sub">A rule that uses market conditions to adjust exposure as volatility changes.</div>
+<div class="finding"><b>Reported finding:</b> indicators across the stock market moved with current risk. Using them to adjust SPY exposure raised the reported Sharpe ratio after costs from +0.87 to +1.11. The improvement came from adjusting for volatility. The study found no advance warning of market direction.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Switch the risk rule on and off to see how the comparison with SPY changes.</div><div class="bb-risk"><strong>Watch for</strong>A measure of current stress can react after a decline begins. It cannot tell you the next return.</div></div></details>
+<div class="control"><label for="benchG"><span>Risk adjustment</span><span id="benchGv">On</span></label><input id="benchG" max="1" min="0" type="range" value="1"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-benchmark">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">SPY / market-internals regime gate</div><div class="vizstate good"><i class="passdot"></i>LIVE PATH</div>
-<div class="bars"><div class="barwrap"><div class="bar neutralbar" id="benchRaw"></div><div class="barlabel">SPY baseline<br/>+0.87</div></div><div class="barwrap"><div class="bar goodbar" id="benchGate"></div><div class="barlabel" id="benchGateL">Gated<br/>+1.11</div></div></div>
-<div class="legend"><span>internals coincide</span><span>volatility timing</span><span>market_regime.txt</span></div></div>
+<div class="viz"><div class="vizlabel">SPY / adjusting risk to market conditions</div><div class="vizstate good"><i class="passdot"></i>STRATEGY COMPONENT</div>
+<div class="bars"><div class="barwrap"><div class="bar neutralbar" id="benchRaw"></div><div class="barlabel">SPY baseline<br/>+0.87</div></div><div class="barwrap"><div class="bar goodbar" id="benchGate"></div><div class="barlabel" id="benchGateL">Rule on<br/>+1.11</div></div></div>
+<div class="legend"><span>current market conditions</span><span>volatility timing</span><span>risk adjustment</span></div></div>
 </div>
 
-<div class="labpanel reveal">
+<div class="labpanel reveal" id="bull-explorer">
 <div class="labcopy">
-<div class="tag">LAB 007 / LIVE DRIVER</div><h3>BULL</h3><div class="sub">Governed long-growth book with a validated rate-regime overlay.</div>
-<div class="finding"><b>Repository finding:</b> a naive equal-weight QQQ / VUG / XLK growth book becomes more ownable when the validated rate-regime overlay de-risks during rising rates. Reported Sharpe improves from +0.96 to +1.04, max drawdown contracts from −35% to −30%, and roughly 90% of the return is retained.</div>
-<div class="control"><label><span>Rate-regime overlay</span><span id="bullOv">On</span></label><input id="bullO" max="1" min="0" type="range" value="1"/></div>
+<div class="tag">LAB 007 / PORTFOLIO MODEL</div><h3>BULL</h3><div class="sub">A growth portfolio that adjusts exposure when interest rates change.</div>
+<div class="finding"><b>Reported finding:</b> a naive equal-weight QQQ / VUG / XLK growth book becomes more ownable when the validated rate-regime overlay de-risks during rising rates. Reported Sharpe improves from +0.96 to +1.04, max drawdown contracts from −35% to −30%, and roughly 90% of the return is retained.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Compare the same growth stocks with the rate adjustment on and off.</div><div class="bb-risk"><strong>Watch for</strong>Reducing risk in a rising-rate period can also give up gains when growth stocks rebound.</div></div></details>
+<div class="control"><label for="bullO"><span>Rate-regime overlay</span><span id="bullOv">On</span></label><input id="bullO" max="1" min="0" type="range" value="1"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-bull">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Growth book / rising-rate risk control</div><div class="vizstate good"><i class="passdot"></i>LIVE DRIVER</div>
+<div class="viz"><div class="vizlabel">Growth book / rising-rate risk control</div><div class="vizstate good"><i class="passdot"></i>PORTFOLIO MODEL</div>
 <div class="bars"><div class="barwrap"><div class="bar neutralbar" id="bullSharpe"></div><div class="barlabel" id="bullSharpeL">Sharpe<br/>+1.04</div></div><div class="barwrap"><div class="bar goodbar" id="bullDD"></div><div class="barlabel" id="bullDDL">Max DD<br/>−30%</div></div><div class="barwrap"><div class="bar goodbar" id="bullKeep"></div><div class="barlabel" id="bullKeepL">Return kept<br/>90%</div></div></div>
-<div class="legend"><span>QQQ / VUG / XLK</span><span>rate regime on</span><span>governed long growth</span></div></div>
+<div class="legend"><span>QQQ / VUG / XLK</span><span>rate regime on</span><span>growth stocks with risk limits</span></div></div>
 </div>
 
-<div class="labpanel reveal">
+<div class="labpanel reveal" id="bridgewater-explorer">
 <div class="labcopy">
-<div class="tag">LAB 008 / LIVE DRIVER</div><h3>BRIDGEWATER</h3><div class="sub">Static All-Seasons risk-parity book with its bonds-regime overlay held off.</div>
-<div class="finding"><b>Repository finding:</b> the replicable All-Weather book is a low-volatility risk-parity compounder, but it closely resembles the family spine with reported correlation of 0.96. Its bonds-regime overlay targets the right 2022 weakness yet fails the full-cycle bar because the book already self-diversifies, so the overlay remains off.</div>
-<div class="control"><label><span>Bonds-regime overlay</span><span id="bridgeOv">Off / governed default</span></label><input id="bridgeO" max="1" min="0" type="range" value="0"/></div>
+<div class="tag">LAB 008 / PORTFOLIO MODEL</div><h3>BRIDGEWATER</h3><div class="sub">Static All-Seasons risk-parity book with its bonds-regime overlay held off.</div>
+<div class="finding"><b>Reported finding:</b> the replicable All-Weather book is a low-volatility risk-parity compounder, but it closely resembles the BASE portfolio with reported correlation of 0.96. Its bonds-regime overlay targets the right 2022 weakness yet fails the full-cycle bar because the book already self-diversifies, so the overlay remains off.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Compare the static mix with the bond adjustment. Look for what changes when both stocks and bonds weaken.</div><div class="bb-risk"><strong>Watch for</strong>An extra rule can remove useful diversification or miss a rebound. Check the reported reason for leaving it off.</div></div></details>
+<div class="control"><label for="bridgeO"><span>Bonds-regime overlay</span><span id="bridgeOv">Off / study setting</span></label><input id="bridgeO" max="1" min="0" type="range" value="0"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-bridgewater">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">All-Seasons / diversification versus overlay</div><div class="vizstate good"><i class="passdot"></i>LIVE DRIVER</div>
+<div class="viz"><div class="vizlabel">All-Seasons / diversification versus overlay</div><div class="vizstate good"><i class="passdot"></i>PORTFOLIO MODEL</div>
 <div class="splitviz"><div class="statcol"><div class="statbar goodbar" id="bridgeDiversify"></div><div class="statlabel">Self<br/>diversification</div></div><div class="statcol"><div class="statbar neutralbar" id="bridgeCorr"></div><div class="statlabel">BASE corr.<br/>0.96</div></div><div class="statcol"><div class="statbar neutralbar" id="bridgeOverlay"></div><div class="statlabel" id="bridgeOverlayL">Overlay<br/>off</div></div></div>
 <div class="legend"><span>static All-Seasons</span><span>2022 weakness mapped</span><span>overlay fails full-cycle bar</span></div></div>
 </div>
 
-<div class="labpanel reveal">
+<div class="labpanel reveal" id="blackstone-explorer">
 <div class="labcopy">
-<div class="tag">LAB 009 / LIVE DRIVER</div><h3>BLACKSTONE</h3><div class="sub">Listed private-equity factor book with the market-regime overlay on.</div>
-<div class="finding"><b>Repository finding:</b> listed private-equity managers behave as a levered pro-cyclical market and credit factor rather than a diversifier. BLACKSTONE is the first consumer sleeve to earn BENCHMARK's market-regime overlay: reported Sharpe improves from +0.76 to +0.95 and max drawdown contracts from −45% to −31%.</div>
-<div class="control"><label><span>Market-regime overlay</span><span id="blackOv">On</span></label><input id="blackO" max="1" min="0" type="range" value="1"/></div>
+<div class="tag">LAB 009 / PORTFOLIO MODEL</div><h3>BLACKSTONE</h3><div class="sub">Listed private-equity factor book with the market-regime overlay on.</div>
+<div class="finding"><b>Reported finding:</b> listed private-equity managers behave as a levered pro-cyclical market and credit factor rather than a diversifier. BLACKSTONE is the first consumer sleeve to earn BENCHMARK's market-regime overlay: reported Sharpe improves from +0.76 to +0.95 and max drawdown contracts from −45% to −31%.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Toggle the market adjustment to see how much of the listed managers’ stock risk remains.</div><div class="bb-risk"><strong>Watch for</strong>Listed managers can fall with the wider market. Their share prices differ from the values of their private holdings.</div></div></details>
+<div class="control"><label for="blackO"><span>Market-regime overlay</span><span id="blackOv">On</span></label><input id="blackO" max="1" min="0" type="range" value="1"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-blackstone">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Private-equity beta / governed drawdown gate</div><div class="vizstate good"><i class="passdot"></i>LIVE DRIVER</div>
+<div class="viz"><div class="vizlabel">Private-equity beta / drawdown limit</div><div class="vizstate good"><i class="passdot"></i>PORTFOLIO MODEL</div>
 <div class="bars"><div class="barwrap"><div class="bar neutralbar" id="blackSharpe"></div><div class="barlabel" id="blackSharpeL">Sharpe<br/>+0.95</div></div><div class="barwrap"><div class="bar goodbar" id="blackDD"></div><div class="barlabel" id="blackDDL">Max DD<br/>−31%</div></div></div>
 <div class="legend"><span>BX / KKR / APO / CG / ARES</span><span>pro-cyclical factor</span><span>market regime on</span></div></div>
 </div>
 
-<div class="labpanel reveal">
+<div class="labpanel reveal" id="brash-explorer">
 <div class="labcopy">
-<div class="tag">LAB 010 / VALIDATION</div><h3>BRASH</h3><div class="sub">Higher-volatility crypto trend sleeve.</div>
-<div class="finding"><b>Repository finding:</b> aggression is a distribution choice, not a Sharpe choice. The first pass reports that strong edge can tolerate 2–3× leverage, while weak or negative edge can move rapidly toward ruin; the keeper is fractional Kelly plus a volatility target.</div>
-<div class="control"><label><span>Gross leverage</span><span id="brLevV">1.5×</span></label><input id="brLev" max="600" min="50" type="range" value="150"/></div>
-<div class="control"><label><span>Edge quality</span><span id="brEdgeV">0.72</span></label><input id="brEdge" max="100" min="-30" type="range" value="72"/></div>
-<div class="buttons"><a class="btn" href="/corpus/#research-brash">Evidence record →</a><a class="btn" href="/corpus/#research-brash">Evidence record →</a></div>
+<div class="tag">LAB 010 / UNDER EVALUATION</div><h3>BRASH</h3><div class="sub">Higher-volatility crypto trend sleeve.</div>
+<div class="finding"><b>Reported finding:</b> aggression is a distribution choice, not a Sharpe choice. The first pass reports that strong edge can tolerate 2–3× leverage, while weak or negative edge can move rapidly toward ruin; the study retained fractional Kelly plus a volatility target.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Raise leverage, then weaken the assumed trading edge. Compare potential growth with the risk of exhausting capital.</div><div class="bb-risk"><strong>Watch for</strong>Borrowing amplifies losses as well as gains. The plotted relationship is a scenario.</div></div></details>
+<div class="control"><label for="brLev"><span>Gross leverage</span><span id="brLevV">1.5×</span></label><input id="brLev" max="600" min="50" type="range" value="150"/></div>
+<div class="control"><label for="brEdge"><span>Edge quality</span><span id="brEdgeV">0.72</span></label><input id="brEdge" max="100" min="-30" type="range" value="72"/></div>
+<div class="buttons"><a class="btn" href="/corpus/#research-brash">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Conceptual growth / ruin frontier</div><div class="vizstate">[ VALIDATION ]</div><canvas id="brashCanvas"></canvas><div class="legend"><span>← conservative</span><span>leverage / edge interaction</span><span>aggressive →</span></div></div>
-</div><div class="labpanel reveal">
+<div class="viz"><div class="vizlabel">Conceptual growth / ruin frontier</div><div class="vizstate">[ UNDER EVALUATION ]</div><canvas id="brashCanvas"></canvas><div class="legend"><span>← conservative</span><span>leverage / edge interaction</span><span>aggressive →</span></div></div>
+</div><div class="labpanel reveal" id="bounce-explorer">
 <div class="labcopy">
-<div class="tag">LAB 011 / VALIDATION</div><h3>BOUNCE</h3><div class="sub">Conditional diversifier sleeve with approximately zero beta.</div>
-<div class="finding"><b>Repository finding:</b> fast reversal dies on turnover. The keeper is slow 10-day cross-sectional reversal, gated to choppy regimes; the live driver uses SPY efficiency ratio &lt; 0.35 and is dollar-neutral.</div>
-<div class="control"><label><span>Efficiency ratio</span><span id="boERV">0.28</span></label><input id="boER" max="80" min="5" type="range" value="28"/></div>
-<div class="control"><label><span>Reversal horizon</span><span id="boHV">10d</span></label><input id="boH" max="20" min="1" type="range" value="10"/></div>
+<div class="tag">LAB 011 / UNDER EVALUATION</div><h3>BOUNCE</h3><div class="sub">Conditional diversifier sleeve with approximately zero beta.</div>
+<div class="finding"><b>Reported finding:</b> frequent trading erased the benefit of rapid reversals. The model uses a 10-day comparison only in choppy markets, defined by a SPY efficiency ratio below 0.35. Long and short positions have equal dollar value.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Compare a choppy market with a persistent trend, keeping the holding period fixed.</div><div class="bb-risk"><strong>Watch for</strong>Buying recent losers can keep losing in a trend. Faster trading also increases costs.</div></div></details>
+<div class="control"><label for="boER"><span>Efficiency ratio</span><span id="boERV">0.28</span></label><input id="boER" max="80" min="5" type="range" value="28"/></div>
+<div class="control"><label for="boH"><span>Reversal horizon</span><span id="boHV">10d</span></label><input id="boH" max="20" min="1" type="range" value="10"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-bounce">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Chop gate / relative losers vs winners</div><div class="vizstate" id="bounceState">[ ACTIVE / CHOP ]</div><canvas id="bounceCanvas"></canvas><div class="legend"><span>10d losers / long</span><span>β ≈ 0</span><span>10d winners / short</span></div></div>
-</div><div class="labpanel reveal">
+<div class="viz"><div class="vizlabel">Choppy markets / recent losers and winners</div><div class="vizstate" id="bounceState">[ ACTIVE / CHOP ]</div><canvas id="bounceCanvas"></canvas><div class="legend"><span>10d losers / long</span><span>β ≈ 0</span><span>10d winners / short</span></div></div>
+</div><div class="labpanel reveal" id="blue-explorer">
 <div class="labcopy">
-<div class="tag">LAB 012 / VALIDATION PAIR</div><h3>BLUE / BROWN</h3><div class="sub">Paired camp-rotation sleeves spanning growth and real-asset regimes.</div>
-<div class="finding"><b>Repository finding:</b> the static Brown−Blue spread is not alpha; the keeper is rotation. The first pass reports spread trend at +0.73 Sharpe and camp rotation at +0.85 versus +0.72 hold.</div>
-<div class="control"><label><span>Regime tilt</span><span id="bbV">Growth</span></label><input id="bb" max="100" min="-100" type="range" value="-40"/></div>
+<div class="tag">LAB 012 / PAIRED STUDY UNDER EVALUATION</div><h3>BLUE / BROWN</h3><div class="sub">Paired camp-rotation sleeves spanning growth and real-asset regimes.</div>
+<div class="finding"><b>Reported finding:</b> the static Brown−Blue spread is not alpha; the study retained rotation. The first pass reports spread trend at +0.73 Sharpe and camp rotation at +0.85 versus +0.72 hold.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Move the tilt and compare the balance between growth stocks and real assets.</div><div class="bb-risk"><strong>Watch for</strong>One side may look better in a particular period because of rates or style exposure. The ranking can reverse.</div></div></details>
+<div class="control"><label for="bb"><span>Regime tilt</span><span id="bbV">Growth</span></label><input id="bb" max="100" min="-100" type="range" value="-40"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-blue">Blue ↗</a><a class="btn" href="/corpus/#research-brown">Brown ↗</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Camp rotation / reported first-pass Sharpe</div><div class="vizstate">[ VALIDATION ]</div>
+<div class="viz"><div class="vizlabel">Camp rotation / reported first-pass Sharpe</div><div class="vizstate">[ UNDER EVALUATION ]</div>
 <div class="bars"><div class="barwrap"><div class="bar neutralbar" id="holdBar"></div><div class="barlabel">Hold<br/>0.72</div></div><div class="barwrap"><div class="bar neutralbar" id="spreadBar"></div><div class="barlabel">Spread trend<br/>0.73</div></div><div class="barwrap"><div class="bar goodbar" id="rotateBar"></div><div class="barlabel">Camp rotation<br/>0.85</div></div></div>
 <div class="legend"><span>Blue / growth</span><span id="bbRegime">Regime: growth</span><span>Brown / inflation-value</span></div></div>
-</div><div class="labpanel reveal">
+</div><div class="labpanel reveal" id="bitdollar-explorer">
 <div class="labcopy">
-<div class="tag">LAB 013 / VALIDATION</div><h3>BITDOLLAR</h3><div class="sub">Governed crypto trend sleeve focused on BTC and ETH.</div>
-<div class="finding"><b>Repository finding:</b> the dollar-axis thesis was rejected, but trend plus volatility targeting survived. Real BTC/USD + ETH/USD validation reports +0.72 Sharpe / −12% max drawdown versus buy-and-hold +0.29 / −76%.</div>
-<div class="control"><label><span>View</span><span id="bdViewV">Max drawdown</span></label><input id="bdView" max="1" min="0" type="range" value="0"/></div>
-<div class="buttons"><a class="btn" href="/corpus/#research-bitdollar">Evidence record →</a><a class="btn" href="/corpus/#research-bitdollar">Evidence record →</a></div>
+<div class="tag">LAB 013 / UNDER EVALUATION</div><h3>BITDOLLAR</h3><div class="sub">A trend strategy for Bitcoin and Ether with risk limits.</div>
+<div class="finding"><b>Reported finding:</b> the dollar-axis thesis was rejected, but trend plus volatility targeting survived. Real BTC/USD + ETH/USD validation reports +0.72 Sharpe / −12% max drawdown versus buy-and-hold +0.29 / −76%.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Switch views and compare the size of the decline with the risk-adjusted result.</div><div class="bb-risk"><strong>Watch for</strong>A smaller fall from peak can still be severe in dollars. Two crypto assets may decline at the same time.</div></div></details>
+<div class="control"><label for="bdView"><span>View</span><span id="bdViewV">Max drawdown</span></label><input id="bdView" max="1" min="0" type="range" value="0"/></div>
+<div class="buttons"><a class="btn" href="/corpus/#research-bitdollar">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Validated rail / BTC + ETH</div><div class="vizstate">[ VALIDATION ]</div>
-<div class="bars"><div class="barwrap"><div class="bar badbar" id="bhBar"></div><div class="barlabel" id="bhLbl">Buy &amp; hold<br/>−76%</div></div><div class="barwrap"><div class="bar goodbar" id="govBar"></div><div class="barlabel" id="govLbl">Governed trend<br/>−12%</div></div></div>
+<div class="viz"><div class="vizlabel">Validated rail / BTC + ETH</div><div class="vizstate">[ UNDER EVALUATION ]</div>
+<div class="bars"><div class="barwrap"><div class="bar badbar" id="bhBar"></div><div class="barlabel" id="bhLbl">Buy &amp; hold<br/>−76%</div></div><div class="barwrap"><div class="bar goodbar" id="govBar"></div><div class="barlabel" id="govLbl">Trend rule<br/>−12%</div></div></div>
 <div class="legend"><span>Buy &amp; hold</span><span id="bdMetric">Max drawdown</span><span>Trend + vol target</span></div></div>
-</div><div class="labpanel reveal">
+</div><div class="labpanel reveal" id="brown-explorer">
 <div class="labcopy">
-<div class="tag">LAB 014 / VALIDATION</div><h3>BROWN</h3><div class="sub">Brown camp-rotation sleeve—the Brown and Blue pair.</div>
-<div class="finding"><b>Repository finding:</b> Brown and Blue are distinct but the static spread is a disguised value/rate bet, not alpha. The keeper is rotation: trend the spread or hold the stronger 126-day camp. The research records a −35% spread move in the 2020–21 growth regime and +40% in the 2022 inflation regime.</div>
-<div class="control"><label><span>Macro regime</span><span id="brownRv">Growth</span></label><input id="brownR" max="100" min="-100" type="range" value="-55"/></div>
+<div class="tag">LAB 014 / UNDER EVALUATION</div><h3>BROWN</h3><div class="sub">Brown camp-rotation sleeve—the Brown and Blue pair.</div>
+<div class="finding"><b>Reported finding:</b> Brown and Blue are distinct but the static spread is a disguised value/rate bet, not alpha. The study retained rotation: trend the spread or hold the stronger 126-day camp. The research records a −35% spread move in the 2020–21 growth regime and +40% in the 2022 inflation regime.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Move from growth toward a different macro setting. Watch which side of the comparison gains ground.</div><div class="bb-risk"><strong>Watch for</strong>A change in the difference may reflect interest rates or value exposure. It need not be a separate source of return.</div></div></details>
+<div class="control"><label for="brownR"><span>Macro regime</span><span id="brownRv">Growth</span></label><input id="brownR" max="100" min="-100" type="range" value="-55"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-brown">Evidence record →</a><a class="btn" href="/corpus/#research-blue">Paired Blue ↗</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Brown − Blue / regime expression</div><div class="vizstate">[ VALIDATION ]</div>
+<div class="viz"><div class="vizlabel">Brown − Blue / regime expression</div><div class="vizstate">[ UNDER EVALUATION ]</div>
 <div class="axisline"></div><div class="center-readout"><b id="brownSpread">−35%</b><span id="brownReg">Growth regime / 2020–21 analogue</span></div>
 <div class="legend"><span>Blue stronger</span><span>static spread rejected</span><span>Brown stronger</span></div></div>
-</div><div class="labpanel reveal">
+</div><div class="labpanel reveal" id="bottom-explorer">
 <div class="labcopy">
-<div class="tag">LAB 015 / VALIDATION</div><h3>BOTTOM</h3><div class="sub">Drawdown-bounce sleeve.</div>
-<div class="finding"><b>Repository finding:</b> the cap-ladder thesis was rejected. Large-cap drawdown bounce survives better after cost: +0.52 net versus +0.45 for small caps. The smaller-cap ladder also shows lower standalone Sharpe and deeper drawdowns; the keeper moved back up to quality large caps.</div>
-<div class="control"><label><span>View</span><span id="bottomViewV">Bounce after cost</span></label><input id="bottomView" max="1" min="0" type="range" value="0"/></div>
+<div class="tag">LAB 015 / UNDER EVALUATION</div><h3>BOTTOM</h3><div class="sub">Drawdown-bounce sleeve.</div>
+<div class="finding"><b>Reported finding:</b> the cap-ladder thesis was rejected. Large-cap drawdown bounce survives better after cost: +0.52 net versus +0.45 for small caps. The smaller-cap ladder also shows lower standalone Sharpe and deeper drawdowns; the study now focuses on higher-quality large companies.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Compare the rebound with what remains after costs in each size group.</div><div class="bb-risk"><strong>Watch for</strong>A large rebound in smaller names may be difficult to capture when trading costs are high.</div></div></details>
+<div class="control"><label for="bottomView"><span>View</span><span id="bottomViewV">Bounce after cost</span></label><input id="bottomView" max="1" min="0" type="range" value="0"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-bottom">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Cap ladder / edge versus friction</div><div class="vizstate">[ VALIDATION ]</div>
+<div class="viz"><div class="vizlabel">Cap ladder / edge versus friction</div><div class="vizstate">[ UNDER EVALUATION ]</div>
 <div class="bars"><div class="barwrap"><div class="bar goodbar" id="btLarge"></div><div class="barlabel" id="btLargeL">Large<br/>+0.52</div></div><div class="barwrap"><div class="bar neutralbar" id="btSmall"></div><div class="barlabel" id="btSmallL">Small<br/>+0.45</div></div><div class="barwrap"><div class="bar badbar" id="btMicro"></div><div class="barlabel" id="btMicroL">True bottom<br/>unreliable</div></div></div>
 <div class="legend"><span>cleaner / liquid</span><span>cost + survivorship matter</span><span>noisy / illiquid</span></div></div>
-</div><div class="labpanel reveal">
+</div><div class="labpanel reveal" id="bore-explorer">
 <div class="labcopy">
-<div class="tag">LAB 016 / VALIDATION</div><h3>BORE</h3><div class="sub">Beta-hedged cross-sectional momentum sleeve.</div>
-<div class="finding"><b>Repository finding:</b> apparent beta-neutral momentum still carried about +0.20 residual beta. The hedged prototype reduces beta to −0.04 and leaves a more modest but genuine stream: Sharpe +0.34 and alpha +3.5%/yr. True neutrality costs the beta tailwind.</div>
-<div class="control"><label><span>Hedge completion</span><span id="boreHv">100%</span></label><input id="boreH" max="100" min="0" type="range" value="100"/></div>
+<div class="tag">LAB 016 / UNDER EVALUATION</div><h3>BORE</h3><div class="sub">Beta-hedged cross-sectional momentum sleeve.</div>
+<div class="finding"><b>Reported finding:</b> apparent beta-neutral momentum still carried about +0.20 residual beta. Hedging reduced the estimated beta to −0.04. After removing most of that market exposure, the study reported a Sharpe ratio of +0.34 and annual alpha of +3.5%.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Increase hedge completion and look for remaining market sensitivity. A beta near zero means less measured exposure to broad moves.</div><div class="bb-risk"><strong>Watch for</strong>A hedge can drift. Lower market sensitivity can coexist with large company-specific losses.</div></div></details>
+<div class="control"><label for="boreH"><span>Hedge completion</span><span id="boreHv">100%</span></label><input id="boreH" max="100" min="0" type="range" value="100"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-bore">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Residual market beta / hedge quality</div><div class="vizstate">[ VALIDATION ]</div>
+<div class="viz"><div class="vizlabel">Residual market beta / hedge quality</div><div class="vizstate">[ UNDER EVALUATION ]</div>
 <div class="center-readout"><b id="boreBeta">−0.04</b><span>Estimated residual beta</span></div>
 <div class="legend"><span>unhedged +0.20</span><span id="boreAlpha">alpha +3.5% / yr at full hedge</span><span>target ≈ 0</span></div></div>
-</div><div class="labpanel reveal">
+</div><div class="labpanel reveal" id="blunt-explorer">
 <div class="labcopy">
-<div class="tag">LAB 017 / VALIDATION</div><h3>BLUNT</h3><div class="sub">Short-horizon tactical sleeve with a paper A/B leg.</div>
-<div class="finding"><b>Repository finding:</b> five of six tactical ideas failed or were only marginal. The survivor is crude leading refiner equities by one day: crude is the signal, CRAK is the traded asset, volatility-targeted to 10%. The prototype reports net Sharpe ~1.06 at 3 bp/side.</div>
-<div class="control"><label><span>Crude shock</span><span id="bluntSv">+1.2%</span></label><input id="bluntS" max="300" min="-300" type="range" value="120"/></div>
+<div class="tag">LAB 017 / UNDER EVALUATION</div><h3>BLUNT</h3><div class="sub">A short-term strategy comparing two simulated alternatives.</div>
+<div class="finding"><b>Reported finding:</b> five of six tactical ideas failed or were only marginal. The survivor is crude leading refiner equities by one day: crude is the signal, CRAK is the traded asset, volatility-targeted to 10%. The study reports net Sharpe ~1.06 at 3 bp/side.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Change the crude price shock and compare the sign and size of the next-session response.</div><div class="bb-risk"><strong>Watch for</strong>An average response can hide losing days. Trading after the news may leave too little of the move to capture.</div></div></details>
+<div class="control"><label for="bluntS"><span>Crude shock</span><span id="bluntSv">+1.2%</span></label><input id="bluntS" max="300" min="-300" type="range" value="120"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-blunt">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Lead / lag / next-session refiner response</div><div class="vizstate">[ VALIDATION ]</div><canvas id="bluntCanvas"></canvas>
+<div class="viz"><div class="vizlabel">Lead / lag / next-session refiner response</div><div class="vizstate">[ UNDER EVALUATION ]</div><canvas id="bluntCanvas"></canvas>
 <div class="legend"><span>t0 crude signal</span><span>1-day lag</span><span>t+1 refiner exposure</span></div></div>
-</div><div class="labpanel reveal">
+</div><div class="labpanel reveal" id="bleed-explorer">
 <div class="labcopy">
-<div class="tag">LAB 018 / VALIDATION</div><h3>BLEED</h3><div class="sub">Two-flavour crash-insurance and tail-hedge sleeve.</div>
-<div class="finding"><b>Repository finding:</b> no single hedge covers both deflation and inflation crises. The keeper is a diversified basket: 40% TLT / 30% GLD / 20% DBC / 10% VIXY. Validation passes on insurance criteria: on SPY's worst-5% days the sleeve returns +79% while SPY returns −82%, with corr-SPY −0.29.</div>
-<div class="control"><label><span>Crisis regime</span><span id="bleedRv">Sharp / deflation</span></label><input id="bleedR" max="1" min="0" type="range" value="0"/></div>
+<div class="tag">LAB 018 / UNDER EVALUATION</div><h3>BLEED</h3><div class="sub">Two-flavour crash-insurance and tail-hedge sleeve.</div>
+<div class="finding"><b>Reported finding:</b> no single hedge covers both deflation and inflation crises. The study retained a diversified basket: 40% TLT / 30% GLD / 20% DBC / 10% VIXY. Validation passes on insurance criteria: on SPY's worst-5% days the sleeve returns +79% while SPY returns −82%, with corr-SPY −0.29.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Switch crisis types and compare which protections help or hurt in each one.</div><div class="bb-risk"><strong>Watch for</strong>A hedge that helps in a sudden crash may struggle during persistent inflation. Protection also has a carrying cost.</div></div></details>
+<div class="control"><label for="bleedR"><span>Crisis regime</span><span id="bleedRv">Sharp / deflation</span></label><input id="bleedR" max="1" min="0" type="range" value="0"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-bleed">Evidence record →</a></div>
 </div>
 <div class="viz"><div class="vizlabel">Crisis regime / hedge complementarity</div><div class="vizstate"><span class="good">[ VALIDATION / INSURANCE PASS ]</span></div>
 <div class="bars"><div class="barwrap"><div class="bar neutralbar" id="bleedBond"></div><div class="barlabel" id="bleedBondL">Bonds<br/>+14%</div></div><div class="barwrap"><div class="bar neutralbar" id="bleedComm"></div><div class="barlabel" id="bleedCommL">Commodities<br/>—</div></div><div class="barwrap"><div class="bar goodbar" id="bleedBasket"></div><div class="barlabel" id="bleedBasketL">Basket<br/>+15%</div></div></div>
 <div class="legend"><span>deflation hedge</span><span>anti-correlated ingredients</span><span>inflation hedge</span></div></div>
-</div><div class="labpanel reveal">
+</div><div class="labpanel reveal" id="beyond-explorer">
 <div class="labcopy">
-<div class="tag">LAB 019 / VALIDATION</div><h3>BEYOND</h3><div class="sub">Cross-section reversal-to-momentum sleeve.</div>
-<div class="finding"><b>Repository finding:</b> the cross-section flips from reversal to momentum around 20 days. Reversal dominates at ≤10d; momentum appears at ≥20d. The keeper blends 20/40/60-day growth, beta-neutral, with reported net Sharpe +0.50; acceleration itself was rejected as a reversal signal.</div>
-<div class="control"><label><span>Horizon</span><span id="beyondHv">20d</span></label><input id="beyondH" max="80" min="2" type="range" value="20"/></div>
+<div class="tag">LAB 019 / UNDER EVALUATION</div><h3>BEYOND</h3><div class="sub">Cross-section reversal-to-momentum sleeve.</div>
+<div class="finding"><b>Reported finding:</b> the cross-section flips from reversal to momentum around 20 days. Reversal dominates at ≤10d; momentum appears at ≥20d. The model combines 20/40/60-day growth, beta-neutral, with reported net Sharpe +0.50; acceleration itself was rejected as a reversal signal.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Lengthen the holding period and watch for the sign to flip. Reversal favors recent losers. Momentum favors recent winners.</div><div class="bb-risk"><strong>Watch for</strong>The point where the sign changes can move across samples. Trading more often can erase a small effect.</div></div></details>
+<div class="control"><label for="beyondH"><span>Horizon</span><span id="beyondHv">20d</span></label><input id="beyondH" max="80" min="2" type="range" value="20"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-beyond">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Cross-sectional sign by horizon</div><div class="vizstate">[ VALIDATION ]</div><canvas id="beyondCanvas"></canvas>
+<div class="viz"><div class="vizlabel">Cross-sectional sign by horizon</div><div class="vizstate">[ UNDER EVALUATION ]</div><canvas id="beyondCanvas"></canvas>
 <div class="legend"><span>reversal ≤10d</span><span id="beyondMode">transition / 20d</span><span>momentum ≥20d</span></div></div>
-</div><div class="labpanel reveal">
+</div><div class="labpanel reveal" id="apac-explorer">
 <div class="labcopy">
-<div class="tag">LAB 020 / VALIDATION</div><h3>APAC</h3><div class="sub">Directional Asia-Pacific sleeve—a qualified keeper.</div>
-<div class="finding"><b>Repository finding:</b> directional APAC is mostly US beta and contains only ~2.5 effective bets across 12 ETFs. But APAC is the one region with a positive country-rotation pulse (+0.30 long-short). The research also records severe FX drag in Japan: EWJ +138% versus currency-hedged DXJ +367%.</div>
-<div class="control"><label><span>View</span><span id="apacVv">Regional rotation</span></label><input id="apacV" max="1" min="0" type="range" value="0"/></div>
+<div class="tag">LAB 020 / UNDER EVALUATION</div><h3>APAC</h3><div class="sub">An Asia-Pacific strategy that may work under specific conditions.</div>
+<div class="finding"><b>Reported finding:</b> directional APAC is mostly US beta and contains only ~2.5 effective bets across 12 ETFs. But APAC is the one region with a positive country-rotation pulse (+0.30 long-short). The research also records severe FX drag in Japan: EWJ +138% versus currency-hedged DXJ +367%.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Switch views to separate a broad regional move from the choice of markets within the region.</div><div class="bb-risk"><strong>Watch for</strong>Shared US market exposure and currency changes can overwhelm differences between funds.</div></div></details>
+<div class="control"><label for="apacV"><span>View</span><span id="apacVv">Regional rotation</span></label><input id="apacV" max="1" min="0" type="range" value="0"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-apac">Evidence record →</a></div>
 </div>
 <div class="viz"><div class="vizlabel">Relative strength / FX drag</div><div class="vizstate">[ VALIDATION / QUALIFIED NULL ]</div>
@@ -551,23 +578,25 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="legend"><span id="apLeft">country dispersion</span><span id="apMid">relative strength, not beta</span><span id="apRight">FX matters</span></div></div>
 </div>
 
-<div class="labpanel reveal">
+<div class="labpanel reveal" id="bankroll-explorer">
 <div class="labcopy">
-<div class="tag">LAB 021 / VALIDATION</div><h3>BANKROLL</h3><div class="sub">Selective, calm-gated options-income sleeve.</div>
-<div class="finding"><b>Repository finding:</b> naive always-write funds trail after risk adjustment, while selective active writing survives. DIVO reports +1.18 Sharpe and −14% max drawdown versus SPY +1.06 / −24%; calm-regime gating also clears the index hurdle while writing into rich volatility does not.</div>
-<div class="control"><label><span>Scorecard view</span><span id="bankrollViewV">Sharpe</span></label><input id="bankrollView" max="1" min="0" type="range" value="0"/></div>
+<div class="tag">LAB 021 / UNDER EVALUATION</div><h3>BANKROLL</h3><div class="sub">An options income strategy for calmer markets.</div>
+<div class="finding"><b>Reported finding:</b> naive always-write funds trail after risk adjustment, while selective active writing survives. DIVO reports +1.18 Sharpe and −14% max drawdown versus SPY +1.06 / −24%; calm-regime gating also clears the index hurdle while writing into rich volatility does not.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Compare routine option selling with selective selling on the same scorecard measure.</div><div class="bb-risk"><strong>Watch for</strong>Regular premium income can conceal rare losses. Check how far the strategy fell as well as the average income.</div></div></details>
+<div class="control"><label for="bankrollView"><span>Scorecard view</span><span id="bankrollViewV">Sharpe</span></label><input id="bankrollView" max="1" min="0" type="range" value="0"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-bankroll">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Options income / selectivity versus blanket writing</div><div class="vizstate">[ VALIDATION / CONDITIONAL KEEPER ]</div>
+<div class="viz"><div class="vizlabel">Options income / selectivity versus blanket writing</div><div class="vizstate">[ VALIDATION / CONDITIONAL RESULT ]</div>
 <div class="bars"><div class="barwrap"><div class="bar neutralbar" id="bankrollSpy"></div><div class="barlabel" id="bankrollSpyL">SPY<br/>+1.06</div></div><div class="barwrap"><div class="bar goodbar" id="bankrollDivo"></div><div class="barlabel" id="bankrollDivoL">DIVO<br/>+1.18</div></div><div class="barwrap"><div class="bar badbar" id="bankrollNaive"></div><div class="barlabel" id="bankrollNaiveL">Naive write<br/>0.7–1.0</div></div></div>
 <div class="legend"><span>index hurdle</span><span>selective / calm only</span><span>always-write drag</span></div></div>
 </div>
 
-<div class="labpanel reveal">
+<div class="labpanel reveal" id="borough-explorer">
 <div class="labcopy">
-<div class="tag">LAB 022 / VALIDATION</div><h3>BOROUGH</h3><div class="sub">Municipal and tax-exempt relative-value sleeve.</div>
-<div class="finding"><b>Repository finding:</b> the edge is the tax exemption, not pre-tax alpha. Munis return about +2.1%/yr at 5% volatility and +0.46 Sharpe; at a 37% tax rate that is roughly +3.3% tax-equivalent. Ratio mean reversion is thin and leveraged muni CEFs retain a rate/liquidity tail.</div>
-<div class="control"><label><span>Marginal tax rate</span><span id="boroughTaxV">37%</span></label><input id="boroughTax" max="50" min="0" type="range" value="37"/></div>
+<div class="tag">LAB 022 / UNDER EVALUATION</div><h3>BOROUGH</h3><div class="sub">Municipal and tax-exempt relative-value sleeve.</div>
+<div class="finding"><b>Reported finding:</b> the edge is the tax exemption, not pre-tax alpha. Munis return about +2.1%/yr at 5% volatility and +0.46 Sharpe; at a 37% tax rate that is roughly +3.3% tax-equivalent. Ratio mean reversion is thin and leveraged muni CEFs retain a rate/liquidity tail.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Change the assumed tax rate and see when the after-tax ranking changes.</div><div class="bb-risk"><strong>Watch for</strong>Tax treatment depends on the investor and bond. The comparison also leaves credit and liquidity risk to check.</div></div></details>
+<div class="control"><label for="boroughTax"><span>Marginal tax rate</span><span id="boroughTaxV">37%</span></label><input id="boroughTax" max="50" min="0" type="range" value="37"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-borough">Evidence record →</a></div>
 </div>
 <div class="viz"><div class="vizlabel">Tax-aware carry / holder-specific economics</div><div class="vizstate">[ VALIDATION / TAXABLE CAPITAL ]</div>
@@ -575,23 +604,25 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="legend"><span>muni carry +2.1%</span><span id="boroughTaxL">37% marginal rate</span><span>MUB Sharpe +0.46</span></div></div>
 </div>
 
-<div class="labpanel reveal">
+<div class="labpanel reveal" id="brier-explorer">
 <div class="labcopy">
-<div class="tag">LAB 023 / VALIDATION</div><h3>BRIER</h3><div class="sub">Prediction-market order flow with observable 0/1 ground truth.</div>
-<div class="finding"><b>Repository finding:</b> the simulator validates the gate where contracts settle to an observable 0 or 1. High- and low-impact OFI regimes both beat random entry at p≈0.000; the pure-noise control is correctly indistinguishable at p≈0.68. The live tradable edge remains parked on feed integration.</div>
-<div class="control"><label><span>Impact regime</span><span id="brierRegimeV">High impact</span></label><input id="brierRegime" max="2" min="0" step="1" type="range" value="0"/></div>
+<div class="tag">LAB 023 / UNDER EVALUATION</div><h3>BRIER</h3><div class="sub">Prediction-market order flow with observable 0/1 ground truth.</div>
+<div class="finding"><b>Reported finding:</b> each simulated contract settles at 0 or 1. When the imbalance between buy and sell orders (OFI) affected prices, the rule beat random entry in both test cases (p≈0.000). With random noise alone, the difference was inconclusive (p≈0.68). Testing whether this works in actual trading requires additional market data.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Switch the impact assumption and compare the simulated signal with the settled yes-or-no result.</div><div class="bb-risk"><strong>Watch for</strong>An accurate directional call can lose money if the price paid or the trading cost is too high.</div></div></details>
+<div class="control"><label for="brierRegime"><span>Impact regime</span><span id="brierRegimeV">High impact</span></label><input id="brierRegime" max="2" min="0" step="1" type="range" value="0"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-brier">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">OFI gate / answer-key calibration</div><div class="vizstate" id="brierState">[ GATE POWER CONFIRMED ]</div>
-<div class="splitviz"><div class="statcol"><div class="statbar goodbar" id="brierR2"></div><div class="statlabel" id="brierR2L">OFI → move<br/>R² 97.9%</div></div><div class="statcol"><div class="statbar goodbar" id="brierGate"></div><div class="statlabel" id="brierGateL">Gate p<br/>≈0.000</div></div><div class="statcol"><div class="statbar goodbar" id="brierScore"></div><div class="statlabel" id="brierScoreL">Brier<br/>0.228</div></div></div>
+<div class="viz"><div class="vizlabel">Order flow compared with random entry</div><div class="vizstate" id="brierState">[ DIFFERENCE DETECTED ]</div>
+<div class="splitviz"><div class="statcol"><div class="statbar goodbar" id="brierR2"></div><div class="statlabel" id="brierR2L">OFI → move<br/>R² 97.9%</div></div><div class="statcol"><div class="statbar goodbar" id="brierGate"></div><div class="statlabel" id="brierGateL">Test p<br/>≈0.000</div></div><div class="statcol"><div class="statbar goodbar" id="brierScore"></div><div class="statlabel" id="brierScoreL">Brier<br/>0.228</div></div></div>
 <div class="legend"><span>known signal</span><span>random-entry specificity</span><span>resolved 0 / 1 truth</span></div></div>
 </div>
 
-<div class="labpanel reveal">
+<div class="labpanel reveal" id="binnacle-explorer">
 <div class="labcopy">
-<div class="tag">LAB 024 / VALIDATION</div><h3>BINNACLE</h3><div class="sub">Liability-duration matching for funded-ratio stability.</div>
-<div class="finding"><b>Repository finding:</b> surplus volatility falls as asset duration approaches the liability. A TLT-matched reference eliminates the modeled mismatch; intermediate bonds and equity leave large funded-ratio risk. The usable compromise is 40% SPY / 60% TLT at +9.8% surplus volatility and +6.2% surplus return.</div>
-<div class="control"><label><span>Asset book</span><span id="binnacleBookV">Duration matched</span></label><input id="binnacleBook" max="3" min="0" step="1" type="range" value="0"/></div>
+<div class="tag">LAB 024 / UNDER EVALUATION</div><h3>BINNACLE</h3><div class="sub">Liability-duration matching for funded-ratio stability.</div>
+<div class="finding"><b>Reported finding:</b> surplus volatility falls as asset duration approaches the liability. A TLT-matched reference eliminates the modeled mismatch; intermediate bonds and equity leave large funded-ratio risk. The usable compromise is 40% SPY / 60% TLT at +9.8% surplus volatility and +6.2% surplus return.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Compare the movement of assets and obligations when the asset mix changes. The gap is the surplus.</div><div class="bb-risk"><strong>Watch for</strong>A portfolio can gain while the funding gap worsens if the obligations grow even faster.</div></div></details>
+<div class="control"><label for="binnacleBook"><span>Asset book</span><span id="binnacleBookV">Duration matched</span></label><input id="binnacleBook" max="3" min="0" step="1" type="range" value="0"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-binnacle">Evidence record →</a></div>
 </div>
 <div class="viz"><div class="vizlabel">Asset / liability mismatch spectrum</div><div class="vizstate">[ VALIDATION / IMMUNIZATION ]</div>
@@ -599,19 +630,20 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <div class="legend"><span>match, don't beat</span><span id="binnacleMode">TLT / TLT reference</span><span>funded-ratio lens</span></div></div>
 </div>
 
-<div class="labpanel reveal">
+<div class="labpanel reveal" id="barbell-explorer">
 <div class="labcopy">
-<div class="tag">LAB 025 / VALIDATION</div><h3>BARBELL</h3><div class="sub">Safe core plus a small convex-risk wing.</div>
-<div class="finding"><b>Repository finding:</b> the two-wing 85% BIL / 7.5% UPRO / 7.5% VIXM barbell beats the 60/40 on Sharpe, Calmar, skew, and drawdown, but consciously gives up absolute return. The higher-return cousin is a 90% SPY / 10% VIXM overlay rather than a preservation barbell.</div>
-<div class="control"><label><span>Book</span><span id="barbellBookV">Two-wing barbell</span></label><input id="barbellBook" max="2" min="0" step="1" type="range" value="1"/></div>
+<div class="tag">LAB 025 / UNDER EVALUATION</div><h3>BARBELL</h3><div class="sub">Safe core plus a small convex-risk wing.</div>
+<div class="finding"><b>Reported finding:</b> the two-wing 85% BIL / 7.5% UPRO / 7.5% VIXM barbell beats the 60/40 on Sharpe, Calmar, skew, and drawdown, but consciously gives up absolute return. The higher-return cousin is a 90% SPY / 10% VIXM overlay rather than a preservation barbell.</div>
+<details open class="bb-reading"><summary>How to read this experiment</summary><div class="bb-columns"><div><strong>Try this</strong>Switch portfolios and compare the worst fall alongside the return and risk-adjusted score.</div><div class="bb-risk"><strong>Watch for</strong>A small leveraged position can account for a large share of losses. Cash weight alone can understate portfolio risk.</div></div></details>
+<div class="control"><label for="barbellBook"><span>Book</span><span id="barbellBookV">Two-wing barbell</span></label><input id="barbellBook" max="2" min="0" step="1" type="range" value="1"/></div>
 <div class="buttons"><a class="btn" href="/corpus/#research-barbell">Evidence record →</a></div>
 </div>
-<div class="viz"><div class="vizlabel">Preservation / middle / growth-overlay comparison</div><div class="vizstate">[ VALIDATION / CONDITIONAL KEEPER ]</div>
+<div class="viz"><div class="vizlabel">Preservation / middle / growth-overlay comparison</div><div class="vizstate">[ VALIDATION / CONDITIONAL RESULT ]</div>
 <div class="splitviz"><div class="statcol"><div class="statbar goodbar" id="barbellSharpe"></div><div class="statlabel" id="barbellSharpeL">Sharpe<br/>+1.58</div></div><div class="statcol"><div class="statbar goodbar" id="barbellDD"></div><div class="statlabel" id="barbellDDL">Max DD<br/>−4%</div></div><div class="statcol"><div class="statbar neutralbar" id="barbellCagr"></div><div class="statlabel" id="barbellCagrL">CAGR<br/>+4.2%</div></div></div>
 <div class="legend"><span>risk-adjusted shape</span><span id="barbellMode">85 BIL / 7.5 UPRO / 7.5 VIXM</span><span>mandate decides</span></div></div>
 </div>
 
-<div class="note">Prototype note: repository names, LIVE / VALIDATION eligibility, thesis language, and quoted research metrics are taken from the BLAQUE BAUX GitHub corpus. Reported metrics are labeled as repository findings. Interactive response curves and regime controls are explanatory UI demonstrations unless explicitly tied to a reported scorecard value. Production LABS should execute repository code, a verified browser-safe port, or an embedded notebook before presenting newly computed results.</div>
+<div class="note">The original study supplies the reported figures. Unless a chart identifies a reported value, its curves and controls illustrate how the rule works. They do not repeat the full backtest.</div>
 </div></div></section>
 <section class="research-system" aria-labelledby="research-system-title"><div class="shell">
   <div class="research-system-head reveal">
@@ -620,47 +652,53 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
   </div>
   <figure class="reveal">
     <img src="../assets/labs-ai-market-workstation-transparent.png" alt="Engraved illustration of an analyst using a multi-screen financial terminal beside compact AI and desktop computers" width="1672" height="941" loading="lazy" decoding="async">
-    <figcaption><span>Market structure / local compute / governed research</span><span>AI assists. Evidence decides.</span></figcaption>
+    <figcaption><span>Market structure / interactive research</span><span>AI assists. Evidence decides.</span></figcaption>
   </figure>
 </div></section>
 <aside class="site-contact" aria-label="Institutional engagement"><div class="site-contact-inner"><div><span class="site-contact-label">Institutional inquiries</span><span class="site-contact-title">Engage with BLAQUE BAUX</span></div><a class="site-contact-link" href="/engage/#inquiry"><span>Discuss an engagement</span><span>→</span></a></div></aside>
-<footer><div class="shell foot"><span>BLAQUE BAUX / LABS</span><span>A CARTER WARRENS COMPANY</span><span>ACTIVE RESEARCH ONLY / SOURCE REMAINS AUTHORITATIVE</span></div></footer>
+<footer><div class="shell foot"><span>BLAQUE BAUX / LABS</span><span>A CARTER WARRENS COMPANY</span><span>RESEARCH EXAMPLES / CHECK THE ORIGINAL STUDY</span></div></footer>
 <script>
+const studyLabels={"LIVE": "Core model", "LIVE PATH": "Strategy component", "LIVE DRIVER": "Portfolio model", "VALIDATION": "Under evaluation"};
 const repos=[
-{name:"BASE",status:"LIVE",desc:"The Blaque Baux engine & governed spine — a systematic risk-premium platform in Julia.",role:"Engine / governed spine",treatment:"Risk structure, portfolio state, execution invariants",url:"https://github.com/blaquebaux/base"},
-{name:"BRICS",status:"LIVE PATH",desc:"Gulf-pocket EM diversifier with a validated dollar-regime overlay.",role:"Regional diversifier / regime overlay",treatment:"Gulf basket + dollar-state comparison",url:"https://github.com/blaquebaux/brics"},
-{name:"BONDS",status:"LIVE PATH",desc:"Bond–equity regime overlay and governed regime-signal emitter.",role:"Cross-asset regime control",treatment:"Bond/equity state + drawdown overlay",url:"https://github.com/blaquebaux/bonds"},
-{name:"BROAD",status:"LIVE PATH",desc:"Managed QQQ trend and volatility-target keeper.",role:"Broad thematic exposure",treatment:"Trend + volatility target + regime input",url:"https://github.com/blaquebaux/broad"},
-{name:"BOOM",status:"LIVE PATH",desc:"Mega-cap momentum tilt with volatility targeting and per-name caps.",role:"Capped mega-cap momentum",treatment:"Momentum, cap, and volatility-control surface",url:"https://github.com/blaquebaux/boom"},
-{name:"BENCHMARK",status:"LIVE PATH",desc:"Market internals as a governed risk-regime gate and volatility-timing emitter.",role:"Market-regime control",treatment:"Internals composite + SPY regime gate",url:"https://github.com/blaquebaux/benchmark"},
-{name:"BULL",status:"LIVE DRIVER",desc:"Governed long-growth book with a validated rate-regime overlay.",role:"Long-growth / rate regime",treatment:"Growth basket + rising-rate risk control",url:"https://github.com/blaquebaux/bull"},
-{name:"BRIDGEWATER",status:"LIVE DRIVER",desc:"Static All-Seasons risk-parity book with its bonds-regime overlay held off.",role:"All-weather / risk parity",treatment:"Diversified allocation + regime comparison",url:"https://github.com/blaquebaux/bridgewater"},
-{name:"BLACKSTONE",status:"LIVE DRIVER",desc:"Listed private-equity factor book with the market-regime overlay on.",role:"Private-equity factor / regime gate",treatment:"PE beta + governed drawdown control",url:"https://github.com/blaquebaux/blackstone"},
-{name:"BROWN",status:"VALIDATION",desc:"Brown camp-rotation sleeve — the Brown / Blue pair.",role:"Style / sector rotation",treatment:"Regime map + Brown/Blue rotation",url:"https://github.com/blaquebaux/brown"},
-{name:"BRASH",status:"VALIDATION",desc:"Higher-volatility crypto trend sleeve.",role:"Governed aggression",treatment:"Growth-vs-ruin / leverage frontier",url:"https://github.com/blaquebaux/brash"},
-{name:"BOUNCE",status:"VALIDATION",desc:"Conditional diversifier sleeve with approximately zero beta.",role:"Cross-sectional reversal",treatment:"Chop gate + long/short reversal",url:"https://github.com/blaquebaux/bounce"},
-{name:"BOTTOM",status:"VALIDATION",desc:"Drawdown-bounce sleeve.",role:"Drawdown response",treatment:"Drawdown state + rebound response",url:"https://github.com/blaquebaux/bottom"},
-{name:"BORE",status:"VALIDATION",desc:"Beta-hedged cross-sectional momentum sleeve.",role:"Market-neutral momentum",treatment:"Cross-section + beta hedge",url:"https://github.com/blaquebaux/bore"},
-{name:"BLUNT",status:"VALIDATION",desc:"Short-horizon tactical sleeve — paper A/B leg.",role:"Tactical / A-B",treatment:"Paper A/B state comparison",url:"https://github.com/blaquebaux/blunt"},
-{name:"BLUE",status:"VALIDATION",desc:"Blue camp-rotation sleeve — the Brown / Blue pair.",role:"Growth / thematic rotation",treatment:"Regime map + Brown/Blue rotation",url:"https://github.com/blaquebaux/blue"},
-{name:"BLEED",status:"VALIDATION",desc:"Two-flavour crash-insurance / tail-hedge sleeve.",role:"Tail protection",treatment:"Payoff / crisis protection surface",url:"https://github.com/blaquebaux/bleed"},
-{name:"BITDOLLAR",status:"VALIDATION",desc:"Governed crypto trend sleeve focused on BTC / ETH.",role:"Crypto trend / vol target",treatment:"Trend-vs-buy-hold risk comparison",url:"https://github.com/blaquebaux/bitdollar"},
-{name:"BEYOND",status:"VALIDATION",desc:"Cross-section reversal-to-momentum sleeve.",role:"Horizon transition",treatment:"Reversal → momentum phase map",url:"https://github.com/blaquebaux/beyond"},
-{name:"APAC",status:"VALIDATION",desc:"Directional Asia-Pacific sleeve — qualified keeper.",role:"Regional directional sleeve",treatment:"Regional signal + risk map",url:"https://github.com/blaquebaux/apac"},
-{name:"BANKROLL",status:"VALIDATION",desc:"Selective, calm-gated options-income sleeve.",role:"Options income / conditional carry",treatment:"Buy-write hurdle + calm-regime gate",url:"https://github.com/blaquebaux/bankroll"},
-{name:"BOROUGH",status:"VALIDATION",desc:"Municipal and tax-exempt relative-value sleeve.",role:"Tax-aware fixed income",treatment:"Tax-equivalent carry + Treasury hurdle",url:"https://github.com/blaquebaux/borough"},
-{name:"BRIER",status:"VALIDATION",desc:"Prediction-market order flow with observable 0/1 ground truth.",role:"Prediction-market validation",treatment:"Order-flow impact + gate specificity",url:"https://github.com/blaquebaux/brier"},
-{name:"BINNACLE",status:"VALIDATION",desc:"Liability-duration matching for funded-ratio stability.",role:"LDI / duration immunization",treatment:"Asset-liability duration + surplus risk",url:"https://github.com/blaquebaux/binnacle"},
-{name:"BARBELL",status:"VALIDATION",desc:"Safe core plus a small convex-risk wing.",role:"Convexity / crisis resilience",treatment:"Cash core + levered equity + long volatility",url:"https://github.com/blaquebaux/barbell"}
+{name:"BASE",status:"LIVE",desc:"The core BLAQUE BAUX portfolio model combines diversification and trend following.",role:"Core portfolio model",treatment:"Risk structure, portfolio state, execution invariants",slug:"base"},
+{name:"BRICS",status:"LIVE PATH",desc:"A basket of Gulf markets that adjusts exposure as the US dollar changes.",role:"Regional diversifier / regime overlay",treatment:"Gulf basket + dollar-state comparison",slug:"brics"},
+{name:"BONDS",status:"LIVE PATH",desc:"A rule that adjusts risk as the relationship between bonds and stocks changes.",role:"Cross-asset regime control",treatment:"Bond/equity state + drawdown overlay",slug:"bonds"},
+{name:"BROAD",status:"LIVE PATH",desc:"QQQ exposure adjusted for price trends and volatility.",role:"Broad thematic exposure",treatment:"Trend + volatility target + regime input",slug:"broad"},
+{name:"BOOM",status:"LIVE PATH",desc:"Mega-cap momentum tilt with volatility targeting and per-name caps.",role:"Capped mega-cap momentum",treatment:"Momentum, cap, and volatility-control surface",slug:"boom"},
+{name:"BENCHMARK",status:"LIVE PATH",desc:"A rule that uses market conditions to adjust exposure as volatility changes.",role:"Market-regime control",treatment:"Internals composite + SPY regime gate",slug:"benchmark"},
+{name:"BULL",status:"LIVE DRIVER",desc:"A growth portfolio that adjusts exposure when interest rates change.",role:"Long-growth / rate regime",treatment:"Growth basket + rising-rate risk control",slug:"bull"},
+{name:"BRIDGEWATER",status:"LIVE DRIVER",desc:"Static All-Seasons risk-parity book with its bonds-regime overlay held off.",role:"All-weather / risk parity",treatment:"Diversified allocation + regime comparison",slug:"bridgewater"},
+{name:"BLACKSTONE",status:"LIVE DRIVER",desc:"Listed private-equity factor book with the market-regime overlay on.",role:"Private-equity factor / regime gate",treatment:"PE beta + governed drawdown control",slug:"blackstone"},
+{name:"BROWN",status:"VALIDATION",desc:"Brown camp-rotation sleeve — the Brown / Blue pair.",role:"Style / sector rotation",treatment:"Regime map + Brown/Blue rotation",slug:"brown"},
+{name:"BRASH",status:"VALIDATION",desc:"Higher-volatility crypto trend sleeve.",role:"Governed aggression",treatment:"Growth-vs-ruin / leverage frontier",slug:"brash"},
+{name:"BOUNCE",status:"VALIDATION",desc:"Conditional diversifier sleeve with approximately zero beta.",role:"Cross-sectional reversal",treatment:"Chop gate + long/short reversal",slug:"bounce"},
+{name:"BOTTOM",status:"VALIDATION",desc:"Drawdown-bounce sleeve.",role:"Drawdown response",treatment:"Drawdown state + rebound response",slug:"bottom"},
+{name:"BORE",status:"VALIDATION",desc:"Beta-hedged cross-sectional momentum sleeve.",role:"Market-neutral momentum",treatment:"Cross-section + beta hedge",slug:"bore"},
+{name:"BLUNT",status:"VALIDATION",desc:"Short-horizon tactical sleeve — paper A/B leg.",role:"Tactical / A-B",treatment:"Paper A/B state comparison",slug:"blunt"},
+{name:"BLUE",status:"VALIDATION",desc:"Blue camp-rotation sleeve — the Brown / Blue pair.",role:"Growth / thematic rotation",treatment:"Regime map + Brown/Blue rotation",slug:"blue"},
+{name:"BLEED",status:"VALIDATION",desc:"Two-flavour crash-insurance / tail-hedge sleeve.",role:"Tail protection",treatment:"Payoff / crisis protection surface",slug:"bleed"},
+{name:"BITDOLLAR",status:"VALIDATION",desc:"A trend strategy for Bitcoin and Ether with risk limits.",role:"Crypto trend / vol target",treatment:"Trend-vs-buy-hold risk comparison",slug:"bitdollar"},
+{name:"BEYOND",status:"VALIDATION",desc:"Cross-section reversal-to-momentum sleeve.",role:"Horizon transition",treatment:"When reversal gives way to momentum",slug:"beyond"},
+{name:"APAC",status:"VALIDATION",desc:"An Asia-Pacific strategy that may work under specific conditions.",role:"Regional directional sleeve",treatment:"Regional signal + risk map",slug:"apac"},
+{name:"BANKROLL",status:"VALIDATION",desc:"An options income strategy for calmer markets.",role:"Options income / conditional carry",treatment:"Buy-write hurdle + calm-regime gate",slug:"bankroll"},
+{name:"BOROUGH",status:"VALIDATION",desc:"Municipal and tax-exempt relative-value sleeve.",role:"Tax-aware fixed income",treatment:"Tax-equivalent carry + Treasury hurdle",slug:"borough"},
+{name:"BRIER",status:"VALIDATION",desc:"Prediction-market order flow with observable 0/1 ground truth.",role:"Prediction-market validation",treatment:"Order-flow impact + gate specificity",slug:"brier"},
+{name:"BINNACLE",status:"VALIDATION",desc:"Liability-duration matching for funded-ratio stability.",role:"LDI / duration immunization",treatment:"Asset-liability duration + surplus risk",slug:"binnacle"},
+{name:"BARBELL",status:"VALIDATION",desc:"Safe core plus a small convex-risk wing.",role:"Convexity / crisis resilience",treatment:"Cash core + levered equity + long volatility",slug:"barbell"}
 ];
 const cat=document.getElementById("catalog");
-if(cat){repos.forEach((r,i)=>{const d=document.createElement("div");const isLive=r.status.startsWith("LIVE");d.className="labrow"+(i===0?" active":"");d.innerHTML=`<span class="no">LAB / ${String(i+1).padStart(3,"0")}</span><span class="name">${r.name}</span><span class="desc">${r.desc}</span><span class="state ${isLive?"live":"validation"}">${isLive?'<i class="passdot"></i>':""}${r.status}</span>`;d.onclick=()=>selectRepo(r,d);cat.appendChild(d)});
-function selectRepo(r,row){const isLive=r.status.startsWith("LIVE");document.querySelectorAll(".labrow").forEach(x=>x.classList.remove("active"));row.classList.add("active");dName.textContent=r.name;dState.innerHTML=(isLive?'<i class="passdot"></i>':"")+r.status;dState.className="state "+(isLive?"live good":"validation");dDesc.textContent=r.desc;dRole.textContent=r.role;dTreatment.textContent=r.treatment;dSource.href=r.url}
+if(cat){repos.forEach((r,i)=>{const d=document.createElement("div");const isLive=r.status.startsWith("LIVE");d.className="labrow"+(i===0?" active":"");d.innerHTML=`<span class="no">LAB / ${String(i+1).padStart(3,"0")}</span><span class="name">${r.name}</span><span class="desc">${r.desc}</span><span class="state ${isLive?"live":"validation"}">${isLive?'<i class="passdot"></i>':""}${studyLabels[r.status]}</span>`;d.onclick=()=>selectRepo(r,d);cat.appendChild(d)});
+function selectRepo(r,row){const isLive=r.status.startsWith("LIVE");document.querySelectorAll(".labrow").forEach(x=>x.classList.remove("active"));row.classList.add("active");dName.textContent=r.name;dState.innerHTML=(isLive?'<i class="passdot"></i>':"")+studyLabels[r.status];dState.className="state "+(isLive?"live good":"validation");dDesc.textContent=r.desc;dRole.textContent=r.role;dTreatment.textContent=r.treatment;dSource.href="/corpus/#research-"+r.slug}
 selectRepo(repos[0],document.querySelector(".labrow"))}
 
 const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("on")}),{threshold:.1});document.querySelectorAll(".reveal").forEach(e=>obs.observe(e));
 
 
+document.querySelectorAll('.labpanel canvas').forEach(canvas=>{
+ const panel=canvas.closest('.labpanel'),title=panel.querySelector('h3').textContent;
+ const describe=()=>{canvas.setAttribute('role','img');canvas.setAttribute('aria-label',title+' · '+panel.querySelector('.vizlabel').textContent+' · '+[...panel.querySelectorAll('.control label')].map(l=>l.innerText.replaceAll('\n',' ')).join(' · '));};
+ panel.addEventListener('input',describe);window.addEventListener('load',describe);
+});
 /* semantic helpers */
 function setBarSemantic(el,kind){
   el.classList.remove("goodbar","badbar","neutralbar");
@@ -677,7 +715,7 @@ function sizeCanvas(c,x){let r=c.getBoundingClientRect(),d=Math.min(devicePixelR
 function drawBrash(){let [w,h]=sizeCanvas(bc,bx);bx.clearRect(0,0,w,h);bx.strokeStyle="#d7dadd";bx.lineWidth=1;for(let i=1;i<5;i++){bx.beginPath();bx.moveTo(40,i*h/5);bx.lineTo(w-30,i*h/5);bx.stroke()}
 let pts=[];for(let i=0;i<=120;i++){let L=.5+i/120*5.5;let growth=(edge*1.25*L)-(0.26*L*L);let ruin=Math.max(0,(L-1.3-edge*1.2));pts.push([L,growth,ruin])}
 function path(idx,alpha){bx.beginPath();pts.forEach((p,i)=>{let X=40+(p[0]-.5)/5.5*(w-70);let Y=h*.58-p[idx]*52;if(i)bx.lineTo(X,Y);else bx.moveTo(X,Y)});bx.strokeStyle=idx===1?`rgba(53,227,138,${alpha})`:`rgba(255,93,108,${alpha*.82})`;bx.lineWidth=1.2;bx.stroke()}
-path(1,.78);bx.setLineDash([4,5]);path(2,.36);bx.setLineDash([]);let X=40+(lev-.5)/5.5*(w-70),mobile=w<=500,top=mobile?108:50,bottom=mobile?h-112:h-45;bx.strokeStyle="rgba(17,19,21,.86)";bx.beginPath();bx.moveTo(X,top);bx.lineTo(X,bottom);bx.stroke();bx.fillStyle="#555c63";bx.font="10px IBM Plex Mono";bx.fillText(`${lev.toFixed(1)}×`,X+7,top+14)}
+path(1,.78);bx.setLineDash([4,5]);path(2,.36);bx.setLineDash([]);let X=40+(lev-.5)/5.5*(w-70),mobile=w<=500,top=mobile?108:50,bottom=mobile?h-112:h-45;bx.strokeStyle="rgba(17,19,21,.86)";bx.beginPath();bx.moveTo(X,top);bx.lineTo(X,bottom);bx.stroke();bx.fillStyle="#555c63";bx.font="10px IBM Plex Mono";bx.fillText(`${lev.toFixed(1)}×`,Math.min(w-42,X+7),top+14)}
 function setBrash(){lev=+brLev.value/100;edge=+brEdge.value/100;brLevV.textContent=lev.toFixed(1)+"×";brEdgeV.textContent=edge.toFixed(2);drawBrash()}brLev.oninput=brEdge.oninput=setBrash;setBrash();
 
 /* BOUNCE conceptual regime */
@@ -689,13 +727,32 @@ function setBounce(){er=+boER.value/100;hor=+boH.value;boERV.textContent=er.toFi
 function setBB(){let v=+bb.value;bbV.textContent=v<0?"Growth":v>0?"Inflation / value":"Neutral";bbRegime.textContent="Regime: "+bbV.textContent.toLowerCase();holdBar.style.height=(42+Math.abs(v)*.08)+"%";spreadBar.style.height=(48+Math.abs(v)*.12)+"%";rotateBar.style.height=(64+Math.abs(v)*.16)+"%";setBarSemantic(holdBar,"neutral");setBarSemantic(spreadBar,"neutral");setBarSemantic(rotateBar,"good")}bb.oninput=setBB;setBB();
 
 /* BITDOLLAR actual reported metrics */
-function setBD(){let sharpe=+bdView.value===1;bdViewV.textContent=sharpe?"Sharpe":"Max drawdown";bdMetric.textContent=bdViewV.textContent;if(sharpe){bhBar.style.height="34%";govBar.style.height="84%";bhLbl.innerHTML="Buy & hold<br>0.29";govLbl.innerHTML="Governed trend<br>0.72";setBarSemantic(bhBar,"neutral");setBarSemantic(govBar,"good")}else{bhBar.style.height="92%";govBar.style.height="18%";bhLbl.innerHTML="Buy & hold<br>−76%";govLbl.innerHTML="Governed trend<br>−12%";setBarSemantic(bhBar,"bad");setBarSemantic(govBar,"good")}}bdView.oninput=setBD;setBD();
+function setBD(){let sharpe=+bdView.value===1;bdViewV.textContent=sharpe?"Sharpe":"Max drawdown";bdMetric.textContent=bdViewV.textContent;if(sharpe){bhBar.style.height="34%";govBar.style.height="84%";bhLbl.innerHTML="Buy & hold<br>0.29";govLbl.innerHTML="Trend rule<br>0.72";setBarSemantic(bhBar,"neutral");setBarSemantic(govBar,"good")}else{bhBar.style.height="92%";govBar.style.height="18%";bhLbl.innerHTML="Buy & hold<br>−76%";govLbl.innerHTML="Trend rule<br>−12%";setBarSemantic(bhBar,"bad");setBarSemantic(govBar,"good")}}bdView.oninput=setBD;setBD();
 
 /* BASE */
 function scenarioPct(v){return(v>0?"+":"")+v.toFixed(1)+"%"}
 function setScenarioBar(bar,out,value){const width=Math.min(Math.abs(value)/40*50,50);bar.classList.toggle("negative",value<0);bar.style.width=width+"%";bar.style.left=value>=0?"50%":"auto";bar.style.right=value<0?"50%":"auto";out.textContent=scenarioPct(value);setReadoutSemantic(out,value>0?"good":value<0?"bad":"neutral")}
 function setBase(){let w=+baseW.value/100,br=+brake.value/100,baseMove=+baseShock.value,trendMove=+trendShock.value;baseWv.textContent=Math.round(w*100)+"%";baseShockV.textContent=scenarioPct(baseMove);trendShockV.textContent=scenarioPct(trendMove);brakeV.textContent=Math.round(br*100)+"%";let basePart=w*baseMove,trendPart=(1-w)*trendMove,blend=basePart+trendPart,after=blend*(1-br);setScenarioBar(baseContributionBar,baseContributionV,basePart);setScenarioBar(trendContributionBar,trendContributionV,trendPart);setScenarioBar(blendScenarioBar,blendScenarioV,blend);setScenarioBar(brakedScenarioBar,brakedScenarioV,after);scenarioSummaryV.textContent=scenarioPct(after);scenarioSummaryL.textContent=br?Math.round(br*100)+"% gross-exposure brake":"No brake applied";setReadoutSemantic(scenarioSummaryV,after>0?"good":after<0?"bad":"neutral")}
-[baseW,baseShock,trendShock,brake].forEach(el=>el.oninput=setBase);baseReset.onclick=()=>{baseW.value=55;baseShock.value=-18;trendShock.value=8;brake.value=0;setBase()};setBase();
+const baseControls = [baseW,baseShock,trendShock,brake];
+const scenarioAnnouncement = document.getElementById('scenarioAnnouncement');
+let announcementTimer;
+function updateScenario(reset = false){
+  setBase();
+  for(const input of baseControls)input.setAttribute('aria-valuetext',input.value+'%');
+  // Announce only the settled scenario, after the slider's own value.
+  clearTimeout(announcementTimer);
+  announcementTimer = setTimeout(()=>{
+    const intro = reset ? 'Scenario reset. ' : '';
+    scenarioAnnouncement.textContent = intro+'Hypothetical portfolio return '+scenarioSummaryV.textContent+'.';
+  },350);
+}
+baseControls.forEach(input=>input.oninput=()=>updateScenario());
+baseReset.onclick=()=>{
+  baseControls.forEach(input=>input.value=input.defaultValue);
+  updateScenario(true);
+};
+setBase();
+for(const input of baseControls)input.setAttribute('aria-valuetext',input.value+'%');
 
 /* BROWN */
 function setBrown(){let v=+brownR.value;if(v<0){brownRv.textContent="Growth";brownSpread.textContent="−35%";brownReg.textContent="Growth regime / 2020–21 analogue";setReadoutSemantic(brownSpread,"bad")}else{brownRv.textContent="Inflation / value";brownSpread.textContent="+40%";brownReg.textContent="Inflation regime / 2022 analogue";setReadoutSemantic(brownSpread,"good")}}brownR.oninput=setBrown;setBrown();
@@ -727,17 +784,17 @@ function setBrics(){let on=+bricsR.value===1;bricsRv.textContent=on?"Overlay on"
 function setBonds(){let on=+bondsO.value===1;bondsOv.textContent=on?"On":"Off";bondsRaw.style.height="82%";bondsGate.style.height=on?"48%":"82%";bondsGateL.innerHTML=on?"Overlay<br>41% lower":"Overlay off<br>raw risk";setBarSemantic(bondsRaw,"bad");setBarSemantic(bondsGate,on?"good":"bad")}bondsO.oninput=setBonds;setBonds();
 function setBroad(){let t=+broadT.value;broadTv.textContent=t+"%";broadTrend.style.height=(42+t*1.8)+"%";broadVol.style.height=(88-t*2)+"%";broadRegime.style.height="28%";setBarSemantic(broadTrend,"neutral");setBarSemantic(broadVol,"good");setBarSemantic(broadRegime,"neutral")}broadT.oninput=setBroad;setBroad();
 function setBoom(){let c=+boomC.value;boomCv.textContent=c+"%";boomRaw.style.height="88%";boomCapped.style.height=(30+c*1.6)+"%";boomCappedL.innerHTML=`Capped<br>${c}% / name`;setBarSemantic(boomRaw,"bad");setBarSemantic(boomCapped,"good")}boomC.oninput=setBoom;setBoom();
-function setBenchmark(){let on=+benchG.value===1;benchGv.textContent=on?"On":"Off";benchRaw.style.height="58%";benchGate.style.height=on?"82%":"58%";benchGateL.innerHTML=on?"Gated<br>+1.11":"Ungated<br>+0.87";setBarSemantic(benchRaw,"neutral");setBarSemantic(benchGate,on?"good":"neutral")}benchG.oninput=setBenchmark;setBenchmark();
+function setBenchmark(){let on=+benchG.value===1;benchGv.textContent=on?"On":"Off";benchRaw.style.height="58%";benchGate.style.height=on?"82%":"58%";benchGateL.innerHTML=on?"Rule on<br>+1.11":"Rule off<br>+0.87";setBarSemantic(benchRaw,"neutral");setBarSemantic(benchGate,on?"good":"neutral")}benchG.oninput=setBenchmark;setBenchmark();
 
 /* NEW LIVE DRIVERS */
 function setBull(){let on=+bullO.value===1;bullOv.textContent=on?"On":"Off";bullSharpe.style.height=on?"82%":"74%";bullDD.style.height=on?"52%":"68%";bullKeep.style.height=on?"90%":"100%";bullSharpeL.innerHTML=`Sharpe<br>${on?"+1.04":"+0.96"}`;bullDDL.innerHTML=`Max DD<br>${on?"−30%":"−35%"}`;bullKeepL.innerHTML=`Return kept<br>${on?"90%":"100%"}`;setBarSemantic(bullSharpe,on?"good":"neutral");setBarSemantic(bullDD,on?"good":"bad");setBarSemantic(bullKeep,"good")}bullO.oninput=setBull;setBull();
-function setBridgewater(){let on=+bridgeO.value===1;bridgeOv.textContent=on?"On / exploratory":"Off / governed default";bridgeDiversify.style.height="86%";bridgeCorr.style.height="92%";bridgeOverlay.style.height=on?"66%":"22%";bridgeOverlayL.innerHTML=on?"Overlay<br>exploratory":"Overlay<br>off";setBarSemantic(bridgeDiversify,"good");setBarSemantic(bridgeCorr,"neutral");setBarSemantic(bridgeOverlay,on?"bad":"neutral")}bridgeO.oninput=setBridgewater;setBridgewater();
+function setBridgewater(){let on=+bridgeO.value===1;bridgeOv.textContent=on?"On / exploratory":"Off / study setting";bridgeDiversify.style.height="86%";bridgeCorr.style.height="92%";bridgeOverlay.style.height=on?"66%":"22%";bridgeOverlayL.innerHTML=on?"Overlay<br>exploratory":"Overlay<br>off";setBarSemantic(bridgeDiversify,"good");setBarSemantic(bridgeCorr,"neutral");setBarSemantic(bridgeOverlay,on?"bad":"neutral")}bridgeO.oninput=setBridgewater;setBridgewater();
 function setBlackstone(){let on=+blackO.value===1;blackOv.textContent=on?"On":"Off";blackSharpe.style.height=on?"80%":"63%";blackDD.style.height=on?"54%":"88%";blackSharpeL.innerHTML=`Sharpe<br>${on?"+0.95":"+0.76"}`;blackDDL.innerHTML=`Max DD<br>${on?"−31%":"−45%"}`;setBarSemantic(blackSharpe,on?"good":"neutral");setBarSemantic(blackDD,on?"good":"bad")}blackO.oninput=setBlackstone;setBlackstone();
 
 /* COMPLETING VALIDATION LABS */
 function setBankroll(){let dd=+bankrollView.value===1;bankrollViewV.textContent=dd?"Max drawdown":"Sharpe";if(dd){bankrollSpy.style.height="86%";bankrollDivo.style.height="50%";bankrollNaive.style.height="72%";bankrollSpyL.innerHTML="SPY<br>−24%";bankrollDivoL.innerHTML="DIVO<br>−14%";bankrollNaiveL.innerHTML="Naive write<br>−19 to −25%";setBarSemantic(bankrollSpy,"bad");setBarSemantic(bankrollDivo,"good");setBarSemantic(bankrollNaive,"bad")}else{bankrollSpy.style.height="76%";bankrollDivo.style.height="88%";bankrollNaive.style.height="62%";bankrollSpyL.innerHTML="SPY<br>+1.06";bankrollDivoL.innerHTML="DIVO<br>+1.18";bankrollNaiveL.innerHTML="Naive write<br>0.7–1.0";setBarSemantic(bankrollSpy,"neutral");setBarSemantic(bankrollDivo,"good");setBarSemantic(bankrollNaive,"bad")}}bankrollView.oninput=setBankroll;setBankroll();
 function setBorough(){let rate=+boroughTax.value/100,tey=2.1/(1-rate);boroughTaxV.textContent=Math.round(rate*100)+"%";boroughTaxL.textContent=Math.round(rate*100)+"% marginal rate";boroughTEY.textContent="+"+tey.toFixed(1)+"%";setReadoutSemantic(boroughTEY,rate>0?"good":"neutral")}boroughTax.oninput=setBorough;setBorough();
-function setBrier(){let i=+brierRegime.value,names=["High impact","Low impact","Pure noise"],r2=[97.9,65.2,0],p=["≈0.000","≈0.000","≈0.68"],score=[.228,.238,.268];brierRegimeV.textContent=names[i];brierR2.style.height=(18+r2[i]*.72)+"%";brierGate.style.height=i===2?"18%":"86%";brierScore.style.height=i===2?"34%":"70%";brierR2L.innerHTML=`OFI → move<br>R² ${r2[i].toFixed(1)}%`;brierGateL.innerHTML=`Gate p<br>${p[i]}`;brierScoreL.innerHTML=`Brier<br>${score[i].toFixed(3)}`;brierState.textContent=i===2?"[ CORRECTLY SILENT ON NOISE ]":"[ GATE POWER CONFIRMED ]";setBarSemantic(brierR2,i===2?"bad":"good");setBarSemantic(brierGate,i===2?"neutral":"good");setBarSemantic(brierScore,i===2?"bad":"good")}brierRegime.oninput=setBrier;setBrier();
+function setBrier(){let i=+brierRegime.value,names=["High impact","Low impact","Pure noise"],r2=[97.9,65.2,0],p=["≈0.000","≈0.000","≈0.68"],score=[.228,.238,.268];brierRegimeV.textContent=names[i];brierR2.style.height=(18+r2[i]*.72)+"%";brierGate.style.height=i===2?"18%":"86%";brierScore.style.height=i===2?"34%":"70%";brierR2L.innerHTML=`OFI → move<br>R² ${r2[i].toFixed(1)}%`;brierGateL.innerHTML=`Test p<br>${p[i]}`;brierScoreL.innerHTML=`Brier<br>${score[i].toFixed(3)}`;brierState.textContent=i===2?"[ NO CLEAR DIFFERENCE ]":"[ DIFFERENCE DETECTED ]";setBarSemantic(brierR2,i===2?"bad":"good");setBarSemantic(brierGate,i===2?"neutral":"good");setBarSemantic(brierScore,i===2?"bad":"good")}brierRegime.oninput=setBrier;setBrier();
 function setBinnacle(){let i=+binnacleBook.value,books=[{n:"Duration matched",m:"TLT / TLT reference",v:0,r:0,d:0},{n:"Under-hedged",m:"IEF / long liability",v:9.2,r:1.1,d:21},{n:"Growth hybrid",m:"40 SPY / 60 TLT",v:9.8,r:6.2,d:21},{n:"Equity",m:"SPY / long liability",v:24.5,r:15.4,d:48}],b=books[i];binnacleBookV.textContent=b.n;binnacleMode.textContent=b.m;binnacleVol.style.height=(18+b.v*2.7)+"%";binnacleRet.style.height=(18+Math.max(0,b.r)*4.2)+"%";binnacleDD.style.height=(18+b.d*1.55)+"%";binnacleVolL.innerHTML=`Surplus vol<br>${b.v.toFixed(1)}%`;binnacleRetL.innerHTML=`Surplus ret<br>${b.r>=0?"+":""}${b.r.toFixed(1)}%`;binnacleDDL.innerHTML=`FR maxDD<br>−${b.d}%`;setBarSemantic(binnacleVol,i===0?"good":i===3?"bad":"neutral");setBarSemantic(binnacleRet,b.r>0?"good":"neutral");setBarSemantic(binnacleDD,i===0?"good":i===3?"bad":"neutral")}binnacleBook.oninput=setBinnacle;setBinnacle();
 function setBarbell(){let i=+barbellBook.value,books=[{n:"60 / 40 middle",m:"60 SPY / 40 IEF",s:.93,d:21,c:9.7},{n:"Two-wing barbell",m:"85 BIL / 7.5 UPRO / 7.5 VIXM",s:1.58,d:4,c:4.2},{n:"Growth overlay",m:"90 SPY / 10 VIXM",s:.98,d:25,c:13.1}],b=books[i];barbellBookV.textContent=b.n;barbellMode.textContent=b.m;barbellSharpe.style.height=(24+b.s*42)+"%";barbellDD.style.height=(18+b.d*2.4)+"%";barbellCagr.style.height=(20+b.c*5)+"%";barbellSharpeL.innerHTML=`Sharpe<br>+${b.s.toFixed(2)}`;barbellDDL.innerHTML=`Max DD<br>−${b.d}%`;barbellCagrL.innerHTML=`CAGR<br>+${b.c.toFixed(1)}%`;setBarSemantic(barbellSharpe,i===1?"good":"neutral");setBarSemantic(barbellDD,i===1?"good":"bad");setBarSemantic(barbellCagr,i===2?"good":"neutral")}barbellBook.oninput=setBarbell;setBarbell();
 

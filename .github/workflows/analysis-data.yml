@@ -3,6 +3,7 @@ name: Update Analysis data
 on:
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - ".github/workflows/analysis-data.yml"
       - "analysis/build_data.py"
@@ -11,10 +12,11 @@ on:
     - cron: "25 9 * * 2-6"   # Tue-Sat 09:25 UTC: refreshes with each prior US close (data is T-1 on the basic SIP plan)
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -27,15 +29,12 @@ jobs:
         env:
           ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
           ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
-      - name: Commit refreshed data
-        run: |
-          git config user.name "blaquebaux-data-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add analysis/data.json
-          if git diff --cached --quiet; then
-            echo "no change"
-          else
-            git commit -m "analysis: refresh data.json"
-            git pull --rebase origin "$GITHUB_REF_NAME"
-            git push origin "HEAD:$GITHUB_REF_NAME"
-          fi
+      - name: Check and stage analysis-data
+        run: python3 scripts/review_refresh.py stage analysis-data "$RUNNER_TEMP/analysis-data"
+      - name: Save analysis-data for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: refresh-analysis-data
+          path: ${{ runner.temp }}/analysis-data
+          if-no-files-found: error
+          retention-days: 7

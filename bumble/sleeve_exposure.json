@@ -2,9 +2,11 @@
  "apac": {
   "asset_class": "em_intl",
   "curated": true,
-  "desc": "Directional Asia-Pacific sleeve (qualified keeper). [Validation]",
+  "desc": "Relative strength across Asia-Pacific markets",
   "role": "long-beta",
+  "routing_priority": 2,
   "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "momentum/trend"
   ]
@@ -12,9 +14,11 @@
  "backfill": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Inversion H: do extreme overnight gaps mean-revert intraday? Null \u2014 gap-ups CONTINUE (+0.08% O->C), fading loses net; any snap-back is intraday-only (mirror of ",
+  "desc": "Overnight-gap intraday mean-reversion",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "unclassified"
   ]
@@ -22,9 +26,11 @@
  "backlash": {
   "asset_class": "vol_options",
   "curated": false,
-  "desc": "Max-pain pin vs gamma-snap (options-expiry inversion, N) \u2014 STUB, blocked on an options open-interest + intraday feed.",
+  "desc": "Max-pain pin vs gamma-snap (options-expiry)",
   "role": "long-beta",
-  "status": "stub",
+  "routing_priority": 0,
+  "status": "concept",
+  "status_label": "Proposed idea",
   "styles": [
    "unclassified"
   ]
@@ -32,9 +38,11 @@
  "backsliders": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Falling-knife shorts \u2014 the long bounce is the edge. [Null]",
+  "desc": "Falling-knife shorts / long bounce survives",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "mean-reversion/RV"
   ]
@@ -42,9 +50,11 @@
  "backstop": {
   "asset_class": "rates",
   "curated": true,
-  "desc": "The liability-driven book capstone (pension/insurer). KEEPER on the funded-ratio mandate: +5.9%/yr surplus over the liability at funded-ratio drawdown -22% vs a",
+  "desc": "Liability-driven book / pension-insurer funded ratio",
   "role": "capstone/allocator",
-  "status": "keeper",
+  "routing_priority": 2,
+  "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "tail/hedge",
    "macro/regime"
@@ -53,9 +63,11 @@
  "backwards": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Risk-managed (vol-scaled) momentum, a reverse test. Partial: vol-scaling's skew repair IS momentum-specific as claimed, but immaterial in-sample (2009 crash pre",
+  "desc": "Risk-managed (vol-scaled) momentum, reversed test",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "momentum/trend"
   ]
@@ -63,9 +75,11 @@
  "balanced": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "The value factor & margin of safety \u2014 still crucial? Value LAGGED growth risk-adjusted (a different beta, not alpha), crashed HARDER (pure value -51% vs -37% \u2014 ",
+  "desc": "Value factor / rate sensitivity / margin-of-safety test",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "value",
    "macro/regime"
@@ -74,9 +88,11 @@
  "ballast": {
   "asset_class": "fx",
   "curated": false,
-  "desc": "Dollar-neutral construction vs post-hoc regress-out-beta (simplified AlphaZeroBeta proxy, no RL). Conditional keeper: building beta-neutrality in beats hedging ",
+  "desc": "Building market neutrality into a portfolio",
   "role": "market-neutral",
-  "status": "keeper",
+  "routing_priority": 2,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "unclassified"
   ]
@@ -84,9 +100,11 @@
  "balsamic": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Dark and rich in holdings \u2014 a breakthrough CORE + an uncorrelated managed-futures TREND satellite (70/30 risk). The one outside sleeve that lifts the mega-capst",
+  "desc": "Core + managed-futures trend satellite (Sharpe +1.26)",
   "role": "capstone/allocator",
-  "status": "research",
+  "routing_priority": 0,
+  "status": "governed",
+  "status_label": "Portfolio rules defined",
   "styles": [
    "macro/regime"
   ]
@@ -94,9 +112,11 @@
  "bands": {
   "asset_class": "rates",
   "curated": true,
-  "desc": "Fixed-income relative value & securitized (curve shape, breakeven/TIPS, agency MBS) \u2014 honest null: ETF-level curve alpha is a regime-bound short-duration bet, n",
+  "desc": "Fixed-income relative value and securitized",
   "role": "market-neutral",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "mean-reversion/RV",
    "carry/income"
@@ -105,9 +125,11 @@
  "bandwagon": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Inversion M: once smart money is crowded via public trackers, does the edge vanish? Null/supported \u2014 NANC/KRUZ track-or-lag SPY (alpha -0.5% / -4.1%); crowded s",
+  "desc": "Crowded smart-money tracker inversion",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "positioning/alt-data"
   ]
@@ -115,9 +137,11 @@
  "bankroll": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Systematic options income. Naive buy-write (XYLD/QYLD) is a drag (caps upside, negative M2), but selective/active (DIVO +2.0% M2, -14% DD, beats SPY) and calm-r",
+  "desc": "Systematic options income / selective buy-write",
   "role": "carry/income",
+  "routing_priority": 2,
   "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "short-vol/premium",
    "carry/income"
@@ -126,9 +150,11 @@
  "banyan": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "The endowment model (Yale/Swensen) replicated in liquid form. NULL: dominated by a boring 60/40 (replica Sharpe +0.57/-35% DD vs 60/40 +0.93/-21%); it's global ",
+  "desc": "Endowment model / Yale, in liquid form",
   "role": "capstone/allocator",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "macro/regime"
   ]
@@ -136,9 +162,11 @@
  "barbell": {
   "asset_class": "vol_options",
   "curated": false,
-  "desc": "Taleb's barbell \u2014 safe core + convex sliver vs the mediocre middle. CONDITIONAL KEEPER: the two-wing barbell (85 cash/7.5 UPRO/7.5 VIXM) dominates a 60/40 on Sh",
+  "desc": "Taleb convexity / safe core + convex sliver",
   "role": "long-beta",
-  "status": "keeper",
+  "routing_priority": 2,
+  "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "unclassified"
   ]
@@ -146,9 +174,11 @@
  "barbican": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Tax-loss / turn-of-the-year (January effect) reversal. Null: the small-cap January premium has decayed/reversed and the large-cap loser-bounce is noise net of c",
+  "desc": "Tax-loss / January-effect reversal",
   "role": "carry/income",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "mean-reversion/RV",
    "short-vol/premium"
@@ -157,9 +187,11 @@
  "bargain": {
   "asset_class": "credit",
   "curated": false,
-  "desc": "Closed-end-fund discount RV. Conditional, data-gated: the discount-reversion edge shows up on a price proxy (Sharpe +0.87) but needs a NAV feed to be real; PCEF",
+  "desc": "Closed-end-fund discount relative value",
   "role": "long-beta",
-  "status": "conditional",
+  "routing_priority": 0,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "value",
    "mean-reversion/RV"
@@ -168,9 +200,11 @@
  "barrage": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Opening-auction order-flow imbalance \u2014 STUB, blocked on an exchange opening-imbalance feed.",
+  "desc": "Opening-auction order-flow imbalance",
   "role": "long-beta",
-  "status": "stub",
+  "routing_priority": 0,
+  "status": "concept",
+  "status_label": "Proposed idea",
   "styles": [
    "unclassified"
   ]
@@ -178,9 +212,11 @@
  "barrel": {
   "asset_class": "commodity",
   "curated": true,
-  "desc": "Commodity curve roll-carry. Conditional/null-ish: the contango bleed is the headline (UNG -22%/yr, avoid front-month ETFs); a clean roll-carry harvest needs fut",
+  "desc": "Commodity curve roll-carry",
   "role": "carry/income",
-  "status": "conditional",
+  "routing_priority": 0,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "carry/income"
   ]
@@ -188,9 +224,11 @@
  "basel": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "US banks are ~one regulated factor (economy + short duration) \u2014 no price-alpha to pick; a coherent macro/known-beta sleeve, not a keeper. The anti-Bio. [Null]",
+  "desc": "US banks / regulated macro factor / no selection alpha",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "macro/regime"
   ]
@@ -198,9 +236,11 @@
  "basic": {
   "asset_class": "credit",
   "curated": true,
-  "desc": "Convertible arbitrage & capital-structure relative value \u2014 honest null: the ETF-packaged version is equity beta plus a liquidity crash risk, not a premium.",
+  "desc": "Convertible arb and capital-structure RV",
   "role": "market-neutral",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "mean-reversion/RV"
   ]
@@ -208,9 +248,11 @@
  "basket": {
   "asset_class": "credit",
   "curated": false,
-  "desc": "Exchange (swap) funds, examined \u2014 all Reg D private, now democratized to accredited/$100k via Cache. No alpha (index minus fee); the product is the capital-gain",
+  "desc": "Exchange funds / tax-deferral and estate vehicle",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "macro/regime"
   ]
@@ -218,9 +260,11 @@
  "bastion": {
   "asset_class": "vol_options",
   "curated": true,
-  "desc": "The insurance capstone -- a standalone NULL (bear) rehabilitated as a portfolio keeper. bear loses alone (-0.34 Sharpe) but at -0.82 corr it lifts the whole boo",
+  "desc": "Using a small hedge to limit portfolio losses",
   "role": "capstone/allocator",
-  "status": "keeper",
+  "routing_priority": 2,
+  "status": "governed",
+  "status_label": "Portfolio rules defined",
   "styles": [
    "tail/hedge"
   ]
@@ -228,9 +272,11 @@
  "baton": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Macro-driven factor rotation. Null: macro factor-timing ties (doesn't beat) a static multi-factor blend net of turnover, fails its one job in 2022, and is teste",
+  "desc": "Macro-driven factor rotation",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "macro/regime"
   ]
@@ -238,9 +284,11 @@
  "battered": {
   "asset_class": "credit",
   "curated": true,
-  "desc": "Distressed assets that survive to pay out \u2014 fallen angels (ANGL), high-yield, the MF Global playbook (right thesis, killed by leverage). A conditional-keeper ca",
+  "desc": "Distressed survivors / fallen angels / left-tail cost",
   "role": "carry/income",
-  "status": "null",
+  "routing_priority": 0,
+  "status": "concept",
+  "status_label": "Proposed idea",
   "styles": [
    "carry/income"
   ]
@@ -248,9 +296,11 @@
  "bazaar": {
   "asset_class": "credit",
   "curated": true,
-  "desc": "EM debt & FX carry. Conditional: a real carry stream (EMB cleanest) but substantially a short-dollar bet (beta to USD -0.62) with a crash-correlated tail; overl",
+  "desc": "Emerging-market debt and FX carry",
   "role": "carry/income",
-  "status": "conditional",
+  "routing_priority": 0,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "carry/income"
   ]
@@ -258,9 +308,11 @@
  "beacon": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Kalman dynamic-beta pairs vs static OLS. Honest null: dynamic hedging tightens the gross spread but its churn makes it net-worse; neither selection nor the filt",
+  "desc": "Kalman dynamic-beta pairs vs static OLS",
   "role": "market-neutral",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "mean-reversion/RV"
   ]
@@ -268,9 +320,11 @@
  "beaming": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Fleury OPPW TQQQ strategy (static vs adaptive). Null: the headline Sharpe is a daily-bar fill artifact; the executable version is 3x-NDX leverage beta that lose",
+  "desc": "OPPW leveraged-ETF timing (static vs adaptive)",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "unclassified"
   ]
@@ -278,9 +332,11 @@
  "bear": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "The honest bear \u2014 a regime-gated short (the only non-suicidal kind, since perma-short bleeds the risk premium). Tested full-cycle: it halves the bleed but still",
+  "desc": "Shorting the market when stress rises",
   "role": "hedge/short",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "tail/hedge"
   ]
@@ -288,9 +344,11 @@
  "bedrock": {
   "asset_class": "credit",
   "curated": true,
-  "desc": "Spread-over-liabilities carry \u2014 the insurer's net carry. CONDITIONAL/credit-risk premium: the duration-neutral credit spread (LQD-IEF) is real but thin (+1.8%/y",
+  "desc": "Spread-over-liabilities carry / the insurer's net carry",
   "role": "carry/income",
-  "status": "conditional",
+  "routing_priority": 0,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "carry/income"
   ]
@@ -298,9 +356,11 @@
  "believer": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "The faith benchmark capstone: buy-and-hold the keepers, never rebalance. Earns +0.92 Sharpe but drifts into growth/PE concentration (-25% DD); disciplined risk ",
+  "desc": "Faith benchmark / buy-and-hold the selected strategies",
   "role": "capstone/allocator",
-  "status": "validation",
+  "routing_priority": 2,
+  "status": "governed",
+  "status_label": "Portfolio rules defined",
   "styles": [
    "macro/regime"
   ]
@@ -308,9 +368,11 @@
  "belligerent": {
   "asset_class": "commodity",
   "curated": false,
-  "desc": "The aggressive/HF book capstone \u2014 bulkhead's opposite number. Vol-targeted leverage on the return-seeking keepers (QQQ/MTUM/GLD/EMB). KEEPER: beats SPY on CAGR ",
+  "desc": "Aggressive / hedge-fund book + vol-targeted leverage",
   "role": "capstone/allocator",
-  "status": "keeper",
+  "routing_priority": 2,
+  "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "macro/regime"
   ]
@@ -318,9 +380,11 @@
  "bellwether": {
   "asset_class": "credit",
   "curated": false,
-  "desc": "Cross-asset lead-lag canary signal (copper/gold, AUD/JPY, HY credit -> equities). Null: the canaries are COINCIDENT (same-day corr +0.55) not predictive (next-d",
+  "desc": "Cross-asset lead-lag canary signal",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "macro/regime"
   ]
@@ -328,9 +392,11 @@
  "belt-tighteners": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "The inflation domino \u2014 belt-tightening cascades across sectors (XLY to XLP to XLB to XLU to XLRE to XLE), then globally when the US and China sneeze together. A",
+  "desc": "Inflation domino / sector and global correlation tightening",
   "role": "long-beta",
-  "status": "null",
+  "routing_priority": 0,
+  "status": "concept",
+  "status_label": "Proposed idea",
   "styles": [
    "macro/regime"
   ]
@@ -338,9 +404,11 @@
  "beltway": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Democratic-era darlings (Biden/Obama/Clinton) \u2014 the thesis runs backwards: party-aligned baskets lose under their own party (clean energy \u221221%/yr under Biden), ",
+  "desc": "Party-aligned baskets / macro dominates narrative",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "macro/regime"
   ]
@@ -348,9 +416,11 @@
  "bemused": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "The know-nothing benchmark: random allocation over the keepers -- the null hypothesis for the allocation layer. Dual verdict: allocation skill is real (breakthr",
+  "desc": "Random-allocation null / the edge is the selected strategies",
   "role": "capstone/allocator",
-  "status": "null",
+  "routing_priority": 0,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "macro/regime"
   ]
@@ -358,9 +428,11 @@
  "benchmark": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Market internals as a risk-regime read \u2014 internals coincide (don't lead), but the composite gates SPY net of cost (Sharpe +0.87\u2192+1.11). Regime emitter built: pu",
+  "desc": "Market indicators for adjusting exposure as volatility changes",
   "role": "long-beta",
-  "status": "live",
+  "routing_priority": 2,
+  "status": "live path",
+  "status_label": "Strategy component",
   "styles": [
    "macro/regime"
   ]
@@ -368,9 +440,11 @@
  "benefactors": {
   "asset_class": "credit",
   "curated": false,
-  "desc": "Foreign creditors of the US \u2014 does holding Treasuries help a country's market? FRED data (Japan/China). Honest null: Treasury buying is weakly, coincidentally l",
+  "desc": "Foreign Treasury creditors / causality runs backward",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "unclassified"
   ]
@@ -378,9 +452,11 @@
  "bequest": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Systematic dividend capture (friction-adjusted) \u2014 STUB, blocked on ex-dividend dates/amounts.",
+  "desc": "Systematic dividend capture, friction-adjusted",
   "role": "carry/income",
-  "status": "stub",
+  "routing_priority": 0,
+  "status": "concept",
+  "status_label": "Proposed idea",
   "styles": [
    "carry/income"
   ]
@@ -388,9 +464,11 @@
  "bespoke": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Residual (idiosyncratic) momentum vs raw price momentum. Null-ish this window: residualizing gives ~the same Sharpe on large caps 2016-26; the documented edge n",
+  "desc": "Residual vs raw price momentum",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "momentum/trend"
   ]
@@ -398,9 +476,11 @@
  "bets": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "The gambling complex as a sector \u2014 sports betting, casinos, prediction markets (Kalshi/Polymarket private). A durable 'house always wins' premium, or levered co",
+  "desc": "Gambling complex / house premium or consumer beta",
   "role": "long-beta",
-  "status": "null",
+  "routing_priority": 0,
+  "status": "concept",
+  "status_label": "Proposed idea",
   "styles": [
    "positioning/alt-data"
   ]
@@ -408,9 +488,11 @@
  "bevy": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Crowded-loser short-leg filter for momentum crashes. Null: on large-cap/post-2009 price data the crash sits in the WINNER leg, not a loser squeeze; the thesis n",
+  "desc": "Crowded-loser short-leg crash filter",
   "role": "market-neutral",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "momentum/trend"
   ]
@@ -418,9 +500,11 @@
  "beyond": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Cross-section reversal-to-momentum sleeve. [Validation]",
+  "desc": "Reversal-to-momentum horizon transition",
   "role": "market-neutral",
+  "routing_priority": 2,
   "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "momentum/trend",
    "mean-reversion/RV"
@@ -429,9 +513,11 @@
  "bezel": {
   "asset_class": "crypto",
   "curated": false,
-  "desc": "Structured-product fee autopsy \u2014 buffered/defined-outcome ETFs (BLOCK's 'where the fee lives', tradable). CONDITIONAL: the buffer is symmetric beta-reduction dr",
+  "desc": "Structured-product fee autopsy / buffered ETFs",
   "role": "carry/income",
-  "status": "conditional",
+  "routing_priority": 0,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "carry/income"
   ]
@@ -439,9 +525,11 @@
  "bidding": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Index-inclusion & passive-flow drift \u2014 STUB, blocked on an index-rebalance announcement feed.",
+  "desc": "Index-inclusion and passive-flow drift",
   "role": "long-beta",
-  "status": "stub",
+  "routing_priority": 0,
+  "status": "concept",
+  "status_label": "Proposed idea",
   "styles": [
    "event/activist"
   ]
@@ -449,9 +537,11 @@
  "bide": {
   "asset_class": "rates",
   "curated": true,
-  "desc": "Cash as a position \u2014 'wait for the fat pitch' (Baupost/Klarman). NULL: a static 60/40 dominates it on Sharpe (0.93 vs 0.59), return AND drawdown \u2014 78% cash is d",
+  "desc": "Cash as a position / wait for the fat pitch",
   "role": "carry/income",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "low-vol"
   ]
@@ -459,9 +549,11 @@
  "bidirectional": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Contrarian-sentiment asymmetry. Confirmed: contrarian at bottoms (a bull-flattered dip-bounce), momentum-confirmation at tops (fade only under tightening) - a r",
+  "desc": "Contrarian-sentiment asymmetry",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "momentum/trend",
    "positioning/alt-data",
@@ -471,9 +563,11 @@
  "bifurcate": {
   "asset_class": "credit",
   "curated": true,
-  "desc": "Capital-structure divergence (equity vs credit). Null at the index level: credit and equity are coincident not lead-lag, the divergence doesn't resolve, and the",
+  "desc": "Can credit prices predict stock returns?",
   "role": "market-neutral",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "event/activist",
    "mean-reversion/RV"
@@ -482,9 +576,11 @@
  "bigbrother": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "America's new SOEs \u2014 when Washington takes an equity stake (Intel, CHIPS, bailouts), does government backing prop up the stock or drag it like a China SOE? Two ",
+  "desc": "Does a government stake help or hinder shareholders?",
   "role": "long-beta",
-  "status": "research",
+  "routing_priority": 0,
+  "status": "concept",
+  "status_label": "Proposed idea",
   "styles": [
    "event/activist",
    "macro/regime"
@@ -493,9 +589,11 @@
  "bight": {
   "asset_class": "vol_options",
   "curated": false,
-  "desc": "Volatility-surface skew (25-delta risk reversal) mean-reversion \u2014 STUB, blocked on an options IV surface.",
+  "desc": "Volatility-surface skew (25-delta RR) reversion",
   "role": "long-beta",
-  "status": "stub",
+  "routing_priority": 0,
+  "status": "concept",
+  "status_label": "Proposed idea",
   "styles": [
    "mean-reversion/RV"
   ]
@@ -503,9 +601,11 @@
  "bind": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "The rest of the hedge-fund landscape (Millennium/Citadel/pod shops) via the only price window \u2014 liquid-alt replicators. Diagnostic null: watered-down beta (+3.5",
+  "desc": "Liquid-alt hedge-fund replication / diluted beta",
   "role": "market-neutral",
-  "status": "research",
+  "routing_priority": 0,
+  "status": "null",
+  "status_label": "Null result",
   "styles": [
    "macro/regime"
   ]
@@ -513,9 +613,11 @@
  "binnacle": {
   "asset_class": "muni",
   "curated": false,
-  "desc": "LDI duration-matching \u2014 immunize the funded ratio. VALIDATION: matching asset duration to a long liability drives funded-ratio vol toward zero (matched ~0% vs e",
+  "desc": "LDI duration-matching / immunize the funded ratio",
   "role": "long-beta",
+  "routing_priority": 2,
   "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "unclassified"
   ]
@@ -523,9 +625,11 @@
  "bio": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Biotech idiosyncrasy (the anti-Basel) \u2014 high dispersion but not price-predictable; a systematic stock-picking null. [Null]",
+  "desc": "Biotech dispersion / no systematic price signal",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "unclassified"
   ]
@@ -533,9 +637,11 @@
  "bitdollar": {
   "asset_class": "crypto",
   "curated": true,
-  "desc": "Governed crypto trend sleeve (BTC/ETH). [Validation]",
+  "desc": "Governed BTC / ETH trend and volatility targeting",
   "role": "long-beta",
+  "routing_priority": 2,
   "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "momentum/trend"
   ]
@@ -543,9 +649,11 @@
  "bite": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Event-driven / merger arbitrage. Honest null: MNA is watered-down (excess-over-cash +0.7%/yr, skew -2.36, crisis-corr +0.70 -- deals break when markets fall), f",
+  "desc": "Merger-arb / event-driven / watered-down excess",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "event/activist"
   ]
@@ -553,9 +661,11 @@
  "blackstone": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Listed private-equity managers (BX/KKR/Apollo/Carlyle/Ares) \u2014 a levered pro-cyclical market/credit factor (beta-SPY 1.39, credit +1.55), not diversification. Go",
+  "desc": "Listed private-equity factor / market-regime overlay",
   "role": "long-beta",
-  "status": "live",
+  "routing_priority": 2,
+  "status": "live driver",
+  "status_label": "Portfolio model",
   "styles": [
    "macro/regime"
   ]
@@ -563,9 +673,11 @@
  "blank": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "SPACs / de-SPAC decay \u2014 the complex is genuinely bad, but the short is run over by the right tail then buried by borrow; the sound trust carry needs data beyond",
+  "desc": "SPAC decay / borrow and right-tail constraint",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "event/activist"
   ]
@@ -573,9 +685,11 @@
  "bleacher": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Selling vol at the level (CBOE VARB-X). Null/landmine: the 19%/6.4%-std brochure is a calm window ending the month of Volmageddon; true vol 33%, maxDD -72%; the",
+  "desc": "Selling volatility at the level (VARB-X)",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "short-vol/premium"
   ]
@@ -583,9 +697,11 @@
  "bleed": {
   "asset_class": "vol_options",
   "curated": true,
-  "desc": "Two-flavour crash-insurance / tail-hedge sleeve. [Validation]",
+  "desc": "Regime-spanning tail insurance",
   "role": "hedge/short",
+  "routing_priority": 2,
   "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "tail/hedge"
   ]
@@ -593,9 +709,11 @@
  "blemish": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Inversion F: is the Quality premium just value in disguise? Null \u2014 quality is ~SPY-like in ETF form and the valuation conditioning runs the wrong way; no revers",
+  "desc": "Is Quality just Value in disguise?",
   "role": "carry/income",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "value",
    "quality",
@@ -606,9 +724,11 @@
  "blend": {
   "asset_class": "commodity",
   "curated": true,
-  "desc": "Processing-margin spreads (crack/crush/spark). Conditional: the crack spread is an independent, positive-skew diversifier (+0.43 Sharpe) but its return is reali",
+  "desc": "Processing-margin spreads / crack, crush, spark",
   "role": "market-neutral",
-  "status": "conditional",
+  "routing_priority": 0,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "mean-reversion/RV",
    "carry/income"
@@ -617,9 +737,11 @@
  "blink": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Short-horizon / microstructure premia \u2014 overnight-vs-intraday, 1-week reversal. Honest friction-null: real gross, erased net; the liquidity rent is the spread y",
+  "desc": "Short-horizon / microstructure premia",
   "role": "market-neutral",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "mean-reversion/RV"
   ]
@@ -627,9 +749,11 @@
  "bloated": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Honest null: bolting NVDA onto the diversified capstones lifts every Sharpe it touches \u2014 and gets worse. Passes the outside-sleeve law's arithmetic, fails its s",
+  "desc": "NVDA capstone bolt-on / higher Sharpe, worse concentration",
   "role": "capstone/allocator",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "macro/regime"
   ]
@@ -637,9 +761,11 @@
  "bloodhound": {
   "asset_class": "credit",
   "curated": false,
-  "desc": "Does credit lead equity? (the bond knows first). Null at the ETF level: the credit impulse (HY minus duration Treasury) is strongly coincident with SPY (+0.72 s",
+  "desc": "Credit-to-equity lead-lag / the bond knows first",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "unclassified"
   ]
@@ -647,9 +773,11 @@
  "blue": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Blue camp-rotation sleeve (brown/blue pair). [Validation]",
+  "desc": "Growth / thematic camp rotation",
   "role": "long-beta",
+  "routing_priority": 2,
   "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "unclassified"
   ]
@@ -657,9 +785,11 @@
  "blunt": {
   "asset_class": "commodity",
   "curated": true,
-  "desc": "Short-horizon tactical sleeve (paper A/B leg). [Validation]",
+  "desc": "Short-horizon tactical / crude-to-refiner survivor",
   "role": "market-neutral",
+  "routing_priority": 2,
   "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "mean-reversion/RV",
    "momentum/trend"
@@ -668,9 +798,11 @@
  "blurred": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Deliberately uncorrelated names \u2014 a floor, not an edge. [Null]",
+  "desc": "Deliberate low correlation / floor rather than edge",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "unclassified"
   ]
@@ -678,9 +810,11 @@
  "bodega": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "The dealer book capstone (sell-side: sell structure/income/insurance, be the house). CONDITIONAL: steady low-vol carry (+6.9%/yr, Sharpe +0.73) but structurally",
+  "desc": "Dealer book / sell-side: be the house",
   "role": "capstone/allocator",
-  "status": "conditional",
+  "routing_priority": 0,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "low-vol",
    "carry/income",
@@ -690,9 +824,11 @@
  "bogle": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Bogle's bet, quantified \u2014 the low-cost-index HURDLE the family must clear. VOO Sharpe +0.89 is the bar: broader diversification cost return this decade, 0/7 Van",
+  "desc": "Low-cost index hurdle / factor and fund comparison",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "low-vol"
   ]
@@ -700,9 +836,11 @@
  "bollinger": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Compression breakout system, tested cross-symbol vs buy-hold. Null: no directional edge, loses to holding the stock; '+899% on AAPL' is beta + selection, and co",
+  "desc": "Compression-breakout system",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "unclassified"
   ]
@@ -710,9 +848,11 @@
  "bombs-away": {
   "asset_class": "vol_options",
   "curated": true,
-  "desc": "Fragility monitor \u2014 the tail's smoke detector. Honestly not a crash-timer (the composite fails to warn); its value is a per-tell dashboard + sizing the always-o",
+  "desc": "Fragility monitor / tail-hedge sizing / not a crash timer",
   "role": "hedge/short",
+  "routing_priority": 0,
   "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "tail/hedge",
    "macro/regime"
@@ -721,9 +861,11 @@
  "bonds": {
   "asset_class": "rates",
   "curated": true,
-  "desc": "The bond\u2013equity relationship \u2014 a governed regime overlay + regime-signal emitter. Live driver built; validation PASS as an overlay (cuts equity drawdown 41% ful",
+  "desc": "Bond and stock market conditions / risk adjustment",
   "role": "hedge/short",
-  "status": "live",
+  "routing_priority": 2,
+  "status": "live path",
+  "status_label": "Strategy component",
   "styles": [
    "macro/regime"
   ]
@@ -731,9 +873,11 @@
  "bonfire": {
   "asset_class": "commodity",
   "curated": false,
-  "desc": "Commodity seasonality \u2014 real calendar premium or backtest artifact? Honest out-of-sample test (expanding window, no look-ahead). NULL: in-sample best-months loo",
+  "desc": "Commodity seasonality / calendar premium",
   "role": "carry/income",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "mean-reversion/RV",
    "short-vol/premium"
@@ -742,9 +886,11 @@
  "boom": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Mega-cap blue-chip momentum tilt (vol-targeted, per-name capped) \u2014 governed live driver, validation PASS. Bonds-regime overlay wired but OFF (full-cycle: no ben",
+  "desc": "Mega-cap momentum / capped volatility target",
   "role": "long-beta",
-  "status": "live",
+  "routing_priority": 2,
+  "status": "live path",
+  "status_label": "Strategy component",
   "styles": [
    "momentum/trend",
    "quality"
@@ -753,9 +899,11 @@
  "bootstrap": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "The hedge fund in an ETF \u2014 are HF returns rentable factor beta? (Lo, on QAI/DBMF/MNA/BTAL). CONDITIONAL: multi-strat clone QAI is 75% replicable beta, ~0 alpha,",
+  "desc": "Hedge fund in an ETF / rentable factor beta?",
   "role": "market-neutral",
+  "routing_priority": 0,
   "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "macro/regime"
   ]
@@ -763,9 +911,11 @@
  "bore": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Beta-hedged cross-sectional momentum sleeve. [Validation]",
+  "desc": "Beta-hedged market-neutral momentum",
   "role": "market-neutral",
+  "routing_priority": 2,
   "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "momentum/trend"
   ]
@@ -773,9 +923,11 @@
  "borough": {
   "asset_class": "muni",
   "curated": true,
-  "desc": "Municipal / tax-exempt RV. Conditional keeper for taxable capital: low-vol tax-advantaged carry (~+3.3% tax-equivalent, Sharpe +0.46 vs IEF +0.19); the edge is ",
+  "desc": "Municipal / tax-exempt relative value",
   "role": "carry/income",
-  "status": "keeper",
+  "routing_priority": 2,
+  "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "carry/income",
    "low-vol"
@@ -784,9 +936,11 @@
  "bossy": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "The 3rd-place capstone allocator: CONVICTION / concentration / leverage over the keepers. Concentration underperforms risk parity risk-adjusted (+0.68/+0.72, de",
+  "desc": "Conviction / leverage capstone (return, not edge)",
   "role": "capstone/allocator",
-  "status": "null",
+  "routing_priority": 0,
+  "status": "governed",
+  "status_label": "Portfolio rules defined",
   "styles": [
    "macro/regime"
   ]
@@ -794,9 +948,11 @@
  "bottom": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Drawdown-bounce sleeve. [Validation]",
+  "desc": "Drawdown bounce / liquidity and cap-ladder discipline",
   "role": "long-beta",
+  "routing_priority": 2,
   "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "mean-reversion/RV"
   ]
@@ -804,9 +960,11 @@
  "boulder": {
   "asset_class": "commodity",
   "curated": true,
-  "desc": "Cross-asset trend / managed futures. Conditional: a genuinely uncorrelated diversifier (not a dollar bet - brics null rejected) that pays in slow bears, but the",
+  "desc": "Trend following across asset classes",
   "role": "long-beta",
-  "status": "conditional",
+  "routing_priority": 0,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "momentum/trend",
    "macro/regime"
@@ -815,9 +973,11 @@
  "boulevard": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "REIT sub-sector rotation \u2014 a real edge, or one rate factor? NULL: sub-sectors are one factor (1.2 effective bets, +0.78 corr); a top-2 momentum rotation (+0.4% ",
+  "desc": "REIT sub-sector rotation",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "momentum/trend",
    "value"
@@ -826,9 +986,11 @@
  "bounce": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Conditional diversifier sleeve (beta ~0). [Validation]",
+  "desc": "Regime-gated cross-sectional reversal",
   "role": "long-beta",
+  "routing_priority": 2,
   "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "mean-reversion/RV"
   ]
@@ -836,9 +998,11 @@
  "boundless": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "The kitchen-sink capstone -- risk parity over EVERYTHING (keepers + all near-keepers, no curation). More is not better: boundless +1.51 < curated brigade +1.54 ",
+  "desc": "Kitchen-sink capstone / more is not better",
   "role": "capstone/allocator",
-  "status": "null",
+  "routing_priority": 0,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "macro/regime"
   ]
@@ -846,9 +1010,11 @@
  "bounty": {
   "asset_class": "credit",
   "curated": true,
-  "desc": "Carry \u2014 the ETF-harvestable slice (credit/term/EM spread) is a crash-risk premium, not clean alpha: weak +0.39 Sharpe, corr-SPY +0.80, skew -2.02, crisis-corr +",
+  "desc": "Cross-asset carry / crash-risk premium, not alpha",
   "role": "carry/income",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "carry/income"
   ]
@@ -856,9 +1022,11 @@
  "bourse": {
   "asset_class": "fx",
   "curated": true,
-  "desc": "G10 FX carry + trend. Null: carry is thin and crash-prone (confirms bounty's weak-carry note), trend too weak on six liquid crosses to stand alone.",
+  "desc": "G10 FX carry + trend",
   "role": "carry/income",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "carry/income"
   ]
@@ -866,9 +1034,11 @@
  "bowed": {
   "asset_class": "credit",
   "curated": true,
-  "desc": "Preferred stock / hybrids. Null-as-alpha: bond-like return but worse risk-adjusted than bonds, with a -29% equity crash (skew -3.73) - levered credit+duration, ",
+  "desc": "Preferred stock / hybrids",
   "role": "carry/income",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "carry/income"
   ]
@@ -876,9 +1046,11 @@
  "bowline": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "The glide path (target-date de-risking) \u2014 an edge, or just a schedule? CONDITIONAL: no return edge (glide ~= its own average static allocation, timing neutral);",
+  "desc": "Glide path / target-date de-risking",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "macro/regime"
   ]
@@ -886,9 +1058,11 @@
  "brace": {
   "asset_class": "vol_options",
   "curated": true,
-  "desc": "The vol-risk-premium harvest \u2014 bleed's counterparty. Honest null: selling vol is the insurer's side (negative skew), it lags the index gated or not (gating cuts",
+  "desc": "Vol-risk-premium harvest / short-vol is the insurer\u2019s side",
   "role": "carry/income",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "short-vol/premium"
   ]
@@ -896,9 +1070,11 @@
  "braid": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Dynamic laddered, delta-selected buy-write (CALRD/RUTD). Conditional: laddering genuinely removes single-date timing luck and delta-strikes keep upside, but it'",
+  "desc": "Laddered, delta-selected buy-write",
   "role": "carry/income",
-  "status": "conditional",
+  "routing_priority": 0,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "short-vol/premium"
   ]
@@ -906,9 +1082,11 @@
  "branch": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Supply-chain network momentum \u2014 STUB, blocked on a supplier/customer relationship graph.",
+  "desc": "Supply-chain network momentum",
   "role": "long-beta",
-  "status": "stub",
+  "routing_priority": 0,
+  "status": "concept",
+  "status_label": "Proposed idea",
   "styles": [
    "momentum/trend"
   ]
@@ -916,9 +1094,11 @@
  "brash": {
   "asset_class": "crypto",
   "curated": true,
-  "desc": "Higher-volatility crypto trend sleeve. [Validation]",
+  "desc": "Governed aggression / crypto trend / growth-vs-ruin",
   "role": "long-beta",
+  "routing_priority": 2,
   "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "momentum/trend"
   ]
@@ -926,9 +1106,11 @@
  "bravado": {
   "asset_class": "vol_options",
   "curated": true,
-  "desc": "The hall-of-fame audit \u2014 edge, convexity-luck, or ruin? A diagnostic: the celebrated bets (Soros/LTCM/Big Short/MF Global/Volmageddon/Taleb) are survivorship. T",
+  "desc": "Hall-of-fame audit / edge vs convexity-luck vs ruin",
   "role": "market-neutral",
+  "routing_priority": 0,
   "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "macro/regime"
   ]
@@ -936,9 +1118,11 @@
  "brawl": {
   "asset_class": "rates",
   "curated": false,
-  "desc": "The economics horse-race \u2014 whose doctrine wins by P&L? Capstone on doctrine not mandate. No school wins outright: raw return \u2192 equity (Behavioral ~ Chicago, so ",
+  "desc": "Economics horse-race / doctrine books by P&L",
   "role": "capstone/allocator",
+  "routing_priority": 0,
   "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "tail/hedge"
   ]
@@ -946,9 +1130,11 @@
  "breach": {
   "asset_class": "vol_options",
   "curated": true,
-  "desc": "Conditional tail-exceedance regime, pre-registered OOS. Real and out-of-sample-stable (and sharper than vol-state) but forecasts magnitude not direction: a risk",
+  "desc": "Testing a rule for unusually large market moves on data held back in advance",
   "role": "hedge/short",
+  "routing_priority": 0,
   "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "tail/hedge"
   ]
@@ -956,9 +1142,11 @@
  "breakthrough": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "The capstone meta-allocator \u2014 assemble the family's keepers (spine/trend/tail/gulf/growth/PE) into one risk-budgeted portfolio. It COMPOUNDS: Sharpe +1.16 (best",
+  "desc": "Risk-parity portfolio (Sharpe +1.16)",
   "role": "capstone/allocator",
-  "status": "keeper",
+  "routing_priority": 2,
+  "status": "governed",
+  "status_label": "Portfolio rules defined",
   "styles": [
    "macro/regime"
   ]
@@ -966,9 +1154,11 @@
  "brics": {
   "asset_class": "em_intl",
   "curated": true,
-  "desc": "The tradable core of BRICS \u2014 the Gulf pocket (KSA/UAE/QAT) as a low-corr EM diversifier. Live driver + dollar-regime overlay (validated ON: Sharpe +0.48\u2192+0.51, ",
+  "desc": "Gulf-pocket EM diversifier / dollar-regime overlay",
   "role": "long-beta",
-  "status": "live",
+  "routing_priority": 2,
+  "status": "live path",
+  "status_label": "Strategy component",
   "styles": [
    "macro/regime"
   ]
@@ -976,9 +1166,11 @@
  "bridge": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Statistical arbitrage / pairs \u2014 the ideal portable-alpha VEHICLE (market-neutral, crisis-corr +0.09, tail-safe) with no alpha left to carry. A rules-based pairs",
+  "desc": "Stat-arb / pairs / ideal vehicle, no alpha to carry",
   "role": "market-neutral",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "mean-reversion/RV"
   ]
@@ -986,9 +1178,11 @@
  "bridgewater": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Bridgewater's All-Weather (replicable) & Pure Alpha (a data gap). All-Weather = a low-vol risk-parity compounder the family spine already beats (corr 0.96). Gov",
+  "desc": "All-Seasons risk parity / governed allocation",
   "role": "capstone/allocator",
-  "status": "live",
+  "routing_priority": 2,
+  "status": "live driver",
+  "status_label": "Portfolio model",
   "styles": [
    "low-vol",
    "tail/hedge",
@@ -998,9 +1192,11 @@
  "bridle": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Betting-Against-Beta (BAB). Null this window: low-beta didn't beat high-beta in the growth bull; the levered book's Sharpe is residual beta + leverage, not a cl",
+  "desc": "Betting-Against-Beta (BAB)",
   "role": "market-neutral",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "low-vol"
   ]
@@ -1008,9 +1204,11 @@
  "brief": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Calendar/seasonal/overnight premia \u2014 the premia you earn in a blink. The equity premium lives overnight (IWM intraday is negative!), but it's un-harvestable net",
+  "desc": "Calendar / seasonal / overnight premia",
   "role": "carry/income",
+  "routing_priority": 0,
   "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "mean-reversion/RV",
    "short-vol/premium"
@@ -1019,9 +1217,11 @@
  "brier": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Order-flow imbalance in prediction markets + the gate's ground truth. Binary contracts resolve 0/1, so pricing error (Brier score) is observable \u2014 the one marke",
+  "desc": "Prediction market prices and known outcomes",
   "role": "long-beta",
+  "routing_priority": 2,
   "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "mean-reversion/RV"
   ]
@@ -1029,9 +1229,11 @@
  "brigade": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "The expanded capstone -- risk parity over the keepers PLUS the curated void-filling near-keepers (crypto/defensive/reversal). Curated breadth beats the pure boo",
+  "desc": "Expanded capstone / curated void-fillers (breadth)",
   "role": "capstone/allocator",
-  "status": "validation",
+  "routing_priority": 2,
+  "status": "governed",
+  "status_label": "Portfolio rules defined",
   "styles": [
    "macro/regime"
   ]
@@ -1039,9 +1241,11 @@
  "brilliant": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "The 2nd-place capstone allocator: the OPTIMIZER (max-Sharpe / min-variance) over the keepers. Clears the Bogle hurdle but can't beat breakthrough's humble risk ",
+  "desc": "Optimizer capstone / min-variance can't beat 1/N",
   "role": "capstone/allocator",
-  "status": "validation",
+  "routing_priority": 2,
+  "status": "governed",
+  "status_label": "Portfolio rules defined",
   "styles": [
    "macro/regime"
   ]
@@ -1049,9 +1253,11 @@
  "brittle": {
   "asset_class": "vol_options",
   "curated": true,
-  "desc": "Near-expiry far-OTM options \u2014 the short-vol premium is a trap; naked short-vol rejected. [Null]",
+  "desc": "Near-expiry far-OTM options / short-vol trap",
   "role": "carry/income",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "short-vol/premium"
   ]
@@ -1059,9 +1265,11 @@
  "broaching": {
   "asset_class": "vol_options",
   "curated": false,
-  "desc": "Post-event volatility bleed (sell straddles after earnings/FDA) \u2014 STUB, blocked on options chains + event calendar.",
+  "desc": "Post-event volatility bleed (sell straddles)",
   "role": "long-beta",
-  "status": "stub",
+  "routing_priority": 0,
+  "status": "concept",
+  "status_label": "Proposed idea",
   "styles": [
    "unclassified"
   ]
@@ -1069,9 +1277,11 @@
  "broad": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Broad/thematic ETF exposure \u2014 managed-QQQ trend + vol-target keeper (the leverage wrapper itself was rejected). Governed live driver, validation PASS; consumes ",
+  "desc": "QQQ exposure adjusted for trend and volatility",
   "role": "long-beta",
-  "status": "live",
+  "routing_priority": 2,
+  "status": "live path",
+  "status_label": "Strategy component",
   "styles": [
    "momentum/trend",
    "macro/regime"
@@ -1080,9 +1290,11 @@
  "broadcast": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Post-Earnings Announcement Drift (PEAD) \u2014 STUB, blocked on an earnings/SUE feed.",
+  "desc": "Post-Earnings-Announcement Drift (PEAD)",
   "role": "long-beta",
-  "status": "stub",
+  "routing_priority": 0,
+  "status": "concept",
+  "status_label": "Proposed idea",
   "styles": [
    "unclassified"
   ]
@@ -1090,9 +1302,11 @@
  "brown": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Brown camp-rotation sleeve (brown/blue pair). [Validation]",
+  "desc": "Real-asset / conservative camp rotation",
   "role": "long-beta",
+  "routing_priority": 2,
   "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "unclassified"
   ]
@@ -1100,9 +1314,11 @@
  "brownstone": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Real estate as an archetype \u2014 income, rate-beta, or a landmine? NULL as alpha: equity REITs are ~0.8 SPY + 0.24 TLT beta with NEGATIVE residual alpha (adding 10",
+  "desc": "Real estate as an archetype / REITs",
   "role": "carry/income",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "carry/income"
   ]
@@ -1110,9 +1326,11 @@
  "brunt": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Skeptic test of a claimed Sharpe>13 'drift-regime' factor. Implausible/not reproducible: a faithful price-only analog loses money, and the 'regime' is just a mo",
+  "desc": "Skeptic test of a claimed Sharpe>13 factor",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "momentum/trend",
    "macro/regime"
@@ -1121,9 +1339,11 @@
  "brute-force": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Propped-up-by-flows sleeve \u2014 fade rejected. [Null]",
+  "desc": "Propped-up-by-flows sleeve / fade rejected",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "unclassified"
   ]
@@ -1131,9 +1351,11 @@
  "bubble": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "The AI complex as one crowded factor \u2014 a risk diagnostic. [Null]",
+  "desc": "AI complex / crowded-factor risk diagnostic",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "positioning/alt-data"
   ]
@@ -1141,9 +1363,11 @@
  "buckler": {
   "asset_class": "credit",
   "curated": true,
-  "desc": "Annuity / guaranteed-income replication (buffer + bond ladder). CONDITIONAL: the investment side is a cheaply-replicable bond ladder + equity sliver; the ~2.5%/",
+  "desc": "Annuity / guaranteed-income replication",
   "role": "carry/income",
-  "status": "conditional",
+  "routing_priority": 0,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "carry/income"
   ]
@@ -1151,9 +1375,11 @@
  "budget": {
   "asset_class": "vol_options",
   "curated": true,
-  "desc": "Systematic put/call selling \u2014 the '16%/yr at 4% drawdown' claim taken apart. Null/landmine: a window trick + collateral yield + tiny delta; put-selling is the i",
+  "desc": "Systematic put/call selling, the '16%/yr' claim",
   "role": "carry/income",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "short-vol/premium"
   ]
@@ -1161,9 +1387,11 @@
  "buffett": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Buffett in fragments \u2014 a QUAL/USMV/VLUE/MOAT blend. Live driver built but validation MIXED on full history: market-like (DD \u221235% \u2248 SPY), not genuinely defensive",
+  "desc": "Defensive stocks selected for quality, value and stability",
   "role": "long-beta",
-  "status": "live",
+  "routing_priority": 2,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "quality",
    "value",
@@ -1173,9 +1401,11 @@
  "bulk": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Defense & military sector \u2014 a moderate common factor; systematic stock-picking null. [Null]",
+  "desc": "Defense sector / systematic stock-picking null",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "unclassified"
   ]
@@ -1183,9 +1413,11 @@
  "bulkhead": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "The preservation capstone \u2014 the family-office book + a convex tail layer. KEEPER: beats 60/40, all-weather and the aggressive book on every preservation axis \u2014 ",
+  "desc": "Preservation capstone / family-office book + convex tail",
   "role": "capstone/allocator",
-  "status": "keeper",
+  "routing_priority": 2,
+  "status": "validation",
+  "status_label": "Under evaluation",
   "styles": [
    "tail/hedge",
    "macro/regime"
@@ -1194,9 +1426,11 @@
  "bull": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "A naive long-growth book made ownable \u2014 equal-weight QQQ/VUG/XLK, governed, with balanced's rate_regime overlay validated ON by default: de-risking when rates r",
+  "desc": "Long-growth book / validated rate-regime overlay",
   "role": "long-beta",
-  "status": "live",
+  "routing_priority": 2,
+  "status": "live driver",
+  "status_label": "Portfolio model",
   "styles": [
    "momentum/trend",
    "quality"
@@ -1205,9 +1439,11 @@
  "bullion": {
   "asset_class": "commodity",
   "curated": true,
-  "desc": "Miners vs metal. Conditional: miners are ~1.9x-levered gold with a -4.3%/yr idiosyncratic drag (a bad way to own gold); the market-neutral GDX/GLD ratio RV (Sha",
+  "desc": "Gold miners vs metal relative value",
   "role": "market-neutral",
-  "status": "conditional",
+  "routing_priority": 0,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "mean-reversion/RV"
   ]
@@ -1215,9 +1451,11 @@
  "bulwark": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Dynamic 52-week-high momentum (D52WH). Conditional: the dynamic anchor's crash-dodge is confirmed and material (halves left skew) but buys the calm with return ",
+  "desc": "Dynamic 52-week-high momentum",
   "role": "long-beta",
-  "status": "conditional",
+  "routing_priority": 0,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "momentum/trend"
   ]
@@ -1225,9 +1463,11 @@
  "bunker": {
   "asset_class": "rates",
   "curated": false,
-  "desc": "Inversion L: are low-vol stocks a long-duration bond trap in rising rates? Null/rejected \u2014 near-zero daily corr to Treasuries and no underperformance when rates",
+  "desc": "Are low-vol stocks a rising-rate bond trap?",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "low-vol"
   ]
@@ -1235,9 +1475,11 @@
  "burdensome": {
   "asset_class": "credit",
   "curated": true,
-  "desc": "Catastrophe / reinsurance risk premium. Conditional: real, compensated, and distinct from selling puts (56% residual) - but a specialty-equity bet with full mar",
+  "desc": "Insurance and reinsurance stocks after accounting for market risk",
   "role": "carry/income",
-  "status": "conditional",
+  "routing_priority": 0,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "short-vol/premium",
    "carry/income"
@@ -1246,9 +1488,11 @@
  "bureaucrats": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Do lawmakers beat the market? Congressional trading under the STOCK Act via the NANC/KRUZ tracker ETFs (2023+) plus hand-supplied disclosures. Insider edge, or ",
+  "desc": "Congressional trading / disclosure and factor test",
   "role": "long-beta",
-  "status": "null",
+  "routing_priority": 0,
+  "status": "concept",
+  "status_label": "Proposed idea",
   "styles": [
    "positioning/alt-data"
   ]
@@ -1256,9 +1500,11 @@
  "burrito": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "The 'TACO Index' policy-pressure reversal. Null/not-properly-testable: the testable panic-fade is the known dip-bounce that loses to buy-hold; the policy compos",
+  "desc": "The 'TACO Index' policy-pressure reversal",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "mean-reversion/RV"
   ]
@@ -1266,9 +1512,11 @@
  "burry": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Michael Burry, re-examined \u2014 the style is mostly equity beta, buying the hated nulls out, fading froth is a -98% widow-maker, and his concentration is a ruin ma",
+  "desc": "Concentration / equity beta / anti-systematic style",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "unclassified"
   ]
@@ -1276,9 +1524,11 @@
  "bushel": {
   "asset_class": "vol_options",
   "curated": true,
-  "desc": "VIX term-structure roll-carry \u2014 harvest the contango, gated. Raw short-vol is a landmine (SVXY -95%, skew -7.9); a term-structure gate shrinks the crater (-64% ",
+  "desc": "Selling volatility when VIX futures prices meet a condition",
   "role": "carry/income",
-  "status": "conditional",
+  "routing_priority": 0,
+  "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "short-vol/premium",
    "carry/income"
@@ -1287,9 +1537,11 @@
  "buttress": {
   "asset_class": "vol_options",
   "curated": true,
-  "desc": "Inversion G: can a convex tail hedge let levered momentum beat unlevered? Null for alpha / conditional insurance \u2014 Sharpe-neutral (+0.80 vs +0.79); hedge is a r",
+  "desc": "Convex tail hedge on levered momentum",
   "role": "hedge/short",
+  "routing_priority": 0,
   "status": "research",
+  "status_label": "Research in progress",
   "styles": [
    "tail/hedge"
   ]
@@ -1297,9 +1549,11 @@
  "buyouts": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Post-buyout targets \u2014 is the 'cash out' a pump-and-dump? The private leg is invisible; the testable exit is sponsor-backed IPOs/re-IPOs + post-lockup drift (a s",
+  "desc": "Sponsor-backed exits / post-lockup drift",
   "role": "long-beta",
-  "status": "null",
+  "routing_priority": 0,
+  "status": "concept",
+  "status_label": "Proposed idea",
   "styles": [
    "event/activist"
   ]
@@ -1307,9 +1561,11 @@
  "buzz": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "Alt-data/sentiment via ETF proxies (social BUZZ / 13F GURU / insider KNOW / buyback PKW): NULL \u2014 every live fund underperforms SPY net of the growth tilt, and t",
+  "desc": "Alt-data / sentiment ETF proxies",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "mean-reversion/RV",
    "positioning/alt-data"
@@ -1318,9 +1574,11 @@
  "byproduct": {
   "asset_class": "crypto",
   "curated": true,
-  "desc": "Crypto beyond trend \u2014 futures basis carry, crypto-equity basis (MSTR/COIN), funding/staking yield. Honest null: on-screen crypto carry is mostly collateral yiel",
+  "desc": "Crypto beyond trend / basis and funding carry",
   "role": "carry/income",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "carry/income"
   ]
@@ -1328,9 +1586,11 @@
  "emea": {
   "asset_class": "em_intl",
   "curated": true,
-  "desc": "Europe/Middle East/Africa \u2014 US beta wearing a flag (11 ETFs \u2192 1.8 bets), FX drag, no rotation edge. [Null]",
+  "desc": "US beta / FX drag / no country-rotation edge",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "macro/regime"
   ]
@@ -1338,9 +1598,11 @@
  "latam": {
   "asset_class": "em_intl",
   "curated": true,
-  "desc": "Latin America regional sleeve. [Null]",
+  "desc": "Latin America regional sleeve",
   "role": "long-beta",
+  "routing_priority": 0,
   "status": "null",
+  "status_label": "Null result",
   "styles": [
    "macro/regime"
   ]

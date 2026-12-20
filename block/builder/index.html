@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore 120 reference strategies across seven asset classes, plus 22 additional option positions and 66 research previews.">
+<title>BLOCK / Strategy Builder | BLAQUE BAUX</title>
+<link rel="stylesheet" href="/assets/type/research.css">
+<link rel="canonical" href="https://www.blaquebaux.com/block/builder/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BLAQUE BAUX">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A geometric market model above a wave of data points">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BLOCK / Strategy Builder | BLAQUE BAUX">
+<meta name="twitter:description" content="Explore 120 reference strategies across seven asset classes, plus 22 additional option positions and 66 research previews.">
+<meta name="twitter:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png">
+<meta name="twitter:image:alt" content="A geometric market model above a wave of data points">
+<meta property="og:url" content="https://www.blaquebaux.com/block/builder/"><meta property="og:title" content="BLOCK / Strategy Builder | BLAQUE BAUX">
+<meta property="og:description" content="Explore 120 reference strategies across seven asset classes, plus 22 additional option positions and 66 research previews."><meta property="og:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/navigation.css">
+<link rel="stylesheet" href="/assets/quant/workspace.css">
+<script src="/assets/navigation.js" defer></script>
+</head>
+<body class="builder">
+<nav class="bb-site-nav" aria-label="Site navigation"><div class="bb-nav-inner"><a class="bb-wordmark" href="/">BLAQUE BAUX</a><span class="bb-positioning">Quantitative Intelligence for Finance</span><details class="bb-menu"><summary>Explore</summary><div class="bb-menu-panel"><a href="/">Home</a><a href="/analysis/">Analysis</a><a href="/start/">Start here</a><a href="/#system">System</a><a href="/corpus/">Corpus</a><a href="/labs/">Labs</a><a href="/capstone/">Capstone</a><a href="/block/" aria-current="page">Block</a><a href="/tracker/">Tracker</a><a href="/toolkit/">Toolkit</a><a href="/bumble/">Bumble</a><a href="/about/">About</a><a href="/evidence/">Data & evidence</a><a href="/engage/">Engage</a><a href="https://github.com/blaquebaux" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></details></div></nav>
+<main>
+<div class="between"><div class="eyebrow"><a href="/block/">← BLOCK</a> &nbsp; / &nbsp; <a href="/toolkit/replay/">Research Replay ↗</a></div><div class="stamp">Local session</div></div>
+<header class="headline">
+<div><h1>Strategy Builder</h1><p>Explore 120 reference strategies across seven asset classes, plus 22 additional option positions and 66 research previews.</p></div>
+<div class="actions">
+<button id="load">Open file</button><input hidden type="file" id="saved" accept=".json,application/json" aria-label="Open saved position or scenario">
+<button id="save" class="primary">Export file ↓</button>
+</div></header>
+<div class="row"><p class="note" id="privacy">Links open the starting example. Export a file to keep edited terms.</p><button hidden class="subtle" id="redact">Export without holdings</button></div>
+<p class="note" id="lineage" style="overflow-wrap:anywhere">Open a saved position or an Analysis beta file to test an illustrative index hedge.</p>
+<noscript>This local calculator requires JavaScript.</noscript>
+<div class="row study-links"><span class="eyebrow">Research previews</span><a href="?strategy=wheel_cycle">Wheel</a><a href="?strategy=double_diagonal">Double diagonal</a><a href="?strategy=curve_steepener">Curve steepener</a><a href="?strategy=hedged_equity">FX hedge</a><a href="?strategy=clean_spark">Clean spark</a><a href="?strategy=dispersion">Dispersion</a><a href="?strategy=gamma_scalp">Gamma scalping</a><a href="/toolkit/replay/#chain">Options replay ↗</a><button type="button" class="subtle" id="browseStudies">Browse all 66 ↓</button></div>
+<div class="row study-links"><span class="eyebrow" id="institutionalLabel">Institutional studies</span><a href="?strategy=repo">Repo</a><a href="?strategy=delivery_choice">Delivery choice</a><a href="?strategy=reverse_convertible">Reverse convertible</a><a href="?strategy=mortgage_convexity">Mortgage hedge</a><a href="/toolkit/replay/#cascade">Margin cascade ↗</a><a href="/toolkit/replay/#settlement">FX settlement ↗</a><a href="/toolkit/replay/#prepayment">Mortgage cash flows ↗</a><a href="/toolkit/replay/#dependence">Credit hedge sensitivity ↗</a><button type="button" class="subtle" id="browseInstitutional" aria-describedby="institutionalLabel">Browse 27 studies ↓</button></div>
+<section class="chooser" aria-label="Choose a strategy">
+  <div class="picker">
+    <label>Asset class<select id="asset"><option value="">All strategies</option></select></label>
+    <label>Find a strategy<input id="search" type="search" placeholder="Try barrier, CDS or collar" autocomplete="off" aria-controls="template"></label>
+    <label>Strategy <span id="matches" role="status"></span><select id="template"></select></label>
+    <button class="subtle" id="clearFilter" type="button">Clear filters</button>
+  </div>
+  <div class="between active-line">
+    <div><span class="eyebrow" id="modeLabel"></span><h2 id="activeName"></h2></div>
+    <div class="actions">
+      <label class="explain-toggle"><input id="explain" type="checkbox" checked aria-controls="positionGuide chartGuide contractGuide contractChartGuide">Show explanations</label>
+      <a id="referenceLink" href="/block/">Reference ↗</a>
+      <button id="reset">Reset template ↺</button>
+    </div>
+  </div>
+</section>
+<div class="error" role="alert" id="error" hidden></div>
+<div id="positionMode">
+<dl class="metrics" id="summary"><div id="cash"></div><div id="high" class="up"></div><div id="low" class="down"></div><div id="roots"></div></dl>
+<div class="workspace">
+<section class="card stack">
+<div class="between"><h2>Position</h2><span class="tag" id="custom" hidden>Custom position</span></div>
+<div id="positionGuide">
+  <div class="explanation lesson">
+    <h3>What it is</h3><p id="what"></p>
+    <h3>When to use it</h3><p id="when"></p>
+    <h3>What can go wrong</h3><p id="risk"></p>
+  </div>
+  <p id="bound"></p>
+  <details class="explanation basics"><summary>New to options?</summary>
+    <p>A <b>call</b> gives the buyer the right to buy shares. A <b>put</b> gives the buyer the right to sell. The agreed price is the <b>strike</b>. The price of the option is the <b>premium</b>.</p>
+    <p>Each line of the trade is a <b>leg</b>. A seller who is <b>assigned</b> must fulfill the contract. In this model each option covers 100 shares.</p>
+    <p><b>P&amp;L</b> means profit or loss after entry prices. At <b>break-even</b> it is zero. A credit is cash received at entry. The final trade can still lose money.</p>
+    <p><b>Spot</b> is the reference share price. <b>IV</b> is implied volatility, a measure of the size of price swings reflected in options. It says nothing about direction.</p>
+  </details>
+</div>
+<div class="between"><span class="label">Legs <span id="count"></span></span><button id="add">+ Add leg</button></div>
+<div class="legs" id="legs"></div>
+<div class="note">Options use 100 shares per contract. Stock uses individual shares. Entry is the premium or stock cost per share in USD.</div>
+<div class="hr"></div>
+<div class="between"><h3>Model assumptions</h3><span class="label">Illustrative</span></div>
+<div class="fieldrow four">
+<label>Spot ($)<input id="spot" type="number" step="any" min=".01" max="100000"></label>
+<label>Term (days)<input id="days" type="number" min="1" max="730"></label>
+<label>IV (%)<input id="iv" type="number" step="any" min="1" max="300" aria-label="Implied volatility in percent"></label>
+<label>Rate (%)<input id="rate" type="number" step="any" min="-10" max="30"></label>
+</div>
+<div class="note" id="positionNote"></div>
+</section>
+<section class="card chart" id="plot">
+<div class="charthead"><h2 id="title">Profit and loss surface</h2>
+<div class="segment" aria-label="View"><button id="view3" aria-pressed="true">3D surface</button><button id="view2" aria-pressed="false">2D payoff</button></div></div>
+<div class="between">
+<div class="legend" id="key"><span><i class="green"></i>Gain</span><span><i class="red"></i>Loss</span><span><i></i>Selected day</span></div>
+<div class="tools" id="rotate"><button id="leftTurn" aria-label="Rotate surface left">↶</button><button id="homeView">Reset view</button><button id="rightTurn" aria-label="Rotate surface right">↷</button></div>
+</div>
+<figure><canvas id="surface" tabindex="0" role="img" aria-label="Profit or loss over price and time" aria-describedby="gesture chartReading exampleText drivers"></canvas>
+<figcaption class="small" id="gesture">Drag or use the arrow keys to rotate. Height shows P&amp;L in USD.</figcaption></figure>
+<div class="explanation" id="chartGuide">
+  <h3>How to read this chart</h3>
+  <p id="chartReading"></p>
+  <p id="axes"></p>
+  <div class="label" id="tryLabel">Try a price at expiry · Price and total P&amp;L</div>
+  <div id="examples" role="group" aria-labelledby="tryLabel"></div>
+</div>
+<div class="visual-controls">
+<div class="between"><h3>Scenario profit or loss</h3><output aria-live="off" id="pl" class="readout"></output></div>
+<div class="explanation"><p id="exampleText" role="status" aria-atomic="true"></p><p class="note" id="drivers"></p></div>
+<div class="scenario">
+<label><span class="between">Underlying price <output aria-live="off" id="spotLabel"></output></span><input type="range" id="price" aria-label="Scenario underlying price" step=".01"></label>
+<label><span class="between">Days to expiry <output aria-live="off" id="daysLabel"></output></span><input type="range" id="left" min="0" step="1" aria-label="Days to expiration"></label>
+</div>
+<div class="between"><button class="subtle" id="center">Set price to spot</button><button class="subtle" id="expiry">Jump to expiry →</button></div>
+</div>
+</section>
+</div>
+<section class="card block-row" id="cashflows">
+<div class="between"><h2>Leg contributions</h2><span id="result-state"></span></div>
+<p class="note explanation">Each row shows what one leg adds to the total. Compare the gains and losses in the last column to see which legs protect each other. The mark is the estimated value per share at the selected price and day.</p>
+<table><thead><tr><th>Position</th><th>Entry cash</th><th>Mark per share</th><th>Scenario P&amp;L</th></tr></thead><tbody id="contributions"></tbody></table>
+<div class="between" style="margin-top:12px"><span class="small" id="spotMove"></span><span id="endValue" class="readout"></span></div>
+</section>
+<details class="card block-row"><summary>Model, settlement and risk limits</summary>
+<p>All examples use fictional USD prices on one underlying and a single expiration. Spot sets the reference price for the scenario range. Editing it does not reprice your entry premiums. The template name identifies the starting point. Changes can alter the strategy and its risks.</p>
+<p>At expiry each option settles at intrinsic value. Before expiry we estimate European option values with Black-Scholes, a flat annual volatility, a continuously compounded risk-free rate, 365 calendar days and zero dividends. Modeled marks are illustrative and can differ from the entry prices.</p>
+<p>Entry cash includes stock purchases and short-sale proceeds. Cash collateral and broker margin are excluded. Best and worst P&amp;L use the full nonnegative price range at expiration, assuming all legs remain intact. A flat payoff can have a range of break-evens. Displayed values round to cents.</p>
+<p>These calculations omit early exercise, assignment, liquidity, funding of cash balances, taxes, trading costs and changes in volatility across strikes. A short call can have unlimited losses. A short put can result in a stock purchase. The calculator does not verify collateral, execute trades or recommend investments.</p>
+</details>
+</div>
+<div id="scenarioMode" hidden>
+  <dl class="metrics" id="contractMetrics">
+    <div id="metricResult"></div><div id="metricBase"></div><div id="metricChange"></div><div id="metricUnit"></div>
+  </dl>
+  <div class="workspace">
+    <section class="card stack">
+      <div id="contractGuide">
+        <h2>Contract</h2>
+        <div class="lesson explanation">
+          <h3>What it is</h3><p id="cWhat"></p>
+          <h3>When to use it</h3><p id="cWhen"></p>
+          <h3>What can go wrong</h3><p id="cRisk"></p>
+        </div>
+      </div>
+      <div class="hr"></div>
+      <div class="between"><h3>Contract terms</h3><span class="label">Illustrative</span></div>
+      <div id="terms" class="fieldrow"></div>
+      <div class="error" id="termIssue" role="alert" hidden></div>
+      <div id="basis"></div>
+      <details class="basics explanation"><summary>How to read the units</summary>
+        <p><b>Notional</b> is the reference amount used to calculate a payment. The cash at risk can be very different.</p>
+        <p>One <b>basis point (bp)</b> is 0.01 percentage point. A move from 4% to 5% is 100 basis points. <b>Fixing</b> means the rate or price observed on a specified date.</p>
+        <p><b>USD</b> means dollars, <b>EUR</b> euros and <b>LCY</b> an illustrative local currency. A quote in LCY/USD states how many local units buy one dollar. <b>CCY A</b> and <b>B</b> are two example currencies.</p>
+        <p id="studyTerms" hidden></p>
+        <p><b>bbl</b> means a barrel, <b>bu</b> a bushel and <b>MWh</b> a megawatt-hour. Enter rates as percentages where marked. The sliders show their own units.</p>
+      </details>
+    </section>
+    <section class="card chart" id="contractPlot">
+      <div class="charthead"><h2 id="cTitle"></h2>
+        <div class="segment"><button id="wideView" aria-pressed="true">3D surface</button><button id="lineView" aria-pressed="false">2D curve</button></div>
+      </div>
+      <div class="between"><div id="cKey" class="legend"></div>
+        <div class="tools" id="cRotate"><button id="cLeft" aria-label="Rotate scenario left">↶</button><button id="cHome">Reset view</button><button id="cRight" aria-label="Rotate scenario right">↷</button></div>
+      </div>
+      <figure><canvas id="contractCanvas" tabindex="0" role="img" aria-label="Illustrative outcome" aria-describedby="cAxes cReading cOutcome"></canvas><figcaption class="small" id="cGesture"></figcaption></figure>
+      <div class="visual-controls">
+        <div class="between"><h3 id="cMetric"></h3><output aria-live="off" class="readout" id="cAmount"></output></div>
+        <div class="scenario">
+          <label><span class="between"><span id="xTitle"></span><output aria-live="off" id="xValue"></output></span><input type="range" id="cx"></label>
+          <label><span class="between"><span id="yTitle"></span><output aria-live="off" id="yValue"></output></span><input type="range" id="cy"></label>
+        </div>
+        <div class="explanation"><p id="cOutcome" role="status" aria-atomic="true"></p><p class="note" id="cDelta"></p></div>
+      </div>
+      <div id="contractChartGuide">
+        <div class="explanation"><h3>How to read this chart</h3><p id="cReading"></p><p id="cAxes"></p></div>
+        <div class="label" id="caseLabel">Try a scenario</div><div id="cases" role="group" aria-labelledby="caseLabel"></div>
+      </div>
+    </section>
+  </div>
+  <section class="card block-row" id="ownership" hidden>
+    <h2>Cash and ownership through time</h2>
+    <p id="stockText" class="note"></p>
+    <div class="scroll-ledger" tabindex="0" role="region" aria-label="Wheel activity">
+    <table><thead><tr><th>Event</th><th>Cash change</th><th>Cash reserved</th><th>Shares held</th><th>Options after event</th></tr></thead><tbody id="ownershipRows"></tbody></table>
+    </div>
+  </section>
+  <section class="card block-row" id="ledger">
+    <div class="between"><h2>How the amounts add up</h2><span class="label" id="cUnits"></span></div>
+    <p class="note explanation" id="cExplain"></p>
+    <table class="amounts"><thead><tr><th scope="col">Component</th><th scope="col">Starting case</th><th scope="col">Selected case</th></tr></thead>
+    <tbody id="flows"></tbody><tfoot id="totalFlow"></tfoot></table>
+  </section>
+  <p class="note contract-limit">Illustrative contract terms only. The chart shows a sample range. Outcomes outside it can be more extreme. The example excludes any costs, funding, credit events and settlement rules beyond those shown. It does not quote a tradable price or estimate the likelihood of an outcome.</p>
+</div>
+<p class="note" style="margin-top:18px">Research only · Hypothetical marks and payoffs. Position files stay on your device.</p>
+</main>
+<footer><span>BLAQUE BAUX &nbsp; / &nbsp; Build. Validate. Integrate.</span><div class="links"><a href="/block/">Explore BLOCK</a><a href="/toolkit/audit/">Backtest Audit →</a></div></footer>
+<script type="module" src="./app.mjs"></script></body></html>
