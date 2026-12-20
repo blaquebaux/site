@@ -417,7 +417,7 @@ class SiteContractTests(unittest.TestCase):
         self.assertTrue((ROOT / "analysis/universe.py").exists())
         self.assertIn("PUBLIC SEC FILINGS", analysis)
         self.assertIn("open EDGAR source", analysis)
-        self.assertIn('fetch("public-source-network.json"+location.search)', analysis)
+        self.assertIn('fetch("public-source-network.json"+location.search,{signal:AbortSignal.timeout(10000)})', analysis)
         self.assertIn("FILING DATA ONLY / WRITTEN DISCLOSURES AWAIT REVIEW", analysis)
         self.assertIn("relationships not reviewed", analysis)
         self.assertIn("No relationship conclusion", analysis)
