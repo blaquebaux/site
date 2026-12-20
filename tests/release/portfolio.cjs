@@ -49,6 +49,17 @@ const report={engine:name,widths:[1440,1024,768,390,320],axe:{},routes:[]};
  }
  const p=await ctx.newPage();
  await p.goto(base+'/analysis/');await p.waitForFunction(()=>document.getElementById('asof').textContent.includes('priced instruments'));
+ if(market.asof>='2026-12-08'){
+  await p.fill('#tickers','OMH OMSW SPY');await p.click('#run');
+  assert.match(await p.textContent('#out'),/OMH changed to OMSW/);
+  assert.ok(await p.isDisabled('#tryWeights')&&await p.isDisabled('#researchExport'));
+  assert.equal(await p.locator('#out .tk b:first-child').evaluateAll(ns=>ns.filter(n=>n.textContent==='OMH').length),0);
+  if(!market.stats.CRACU){
+   await p.fill('#tickers','CRACU SPY');await p.click('#run');
+   assert.match(await p.textContent('#out'),/unit, separate from CRAC shares/);
+   assert.ok(await p.isDisabled('#tryWeights')&&await p.isDisabled('#researchExport'));
+  }
+ }
  await p.selectOption('#goal','preservation');
  await p.setInputFiles('#portfolioCSV',file(csv));await p.locator('#tryWeights:enabled').waitFor();
  const orig=await download(p,'researchExport');
@@ -187,6 +198,12 @@ const report={engine:name,widths:[1440,1024,768,390,320],axe:{},routes:[]};
  assert.equal(await l.locator('#labScores b').last().textContent(),'Unavailable');
  assert.ok(await l.locator('#labMethod option[value=minimum]').evaluate(el=>el.disabled));
  assert.ok(await l.locator('#labMethod option[value=variance]').evaluate(el=>el.disabled));
+ for(const [ticker,notice] of [['OMH','OMSW'],['CRACU','unit, separate']]){
+  const withdrawn={...orig,asOf:'2026-12-18',generatedUTC:'2026-12-18T18:00:00.000Z',records:orig.records.map((r,i)=>i?r:{...r,ticker})};
+  await l.setInputFiles('#labFile',file(withdrawn,'json'));
+  await l.waitForFunction(t=>document.getElementById('labStatus').textContent.includes(t),notice);
+  assert.ok(await l.isHidden('#labContent'));
+ }
  await l.setInputFiles('#labFile',file({...orig,records:[orig.records[0]]},'json'));
  await l.waitForFunction(()=>document.getElementById('labStatus').textContent.includes('portfolio JSON'));
  assert.ok(await l.isHidden('#labContent'));await l.close();

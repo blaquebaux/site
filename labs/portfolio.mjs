@@ -1,6 +1,6 @@
 import {buildRisk} from '../assets/quant/correlation.mjs';
 import {$,download} from '../assets/quant/common.mjs';
-import {allocation,goals,readPortfolio,hedgeInput} from '../assets/quant/portfolio.mjs';
+import {allocation,goals,readPortfolio,hedgeInput,SecurityNotice} from '../assets/quant/portfolio.mjs';
 import {receivePortfolio,sendPortfolio,cancelTransfers,acceptLocalPortfolio} from '../assets/quant/connect.mjs';
 const put=(id,x)=>$(id).textContent=x;
 const pct=n=>n==null?'Unavailable':Number((n*100).toFixed(3))+'%';
@@ -148,7 +148,7 @@ $('labFile').onchange=async()=>{
   if(f.size>1024*1024)throw Error('Choose a portfolio file under 1 MiB.');
   const text=await f.text();if(ticket!==serial)return;
   await apply(JSON.parse(text));
- }catch{say('Open a current portfolio JSON from Analysis or Labs. For CSV files, start in Analysis.')}
+ }catch(e){say(e instanceof SecurityNotice?e.message:'Open a current portfolio JSON from Analysis or Labs. For CSV files, start in Analysis.')}
 };
 for(const key of ['labMethod','labCap','labShock','labBlend'])$(key).oninput=change;
 $('labClear').onclick=()=>{acceptLocalPortfolio();clear();say('Cleared this portfolio from Labs.');$('labOpen').focus()};

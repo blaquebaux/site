@@ -9,7 +9,9 @@
 #   ALPACA_KEY_ID / ALPACA_SECRET_KEY in env.  python3 analysis/build_data.py
 # =============================================================================
 import os, json, math, urllib.request, urllib.parse, datetime, time
+from pathlib import Path
 import numpy as np
+from market_pair import UNIT_CIK, eligible, reuse_reviewed, unit_closes, validate_pair
 from labs_history import history, save
 from universe import discover_sec_alpaca_universe
 
@@ -29,6 +31,10 @@ probe = fetch("https://data.alpaca.markets/v2/stocks/bars?symbols=SPY&timeframe=
               f"&start={cutoff - datetime.timedelta(days=14)}&end={cutoff}T23:59:59Z&adjustment=all&feed=sip")
 START, END = window([bar["t"][:10] for bar in probe["bars"]["SPY"] if bar.get("c", 0) > 0], cutoff)
 print("Completed session window", START, END)
+ROOT = Path(__file__).resolve().parents[1]
+if reuse_reviewed(ROOT, END):
+    print("Same completed session. Keeping the reviewed Analysis and Labs files unchanged.")
+    raise SystemExit(0)
 
 # ---- universe metadata (single source of truth; the page loads this) ----------------
 # T: (name, class, sector, [[sleeveLabel,repo]...], skewTag(-1/0/1), riskNote)
@@ -196,6 +202,7 @@ for t,(n,sec,rep,sk,risk) in ST.items():
 # Expand beyond the curated research set. Discovery establishes only identity
 # and price eligibility; it does not infer sector, sleeve, skew, or issuer risk.
 SEC_META={}
+discovered={}
 previous_path=os.path.join(os.path.dirname(__file__),"data.json")
 if os.path.exists(previous_path):
     try:
@@ -219,14 +226,18 @@ except Exception as e:
 
 EQUITIES=[t for t in U if U[t][1] not in ("Crypto",) or t in ("IBIT","BITO","ETHA","COIN","MSTR","MARA","RIOT")]
 CRYPTO=["BTC","ETH","SOL"]
-EQUITIES=[t for t in EQUITIES if t not in CRYPTO]
+# The SEC file can retain former tickers. Do not mix the unit with bulk requests.
+EQUITIES=[t for t in EQUITIES if t not in CRYPTO and eligible(t, END) and t != "CRACU"]
+unit = discovered.get("CRACU", {})
+include_unit = (eligible("CRACU", END) and unit.get("cik") == UNIT_CIK
+                and unit.get("provider_symbol") == "CRACU")
 
 def bars_eq(syms):
     out={}
     for i in range(0,len(syms),30):
         chunk=",".join(syms[i:i+30]); tok=None
         while True:
-            u=f"https://data.alpaca.markets/v2/stocks/bars?symbols={urllib.parse.quote(chunk)}&timeframe=1Day&start={START}&end={END}T23:59:59Z&adjustment=all&feed=sip&limit=10000"+(f"&page_token={tok}" if tok else "")
+            u=f"https://data.alpaca.markets/v2/stocks/bars?symbols={urllib.parse.quote(chunk)}&timeframe=1Day&start={START}&end={END}T23:59:59Z&adjustment=all&feed=sip&asof={END}&limit=10000"+(f"&page_token={tok}" if tok else "")
             d=fetch(u)
             for s,b in d.get("bars",{}).items(): out.setdefault(s,{}).update({x["t"][:10]:x["c"] for x in b})
             tok=d.get("next_page_token")
@@ -245,6 +256,10 @@ def bars_cx(syms):
 
 print("pulling",len(EQUITIES),"equities +",len(CRYPTO),"crypto ...")
 PX=bars_eq(EQUITIES); PX.update(bars_cx(CRYPTO))
+if include_unit:
+    PX["CRACU"] = unit_closes(fetch, START, END)
+    EQUITIES.append("CRACU")
+    U["CRACU"][1] = "Acquisition unit"
 PX = {t: clean(p, START, END) for t, p in PX.items()}
 spd = sorted(PX["SPY"])
 if len(spd) < 480 or spd[-1] != END:
@@ -288,6 +303,10 @@ def mom_score(px):
 
 
 tickers, excluded = {}, {}
+if not eligible("OMH", END):
+    excluded["OMH"] = None
+if not include_unit:
+    excluded["CRACU"] = None
 for t in sorted(set(EQUITIES + CRYPTO)):
     p = levels(t)
     r = returns(p)
@@ -340,11 +359,9 @@ for t in tickers:
 out=dict(method=METHOD, window_start=START, session_count=len(spd), excluded=excluded, asof=spd[-1], macro=macro, factors=FKEYS, meta=meta, stats=tickers,
          n=len(tickers), generated=datetime.datetime.utcnow().isoformat()+"Z",
          universe_note="Active SEC-mapped US equities with sufficient Alpaca price history, plus curated ETFs and crypto. Automated additions remain unclassified until research review.")
-# A same-session rebuild must preserve the reviewed correlation sample.
-history_path = os.path.join(os.path.dirname(__file__), "..", "labs", "history.json")
-with open(history_path) as f:
-    previous = json.load(f)
-if previous["asof"] != out["asof"]:
-    save(history(PX, spd, tickers, "adjusted-closes"))
-json.dump(out, open(os.path.join(os.path.dirname(__file__),"data.json"),"w"), allow_nan=False, sort_keys=True, separators=(",",":"))
+sample = history(PX, spd, tickers, "adjusted-closes")
+validate_pair(out, sample)
+analysis_json = json.dumps(out, allow_nan=False, sort_keys=True, separators=(",",":"))
+save(sample)
+(ROOT/"analysis/data.json").write_text(analysis_json)
 print(f"wrote data.json: {len(tickers)} tickers, asof {spd[-1]}, macro {macro}")

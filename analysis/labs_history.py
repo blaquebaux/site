@@ -51,7 +51,11 @@ def bootstrap(folder):
         for name, item in snap["stats"].items():
             if item.get("asof") == day:
                 prices.setdefault(name, {})[day] = item["px"]
-    save(history(prices, provenance["sessions"], snap["stats"], "published-closes"))
+    # An archived close can include securities withdrawn in a later review.
+    current = json.loads((ROOT / "analysis/data.json").read_bytes())
+    if current["asof"] != provenance["sessions"][-1]:
+        raise ValueError("Bootstrap calendar does not cover the reviewed Analysis date")
+    save(history(prices, provenance["sessions"], current["stats"], "published-closes"))
 
 
 if __name__ == "__main__":

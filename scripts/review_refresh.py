@@ -6,7 +6,12 @@ from io import BytesIO
 import json
 from pathlib import Path
 import subprocess
+import sys
 from zipfile import ZipFile
+
+if __package__ in (None, ''):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from analysis.market_pair import validate_pair
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = 'blaquebaux/site'
@@ -50,13 +55,18 @@ def inspect(raw, schema):
 
 
 def stage(group, dest, head):
-    dest.mkdir(parents=True)
     files = {}
+    payloads = {}
     for name, schema in GROUPS[group].items():
         path = ROOT / name
         check(path.resolve() == path, 'Linked file')
         raw = path.read_bytes()
         inspect(raw, schema)
+        payloads[name] = raw
+    if group == 'analysis-data':
+        validate_pair(json.loads(payloads['analysis/data.json']), json.loads(payloads['labs/history.json']))
+    dest.mkdir(parents=True)
+    for name, raw in payloads.items():
         target = dest / name
         target.parent.mkdir(exist_ok=True)
         target.write_bytes(raw)
@@ -105,8 +115,7 @@ def read_snapshot(group, binary, head):
             pending[name] = raw
         if group == 'analysis-data':
             analysis, history = (json.loads(pending[name]) for name in ('analysis/data.json', 'labs/history.json'))
-            check(analysis['asof'] == history['asof'] == history['sessions'][-1]
-                  and set(history['series']) <= set(analysis['stats']), 'Inconsistent Labs history')
+            validate_pair(analysis, history)
         return pending
 
 
