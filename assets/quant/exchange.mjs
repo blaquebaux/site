@@ -1,9 +1,11 @@
+import {units,hedgeInput} from './portfolio.mjs';
 // Small local exchange format. Only holdings with estimated betas or aligned
 // returns may cross applications. Never reuse a price grid as a daily series.
 export const exchange=(()=>{
  const version='bb-transfer/1',stamp=s=>typeof s==='string'&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString()===s;
  const exact=(obj,fields)=>obj&&typeof obj==='object'&&Object.keys(obj).sort().join(' ')===[...fields].sort().join(' ');
  function read(record){
+  if(record?.units===units)return hedgeInput(record);
   const stop=()=>{throw Error('Invalid research transfer. Check the source, timestamp, units and data fields.');};
   if(!exact(record,['version','from','asOf','generatedUTC','label','units','records'])||record.version!==version||
    !stamp(record.generatedUTC)||typeof record.asOf!=='string'||!stamp(record.asOf+'T00:00:00.000Z')||

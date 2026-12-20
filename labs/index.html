@@ -285,6 +285,7 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <style>.feature-head p,.feature-head .micro,.study-guide p,.study-guide .neutral,.guide-kicker{color:#39464e!important}.study-guide .good{color:#005334!important}
   .control input:focus-visible{outline:3px solid #285371;outline-offset:4px}.labpanel:focus-within{opacity:1;transform:none}
   @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}</style><style>.labpanel[id]{scroll-margin-top:82px}</style>
+<link rel="stylesheet" href="/assets/quant/portfolios.css">
 </head>
 <body>
 <nav class="bb-site-nav" aria-label="Site navigation"><div class="bb-nav-inner"><a class="bb-wordmark" href="/">BLAQUE BAUX</a><span class="bb-positioning">Quantitative Intelligence for Finance</span><details class="bb-menu"><summary>Explore</summary><div class="bb-menu-panel"><a href="/">Home</a><a href="/analysis/">Analysis</a><a href="/start/">Start here</a><a href="/#system">System</a><a href="/corpus/">Corpus</a><a href="/labs/" aria-current="page">Labs</a><a href="/capstone/">Capstone</a><a href="/block/">Block</a><a href="/tracker/">Tracker</a><a href="/toolkit/">Toolkit</a><a href="/bumble/">Bumble</a><a href="/about/">About</a><a href="/evidence/">Data & evidence</a><a href="/engage/">Engage</a><a href="https://github.com/blaquebaux" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></details></div></nav>
@@ -293,6 +294,44 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
 <p>Explore 25 research studies. Status reflects the research process, not live performance. Each control changes an illustration while the reported research finding stays fixed.</p>
 <div class="statusline"><span><i class="dot"></i>1 core model</span><span><i class="dot"></i>5 strategy components</span><span><i class="dot"></i>3 portfolio models</span><span>16 studies under evaluation</span><span>25 interactive studies</span></div>
 </div></header>
+<section id="portfolio" aria-labelledby="labTitle"><div class="shell">
+ <div class="pf-kicker">Portfolio experiment</div>
+ <div class="pf-news-head"><h2 id="labTitle" tabindex="-1">What if you changed the weights?</h2>
+ <div class="pf-tools"><a href="/analysis/#holdings">Start in Analysis ↗</a><button id="labOpen">Open portfolio JSON</button><input id="labFile" type="file" hidden accept=".json" aria-label="Open portfolio from Analysis"></div></div>
+ <p class="pf-help">Bring your portfolio from Analysis to compare allocations across the same holdings. This experiment is separate from the 25 research studies below.</p>
+ <div id="labContent" hidden>
+  <div class="pf-news-head"><b id="labMeta"></b><div class="pf-tools"><button id="labReset">Reset settings</button><button id="labClear">Clear portfolio</button></div></div>
+  <p id="labCoverage"></p>
+  <div class="pf-settings">
+   <label>Target allocation<select id="labMethod"><option value="equal">Equal weights</option><option value="inverse">Inverse volatility</option><option value="variance">Minimum variance if uncorrelated</option></select></label>
+   <label>Maximum target weight (%)<input type="number" min="0" max="100" step="any" id="labCap" value="100"></label>
+   <label>Move toward target <b id="blendLabel"></b><input type="range" id="labBlend" min="0" max="100" step="5" value="100"></label>
+   <label>SPY move <b id="shockLabel"></b><input type="range" id="labShock" min="-40" max="40" step="1" value="-10"></label>
+  </div>
+  <p id="labError" role="alert"></p>
+  <div id="labResults" hidden>
+   <div id="labScores"></div>
+   <p id="labReading" role="status"></p>
+   <p class="pf-help">The gray bar shows the current weight. The green bar shows the scenario. Both use the largest position as their scale. Change is in percentage points (pp).</p>
+   <div class="pf-list" tabindex="0" role="region" aria-label="Allocation comparison">
+    <table><thead><tr><th>Holding</th><th>Current</th><th>Weight comparison</th><th>Scenario</th><th>Change</th><th id="dollarHead">Scenario USD</th></tr></thead><tbody id="labRows"></tbody></table>
+   </div>
+   <div class="pf-guide">
+    <div><h3>How weights are chosen</h3><p>Equal weights divide the portfolio evenly. Inverse volatility gives less to holdings that moved more. Minimum variance divides by squared volatility and assumes all pairs are uncorrelated. Each method redistributes excess above the cap, then moves the chosen distance toward the target.</p></div>
+    <div><h3>What could change the result?</h3><p>The volatility estimate uses 63 daily returns per holding and assumes zero correlations. Shared losses can make it too low. The SPY scenario multiplies beta by the market move. It leaves out company events, changes in beta, fees and taxes. It gives no probability of a loss.</p></div>
+   </div>
+   <div class="pf-tools">
+    <button class="pf-accent" id="labAnalysis">Recheck in Analysis ↗</button>
+    <button id="labBlock">Hedge in BLOCK ↗</button>
+    <button id="labStress">Stress in Replay ↗</button>
+    <button id="labSave">Save scenario weights ↓</button>
+   </div>
+   <p class="pf-help">Each destination opens a new tab with the scenario weights, holdings, goal, market estimates and any supplied value. Analysis uses its current snapshot. A saved file contains the revised portfolio and estimates. It omits the slider settings.</p>
+  </div>
+ </div>
+ <p id="labStatus" role="status"></p>
+</div></section>
+<script type="module" src="./portfolio.mjs"></script>
 <section class="section" id="featured"><div class="shell row"><div class="idx">02</div><div class="content">
 <div class="feature-head reveal"><div><div class="micro">Featured interactive studies</div><h2>What changes when you move a slider?</h2></div><p>Each slider changes an example. Compare your result with the original finding to see how the assumption affects the outcome. For early ideas and unsuccessful tests, browse the <a href="/corpus/">Corpus</a>.</p></div><div class="study-guide reveal">
 <div>

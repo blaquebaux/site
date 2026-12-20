@@ -1,3 +1,4 @@
+import {receivePortfolio,holdingDetails} from '../../assets/quant/connect.mjs';
 import {exchange} from '../../assets/quant/exchange.mjs';
 import { studies,STUDY_VERSION } from './studies.mjs';
 import { references,referenceById,catalog } from '../reference.mjs';
@@ -95,14 +96,15 @@ function displayChoice(key){
   filterChoices();
 }
 function activate(key,data,wide=true,transfer=null,omitted=false){
-  $('lineage').textContent=transfer?exchange.read(transfer).source+' · Starting beta only. All hedge terms are illustrative and editable.':'Open a saved position or an Analysis beta file to test an illustrative index hedge.';
+  holdingDetails($('portfolioSource'),transfer);$('portfolioNotice').textContent='';
+  $('lineage').textContent=transfer?exchange.read(transfer).source+(transfer.amount!=null&&transfer.amount>=100&&transfer.amount<=10000000?' · Starting beta and portfolio value supplied.':transfer.amount!=null?' · Value outside the $100 to $10 million model range. Using the illustrative $10,000 notional.':' · Starting beta only. Using an illustrative $10,000 notional.')+' Other hedge terms are illustrative and editable.':'Open a saved position or an Analysis beta file to test an illustrative index hedge.';
   if(!lookup.has(key))return;
   if(Object.hasOwn(presets,key)){init(data||start(key),key);return;}
   request++;state=null;displayChoice(key);contracts.open(key,data,wide,transfer,omitted);
   if(omitted)$('lineage').textContent='Imported hedge settings · source holdings omitted · unverified.';
   if(transfer){
    $('redact').hidden=false;
-   $('privacy').textContent='Full export includes the original tickers and individual betas. Export without holdings to retain only the hedge settings and calculated results.';
+   $('privacy').textContent='Full export includes the complete source file, including any weights and portfolio value. Export without holdings to keep the hedge settings, including notional, and calculated results.';
   }
 }
 const initialAngle=32;
@@ -177,6 +179,7 @@ function init(input,name){
   origin=name;
   state=book=validate(input);
   for(const k of ['spot','days','rate','iv'])$(k).value=book[k];
+  holdingDetails($('portfolioSource'),null);$('portfolioNotice').textContent='';
   $('lineage').textContent='Open a saved position or an Analysis beta file to test an illustrative index hedge.';
   displayChoice(name);
   legsUI();refresh();
@@ -336,11 +339,7 @@ $('saved').onchange=async e=>{
     if(id!==request)return;
     const data=JSON.parse(text);
     if(data?.version===exchange.version){
-      const record=exchange.read(data);
-      if(record.beta===undefined)throw Error('Open simulated return histories in Research Replay. No hedge inferred.');
-      const p=initialScenario('beta_hedge');
-      p.terms[1]=record.beta;
-      validateScenario('beta_hedge',p);clearFilters();activate('beta_hedge',p,true,data);return;
+      openAnalysis(data);return;
     }
     if(data?.version===STUDY_VERSION){
       if(typeof data.id!=='string'||!Object.hasOwn(studies,data.id))throw Error('Unknown research study.');
@@ -376,3 +375,13 @@ function routeChoice(){
 }
 window.addEventListener('popstate',routeChoice);
 routeChoice();
+
+function openAnalysis(data){
+ const record=exchange.read(data);
+ if(record.beta===undefined)throw Error('Open simulated return histories in Research Replay. No hedge inferred.');
+ const p=initialScenario('beta_hedge');
+ p.terms[1]=record.beta;
+ if(record.amount>=100&&record.amount<=10000000)p.terms[0]=record.amount;
+ validateScenario('beta_hedge',p);clearFilters();activate('beta_hedge',p,true,data);
+}
+receivePortfolio('block',openAnalysis,message=>{$('portfolioNotice').textContent=message+' The current example has no imported portfolio.'});

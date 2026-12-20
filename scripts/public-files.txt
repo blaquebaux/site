@@ -2,8 +2,10 @@
 404.html
 CNAME
 about/index.html
+analysis/connect.mjs
 analysis/data.json
 analysis/index.html
+analysis/mentions.mjs
 analysis/public-source-network.json
 assets/404-bull-bear-loop.mp4
 assets/404-wall-street.jpg
@@ -21,8 +23,11 @@ assets/navigation.css
 assets/navigation.js
 assets/provenance.js
 assets/quant/common.mjs
+assets/quant/connect.mjs
 assets/quant/exchange.mjs
 assets/quant/export-research.js
+assets/quant/portfolio.mjs
+assets/quant/portfolios.css
 assets/quant/workspace.css
 assets/reading.css
 assets/site-wide.css
@@ -64,6 +69,7 @@ evidence/index.html
 favicon.svg
 index.html
 labs/index.html
+labs/portfolio.mjs
 llms.txt
 research-registry.json
 robots.txt

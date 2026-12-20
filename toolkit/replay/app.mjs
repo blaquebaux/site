@@ -1,3 +1,4 @@
+import {receivePortfolio,holdingDetails} from '../../assets/quant/connect.mjs';
 import {mountControls} from './controls.mjs';
 import {tape} from './fixtures.mjs';
 import {$,money,pct,download,panel,context,line,label,dot} from '../../assets/quant/common.mjs';
@@ -86,8 +87,9 @@ function refresh(){
  request++;
  show('resume',false);
  const holds=current==='stress'&&!!stressFile;
+ holdingDetails($('portfolioSource'),holds?stressFile:null);
  show('redact',holds);
- put('privacy',holds?'Full export includes all imported tickers and individual betas. The smaller copy retains the tested beta and settings only, without source records.':
+ put('privacy',holds?'Full export includes the original file, including any weights and supplied value. The smaller copy retains the tested beta and settings only, without source records.':
  historyStudy()?'Export includes every dated input row. Audit imports start a new study without the loss budget. Only Walk-forward applies additional trading costs.':'Export includes the example assumptions and calculated results.');
  const spec=tools[current],g=selected(),history=historyStudy();
  const gaps=history?historyRows.filter((r,i)=>i&&Date.parse(r.date)-Date.parse(historyRows[i-1].date)>4*86400000).length:0;
@@ -214,15 +216,7 @@ $('input').onchange=async e=>{
    const rows=parseHistory(text);
    loaded={rows,source:'User CSV · unverified',id:'benchmark' in rows[0]&&rows.length>63?'walk':'stale',cost:0};
   }else loaded=loadResearch(JSON.parse(text));
-  if(loaded.rows.length){
-   historyFile=loaded.transfer??null;historyRows=loaded.rows;source=loaded.source;origin='imported';defaultCost=loaded.cost??loaded.inputs?.cost??0;
-  }
-  if(loaded.id==='stress'){
-   stressFile=loaded.transfer??null;
-   omitted=!stressFile&&loaded.omitted===true;
-   stressSource=stressFile?loaded.source:omitted?'Imported settings · source holdings omitted · unverified':'';
-  }
-  activate(loaded.id,loaded.inputs);location.hash=current;
+  applyResearch(loaded);
  }catch(err){
   if(ticket===request){
    problem((err instanceof SyntaxError?'Invalid JSON.':err.message)+' No data was replaced. Return to your previous inputs or open another file.');
@@ -255,3 +249,17 @@ for(const action of ['keep','recall','erase'])$(action).onclick=()=>{
   activate('monitor',loadResearch(data).inputs);put('savedState','Recalculated from checkpoint saved '+data.generatedUTC+'.');
  }catch{put('savedState','Local storage is unavailable or the checkpoint is invalid. Use the file export instead.');}
 };
+
+function applyResearch(loaded){
+ $('portfolioNotice').textContent='';
+  if(loaded.rows.length){
+   historyFile=loaded.transfer??null;historyRows=loaded.rows;source=loaded.source;origin='imported';defaultCost=loaded.cost??loaded.inputs?.cost??0;
+  }
+  if(loaded.id==='stress'){
+   stressFile=loaded.transfer??null;
+   omitted=!stressFile&&loaded.omitted===true;
+   stressSource=stressFile?loaded.source:omitted?'Imported settings · source holdings omitted · unverified':'';
+  }
+  activate(loaded.id,loaded.inputs);location.hash=current;
+}
+receivePortfolio('replay',data=>applyResearch(loadResearch(data)),text=>put('portfolioNotice',text+' The current example has no imported portfolio.'));
