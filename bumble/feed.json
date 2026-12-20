@@ -1,10 +1,9 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-20T01:35:42+00:00",
- "count": 6,
+ "generated_at": "2026-12-20T07:26:31+00:00",
+ "count": 4,
  "categories": {
-  "equities": 4,
-  "policy": 2
+  "equities": 4
  },
  "events": [
   {
@@ -165,42 +164,47 @@
   },
   {
    "sender": "EDGAR",
-   "chip": "EDGAR \u00b7 13D/A",
-   "tkr": "SPWH",
-   "cls": "buy",
+   "chip": "EDGAR \u00b7 4",
+   "tkr": "RCUS",
+   "cls": "sell",
    "category": "equities",
    "date": "December 18, 2026",
    "ts": "2026-12-18",
    "time": "12-18",
-   "head": "GAMCO INVESTORS, INC. ET AL adds to a stake (accumulation)",
-   "note": "13D signals intent to influence: a board push, capital return, or a sale. Announcement pop, then board-dependent.",
-   "evi": "activist \u00b7 real pop, fades",
+   "head": "4 insiders sold $777,652 open-market incl. the CFO",
+   "note": "Cluster selling by multiple insiders; context matters, but a tell worth watching.",
+   "evi": "insider cluster \u00b7 modest documented edge",
    "detail": {
-    "kicker": "EDGAR \u00b7 SC 13D \u00b7 ACTIVIST",
-    "title": "SPWH \u00b7 GAMCO INVESTORS, INC. ET AL",
-    "sub": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC. \u00b7 amendment (accumulation) \u00b7 2026-12-18",
+    "kicker": "EDGAR \u00b7 FORM 4 \u00b7 INSIDER CLUSTER",
+    "title": "RCUS \u00b7 4 insiders sell $777,652",
+    "sub": "Arcus Biosciences, Inc.  (RCUS)  (CIK 0001724521) \u00b7 open-market P/S \u00b7 filed 2026-12-18",
     "sections": [
      {
-      "h": "Read",
-      "p": "A 13D (not a passive 13G) puts an activist on the register with stated intent. Typical playbook: cost cuts, capital return, a strategic review, or a sale."
+      "h": "Who",
+      "list": [
+       "Tang Carolyn C. (General Counsel) $249,327",
+       "Goeltz II Robert C. (Chief Financial Officer) $218,295",
+       "Markus Richard (Chief Medical Officer) $203,211",
+       "Azoy Alexander (Chief Accounting Officer) $106,819"
+      ]
      }
     ],
-    "pri": "Potential outcome: initial pop, then path-dependent on the board's response; the documented activist premium fades without a catalyst."
+    "pri": "Potential outcome: a distribution tell; confirm against the tape and any 8-K."
    },
    "fit": {
     "with": [
-     "benchmark",
-     "blackstone",
-     "broad",
-     "bigbrother",
-     "blue"
-    ],
-    "against": [
      "bleed",
      "bear",
      "bombs-away",
      "breach",
      "buttress"
+    ],
+    "against": [
+     "boom",
+     "broad",
+     "bull",
+     "benchmark",
+     "blackstone"
     ],
     "na": [
      "apac",
@@ -209,109 +213,9 @@
      "bargain",
      "barrel"
     ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bullish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "1fe01076385b90356f5c"
-  },
-  {
-   "sender": "FED",
-   "chip": "POLICY \u00b7 FED",
-   "tkr": "FED",
-   "category": "policy",
-   "cls": "watch",
-   "date": "December 17, 2026",
-   "ts": "2026-12-17T20:30:00+00:00",
-   "time": "20:30 UTC",
-   "head": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-   "note": "Official Federal Reserve release; open the source for the complete statement.",
-   "evi": "verified official release \u00b7 no inferred market direction",
-   "provenance": {
-    "provider": "Board of Governors of the Federal Reserve System",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-    "observed_at": "2026-12-17T20:30:00+00:00",
-    "retrieved_at": "2026-12-20T01:36:34+00:00"
-   },
-   "detail": {
-    "kicker": "FEDERAL RESERVE \u00b7 POLICY",
-    "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-    "sub": "2026-12-17T20:30:00+00:00",
-    "sections": [
-     {
-      "h": "Official source",
-      "p": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
-     }
-    ],
-    "pri": "Development only; market implications require separate sourced analysis."
-   },
-   "fit": {
-    "with": [
-     "bonds"
-    ],
-    "against": [
-     "bands",
-     "bide",
-     "bunker"
-    ],
-    "na": [
-     "apac",
-     "backfill",
-     "backlash",
-     "backsliders",
-     "backwards"
-    ],
     "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
    },
-   "id": "85b03bd256b71d92b133"
-  },
-  {
-   "sender": "FED",
-   "chip": "POLICY \u00b7 FED",
-   "tkr": "FED",
-   "category": "policy",
-   "cls": "watch",
-   "date": "December 17, 2026",
-   "ts": "2026-12-17T16:00:00+00:00",
-   "time": "16:00 UTC",
-   "head": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "note": "Official Federal Reserve release; open the source for the complete statement.",
-   "evi": "verified official release \u00b7 no inferred market direction",
-   "provenance": {
-    "provider": "Board of Governors of the Federal Reserve System",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-    "observed_at": "2026-12-17T16:00:00+00:00",
-    "retrieved_at": "2026-12-20T01:36:34+00:00"
-   },
-   "detail": {
-    "kicker": "FEDERAL RESERVE \u00b7 POLICY",
-    "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-    "sub": "2026-12-17T16:00:00+00:00",
-    "sections": [
-     {
-      "h": "Official source",
-      "p": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
-     }
-    ],
-    "pri": "Development only; market implications require separate sourced analysis."
-   },
-   "fit": {
-    "with": [
-     "bonds"
-    ],
-    "against": [
-     "bands",
-     "bide",
-     "bunker"
-    ],
-    "na": [
-     "apac",
-     "backfill",
-     "backlash",
-     "backsliders",
-     "backwards"
-    ],
-    "intro": "Bumble does not grade the news; it routes it. To act on a bearish read, here are the vehicles. Your strategy decides."
-   },
-   "id": "c48b8502e6e656d97e5f"
+   "id": "92539f3960f64044e387"
   }
  ]
 }
