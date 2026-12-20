@@ -1,6 +1,6 @@
 import {methods,run,parse} from './engine.mjs';
 import {$,download} from '../../assets/quant/common.mjs';
-import {version as validationVersion,criterion,lock,evaluate,restore,splitDated,attach,timing,omitIds,influence} from './validation.mjs';
+import {version as validationVersion,criterion,lock,evaluate,restore,splitDated,attach,exposureLedger,compareOriginal,timing,omitIds,influence} from './validation.mjs';
 
 const put=(id,t)=>$(id).textContent=t;
 const show=(id,visible)=>$(id).hidden=!visible;
@@ -9,8 +9,9 @@ const format=v=>v==null?'N/A':Math.abs(v)>0&&Math.abs(v)<.00005?v.toExponential(
 const signed=v=>Math.abs(v)<1e-12?'0':(v>0?'+':'')+format(v);
 const ids=Object.keys(methods),version='bb-method/1';
 let current,source,report,serial=0,plan=null,review=null,split=null,pending=null,blindMode=false,restored=false;
+const exposures=exposureLedger();
 const seen=new Set(),viewedFiles=new Set(),firstRowsSeen=new Map();
-let lockedAtUTC=null;
+let lockedAtUTC=null,reviewDates=null;
 // A later split must not move already displayed rows into the reserve.
 function rememberWindow(w){
  if(w)firstRowsSeen.set(w.digest,Math.max(firstRowsSeen.get(w.digest)||0,w.total-w.reserve-w.gap));
@@ -189,6 +190,8 @@ function updatePlan(){
  show('dates',dated);show('locked',locked);show('lock',!locked);show('after',done);
  show('savePlan',!done);show('saveReview',done);show('reveal',!done);
  const mode=$('mode').value,w=plan?.window||split?.window;
+ show('checkOriginal',!!(done&&dated));
+ if(!done||!dated)put('originalStatus','');
  show('takeSecond',!done&&mode!=='practice'&&!pending);
  $('reveal').disabled=mode!=='practice'&&!pending;
  put('takeSecond',dated?'Reopen original CSV':'Load second CSV');
@@ -236,12 +239,14 @@ function updatePlan(){
 function restorePlan(data){
  const saved=restore(data),p=saved.plan;
  if(!saved.review)checkReserve(p.window);
- rememberWindow(p.window);
+ rememberWindow(p.window);exposures.remember(p.window?.firstDates,p.rows);
  activate(p.id,p.rows,p.setting);
  if(p.mode==='practice'){source='Illustrative';$('mode').querySelector('[value="practice"]').disabled=false;}
  $('mode').value=p.mode;$('target').value=p.target;
  if(p.window){$('percent').value=p.window.percent;$('gap').value=p.window.gap;}
  plan=p;review=saved.review;restored=true;
+ reviewDates=saved.secondDates;
+ if(reviewDates)exposures.remember(reviewDates,review.second);
  lockedAtUTC=typeof data.lockedAtUTC==='string'&&Number.isFinite(Date.parse(data.lockedAtUTC))?new Date(data.lockedAtUTC).toISOString():null;
  blindMode=true;show('trial',true);show('firstHeader',true);
  $('challenge').setAttribute('aria-pressed','true');$('explore').setAttribute('aria-pressed','false');
@@ -284,6 +289,7 @@ async function load(input,callback){
   await callback(text,f.name,ticket);
  }catch(err){
   if(ticket!==serial)return;
+  if(input===$('originalCSV'))put('originalStatus','The file could not be checked. The comparison remains unverified.');
   state('');
   const why=err instanceof SyntaxError?'Invalid JSON.':err.message;
   if(input===$('file'))fail(why+' Previous inputs retained. Edit an input to recalculate.');
@@ -321,7 +327,8 @@ $('datedFile').onchange=()=>{
  load($('datedFile'),async(text,name,ticket)=>{
   const value=await splitDated(text,$('percent').valueAsNumber,$('gap').valueAsNumber);
   if(ticket!==serial||plan||!blindMode||$('mode').value!=='dated')return;
-  checkReserve(value.window);rememberWindow(value.window);
+  checkReserve(value.window);exposures.check(value);rememberWindow(value.window);
+  exposures.remember(value.window.firstDates,value.first);
   split=value;source='Imported · unverified';$('values').value=localCSV(split.first);
   state('Only the first sample is visible. Changing the split after inspection can bias the result.');render();
  });
@@ -342,20 +349,42 @@ $('secondFile').onchange=()=>{
  pending=null;msg();state('Reading the second sample locally…');updatePlan();
  load($('secondFile'),async(text,name,ticket)=>{
   const p=plan;
-  const rows=p.mode==='dated'?attach(p,await splitDated(text,p.window.percent,p.window.gap)):parse(text);
+  const dated=p.mode==='dated'?await splitDated(text,p.window.percent,p.window.gap):null;
+  const rows=dated?attach(p,dated):parse(text);
   if(ticket!==serial||p!==plan)return;
+  if(dated){
+   exposures.check(dated);exposures.remember(dated.window.firstDates,dated.first);split=dated;
+  }
   pending=rows;state('File loaded. Reveal to calculate the result.');updatePlan();
  });
 };
 $('reveal').onclick=()=>{
  if(!plan||review)return;
  try{
-  review=evaluate(plan,pending);pending=null;msg();updatePlan();
+  review=evaluate(plan,pending);
+  reviewDates=split?.secondDates;
+  if(plan.window)exposures.remember(reviewDates,review.second);
+  pending=null;msg();updatePlan();
   state(restored?'Result calculated from an imported plan. Treat it as unverified.':'Result revealed. Export the comparison to keep the evidence and assumptions.');
   seen.add(current.id);if(plan.window)viewedFiles.add(plan.window.digest);$('verdict').focus();
  }catch(e){
   pending=null;updatePlan();msg(e.message+' The result is unavailable.');state('');jump('trialError');
  }
+};
+$('checkOriginal').onclick=()=>$('originalCSV').click();
+$('originalCSV').onchange=()=>{
+ if(!review?.plan.window||!$('originalCSV').files.length)return;
+ msg();put('originalStatus','Comparing both samples with this file…');
+ const saved=review,w=saved.plan.window;
+ load($('originalCSV'),async(text,name,ticket)=>{
+  try{
+   const data=await splitDated(text,w.percent,w.gap);
+   if(ticket!==serial||review!==saved)return;
+   compareOriginal(saved,data,reviewDates);reviewDates=data.secondDates;
+   exposures.remember(data.window.firstDates,data.first);exposures.remember(data.secondDates,data.second);
+   put('originalStatus','Both samples and dates match this CSV. This local comparison cannot establish when the data was first seen.');
+  }catch(e){if(ticket===serial)put('originalStatus',e.message)}
+ });
 };
 $('restart').onclick=()=>{
  resetTrial();setMode(true);render();
@@ -367,6 +396,7 @@ function saveFile(kind){
    direction:criterion(current.id).direction,units:criterion(current.id).unit,settingLabel:current.field,
    generatedUTC:new Date().toISOString(),scope:'Local record, unverified. Recalculate from inputs. No certification of unseen data.'};
  if(kind==='review'){
+  if(plan.window&&reviewDates)file.secondDates=reviewDates;
   Object.assign(file,{second:review.second,result:review.result,decision:review.verdict,change:review.change,
     margin:review.margin,score:review.value,method:current.formula,limitations:current.risk});
   if(plan.id==='blind')file.timing={first:timing(plan.rows,plan.setting),second:timing(review.second,plan.setting)};

@@ -63,6 +63,7 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid
 <nav class="bb-site-nav" aria-label="Site navigation"><div class="bb-nav-inner"><a class="bb-wordmark" href="/">BLAQUE BAUX</a><span class="bb-positioning">Quantitative Intelligence for Finance</span><details class="bb-menu"><summary>Explore</summary><div class="bb-menu-panel"><a href="/">Home</a><a href="/analysis/">Analysis</a><a href="/start/">Start here</a><a href="/#system">System</a><a href="/corpus/">Corpus</a><a href="/labs/">Labs</a><a href="/capstone/" aria-current="page">Capstone</a><a href="/block/">Block</a><a href="/tracker/">Tracker</a><a href="/toolkit/">Toolkit</a><a href="/bumble/">Bumble</a><a href="/about/">About</a><a href="/evidence/">Data & evidence</a><a href="/engage/">Engage</a><a href="https://github.com/blaquebaux" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></details></div></nav>
 <header class="hero"><div class="shell hero-inner"><div class="micro">Portfolio construction / research examples</div><h1>CAPSTONE</h1><p>Explore 14 portfolio designs and 18 BLOCK studies. Test simulated returns against a benchmark, compare reported findings or change the assumptions in an illustrative stress test.</p><div class="statusline"><span><i class="dot"></i>14 portfolio designs</span><span><i class="dot"></i>18 BLOCK studies</span><span>32 interactive comparisons</span></div><div class="ct-links"><a href="#test-design">Test a portfolio ↓</a><a href="#allocators">Compare studies</a><a href="#variations">Stress a contract</a></div></div></header>
 
+<p class="shell" id="ctRouteNotice" role="status" hidden>We could not find that design. BREAKTHROUGH is shown as a starting example. Choose a design below before testing.</p>
 <section id="test-design" aria-labelledby="testTitle">
  <div class="shell">
   <div class="ct-intro">
@@ -93,7 +94,7 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid
     <p id="ctRule"></p>
     <div class="ct-actions"><button id="ctLock" class="ct-main" disabled>Lock the test</button><button id="ctReveal" class="ct-main" hidden>Reveal later dates</button><button id="ctReset">Reset</button></div>
     <p id="ctError" role="alert"></p><p id="ctStatus" role="status"></p>
-    <div class="ct-actions"><button id="ctPlan" hidden>Save plan ↓</button><button id="ctSave" hidden>Save review ↓</button><button id="ctOpen">Open plan or review</button><input type="file" id="ctReview" hidden accept=".json" aria-label="Open a saved plan or review"></div>
+    <div class="ct-actions"><button id="ctPlan" hidden>Save plan ↓</button><button id="ctSave" hidden>Save review ↓</button><button id="ctOpen">Open plan or review</button><button id="ctArchived" hidden>Recalculate archived rows (unverified)</button><input type="file" id="ctReview" hidden accept=".json" aria-label="Open a saved plan or review"></div>
    </div>
    <div class="ct-output">
     <div class="ct-labels"><span id="ctMode" class="ct-tag"></span><span id="ctStage"></span></div>
@@ -129,7 +130,7 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid
       <p id="ctData"></p>
       <p>Only matched rows count. The last share you choose is rounded up to whole sessions. Any gap comes out of the end of the first period. The gap is excluded from both calculations. It can reduce overlap but cannot eliminate prior knowledge of the sample.</p>
       <p>One basis point (bp) is 0.01%. The annual cost is an illustrative extra drag on the design only. Each day’s growth factor is multiplied by one minus the decimal cost divided by 252. The benchmark is unchanged. Compounded return is measured over the displayed period. Annual volatility and Sharpe use sample standard deviation and 252 sessions a year.</p>
-      <p>A saved plan stores settings, dates and early returns. Reopening a CSV plan needs the matching CSV loaded first. A completed review contains all returns. Decisions use unrounded values. The lock freezes choices in this tab. It cannot prevent someone from looking up public data, reading their own file or repeating the test. A single split can favor one market environment. No test here verifies a live track record.</p>
+      <p>A saved plan includes settings, dates, early returns and a fingerprint of both complete series. A correction to any date or return requires a new test. You can recalculate an older completed Tracker review separately using its saved rows. Reopening a CSV plan needs the matching CSV loaded first. A completed review contains all returns. Decisions use unrounded values. The lock freezes choices in this tab. It cannot prevent someone from looking up public data, reading their own file or repeating the test. A single split can favor one market environment. No test here verifies a live track record.</p>
      </details>
     </div>
    </div>
@@ -149,6 +150,7 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid
  <div id="ctUnits"></div><div id="ctBars"></div>
  <p id="ctShockRead" role="status"></p>
  <p class="ct-small">Bars start at zero in the center. Left is negative and right is positive. The scale adjusts to the largest absolute value. Compare the units and assumptions before judging a result. These are simplified examples without dealer quotes.</p>
+ <p id="ctBuilderHelp" hidden><a id="ctBuilder"></a> Only the strategy is selected. Builder starts with its own example terms. No holdings, shocks or other assumptions carry over.</p>
  <button id="ctShockReset">Reset example</button>
 </div>
 <div class="risk-map"><div class="risk-cell" id="riskTail"><b>Tail</b><span id="tailText"></span></div><div class="risk-cell" id="riskMark"><b>Mark</b><span id="markText"></span></div><div class="risk-cell" id="riskFunding"><b>Funding / regime</b><span id="fundText"></span></div></div><a class="source" href="/corpus/#research-block">BLOCK evidence record →</a><a class="source" href="/block/derivatives-honesty.html">Whitepaper ↗</a></article></div><div class="footnote">Research summaries are presented as reported. Sample windows, costs and assumptions can differ. The Corpus links identify each study. These comparisons have no verified live track record.</div></div></section>
@@ -234,6 +236,7 @@ const prompts=[
 function renderBlockOption(){let b=blocks[blockIndex],n=+$('blockControl').value;$('blockOption').textContent=b.o[n];$('blockControl').setAttribute('aria-valuetext',b.o[n]);$('variantNote').textContent=b.o[n]+' · '+prompts[blockIndex][n];$('tailText').textContent=b.t;$('markText').textContent=b.m;$('fundText').textContent=b.u;['riskTail','riskMark','riskFunding'].forEach(x=>$(x).classList.remove('on'));let target=b.risk==='tail'?'riskTail':b.risk==='mark'?'riskMark':'riskFunding';$(target).classList.add('on');document.dispatchEvent(new Event('variant-choice'))}
 $('capControl').oninput=renderCapOption;$('blockControl').oninput=renderBlockOption;renderCapCatalog();
 const requestedStudy = new URLSearchParams(location.search).get('study');
+document.getElementById('ctRouteNotice').hidden=requestedStudy===null||capstones.some(s=>s.slug===requestedStudy);
 const initialStudy = Math.max(0,capstones.findIndex(study=>study.slug===requestedStudy));
 selectCap(initialStudy,$('capCatalog').children[initialStudy]);
 renderBlockCatalog();selectBlock(0,document.querySelector('.block-item'));

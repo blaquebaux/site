@@ -118,14 +118,14 @@ const near=(x,y,tol=1e-8)=>assert.ok(Math.abs(x-y)<tol,x+' vs '+y);
  await $('ctFile').setInputFiles(file(csv+'\n2020-01-01,1,1','bad.csv'));await wait('ctError','order');
  assert.ok(await $('ctResults').isHidden());assert.ok(await $('ctLock').isDisabled());
  await click('ctReset');
- const rendered=await p.evaluate(()=>{
+ const rendered=await p.evaluate(async()=>{
   const id=k=>document.getElementById(k),value=k=>id(k).textContent,change=(k,x)=>{id(k).value=x;id(k).dispatchEvent(new Event('input'))};
   const alt=[],variants=[],tracker=[],examples=[];
   for(const [i,b] of [...id('capCatalog').children].entries()){
    b.click();for(let j=0;j<=+id('capControl').max;j++){
     change('capControl',j);alt.push({slug:capstones[i].slug,reading:value('ctAlternative'),badge:value('capBadge'),source:id('capSource').hash,choice:value('capOption')});
    }
-   id('ctUse').click();id('ctLock').click();id('ctReveal').click();
+   id('ctUse').click();await id('ctLock').onclick();await id('ctReveal').onclick();
    tracker.push([id('ctSlug').value,value('ctName'),value('ctStage'),value('ctWatch'),value('ctCursor')]);id('ctReset').click();
   }
   for(const [i,b] of [...id('blockCatalog').children].entries()){

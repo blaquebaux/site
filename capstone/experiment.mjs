@@ -119,18 +119,31 @@ export function evaluate(rows,s){
  return {...result,costStress:simple(basic(rows,{...s,cost:s.cost+100})),
   omission:{date:rows[i][0],...simple(basic(rows.filter((_,j)=>i!==j),s))}};
 }
-export function lock(rows,s){
- const {early,late}=split(rows,s);
- return freeze({version:'capstone-plan/1',settings:clone(s),early:clone(early),reserved:late.length,
-  remainingDates:rows.slice(early.length).map(r=>r[0])});
+// This binds a plan to its normalized inputs, including dates that are skipped.
+// It is a local consistency check, not a signature or evidence of prior blindness.
+async function fingerprint(rows,s){
+ guard(globalThis.crypto?.subtle,'Use HTTPS or localhost to lock and verify this test.');
+ const choices=[s.source,s.slug,s.bench,s.cost,s.test,s.target,s.gap,s.reserve];
+ const bytes=new TextEncoder().encode(JSON.stringify(['capstone-plan/2',choices,rows]));
+ const result=await crypto.subtle.digest('SHA-256',bytes);
+ return Array.from(new Uint8Array(result),x=>x.toString(16).padStart(2,'0')).join('');
 }
-export function restorePlan(saved,rows){
- const verified=lock(rows,saved.settings);
- guard(JSON.stringify(verified)===JSON.stringify(saved),'The dates or early observations changed. Start a new test.');
+export async function lock(rows,s){
+ const {early,late}=split(rows,s);
+ const settings=clone(s),dates=rows.slice(early.length).map(r=>r[0]),first=clone(early);
+ return freeze({version:'capstone-plan/2',settings,early:first,reserved:late.length,
+  remainingDates:dates,fingerprint:await fingerprint(rows,settings)});
+}
+export async function restorePlan(saved,rows){
+ guard(saved?.version==='capstone-plan/2','This older plan has no complete input check. Start a new test.');
+ const verified=await lock(rows,saved.settings);
+ guard(verified.fingerprint===saved.fingerprint&&verified.reserved===saved.reserved&&
+  JSON.stringify(verified.remainingDates)===JSON.stringify(saved.remainingDates)&&
+  JSON.stringify(verified.early)===JSON.stringify(saved.early),
+  'The observations, dates or settings changed. Reopen the original data or start a new test.');
  return verified;
 }
-export function reveal(plan,rows){
- const s=plan.settings;
- restorePlan(plan,rows);
- return {version:'capstone-test/1',settings:s,rows:clone(rows),first:evaluate(plan.early,s),second:evaluate(rows.slice(-plan.reserved),s)};
+export async function reveal(plan,rows){
+ const input=clone(rows),verified=await restorePlan(plan,input),s=verified.settings;
+ return {version:'capstone-test/1',settings:s,rows:input,first:evaluate(verified.early,s),second:evaluate(input.slice(-verified.reserved),s)};
 }

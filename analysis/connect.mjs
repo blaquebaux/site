@@ -51,19 +51,20 @@ export function connect(result,goal,asOf){
  const {known,unknown,weights,portfolio}=result;
  const records=known.map(([ticker,s])=>({ticker,beta:s.betaSPY,weight:weights[ticker],volatility:s.vol??null}));
  const file={version:'bb-transfer/1',from:'Analysis',asOf,label:'Recognized holdings',units,records,goal,
-  basis:portfolio.basis,amount:portfolio.amount,generatedUTC:new Date().toISOString()};
+  basis:portfolio.scenario?'scenario':portfolio.basis,amount:portfolio.amount,generatedUTC:new Date().toISOString(),
+  ...(portfolio.scenario?{scenario:portfolio.scenario}:{})};
  $('portfolioNext').hidden=false;
  const partial=unknown.length>0,listed=portfolio.positions.length;
  const beta=records.reduce((s,r)=>s+r.beta*r.weight,0);
  put('bridgeTitle',known.length+' of '+listed+' holdings covered');
- put('bridgeNote',(partial?'Covered portion only · ':portfolio.basis==='equal'?'Equal weights · ':portfolio.basis==='value'?portfolio.amount.toLocaleString('en-US',{style:'currency',currency:'USD'})+' · ':'Your weights · ')+
+ put('bridgeNote',(file.scenario?(file.scenario.edited?'Edited Labs scenario':'Labs scenario')+' from '+file.scenario.asOf+' · ':'')+(partial?'Covered portion only · ':portfolio.basis==='equal'?'Equal weights · ':portfolio.basis==='value'?portfolio.amount.toLocaleString('en-US',{style:'currency',currency:'USD'})+' · ':'Your weights · ')+
    result.M.name+' · '+asOf+' · SPY beta '+beta.toFixed(3));
  const strip=$('weightStrip');
  for(const r of records.slice().sort((a,b)=>b.weight-a.weight).slice(0,6))strip.append(node('span',r.ticker+'  '+Number((r.weight*100).toPrecision(4))+'%'));
  if(known.length>6)strip.append(node('span','+'+(known.length-6)+' more'));
  const ticket=revision;
  $('goalStudy').href='/capstone/?study='+result.M.cap+'#allocators';
- put('goalStudy','Explore the '+result.M.cap.toUpperCase()+' design for this goal in Capstone ↗');
+ put('goalStudy',goal==='balanced'?'Compare downside risk with BULKHEAD, a preservation example in Capstone ↗':'Explore the '+result.M.cap.toUpperCase()+' design for this goal in Capstone ↗');
  recent(records.map(r=>r.ticker),ticket).catch(()=>{if(revision===ticket)put('newsState','Bumble is unavailable. Your calculations are unaffected.')});
  if(partial){say('Correct the excluded symbols before opening another tool. The visible weights have been rescaled to the covered portion.');return null}
  try{readPortfolio(file)}catch(e){say(e.message);return null}

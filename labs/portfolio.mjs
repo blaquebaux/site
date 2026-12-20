@@ -1,7 +1,7 @@
 import {buildRisk} from '../assets/quant/correlation.mjs';
 import {$,download} from '../assets/quant/common.mjs';
 import {allocation,goals,readPortfolio,hedgeInput} from '../assets/quant/portfolio.mjs';
-import {receivePortfolio,sendPortfolio,cancelTransfers} from '../assets/quant/connect.mjs';
+import {receivePortfolio,sendPortfolio,cancelTransfers,acceptLocalPortfolio} from '../assets/quant/connect.mjs';
 const put=(id,x)=>$(id).textContent=x;
 const pct=n=>n==null?'Unavailable':Number((n*100).toFixed(3))+'%';
 const money=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'});
@@ -112,20 +112,22 @@ function change(){
   say(message);
  }catch(e){put('labError',e.message)}
 }
-async function apply(file){
+async function apply(file,signal){
  const {records,amount}=readPortfolio(file);
  clear();source=file;
  const ticket=serial;
  controller=new AbortController();
  const active=controller,timeout=setTimeout(()=>active.abort(),8000);
+ const cancel=()=>{if(ticket===serial)clear()};
+ signal?.addEventListener('abort',cancel,{once:true});
  let data=null;
  say('Checking shared return dates…');
  try{
   const response=await fetch('./history.json',{signal:controller.signal,credentials:'omit'});
   if(response.ok)data=await response.json();
  }catch{/* A missing history must be visible as an illustrative estimate. */}
- finally{clearTimeout(timeout)}
- if(ticket!==serial)return;
+ finally{clearTimeout(timeout);signal?.removeEventListener('abort',cancel)}
+ if(ticket!==serial||signal?.aborted)return 'superseded';
  model=buildRisk(file,data);describe();
  const canUseVol=records.every(r=>r.volatility>0);
  for(const item of $('labMethod').options)item.disabled=item.value!=='equal'&&!canUseVol;
@@ -140,7 +142,7 @@ async function apply(file){
 $('labOpen').onclick=()=>$('labFile').click();
 $('labFile').onchange=async()=>{
  const f=$('labFile').files[0];$('labFile').value='';if(!f)return;
- clear();const ticket=serial;
+ acceptLocalPortfolio();clear();const ticket=serial;
  try{
   if(f.size>1024*1024)throw Error('Choose a portfolio file under 1 MiB.');
   const text=await f.text();if(ticket!==serial)return;
@@ -148,7 +150,7 @@ $('labFile').onchange=async()=>{
  }catch{say('Open a current portfolio JSON from Analysis or Labs. For CSV files, start in Analysis.')}
 };
 for(const key of ['labMethod','labCap','labShock','labBlend'])$(key).oninput=change;
-$('labClear').onclick=()=>{clear();say('Cleared this portfolio from Labs.');$('labOpen').focus()};
+$('labClear').onclick=()=>{acceptLocalPortfolio();clear();say('Cleared this portfolio from Labs.');$('labOpen').focus()};
 $('labReset').onclick=()=>apply(source);
 for(const id of ['labLeft','labRight'])$(id).onchange=()=>pair($(id));
 $('labReport').onclick=()=>{

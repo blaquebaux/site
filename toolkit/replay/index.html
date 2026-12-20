@@ -44,6 +44,7 @@
 <section class="card stack">
 <div class="between"><h2>Assumptions</h2><button class="subtle" id="reset">Reset inputs ↺</button></div>
 <div id="params" class="fieldrow"></div>
+<p id="positionNote" class="note" role="status" hidden></p>
 <div class="hr"></div>
 <div class="lesson explanation"><h3>What it tests</h3><p id="what"></p><h3>When to use it</h3><p id="when"></p></div>
 <div class="caution"><h3>What can go wrong</h3><p id="risk"></p></div>
@@ -56,7 +57,7 @@
 <label for="cursor" id="focusText" class="readout"></label><input type="range" id="cursor" min="0" step="1" aria-label="Inspect a point">
 <div class="answer"><h3>Why this matters</h3><p id="result" role="status" aria-atomic="true"></p></div>
 <div class="explanation"><h3>How to read the chart</h3><p id="chartText"></p></div>
-<p class="note">Each example resets all assumptions for this study and keeps the current source.</p><div class="row" id="examples"></div>
+<p class="note" id="presetNote"></p><div class="row" id="examples"></div>
 </section>
 </div>
 <section class="card block-row" id="folds">

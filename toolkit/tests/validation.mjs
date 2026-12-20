@@ -124,7 +124,11 @@ export function lock({id,rows,setting,target,mode,source,window}){
   if(mode==='dated'){
     ensure(id==='blind','Dated splitting is for BLIND only.');
     checkWindow(window,rows.length);
+    const dates=window.firstDates;
+    if(dates!==undefined)ensure(Array.isArray(dates)&&dates.length===rows.length&&dates[0]===window.first&&dates.at(-1)===window.last&&
+      dates.every((d,i)=>day(d)&&(!i||d>dates[i-1])),'Invalid early observation dates.');
     window=Object.fromEntries(['first','last','start','end','total','reserve','percent','gap','digest'].map(k=>[k,window[k]]));
+    if(dates)window.firstDates=dates.slice();
   }
   return freeze({version,id,rows:copy(rows),setting,target,mode,source,baseline:score(result,c),
     ...(mode==='dated'?{window}:{})});
@@ -150,7 +154,13 @@ export function restore(data){
   ensure(data?.version===version&&['plan','review'].includes(data.kind),'Choose a saved plan or a completed comparison.');
   ensure(data.plan?.version===version,'Unknown plan format.');
   const plan=lock(data.plan);
-  return {plan,review:data.kind==='review'?evaluate(plan,data.second):null};
+  const review=data.kind==='review'?evaluate(plan,data.second):null;
+  const dates=data.secondDates,w=plan.window;
+  if(dates!==undefined){
+    ensure(review&&w&&Array.isArray(dates)&&dates.length===w.reserve&&dates[0]===w.start&&dates.at(-1)===w.end&&
+      dates.every((d,i)=>day(d)&&(!i||d>dates[i-1])),'Invalid reserved observation dates.');
+  }
+  return {plan,review,...(dates?{secondDates:dates.slice()}:{})};
 }
 
 // Remove one observation at a time. Keep hypothesis families, grids, sleeves
@@ -214,21 +224,46 @@ export async function splitDated(text,percent,gap){
   ensure(globalThis.crypto?.subtle,'Dated files need a browser with local file verification. Use HTTPS or localhost.');
   const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text));
   const digest=Array.from(new Uint8Array(bytes),v=>v.toString(16).padStart(2,'0')).join('');
-  const window={first:dates[0],last:dates[cut-1],start:dates[total-reserve],end:dates.at(-1),total,reserve,percent,gap,digest};
+  const window={firstDates:dates.slice(0,cut),first:dates[0],last:dates[cut-1],start:dates[total-reserve],end:dates.at(-1),total,reserve,percent,gap,digest};
   checkWindow(window,cut);
-  const first=rows.slice(0,cut);
-  run('blind',first,0);
-  return freeze({first,second:rows.slice(total-reserve),window});
+  const first=rows.slice(0,cut),second=rows.slice(total-reserve);
+  for(const [name,part] of [['first',first],['reserved',second]]){
+    ensure(part.some(([signal])=>signal===0)&&part.some(([signal])=>signal===1),
+      'The '+name+' sample needs both a trade and a skipped period. Use a longer history with the same rule before locking.');
+  }
+  // Keep the withheld dates in memory. Only the early dates appear in a saved plan.
+  return freeze({first,second,secondDates:dates.slice(total-reserve),window});
 }
 export function attach(plan,split){
   const p=lock(plan);
   ensure(p.mode==='dated'&&p.window.digest===split?.window?.digest&&p.window.percent===split.window.percent&&
     p.window.gap===split.window.gap&&JSON.stringify(p.rows)===JSON.stringify(split.first)&&
-    Object.keys(split.window).every(k=>p.window[k]===split.window[k]),
+    Object.keys(p.window).every(k=>JSON.stringify(p.window[k])===JSON.stringify(split.window[k])),
     'This file does not match the saved split. Reopen the original CSV without editing it.');
   return split.second;
 }
 
+// Date, binary flag and numeric return define the observation independently
+// of filenames, line endings, spacing, decimal notation or split boundaries.
+export function exposureLedger(){
+ const seen=new Set();
+ const key=(date,row)=>JSON.stringify([date,...row]);
+ return {
+  check(split){
+   ensure(!split.second.some((row,i)=>seen.has(key(split.secondDates[i],row))),
+    'This reserve includes rows already shown in this tab. Use fresh dates for a blind test.');
+  },
+  remember(dates,rows){
+   dates?.forEach((date,i)=>seen.add(key(date,rows[i])));
+  }
+ };
+}
+export function compareOriginal(review,split,dates){
+ if(dates)ensure(JSON.stringify(dates)===JSON.stringify(split.secondDates),'The reserved dates differ from the original CSV.');
+ const original=attach(review.plan,split);
+ ensure(JSON.stringify(original)===JSON.stringify(review.second),
+  'The reserved rows differ from the original CSV. Treat this comparison as unverified.');
+}
 export function timing(rows,cost){
   const result=run('blind',rows,cost);
   const scores=result.rows.map(r=>r[1]),original=scores[0];

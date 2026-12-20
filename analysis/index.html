@@ -25,7 +25,7 @@
 <meta name="theme-color" content="#e8e1ec">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","@id":"https://www.blaquebaux.com/analysis/#webapp","url":"https://www.blaquebaux.com/analysis/","name":"BLAQUE BAUX Analysis — Portfolio and Company Research","description":"Explore your holdings, estimated market exposure, diversification and business relationships disclosed in public company filings.","applicationCategory":"FinanceApplication","operatingSystem":"Web","isAccessibleForFree":true,"audience":{"@type":"Audience","audienceType":"Portfolio managers, family offices, hedge funds, asset managers, and institutional investors"},"isPartOf":{"@id":"https://www.blaquebaux.com/#website"},"about":{"@id":"https://www.blaquebaux.com/#organization"},"inLanguage":"en-US"}</script>
 <style>
-:root{--bg:#e8e1ec;--panel:#f3eef5;--fg:#211a26;--muted:#675d6d;--line:#b9aebf;--green:#147553;--red:#a43e52;--gold:#76591a;--deep:#44304f}
+:root{--bg:#e8e1ec;--panel:#f3eef5;--fg:#211a26;--muted:#675d6d;--line:#b9aebf;--green:#106346;--red:#a43e52;--gold:#76591a;--deep:#44304f}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font-family:"Space Grotesk",sans-serif}
 a{color:inherit;text-decoration:none}.shell{width:min(1480px,calc(100% - 44px));margin:auto}
 .hero{position:relative;overflow:hidden;padding:112px 0 58px;border-bottom:1px solid var(--line)}
@@ -39,7 +39,14 @@ textarea{width:100%;min-height:72px;background:var(--panel);border:1px solid var
 .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:16px}
 select,.btn{background:var(--panel);border:1px solid #8f8197;color:var(--fg);font:10px "IBM Plex Mono";letter-spacing:.12em;text-transform:uppercase;padding:12px 16px;border-radius:3px;cursor:pointer}
 .btn.go{border-color:var(--green);color:var(--green)}
-.btn.go:hover,.btn.go:focus-visible{background:var(--green);color:#fff}.ex{font:9px "IBM Plex Mono";color:var(--muted);letter-spacing:.08em}.ex b{color:var(--gold);cursor:pointer;font-weight:500}
+.btn.go:hover,.btn.go:focus-visible{background:var(--green);color:#fff}.ex{font:9px "IBM Plex Mono";color:var(--muted);letter-spacing:.08em}
+.ex button{background:transparent;border:0;color:var(--gold);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:500 12px/1.45 "IBM Plex Mono";padding:7px 3px}
+.ex button:focus-visible,#out a:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+#out a{text-decoration:underline;text-underline-offset:3px}
+#out .fixture-banner{font-size:12px;line-height:1.55}
+#out .coverage-row span{overflow-wrap:anywhere}
+#out .gap ul{margin:.5em 0;padding-left:1.2em}
+
 h2{font-size:30px;letter-spacing:.06em;font-weight:400;margin:0 0 6px}
 .card{border:1px solid var(--line);border-radius:3px;padding:18px 20px;margin-top:14px;background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.08))}
 .tk{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}.tk b{font-size:19px;letter-spacing:.08em}.tk .cls{font:9px "IBM Plex Mono";color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
@@ -109,10 +116,10 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;
   </select>
   <button class="btn go" id="run" type="button">Analyze</button>
   <span class="ex">Try:
-    <b data-ex="AAPL MSFT NVDA GOOGL AMZN TSLA">6 mega-caps</b> &middot;
-    <b data-ex="SPY QQQ MTUM GLD TLT">a classic mix</b> &middot;
-    <b data-ex="BTC ETH IBIT COIN MSTR">crypto portfolio</b> &middot;
-    <b data-ex="VNQ GLD TLT USMV MUB VIXM">a defensive portfolio</b>
+    <button type="button" data-ex="AAPL MSFT NVDA GOOGL AMZN TSLA">6 mega-caps</button> &middot;
+    <button type="button" data-ex="SPY QQQ MTUM GLD TLT">a classic mix</button> &middot;
+    <button type="button" data-ex="BTC ETH IBIT COIN MSTR">crypto portfolio</button> &middot;
+    <button type="button" data-ex="VNQ GLD TLT USMV MUB VIXM">a defensive portfolio</button>
   </span>
 </div>
 <div style="margin:16px 0;display:flex;align-items:center;flex-wrap:wrap;gap:12px"><button type="button" id="researchExport" disabled style="border:1px solid #a68957;border-radius:4px;padding:10px 14px;color:#ebd5a0;background:#142123;cursor:pointer;font:500 14px system-ui" data-help="Open in Labs, BLOCK or Research Replay. The private file includes tickers, weights, goal, market estimates and any total value supplied.">Export portfolio ↓</button><span style="max-width:640px;font:13px/1.55 system-ui" id="researchStatus" role="status">Run Analysis first. Open in Labs, BLOCK or Research Replay. The private file includes tickers, weights, goal, market estimates and any total value supplied.</span></div>
@@ -147,7 +154,7 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;
   <article class="intel-card"><div class="micro">02 / Business relationships</div><h3>Who is named?</h3><p>The map distinguishes named companies from unnamed customers and groups. It leaves missing names blank.</p></article>
   <article class="intel-card"><div class="micro">03 / Portfolio research</div><h3>Where might the finding matter?</h3><p>A finding can relate to more than one strategy. The research team reviews it before assigning it to a strategy.</p></article>
 </div>
-<div class="card"><div class="micro">What if a filing leaves out a name?</div><div class="coverage-grid"><div class="coverage-cell"><b style="color:var(--green)">Verified named</b><span>Shown only when a primary source identifies the counterparty and direction.</span></div><div class="coverage-cell"><b style="color:var(--gold)">Verified anonymous</b><span>Material concentration is shown even when the filing withholds the company name.</span></div><div class="coverage-cell"><b>Coverage gap</b><span>The missing identity and evidence needed to resolve it are displayed, not guessed.</span></div></div><div class="why" style="margin-top:14px">In the Apple example, the filing reports how much the business depends on certain customers, carriers and manufacturers without naming each one. Open the example to see what the filing supports.</div><button class="btn go" id="run-aapl" type="button" style="margin-top:14px">Run verified AAPL network</button></div>
+<div class="card"><div class="micro">What if a filing leaves out a name?</div><div class="coverage-grid"><div class="coverage-cell"><b style="color:var(--green)">Verified named</b><span>Shown only when a primary source identifies the counterparty and direction.</span></div><div class="coverage-cell"><b style="color:var(--gold)">Verified anonymous</b><span>Material concentration is shown even when the filing withholds the company name.</span></div><div class="coverage-cell"><b>Coverage gap</b><span>The missing identity and evidence needed to resolve it are displayed, not guessed.</span></div></div><div class="why" style="margin-top:14px">In the Apple example, the filing reports how much the business depends on certain customers, carriers and manufacturers without naming each one. Open the example to see what the filing supports.</div><button class="btn go" id="run-aapl" type="button" style="margin-top:14px">Check AAPL filing coverage</button></div>
 <div class="product-links"><a href="/bumble/">Market events in Bumble</a><a href="/corpus/">Research evidence in the Corpus</a><a href="/capstone/">Portfolio designs in Capstone</a><a href="/evidence/">How to read the evidence</a></div>
 </div></section>
 
@@ -161,7 +168,20 @@ import {parsePortfolio,portfolioText} from '../assets/quant/portfolio.mjs';
 import {receivePortfolio} from '../assets/quant/connect.mjs';
 import {connect,clearConnections} from './connect.mjs';
 let DATA=null;
-let PUBLIC_NETWORK=null;
+let PUBLIC_NETWORK=null,filingsState='loading',refreshFilings=null;
+function filingStatus(record,mapped){
+ if(filingsState==='loading')return 'checking filings';
+ if(filingsState==='unavailable')return 'filing data unavailable';
+ if(!record)return mapped?'mapped / filing pending':'not yet available';
+ if(record.review_state==='current')return 'current filing reviewed';
+ if(record.review_state==='structured_only')return 'XBRL available';
+ return 'newer filing needs review';
+}
+function updateFilingButton(){
+ const entry=PUBLIC_NETWORK?.entities?.AAPL;
+ document.getElementById('run-aapl').textContent='Check AAPL filing coverage · '+filingStatus(entry,true);
+}
+updateFilingButton();
 const FNAME={MKT:"Market",RATES:"Duration",CREDIT:"Credit",COMMOD:"Commodity",GOLD:"Gold",MOM:"Momentum",VALUE:"Value",LOWVOL:"Low-vol",REALEST:"Real estate",INTL:"Intl",EM:"EM",CRYPTO:"Crypto",VOL:"Long-vol"};
 const MANDATES={
  balanced:{t:{MKT:.4,RATES:.4,GOLD:.3,VOL:.2,CREDIT:.2},cap:"bulkhead",name:"Balanced",wantPos:false},
@@ -190,7 +210,7 @@ function analyze(portfolio,goalKey){
  const coverage=known.reduce((z,[t])=>z+raw[t],0);
  const weights=Object.fromEntries(known.map(([t])=>[t,raw[t]/coverage]));
  const pv={};DATA.factors.forEach(f=>pv[f]=known.reduce((a,[t])=>a+weights[t]*fxv(t)[f],0));
- const shares=DATA.factors.map(f=>[f,pv[f]]).filter(x=>Math.abs(x[1])>0.05).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1]));
+ const shares=DATA.factors.map(f=>[f,pv[f]]).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1]));
  let s=0;
  for(let i=0;i<known.length;i++){
   const a=known[i][0];s+=weights[a]**2;
@@ -210,22 +230,26 @@ function analyze(portfolio,goalKey){
  const used=new Set();
  const suggFor=f=>{const t=CANON[f]; if(!t||tks.includes(t)||used.has(t)||!DATA.stats[t]||!DATA.meta[t])return null; used.add(t); return [t,DATA.meta[t]];};
  const sugg=gaps.map(f=>[f,suggFor(f)]).filter(x=>x[1]);
- return {known,unknown,shares,eff,sk,M,fit,gaps,sugg,portfolio,goalKey,coverage,weights};
+ return {known,unknown,shares,eff,sk,M,fit,gaps,sugg,portfolio,goalKey,coverage,weights,
+  deficit:gaps.map(f=>[f,pv[f]||0,.6*M.t[f]/mtot])};
 }
 
 function registerExposure(make){
  document.dispatchEvent(new CustomEvent('research-ready',{detail:make}));
 }
-let readId=0;
+let readId=0,scenario=null;
 const input=document.getElementById('tickers'),goal=document.getElementById('goal'),issue=document.getElementById('inputIssue');
 const problem=text=>{issue.hidden=!text;issue.textContent=text};
 function invalidateResults(){
- readId++;clearConnections();problem('');
+ refreshFilings=null;readId++;clearConnections();problem('');
  document.querySelector('#out .shell').replaceChildren();
  registerExposure(null);
  document.getElementById("out").style.display="none";
 }
-document.getElementById('tickers').addEventListener('input',invalidateResults);
+input.addEventListener('input',()=>{
+ if(scenario)scenario=input.value.trim()?{...scenario,edited:true}:null;
+ invalidateResults();
+});
 document.getElementById('goal').addEventListener('change',invalidateResults);
 function render(r){
  const out=document.querySelector("#out"),sh=out.querySelector(".shell");out.style.display="block";
@@ -244,12 +268,12 @@ function render(r){
   const sc=m.classification_state!=="curated"?["skew unclassified",""]:m.skew>0?["convex / positive skew","g"]:m.skew<0?["negative skew / crash-correlated","r"]:["neutral skew",""];
   const tr=s.trend==null?"n/a":["weak","soft","flat","firm","strong"][s.trend+2]||"flat";
   const mo=s.mom==null?"n/a":["weak","soft","flat","firm","strong"][s.mom+2]||"flat";
-  const filingReady=PUBLIC_NETWORK&&PUBLIC_NETWORK.entities[t];
-  const filingLabel=filingReady?(filingReady.review_state==='structured_only'?'XBRL available':'reviewed'):(m.cik?'mapped / filing pending':'not yet available');
+  const filingReady=PUBLIC_NETWORK?.entities?.[t];
+  const filingLabel=filingStatus(filingReady,m.cik);
   h+=`<div class="card"><div class="tk"><b>${t}</b><span class="pill">Weight <b>${Number((100*r.weights[t]).toPrecision(4))}%</b></span><span class="cls">${m.n} &middot; ${m.cls} &middot; ${m.sector}</span></div>
    <div class="sleeve">STRATEGY GROUP: ${slv(m.sleeve)}</div>
    <div class="stats">
-     <span class="pill ${filingReady?'g':''}">SEC coverage <b>${filingLabel}</b></span>
+     <span data-filing="${t}" class="pill ${filingReady?.review_state==='current'?'g':''}">SEC coverage <b>${filingLabel}</b></span>
      <span class="pill">close <b>${s.px!=null?s.px.toLocaleString("en-US",{useGrouping:false,minimumFractionDigits:2,maximumFractionDigits:6}):"n/a"}</b></span>
      <span class="pill ${s.betaSPY>=1.2?'r':''}">SPY beta <b>${s.betaSPY}x</b></span>
      <span class="pill">paired returns <b>${s.pairs??"n/a"}</b></span>
@@ -265,38 +289,63 @@ function render(r){
    <div class="why"><span class="pill ${sc[1]}">${sc[0]}</span> &nbsp;${m.risk}.</div></div>`;
  });
 
- const conc=r.shares[0]||["MKT",0];
+ const conc=r.shares[0],small=Math.abs(conc[1])<=.05;
+ const leaders=r.shares.filter(([,v])=>Math.abs(v)===Math.abs(conc[1]));
+ const topLabel=small?'No factor exceeds ±0.05':leaders.length>1?'Tied by magnitude · '+leaders.map(([f])=>FNAME[f]||f).join(', '):'exposure to '+(FNAME[conc[0]]||conc[0])+', the top factor';
  h+=`<div class="micro" style="margin-top:38px">Portfolio: diversification, skew, mandate fit</div>
   <h2>${r.known.length} ${r.known.length===1?"holding":"holdings"} &middot; ${r.eff.toFixed(1)} effective ${r.eff.toFixed(1)==="1.0"?"bet":"bets"}</h2>
   <div class="strip">
    <div class="tile"><b class="${r.eff<2?'red':r.eff>=3?'good':''}">${r.eff.toFixed(1)}</b><span>effective bets (of ${r.known.length} names)</span></div>
-   <div class="tile"><b class="${Math.abs(conc[1])>0.6?'red':''}">${conc[1]>=0?'+':''}${conc[1].toFixed(2)}</b><span>exposure to ${FNAME[conc[0]]||conc[0]}, the top factor</span></div>
+   <div class="tile"><b class="${Math.abs(conc[1])>0.6?'red':''}">${small?'Low':leaders.length>1?Math.abs(conc[1]).toFixed(2):(conc[1]>=0?'+':'')+conc[1].toFixed(2)}</b><span>${topLabel}</span></div>
    <div class="tile"><b class="${r.sk>0.25?'good':r.sk<-0.25?'red':''}">${r.sk>0?'+':''}${r.sk==null?"n/a":r.sk.toFixed(2)}</b><span>${r.sk==null?"skew classification incomplete":"book skew tag"}</span></div>
    <div class="tile"><b class="${r.fit>0.6?'good':r.fit<0.35?'red':''}">${(r.fit*100).toFixed(0)}%</b><span>fit to ${r.M.name}</span></div>
   </div>
   <details open class="bb-reading"><summary>What do these scores mean?</summary><div class="bb-columns"><div><strong>Effective bets</strong>${r.portfolio.basis==='equal'?'Each recognized ticker has equal weight.':'These estimates use your position weights.'} Similar holdings can move together, so owning ${r.known.length} ${r.known.length===1?"name":"names"} gives about ${r.eff.toFixed(1)} distinct ${r.eff.toFixed(1)==="1.0"?"bet":"bets"} by this measure.${r.unknown.length?" Missing tickers are excluded.":""}</div><div><strong>Read the bars</strong>A factor is a shared influence such as interest rates. Right means the holdings tended to move with it, left means against it. A longer bar means a stronger average relationship.</div><div class="bb-risk"><strong>Watch for</strong>The ${(r.fit*100).toFixed(0)}% fit measures similarity to the goal. It gives no odds of success. The skew tag summarizes whether unusually large moves tend toward gains or losses. Relationships can change.</div></div></details>
-  <div class="card"><div class="micro">Weighted average of holding correlations</div><div class="bars" style="margin-top:12px">${r.shares.slice(0,8).map(([f,v])=>barSigned(FNAME[f]||f,v)).join("")}</div></div>`;
+  <div class="card"><div class="micro">Weighted average of holding correlations</div><div class="bars" style="margin-top:12px">${small?'All measured relationships are close to zero. No factor stands out at this threshold.':r.shares.filter(([,v])=>Math.abs(v)>.05).slice(0,8).map(([f,v])=>barSigned(FNAME[f]||f,v)).join("")}</div></div>`;
 
  h+=`<div class="gap"><b>Goal: ${r.M.name}.</b> This book fits it <b>${(r.fit*100).toFixed(0)}%</b>. `;
  if(r.known.length===1) h+=`One holding gives you a single source of exposure. `;
  else if(r.eff<2) h+=`It is concentrated (${r.eff.toFixed(1)} effective bets): a large position or similar factor exposures can leave you less diversified than the number of names suggests. `;
  if(r.M.wantPos && r.sk<0) h+=`The negative skew tag suggests exposure to occasional large losses, which could work against your protection goal. `;
  if(r.M.wantNeg && r.sk>0) h+=`Your holdings have a positive skew tag. This differs from an income strategy that collects premiums and carries the risk of occasional large losses. `;
+ if(r.goalKey==='balanced')h+='BULKHEAD focuses on preservation. Use it to compare downside risk with the growth you may give up in a balanced mix. ';
  h+=`Compare the <a href="/capstone/?study=${r.M.cap}#allocators" style="color:var(--gold)">${r.M.cap}</a> design in Capstone or read its <a href="/corpus/#research-${r.M.cap}" style="color:var(--gold)">research summary</a>.</div>`;
 
- if(r.sugg.length) h+=`<div class="gap"><b>Examples of holdings with exposure to factors missing from this portfolio</b><br>`+r.sugg.map(([f,[t,m]])=>`&bull; <b>${t}</b> (${m.n}) for ${FNAME[f]||f} exposure &rarr; sleeve ${slv(m.sleeve)}`).join("<br>")+`</div>`;
- else h+=`<div class="gap">The portfolio already covers the main factors associated with this goal.</div>`;
+ if(r.gaps.length){
+  const names={RATES:'Interest rates',VOL:'Long volatility'};
+  h+=`<div class="gap"><b>Which exposures are below the goal?</b><ul>`+
+   r.deficit.map(([f,v,min])=>`<li>${names[f]||FNAME[f]||f} · ${v.toFixed(3)} against a threshold of ${min.toFixed(3)}</li>`).join('')+
+   '</ul>These scores describe how the holdings moved with each factor. A small position may have little effect on the portfolio. Each threshold is 60% of that factor’s share of the goal score.</div>';
+  if(r.sugg.length)h+=`<div class="gap"><b>Examples to research for these exposures</b><br>`+r.sugg.map(([f,[t,m]])=>`&bull; <b>${t}</b> (${m.n}) for ${FNAME[f]||f} exposure &rarr; sleeve ${slv(m.sleeve)}`).join("<br>")+`</div>`;
+ }else h+=`<div class="gap">The portfolio already covers the main factors associated with this goal.</div>`;
 
- const requested=r.known.map(([t,,m])=>({ticker:t,name:m.n,cik:m.cik,record:PUBLIC_NETWORK&&PUBLIC_NETWORK.entities[t]}));
- const available=requested.filter(x=>x.record).map(x=>x.ticker);
- const reviewed=requested.filter(x=>x.record&&x.record.review_state!=='structured_only').length;
- const structured=requested.filter(x=>x.record&&x.record.review_state==='structured_only').length;
- h+=`<details open class="bb-reading"><summary>How to read the company links</summary><div class="bb-columns"><div><strong>Start with the filing</strong>Check the date and review status before relying on the names. Structured filings can provide numbers without identifying customers.</div><div><strong>Trace the arrows</strong>Follow each relationship in the direction shown. A withheld identity leaves a gap. A second step depends on the first link holding.</div><div class="bb-risk"><strong>Watch for</strong>A potential effect on a supplier or customer is a hypothesis. Check its conditions and source before drawing a conclusion.</div></div></details><div class="card"><div class="micro">Security intelligence / SEC filing coverage</div><h2>${available.length} of ${requested.length} holdings have prepared filing intelligence</h2><div class="why">${reviewed} filing record${reviewed===1?' is':'s are'} reviewed and ${structured} ${structured===1?'has':'have'} an automated SEC XBRL snapshot. SEC identity mapping does not imply that narrative disclosures or economic relationships have been reviewed.</div><div class="coverage-roster">${requested.map(x=>`<div class="coverage-row ${x.record?'reviewed':''}"><b>${x.ticker}</b><span>${x.record?(x.record.review_state==='structured_only'?`${x.record.source_form} XBRL snapshot &middot; period ${x.record.source_period} &middot; relationships not reviewed`:`${x.record.source_form} reviewed &middot; period ${x.record.source_period}`):x.cik?`SEC mapped &middot; <a href="https://www.sec.gov/edgar/browse/?CIK=${x.cik}&owner=exclude" target="_blank" rel="noopener">open issuer filings ↗</a> &middot; intelligence preparation pending`:'SEC intelligence not yet available'}</span></div>`).join("")}</div></div>`;
- if(available.length) h+=available.map(t=>renderPublicNetwork(PUBLIC_NETWORK.entities[t])).join("");
+ h+='<div id="filingResults">'+filingDetails(r)+'</div>';
  h+=`<div class="note">Factor exposures are estimated trailing correlations and betas from daily data to <b style="color:var(--gold)">${DATA.asof}</b> using only returns with both closing prices on consecutive SPY sessions. The estimates of independent positions and skew are illustrative. The rules come from the BLAQUE BAUX research catalog. Research only. Not investment advice. See the <a href="/corpus/">corpus</a> for each sleeve's evidence and the <a href="/capstone/">capstones</a> for the mandate books.</div>`;
- sh.innerHTML=h;document.getElementById("portfolioNext").scrollIntoView({block:"start"});
+ sh.innerHTML=h;
+ // Patch filing information alone. Keep focus, input edits and pending handoffs intact.
+ refreshFilings=()=>{
+  for(const badge of sh.querySelectorAll('[data-filing]')){
+   const ticker=badge.dataset.filing,record=PUBLIC_NETWORK?.entities?.[ticker];
+   badge.querySelector('b').textContent=filingStatus(record,DATA.meta[ticker]?.cik);
+   badge.classList.toggle('g',record?.review_state==='current');
+  }
+  const panel=sh.querySelector('#filingResults'),expanded=panel.querySelector('details')?.open;
+  panel.innerHTML=filingDetails(r);
+  if(expanded===false)panel.querySelector('details').open=false;
+ };
+ document.getElementById("portfolioNext").scrollIntoView({block:"start"});
 }
 
+function filingDetails(r){
+ const requested=r.known.map(([t,,m])=>({ticker:t,name:m.n,cik:m.cik,record:PUBLIC_NETWORK&&PUBLIC_NETWORK.entities[t]}));
+ const available=requested.filter(x=>x.record).map(x=>x.ticker);
+ const reviewed=requested.filter(x=>x.record?.review_state==='current').length;
+ const structured=requested.filter(x=>x.record&&x.record.review_state==='structured_only').length;
+ const pending=available.length-reviewed-structured;
+ let h=`<details open class="bb-reading"><summary>How to read the company links</summary><div class="bb-columns"><div><strong>Start with the filing</strong>Check the date and review status before relying on the names. Structured filings can provide numbers without identifying customers.</div><div><strong>Trace the arrows</strong>Follow each relationship in the direction shown. A withheld identity leaves a gap. A second step depends on the first link holding.</div><div class="bb-risk"><strong>Watch for</strong>A potential effect on a supplier or customer is a hypothesis. Check its conditions and source before drawing a conclusion.</div></div></details><div class="card"><div class="micro">Security intelligence / SEC filing coverage</div><h2>${available.length} of ${requested.length} holdings have prepared filing intelligence</h2><div class="why">${filingsState==='loading'?'Checking SEC filing coverage…':filingsState==='unavailable'?'The filing feed is unavailable. Coverage could not be checked.':reviewed+' current filings reviewed · '+pending+' awaiting review · '+structured+' automated XBRL snapshots.'} SEC identity mapping does not imply that narrative disclosures or economic relationships have been reviewed.</div><div class="coverage-roster">${requested.map(x=>`<div class="coverage-row ${x.record?.review_state==='current'?'reviewed':''}"><b>${x.ticker}</b><span>${filingsState!=='ready'?filingStatus(null,x.cik):x.record?(x.record.review_state==='structured_only'?`${x.record.source_form} XBRL snapshot &middot; period ${x.record.source_period} &middot; relationships not reviewed`:`${filingStatus(x.record,x.cik)} &middot; ${x.record.source_form} for ${x.record.source_period}`):x.cik?`SEC mapped &middot; <a href="https://www.sec.gov/edgar/browse/?CIK=${x.cik}&owner=exclude" target="_blank" rel="noopener">open issuer filings ↗</a> &middot; intelligence preparation pending`:'SEC intelligence not yet available'}</span></div>`).join("")}</div></div>`;
+ if(available.length) h+=available.map(t=>renderPublicNetwork(PUBLIC_NETWORK.entities[t])).join("");
+ return h;
+}
 function renderPublicNetwork(e){
  const structured=e.review_state==='structured_only';
  const state=structured?'FILING DATA ONLY / WRITTEN DISCLOSURES AWAIT REVIEW':e.review_state==='current'?'CURRENT / REVIEWED':'NEWER FILING DETECTED / REVIEW REQUIRED';
@@ -305,18 +354,23 @@ function renderPublicNetwork(e){
  const edges=e.relationships.map(x=>`<div class="network-edge"><span><span class="disclosure-state">${x.identity_state==='named'?'verified named':'verified / identity withheld'}</span><br>${x.from_name}</span><span class="arrow">${x.direction} &rarr;</span><span>${x.to_name}</span><div class="meta-line" style="grid-column:1/-1">${x.type} &middot; ${x.metric} &middot; confidence: ${x.confidence} &middot; valid from ${x.valid_from} &middot; substitutability: ${x.substitutability}<br>${x.limitations}</div></div>`).join("");
  const hyp=e.hypotheses.map(x=>`<div class="consequence ${x.polarity==='negative'?'neg':x.polarity==='positive'?'pos':''}"><b>${x.polarity.toUpperCase()} / ${['','direct effect','indirect effect','further indirect effect'][x.depth]||'possible effect'}</b> &middot; ${x.affected}: ${x.statement}<div class="meta-line">Conditions: ${x.conditions} &middot; confidence: ${x.confidence}</div></div>`).join("");
  const relationshipPanel=structured?`<div class="card"><div class="micro">Company relationships</div><h2>Not yet reviewed</h2><div class="gap"><b>No relationship conclusion.</b> SEC Companyfacts provides financial figures. Identifying customers, suppliers, lenders or competitors requires checking the written disclosures and other companies’ filings.</div></div>`:`<div class="card"><div class="micro">Company relationships</div><div class="coverage-grid"><div class="coverage-cell"><b>${e.relationships.length}</b><span>relationships or concentrations reported in the filing</span></div><div class="coverage-cell"><b style="color:var(--green)">${named}</b><span>named counterparties disclosed by the cited filing</span></div><div class="coverage-cell"><b style="color:var(--gold)">${anonymous}</b><span>unnamed companies or groups</span></div></div><div class="gap"><b>How names can be confirmed</b> A filing can identify the other company directly, or the other company’s filing can name ${e.name}. A licensed source also requires permission and review.</div><div class="network-list">${edges}</div></div><div class="card"><div class="micro">Possible effects to investigate beyond the filing</div>${hyp}</div><div class="card"><div class="micro">Related portfolio strategies</div><div class="why">Potential matches include <b>${e.eligible_sleeves.map(s=>s.toUpperCase()).join(", ")||"no identified strategies"}</b>. Current assignment is <b>${e.assigned_sleeve?.toUpperCase()||"pending"}</b>.</div><div class="meta-line">A potential match still requires review. This is not a recommendation.</div></div>`;
- return `<div class="fixture-banner" style="border-color:${structured?'var(--gold)':'var(--green)'};color:${structured?'var(--gold)':'var(--green)'}">PUBLIC SEC FILINGS / ${state} / NOT REAL-TIME</div><div class="card"><div class="micro">Security intelligence / SEC filing</div><h2>${e.name}</h2><div class="meta-line">${e.source_form} for period ${e.source_period} &middot; filed ${e.source_filed} &middot; accession ${e.source_accession} &middot; <a href="${e.source_url}" target="_blank" rel="noopener" style="color:var(--gold)">open EDGAR source ↗</a></div>${structured?`<div class="gap"><b>Automated boundary:</b> ${e.review_note}</div>`:''}${obs}</div>${relationshipPanel}<div class="note">Coverage limitation: ${PUBLIC_NETWORK.coverage_note}</div>`;
+ return `<div class="fixture-banner" style="border-color:${structured?'var(--gold)':e.review_state==='current'?'var(--green)':'var(--red)'};color:${structured?'var(--gold)':e.review_state==='current'?'var(--green)':'var(--red)'}">PUBLIC SEC FILINGS / ${state} / NOT REAL-TIME</div><div class="card"><div class="micro">Security intelligence / SEC filing</div><h2>${e.name}</h2><div class="meta-line">${e.source_form} for period ${e.source_period} &middot; filed ${e.source_filed} &middot; accession ${e.source_accession} &middot; <a href="${e.source_url}" target="_blank" rel="noopener" style="color:var(--gold)">open EDGAR source ↗</a></div>${structured?`<div class="gap"><b>Automated boundary:</b> ${e.review_note}</div>`:''}${obs}</div>${relationshipPanel}<div class="note">Coverage limitation: ${PUBLIC_NETWORK.coverage_note}</div>`;
 }
 
 function go(){
  invalidateResults();
  if(!DATA){problem('Wait for the dated market snapshot before running Analysis.');return}
- try{render(analyze(parsePortfolio(input.value),goal.value))}
+ try{
+  const portfolio=parsePortfolio(input.value);
+  if(scenario)portfolio.scenario={...scenario};
+  const result=analyze(portfolio,goal.value);render(result);
+  return result.err?'failed':result.unknown.length?'partial':'ok';
+ }
  catch(e){invalidateResults();problem(e.message)}
 }
 const file=document.getElementById('portfolioCSV');
 document.getElementById('openPortfolio').onclick=()=>file.click();
-document.getElementById('clearPortfolio').onclick=()=>{input.value='';invalidateResults();input.focus()};
+document.getElementById('clearPortfolio').onclick=()=>{scenario=null;input.value='';invalidateResults();input.focus()};
 file.onchange=async()=>{
  const f=file.files[0];file.value='';if(!f)return;
  invalidateResults();const ticket=readId;
@@ -324,12 +378,12 @@ file.onchange=async()=>{
   if(f.size>100000)throw Error('Choose a CSV no larger than 100 KB.');
   const text=new TextDecoder('utf-8',{fatal:true}).decode(await f.arrayBuffer());
   if(ticket!==readId)return;
-  parsePortfolio(text,true);input.value=text.trim();go();
+  parsePortfolio(text,true);scenario=null;input.value=text.trim();go();
  }catch(e){if(ticket===readId)problem(e.message+' The previous input was retained.')}
 };
 document.querySelector("#run").addEventListener("click",go);
-document.querySelector("#run-aapl").addEventListener("click",()=>{document.querySelector("#tickers").value="AAPL";go();});
-document.querySelectorAll("[data-ex]").forEach(b=>b.addEventListener("click",()=>{document.querySelector("#tickers").value=b.dataset.ex;go();}));
+document.querySelector("#run-aapl").addEventListener("click",()=>{scenario=null;document.querySelector("#tickers").value="AAPL";go();});
+document.querySelectorAll("[data-ex]").forEach(b=>b.addEventListener("click",()=>{scenario=null;document.querySelector("#tickers").value=b.dataset.ex;go();}));
 
 const ready=fetch("data.json"+location.search).then(r=>r.json()).then(d=>{
  if(!d.stats||!d.excluded||!(Date.parse(d.asof)<=Date.now())||d.method!=="paired-sessions-v1")throw Error("Unrecognized market snapshot");
@@ -347,15 +401,25 @@ const ready=fetch("data.json"+location.search).then(r=>r.json()).then(d=>{
  const omitted=Object.values(d.excluded),older=omitted.filter(day=>day&&day<d.asof).length;
  document.querySelector("#coverageNote").textContent=`Plain ticker lists use equal weights and count each name once. Across the full list, ${older} symbols had an older close and ${omitted.length-older} lacked enough usable data. Both groups are excluded.`;
 }).catch(e=>{document.querySelector("#asof").textContent="Data file unavailable; try again shortly.";});
-fetch("public-source-network.json"+location.search).then(r=>r.json()).then(d=>{PUBLIC_NETWORK=d;}).catch(()=>{PUBLIC_NETWORK=null;});
-receivePortfolio('analysis',async file=>{
+fetch("public-source-network.json"+location.search).then(r=>{
+ if(!r.ok)throw Error();
+ return r.json();
+}).then(d=>{
+ if(!d?.entities||typeof d.entities!=='object'||Array.isArray(d.entities)||
+   Object.values(d.entities).some(x=>!x||!['current','structured_only','review_required'].includes(x.review_state)||
+    ![x.observations,x.relationships,x.hypotheses].every(Array.isArray)))throw Error();
+ PUBLIC_NETWORK=d;filingsState='ready';
+}).catch(()=>{PUBLIC_NETWORK=null;filingsState='unavailable'}).finally(()=>{updateFilingButton();refreshFilings?.()});
+receivePortfolio('analysis',async (file,signal)=>{
  const ticket=readId;await ready;
- if(ticket!==readId)throw Error('The input changed before the transfer arrived. Your edits were kept.');
+ if(ticket!==readId||signal.aborted)return 'superseded';
  if(!DATA)throw Error('Market data unavailable. Try again later.');
  const text=portfolioText(file);
  parsePortfolio(text,true);
- input.value=text;goal.value=file.goal;go();
+ scenario=file.basis==='scenario'?file.scenario||{inputBasis:file.amount===null?'percent':'value',asOf:file.asOf,edited:false}:null;
+ input.value=text;goal.value=file.goal;const result=go();
  if(file.asOf!==DATA.asof)document.getElementById('bridgeStatus').textContent+=(' The scenario used prices from '+file.asOf+'. Analysis recalculated it with the snapshot from '+DATA.asof+'.');
+ return result||'failed';
 },problem);
 </script>
 </body></html>

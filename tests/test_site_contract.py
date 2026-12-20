@@ -360,7 +360,8 @@ class SiteContractTests(unittest.TestCase):
             self.assertIn(phrase, spec)
         self.assertNotIn("OPEN AN-211 PREVIEW", analysis)
         self.assertNotIn("Fictional Manufacturer A", analysis)
-        self.assertIn("Run verified AAPL network", analysis)
+        self.assertIn("Check AAPL filing coverage", analysis)
+        self.assertNotIn("Run verified AAPL network", analysis)
         self.assertIn("Verified anonymous", analysis)
         self.assertIn("Coverage gap", analysis)
         for destination in ("/bumble/", "/corpus/", "/capstone/"):

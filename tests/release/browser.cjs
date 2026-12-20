@@ -295,7 +295,13 @@ const server=spawn('python3',['-u','-m','http.server','0','--bind','127.0.0.1','
        reset();choices()[j].click();const target=snapshot();
        for(let i=0;i<n;i++){
          choices()[i].click();choices()[j].click();
-         if(snapshot()!==target||choices()[j].getAttribute('aria-pressed')!=='true'||document.querySelector('#save').disabled)throw Error(o.value+' '+i+' => '+j);
+         // Match beta deliberately preserves the sector shock and all edited settings.
+         const dynamic=o.value==='stress'&&choices()[j].textContent==='Match beta';
+         if(dynamic){
+           const val=k=>+document.querySelector('#param-'+k).value;
+           if(val('hedge')!==Math.round(val('beta')*100)||val('basis')!==(i===2?-20:-5))throw Error('Match beta changed other assumptions');
+         }
+         if((!dynamic&&snapshot()!==target)||choices()[j].getAttribute('aria-pressed')!=='true'||document.querySelector('#save').disabled)throw Error(o.value+' '+i+' => '+j);
          pairs++;
        }
      }

@@ -83,10 +83,10 @@ export const readings={
   when:'Use this to test whether a hedge still protects the portfolio if its sector moves differently from the index.',
   risk:'No breach inside this grid leaves larger shocks, liquidity problems and changing correlations untested. Losses can exceed the initial capital in a linear exposure model.',
   chart:'Higher means a larger loss. Negative loss means a gain. Compare gold with the unhedged dashed line. The first tested point to reach the target is the reported shock.',
-  basis:'All results are percentages of opening wealth. The hedge earns the index decline times hedge size and incurs basis points on the hedged amount. Zero market movement still includes the sector shock and hedge cost. This is a finite deterministic grid without probabilities.',
+  basis:'All results are percentages of opening wealth. An index short of 50% here means half your starting wealth. In BLOCK, 50% coverage means half your beta exposure. The hedge earns the index decline times hedge size and incurs basis points on the hedged amount. Zero market movement still includes the sector shock and hedge cost. This is a finite deterministic grid without probabilities.',
   metrics:['First breach','Worst hedged loss','Unhedged at limit','Shocks tried'],units:['shock','percent','percent','n'],
   headings:['Decline (%)','Unhedged loss (%)','Hedge gain (%)','Fee (%)','Net loss (%)','Status'],percents:[],
-  examples:[['No hedge',{hedge:0}],['Match beta',{hedge:120,beta:1.2}],['Sector falls',{basis:-20}]],
+  examples:[['No hedge',{hedge:0}],['Match beta',{},'matchBeta'],['Sector falls',{basis:-20}]],
   explain:({stats:[hit,worst]},t)=>(hit===null?'No tested shock reaches the '+t.floor+'% loss target.':hit===0?'The sector move and fee reach the loss limit even at a flat index.':'The first breach occurs at a '+hit+'% index decline.')+' The largest loss measure on this grid is '+worst.toFixed(3)+'%. Only the listed shocks were tested.'
  }
 };

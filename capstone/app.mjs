@@ -11,6 +11,7 @@ const settings=()=>({slug:$('ctSlug').value,source:$('ctSource').value,bench:$('
  target:$('ctTarget').valueAsNumber,cost:$('ctCost').valueAsNumber,reserve:$('ctReserve').valueAsNumber,gap:$('ctGap').valueAsNumber});
 const states=['Slug','Source','Bench','Test','Target','Cost','Reserve','Gap'];
 const timing=new Set(['breakthrough','brilliant','bossy','believer','bemused','brigade','boundless','bastion','balsamic']);
+let archive=null,archived=false;
 let tracker=null,loadError=false,csv=null,rows=null,plan=null,outcome=null,view=null,early=null,readId=0,complete=false;
 const sourceName=s=>s.source==='tracker'?s.bench:s.source==='practice'?'Illustrative market':'CSV benchmark';
 const mode=s=>s.source==='tracker'?'Retrospective · simulated':s.source==='practice'?'Illustrative · practice':'Uploaded · unverified';
@@ -50,8 +51,12 @@ function invalidate(message=''){
  for(const id of ['ctPeriods','ctPlot','ctRows','ctChecks','ctDown','ctConclusion','ctInterpret','ctCursor','ctStage','ctStatus','ctCriterion','ctChartHelp','ctAllNote'])$(id).replaceChildren();
  put('ctError',message);setButtons();
 }
+function dismissArchive(){
+ archive=null;$('ctArchived').hidden=true;
+}
 function setup(){
  if(plan)return;
+ dismissArchive();
  invalidate();const s=settings();context(s);
  try{
   if(s.source==='tracker'&&!tracker){
@@ -86,8 +91,8 @@ function compareAll(s){
 function present(later){
  const s=plan?.settings||settings(),b=outcome?.second;
  view=later?b:early;complete=later;
- if(b&&s.source==='tracker'&&!$('ctAll').hasAttribute('data-current'))compareAll(s);
- $('ctAll').hidden=!b||s.source!=='tracker';
+ if(b&&!archived&&s.source==='tracker'&&!$('ctAll').hasAttribute('data-current'))compareAll(s);
+ $('ctAll').hidden=archived||!b||s.source!=='tracker';
  const chosen=later?outcome.rows.slice(-plan.reserved):plan?.early||rows.slice(0,early.count);
  setButtons();
  $('ctResults').hidden=false;
@@ -169,19 +174,30 @@ new ResizeObserver(([entry])=>{
 }).observe($('ctPlot'));
 $('ctView').onchange=draw;
 $('ctFirst').onclick=()=>present(false);$('ctSecond').onclick=()=>present(true);
-$('ctLock').onclick=()=>{
+async function busy(action){
+ const ticket=++readId;
+ dismissArchive();put('ctError','');
+ $('ctSettings').disabled=$('ctUse').disabled=$('ctOpen').disabled=$('ctReveal').disabled=$('ctLock').disabled=true;
+ try{await action(()=>ticket===readId)}
+ catch(e){if(ticket===readId)put('ctError',e.message)}
+ finally{if(ticket===readId){$('ctOpen').disabled=$('ctReveal').disabled=false;setButtons()}}
+}
+$('ctLock').onclick=()=>busy(async current=>{
  if(!early||plan)return;
- plan=lock(rows,settings());present(false);
- put('ctStatus','Choices locked in this tab. Save the plan to keep the settings, dates and early returns. Later results stay hidden until reveal.');$('ctReveal').focus();
-};
-$('ctReveal').onclick=()=>{
- try{
-  outcome=reveal(plan,rows);present(true);
-  put('ctStatus','Review both periods. A saved review includes all returns. Keep it private.');$('ctSecond').focus();
- }catch(e){put('ctError',e.message)}
-};
+ const next=await lock(rows,settings());
+ if(!current())return;
+ plan=next;present(false);$('ctReveal').disabled=false;
+ put('ctStatus','Choices locked. The plan checks both return series and all dates. Later returns stay hidden until reveal.');$('ctReveal').focus();
+});
+$('ctReveal').onclick=()=>busy(async current=>{
+ if(!plan||outcome)return;
+ const next=await reveal(plan,rows);
+ if(!current())return;
+ outcome=next;present(true);
+ put('ctStatus','Review both periods. A saved review includes all returns. Keep it private.');$('ctSecond').focus();
+});
 function reset(){
- readId++;plan=outcome=csv=null;$('ctFile').value='';
+ readId++;archived=false;dismissArchive();$('ctOpen').disabled=$('ctReveal').disabled=false;plan=outcome=csv=null;$('ctFile').value='';
  $('ctFigures').open=$('ctSensitivity').open=false;
  $('ctView').value='values';
  for(const key of ['Cost','Gap','Reserve','Target'])$('ct'+key).value=$('ct'+key).defaultValue;
@@ -191,6 +207,7 @@ function reset(){
 $('ctReset').onclick=()=>{reset();$('ctSlug').focus()};
 $('ctUse').onclick=()=>{if(!plan){$('ctSlug').value=capstones[capIndex].slug;setup();$('test-design').scrollIntoView();$('testTitle').focus({preventScroll:true})}};
 for(const id of states)$('ct'+id).oninput=()=>{
+ dismissArchive();
  if(id==='Test')$('ctTarget').value={relative:2,edge:0,drawdown:10}[$('ctTest').value];
  if(id==='Source'){readId++;csv=null;$('ctFile').value=''}
  setup();
@@ -198,7 +215,7 @@ for(const id of states)$('ct'+id).oninput=()=>{
 $('ctExample').onclick=()=>download('capstone-daily.csv','date,design_pct,benchmark_pct\n'+practice(settings().slug).map(([d,a,b])=>[d,+(100*a).toFixed(6),+(100*b).toFixed(6)].join(',')).join('\n'),'text/csv');
 $('ctFile').onchange=async()=>{
  const f=$('ctFile').files[0];if(!f||plan)return;
- const n=++readId;csv=null;invalidate();
+ dismissArchive();const n=++readId;csv=null;invalidate();
  try{
   if(f.size>300000)throw Error('Choose a CSV under 300,000 bytes.');
   const text=await f.text();if(n!==readId)return;
@@ -208,31 +225,56 @@ $('ctFile').onchange=async()=>{
 $('ctPlan').onclick=()=>{if(plan&&!outcome)download('capstone-'+plan.settings.slug+'-plan.json',JSON.stringify(plan))};
 $('ctSave').onclick=()=>{if(outcome)download('capstone-'+plan.settings.slug+'-review.json',JSON.stringify(outcome))};
 $('ctOpen').onclick=()=>$('ctReview').click();
-$('ctReview').onchange=async()=>{
+async function openRecord(data,current,frozen=false){
+ const s=data.settings;
+ if(data.version==='capstone-plan/1')throw Error('This older plan cannot verify the hidden observations. Start a new test with the original series.');
+ if(!['capstone-test/1','capstone-plan/2'].includes(data.version)||!s||Object.keys(s).sort().join()!=='bench,cost,gap,reserve,slug,source,target,test')throw Error('Choose a Capstone plan or review.');
+ const pending=data.version==='capstone-plan/2';
+ let expected=s.source==='practice'?practice(s.slug):csv;
+ if(s.source==='tracker'){
+  try{expected=fromTracker(tracker,s.slug,s.bench)}catch{expected=null}
+ }
+ if(pending&&!expected)throw Error(s.source==='csv'?'Choose Your daily CSV, load the matching observations, then open this plan again.':'This snapshot is unavailable. Reopen the original snapshot or start a new test.');
+ const input=pending?expected:data.rows;
+ const restored=pending?await restorePlan(data,input):await lock(input,s);
+ if(!current())return;
+ const mismatch=!pending&&s.source!=='csv'&&JSON.stringify(expected)!==JSON.stringify(input);
+ if(mismatch&&!frozen){
+  if(s.source!=='tracker')throw Error('This example changed. Start a new test.');
+  archive=data;$('ctArchived').hidden=false;
+  put('ctError','Cannot open as current. The saved series through '+input.at(-1)[0]+
+   ' differs from '+(expected?'the Tracker series through '+expected.at(-1)[0]:'the unavailable Tracker snapshot')+
+   '. Recalculate the saved rows separately or start a new test with current inputs.');
+  return;
+ }
+ const reviewed=pending?null:await reveal(restored,input);
+ if(!current())return;
+ const initial=pending?evaluate(restored.early,s):reviewed.first;
+ $('ctAll').removeAttribute('data-current');$('ctAll').open=false;$('ctAllRows').replaceChildren();
+ archived=frozen;plan=restored;rows=input;outcome=reviewed;early=initial;csv=null;$('ctFile').value='';
+ for(const k of states)$('ct'+k).value=s[k.toLowerCase()];
+ context(s);put('ctError','');present(!pending);
+ if(frozen){
+  put('ctMode','Archived simulation · Unverified');
+  put('ctScope','Saved rows through '+input.at(-1)[0]+'. The current Tracker series has not been used to calculate these results.');
+  put('ctData','This file supplies both daily return series. Its dates and values may have been edited. Compare the original records before relying on a result.');
+ }
+ put('ctStatus',pending?'Plan restored. All dates and observations match. Later returns stay hidden until reveal.':
+  frozen?'Recalculated from unverified archived inputs. Start over to use current data.':'Recalculated from saved inputs. File contents are unverified.');
+ $('ctReveal').disabled=false;$(pending?'ctReveal':'ctSecond').focus();
+}
+$('ctArchived').onclick=()=>{
+ const saved=archive;
+ if(saved)busy(current=>openRecord(saved,current,true));
+};
+$('ctReview').onchange=()=>{
  const f=$('ctReview').files[0];$('ctReview').value='';if(!f)return;
- const n=++readId;
- try{
-  if(f.size>2000000)throw Error();
-  const data=JSON.parse(await f.text());if(n!==readId)return;
-  const s=data.settings;
-  if(!['capstone-test/1','capstone-plan/1'].includes(data.version)||!s||Object.keys(s).sort().join()!=='bench,cost,gap,reserve,slug,source,target,test')throw Error();
-  const pending=data.version==='capstone-plan/1';
-  const expected=s.source==='practice'?practice(s.slug):s.source==='tracker'?fromTracker(tracker,s.slug,s.bench):csv;
-  if(pending&&s.source==='csv'&&!expected){
-   put('ctError','Choose Your daily CSV, load the matching observations, then open this plan again.');return;
-  }
-  const input=pending?expected:data.rows;
-  if(!pending&&s.source!=='csv'&&JSON.stringify(expected)!==JSON.stringify(input))throw Error();
-  const restored=pending?restorePlan(data,input):lock(input,s);
-  const reviewed=pending?null:reveal(restored,input);
-  const initial=pending?evaluate(restored.early,s):reviewed.first;
-  $('ctAll').removeAttribute('data-current');$('ctAll').open=false;$('ctAllRows').replaceChildren();
-  plan=restored;rows=input;outcome=reviewed;early=initial;csv=null;$('ctFile').value='';
-  for(const k of states)$('ct'+k).value=s[k.toLowerCase()];
-  context(s);put('ctError','');present(!pending);
-  put('ctStatus',pending?'Plan restored. Early returns and dates match. Later returns stay hidden until reveal.':'Recalculated from saved inputs. File contents are unverified.');
-  $(pending?'ctReveal':'ctSecond').focus();
- }catch{if(n===readId)put('ctError','Cannot open this plan or review. Check the inputs and snapshot date. The previous test is unchanged.')}
+ busy(async current=>{
+  if(f.size>2000000)throw Error('Use a Capstone file under 2 MB.');
+  let data;
+  try{data=JSON.parse(await f.text())}catch{throw Error('Cannot open this file. Choose a saved Capstone plan or review.')}
+  if(current())await openRecord(data,current);
+ });
 };
 group('ctSlug',Object.fromEntries(capstones.map(c=>[c.slug,c.name])));
 group('ctBench',benchmarks);
@@ -270,6 +312,19 @@ function note(){
  put('ctAlternative',readings[slug][+$('capControl').value]);
  setButtons();
 }
+// Only offer a related template where the instrument has a clear counterpart.
+const relatedBuilders={
+ 0:['Long straddle','Short straddle','Long strangle'],
+ 1:[null,'gamma_scalp','gamma_scalp'],
+ 2:[null,'eqd_calendar_spread','double_diagonal'],
+ 3:[null,'double_diagonal','double_diagonal'],
+ 4:['eqd_variance_swap','eqd_volatility_swap'],
+ 5:['swaption_european','swaption_european','swaption_straddle'],
+ 6:'cds_tranche',7:'irs_cms',
+ 8:['com_crack_spread','com_asian_option','com_three_way_collar'],
+ 9:['fx_outright_forward','fx_target_forward','fx_simple_barrier'],
+ 13:'carry_basket',14:['com_calendar_spread','com_calendar_spread'],16:'repo'
+};
 let family=-1;
 function renderShock(reset=false){
  const i=blockIndex,s=shocks[i],j=+$('blockControl').value,input=$('ctShockInput');
@@ -277,6 +332,12 @@ function renderShock(reset=false){
   family=i;input.min=s.min;input.max=s.max;input.step=s.step;input.value=s.start;
  }
  const x=input.valueAsNumber,values=stress(i,x),peak=Math.max(.01,...values.map(Math.abs));
+ const related=relatedBuilders[i],strategy=Array.isArray(related)?related[j]:related;
+ $('ctBuilderHelp').hidden=!strategy;
+ if(strategy){
+  $('ctBuilder').href='/block/builder/?strategy='+encodeURIComponent(strategy);
+  put('ctBuilder','Open a related starting example in BLOCK Strategy Builder ↗');
+ }else $('ctBuilder').removeAttribute('href');
  put('ctShockName',blocks[i].n+' · '+blocks[i].o[j]);
  put('ctShockWhy',s.why);put('ctShockLabel',s.label);put('ctShockValue',tick(x));
  put('ctMin',tick(s.min));put('ctMax',tick(s.max));put('ctUnits',s.units);

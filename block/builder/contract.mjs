@@ -187,6 +187,7 @@ export function mountContract(changed){
     write('cExplain','The starting case uses '+readAxis(m.x,m.x.value)+' for '+describeAxis(m.x)+' and '+readAxis(m.y,m.y.value)+' for '+describeAxis(m.y)+'. Both columns use the current contract terms. Amounts are summed before rounding.');
   }
   function update(){
+    $('hedgeBasis').hidden=true;
     try{valid=validateScenario(model.id,inputs);}
     catch(e){
       valid=null;$('ownership').hidden=true;
@@ -196,6 +197,11 @@ export function mountContract(changed){
     }
     for(const k of ['contractPlot','contractMetrics','ledger'])$(k).hidden=false;
     $('error').hidden=true;$('save').disabled=$('redact').disabled=false;$('termIssue').hidden=true;
+    if(model.id==='beta_hedge'){
+      const [size,beta,,coverage]=valid.terms;
+      $('hedgeBasis').hidden=false;
+      write('hedgeBasis',coverage+'% coverage offsets '+coverage+'% of your modeled market exposure. The index short is '+money(size*beta*coverage/100)+' ('+Number((beta*coverage).toFixed(4))+'% of portfolio value). Replay sizes the short as a share of wealth and rounds beta to the nearest 0.05. Reset template clears the source holdings and restores the $10,000 example with beta 1.20.');
+    }
     const g=caseStory(model,valid,wide);
     write('xValue',readAxis(model.x,valid.x));write('yValue',readAxis(model.y,valid.y));
     for(const k of ['x','y'])$('c'+k).setAttribute('aria-valuetext',readAxis(model[k],valid[k]));

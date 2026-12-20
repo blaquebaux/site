@@ -76,7 +76,7 @@ h1{margin:5px 0 9px}.intro select{font-size:16px}.question{font-size:clamp(24px,
         <div class="note" id="dateInfo"></div>
         <details><summary>File format and split rules</summary>
           <p>Use a header of <code>date,entry,return_pct</code> followed by rows such as <code>2025-02-03,1,0.6</code>. That means an entry before a 0.6% return. Use unique dates in ascending order. Use 0 for skipped periods. The first and last samples each need a trade and a skip.</p>
-          <p>The final share of rows is rounded up. The gap drops rows immediately before that share to reduce overlap. A one-row gap skips one observation, even across a weekend. Choose it before opening the file. The gap cannot correct a signal built with future information. Files may contain up to 1,000 rows.</p>
+          <p>Each period needs at least one entry and one skipped observation. Resaving the same observations does not make them unseen. This tab checks the dates, signals and returns it has already displayed. The final share of rows is rounded up. The gap drops rows immediately before that share to reduce overlap. A one-row gap skips one observation, even across a weekend. Choose it before opening the file. The gap cannot correct a signal built with future information. Files may contain up to 1,000 rows.</p>
         </details>
       </div>
       <label id="targetLabel"><span id="criterion"></span><input id="target" type="number" step="any" aria-describedby="ruleHelp"></label>
@@ -92,6 +92,9 @@ h1{margin:5px 0 9px}.intro select{font-size:16px}.question{font-size:clamp(24px,
         <button id="reveal" class="primary">Reveal result →</button>
         <button id="savePlan">Save plan ↓</button>
         <button id="saveReview" hidden>Export comparison ↓</button>
+        <button id="checkOriginal" hidden>Compare with original CSV</button>
+        <input id="originalCSV" type="file" hidden accept=".csv" aria-label="Original dated CSV">
+        <p id="originalStatus" role="status"></p>
         <button id="restart" class="subtle">Start a new plan</button>
       </div>
       <input type="file" id="datedFile" hidden accept=".csv" aria-label="Dated BLIND CSV">

@@ -19,7 +19,7 @@ export const tools={
  drift:{name:'Performance drift',kind:'history',title:'Average daily return in basis points',lines:['Trailing mean','Frozen mean'],params:{
   base:set('Baseline rows',60,2,1500),span:set('Review rows',20,2,500),limit:set('Drop alert (bp)',20,1,500)}},
  stress:{name:'Reverse stress',kind:'shocks',title:'Portfolio loss by shock size',lines:['Selected hedge','No hedge'],params:{
-  beta:set('Equity beta',1.2,0,3,.05),hedge:set('Index hedge (%)',50,0,200,5),basis:set('Sector shock (%)',-5,-40,40),floor:set('Loss target (%)',15,1,90),cap:set('Max shock (%)',30,1,60),cost:set('Hedge cost (bp)',15,0,500)}}
+  beta:set('Equity beta',1.2,0,3,.05),hedge:set('Index short (% of wealth)',50,0,200,5),basis:set('Sector shock (%)',-5,-40,40),floor:set('Loss target (%)',15,1,90),cap:set('Max shock (%)',30,1,60),cost:set('Hedge cost (bp)',15,0,500)}}
 };
 Object.assign(tools,labs);
 export const defaults=id=>Object.fromEntries(Object.entries(tools[id].params).map(([k,p])=>[k,p.value]));
@@ -149,6 +149,13 @@ function drift(rows,t){
  }
  return {path,table,active,hits,stats:[base,path.at(-1).a,base-path.at(-1).a,table.length]};
 }
+// A short of 100% of wealth offsets one unit of market sensitivity.
+export function matchBeta(t){
+ const step=tools.stress.params.beta.step;
+ insist(Number.isFinite(t.beta)&&t.beta>=0&&t.beta<=3&&Math.abs(t.beta/step-Math.round(t.beta/step))<1e-7,
+  'Choose a beta from 0 to 3 in steps of 0.05 before matching.');
+ return {...t,hedge:Math.min(tools.stress.params.hedge.max,Math.round(100*t.beta))};
+}
 function stress(t){
  const path=[],table=[];
  for(let move=0;move<=t.cap;move++){
@@ -204,11 +211,18 @@ export function loadResearch(data){
  const rows=history?parseHistory(data.rows):[];
  insist(history||data.rows===undefined,'This study requires its frozen example.');
  replay(id,inputs,rows);
+ // A history can be saved from a diagnostic that has no cost control.
+ // A missing assumption on an older turnover file is distinct from zero.
+ const cost=history?(id==='walk'?inputs.cost:!('turnover' in rows[0])?0:data.historyCost??null):undefined;
+ if(history){
+  insist(cost===null||(Number.isFinite(cost)&&cost>=0&&cost<=500),'Check the saved history cost in basis points.');
+  if(id==='walk'&&own(data,'historyCost'))insist(data.historyCost===cost,'The saved walk-forward costs disagree.');
+ }
  if(data.transfer){
   insist(data.transfer.version===exchange.version,'Unknown transfer schema.');
   const ref=loadResearch(data.transfer);
   insist(history?ref.rows.length&&JSON.stringify(ref.rows)===JSON.stringify(rows):id==='stress'&&ref.id==='stress','The source record does not match this study.');
-  return {id,inputs,rows,transfer:data.transfer,source:ref.source};
+  return {id,inputs,rows,cost,transfer:data.transfer,source:ref.source};
  }
- return {id,inputs,rows,omitted:id==='stress'&&data.origin==='redacted',source:'Imported replay · '+(data.origin==='example'?'labeled fictional':'unverified rows')};
+ return {id,inputs,rows,cost,omitted:id==='stress'&&data.origin==='redacted',source:'Imported replay · '+(data.origin==='example'?'labeled fictional':'unverified rows')};
 }

@@ -162,10 +162,10 @@ def verify():
     import {stress,shocks} from './capstone/stress.mjs';
     const data=JSON.parse(fs.readFileSync('tracker/performance.json'));
     const {inputs,moves}=JSON.parse(fs.readFileSync(0,'utf8'));
-    const runs=inputs.map(([s,raw])=>{
+    const runs=await Promise.all(inputs.map(async ([s,raw])=>{
       const rows=s.source==='csv'?raw:fromTracker(data,s.slug,s.bench);
-      return reveal(lock(rows,s),rows);
-    });
+      return reveal(await lock(rows,s),rows);
+    }));
     process.stdout.write(JSON.stringify({runs,ranges:shocks.map(s=>[s.min,s.max,s.step]),results:moves.map(m=>stress(...m))}));
     """
     raw={'inputs':[[s,values if s['source']=='csv' else None] for s,values in rows],'moves':moves}

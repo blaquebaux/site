@@ -28,24 +28,26 @@ test('unaligned, invalid, missing or future inputs cannot masquerade as Tracker'
   const d=structuredClone(data);mutate(d);assert.throws(()=>fromTracker(d,s.slug,s.bench));
  }
 });
-test('lock excludes reserved and skipped results and cannot change after settings edits',()=>{
- const rows=daily(),opts={...s},p=lock(rows,opts);
+test('lock excludes reserved and skipped results and cannot change after settings edits',async()=>{
+ const rows=daily(),opts={...s},p=await lock(rows,opts);
  const a=split(rows,s);
  assert.equal(p.reserved,Math.ceil(rows.length*.3));assert.equal(p.early.length,rows.length-1-p.reserved);
- assert.deepEqual(Object.keys(p).sort(),['early','remainingDates','reserved','settings','version']);
+ assert.deepEqual(Object.keys(p).sort(),['early','fingerprint','remainingDates','reserved','settings','version']);
  assert.throws(()=>p.early[0][1]=.9);assert.throws(()=>p.settings.cost=0);
  opts.cost=100;assert.equal(p.settings.cost,50);
- const before=reveal(p,rows);
+ const before=await reveal(p,rows);
  rows[p.early.length][1]=-.45;
- assert.deepEqual(reveal(p,rows).second,before.second);assert.deepEqual(reveal(p,rows).first,before.first);
- rows[0][1]+=.01;assert.throws(()=>reveal(p,rows));
+ await assert.rejects(reveal(p,rows),/changed/);
+ const fresh=await reveal(await lock(rows,s),rows);
+ assert.deepEqual(fresh.second,before.second);assert.deepEqual(fresh.first,before.first);
+ rows[0][1]+=.01;await assert.rejects(()=>reveal(p,rows));
  assert.equal(a.late[0][0],p.remainingDates[opts.gap]);
  assert.deepEqual(p.remainingDates,rows.slice(p.early.length).map(r=>r[0]));
- const other=daily();other.at(-2)[0]=other.at(-3)[0];assert.throws(()=>reveal(p,other));
+ const other=daily();other.at(-2)[0]=other.at(-3)[0];await assert.rejects(()=>reveal(p,other));
 });
-test('every period restarts at 100 and a first-session loss counts toward drawdown',()=>{
+test('every period restarts at 100 and a first-session loss counts toward drawdown',async()=>{
  const rows=practice('bossy').map(([d],i)=>[d,i===0||i===84?-.2:0,0]);
- const opts={...s,cost:0,test:'drawdown',target:20},r=reveal(lock(rows,opts),rows);
+ const opts={...s,cost:0,test:'drawdown',target:20},r=await reveal(await lock(rows,opts),rows);
  for(const period of [r.first,r.second]){
   assert.equal(period.design.values[0],100);near(period.score,20);assert.equal(period.met,true);
   assert.equal(period.design.trough,1);assert.equal(period.design.peakAt,0);
