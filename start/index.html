@@ -3,56 +3,239 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Start Here: One Sleeve, End to End | BLAQUE BAUX</title>
-<meta name="description" content="Follow BASE from research question to rejected claims, surviving mechanisms, governed execution, and its role as the live BLAQUE BAUX spine.">
+<title>Start Here | Research and Analysis | BLAQUE BAUX</title>
+<meta name="description" content="Find portfolio analysis, backtests, market research and derivatives tools. Search the Corpus or follow BASE from its first question to its reported results.">
 <link rel="canonical" href="https://www.blaquebaux.com/start/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@300;400;500&display=swap">
-<style>
-:root{--bg:#050608;--panel:#0a0d11;--fg:#f4f4f1;--muted:#9aa0a6;--dim:#687078;--line:#262c33;--green:#35e38a;--red:#ff5d6c;--amber:#d3b85f;--mono:"IBM Plex Mono",monospace}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font-family:"Space Grotesk",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.shell{width:min(1240px,calc(100% - 44px));margin:auto}
-nav{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line);background:rgba(5,6,8,.9);backdrop-filter:blur(14px)}.nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:14px;font-weight:500;letter-spacing:.32em}.links{display:flex;gap:28px;font:9px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#aeb3b8}
-.hero{min-height:620px;display:grid;align-items:center;border-bottom:1px solid var(--line);position:relative;overflow:hidden}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(to bottom,black,transparent 92%)}.hero-inner{position:relative;padding:110px 0 90px}.micro{font:9px var(--mono);letter-spacing:.19em;text-transform:uppercase;color:var(--dim)}h1{max-width:950px;margin:24px 0 28px;font-size:clamp(56px,9vw,118px);font-weight:500;line-height:.88;letter-spacing:.055em;text-transform:uppercase}.lead{max-width:820px;margin:0;color:var(--muted);font-size:clamp(18px,2.1vw,25px);line-height:1.55}.hero-meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:38px;font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}.hero-meta .live{color:var(--green)}
-.route{border-bottom:1px solid var(--line)}.route-grid{display:grid;grid-template-columns:repeat(5,1fr)}.route a{padding:18px 14px;border-right:1px solid var(--line);font:9px/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}.route a:first-child{border-left:1px solid var(--line)}.route b{display:block;margin-bottom:5px;color:var(--fg);font-weight:400}
-.chapter{border-bottom:1px solid var(--line);padding:82px 0}.chapter-grid{display:grid;grid-template-columns:150px minmax(0,1fr);gap:48px}.chapter-no{font:11px var(--mono);letter-spacing:.14em;color:var(--dim)}.chapter-no:after{content:"";display:block;width:58px;margin-top:14px;border-top:1px solid var(--dim)}h2{max-width:900px;margin:0 0 25px;font-size:clamp(34px,5vw,66px);font-weight:400;line-height:1.05;letter-spacing:.025em}.copy{max-width:820px;margin:0 0 18px;color:var(--muted);font-size:17px;line-height:1.75}.copy strong{color:var(--fg);font-weight:500}.record{margin-top:34px;border:1px solid var(--line);border-left:4px solid var(--green);background:var(--panel);padding:24px 26px}.record .label{color:var(--green);font:9px var(--mono);letter-spacing:.15em;text-transform:uppercase}.record p{margin:10px 0 0;color:#c3c7ca;font-size:15px;line-height:1.7}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:26px;background:var(--line);border:1px solid var(--line)}.metric{background:var(--panel);padding:24px}.metric b{display:block;font:400 clamp(28px,4vw,45px)/1 var(--mono)}.metric span{display:block;margin-top:10px;color:var(--muted);font-size:12px}
-.verdicts{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}.verdict{border:1px solid var(--line);background:var(--panel);padding:24px}.verdict .k{font:9px var(--mono);letter-spacing:.14em;text-transform:uppercase}.verdict.reject .k{color:var(--red)}.verdict.keep .k{color:var(--green)}.verdict h3{margin:13px 0 9px;font-size:22px;font-weight:500}.verdict p{margin:0;color:var(--muted);font-size:14px;line-height:1.65}
-.keeper-list{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;margin-top:34px;background:var(--line);border:1px solid var(--line)}.keeper{background:var(--panel);padding:22px 18px}.keeper b{font:10px var(--mono);color:var(--green);letter-spacing:.08em}.keeper span{display:block;margin-top:10px;color:var(--muted);font-size:13px;line-height:1.5}
-.spine{margin-top:38px;display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.spine-step{position:relative;min-height:145px;padding:22px 17px;background:var(--panel)}.spine-step:not(:last-child):after{content:"→";position:absolute;right:-10px;top:54px;z-index:2;color:var(--green);font:18px var(--mono)}.spine-step b{font:10px var(--mono);letter-spacing:.1em;color:var(--fg)}.spine-step p{margin:12px 0 0;color:var(--muted);font-size:12px;line-height:1.55}
-.guardrail{margin-top:35px;padding:26px;border:1px solid var(--amber);background:rgba(211,184,95,.05)}.guardrail .label{font:9px var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--amber)}.guardrail blockquote{max-width:850px;margin:14px 0 0;font-size:clamp(20px,2.8vw,32px);line-height:1.4}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}.btn{border:1px solid #414850;padding:13px 16px;font:9px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:#d5d8da;transition:.2s ease}.btn:hover{border-color:var(--green);color:var(--green)}.btn.primary{border-color:var(--green);color:var(--green)}
-.closing-visual{position:relative;overflow:hidden;border-bottom:1px solid var(--line);padding:74px 0 0}.closing-head{display:flex;align-items:end;justify-content:space-between;gap:32px}.closing-head h2{margin:12px 0 0}.closing-head p{max-width:480px;margin:0 0 8px;color:var(--muted);font-size:15px;line-height:1.7}.closing-visual figure{position:relative;margin:18px auto 0;max-width:1536px}.closing-visual img{display:block;width:100%;height:auto;opacity:.94;mix-blend-mode:screen;-webkit-mask-image:radial-gradient(ellipse 72% 78% at 52% 52%,#000 46%,transparent 96%);mask-image:radial-gradient(ellipse 72% 78% at 52% 52%,#000 46%,transparent 96%)}.closing-visual figcaption{position:absolute;left:22px;right:22px;bottom:18px;display:flex;justify-content:space-between;gap:20px;color:#626a71;font:8px var(--mono);letter-spacing:.13em;text-transform:uppercase}
-footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:22px;color:#596168;font:8px var(--mono);letter-spacing:.13em;text-transform:uppercase}
-@media(max-width:850px){.links a:not(:nth-last-child(-n+3)){display:none}.route-grid{grid-template-columns:1fr}.route a,.route a:first-child{border-left:0;border-right:0;border-bottom:1px solid var(--line)}.route a:last-child{border-bottom:0}.chapter{padding:58px 0}.chapter-grid{grid-template-columns:1fr;gap:24px}.verdicts,.metrics{grid-template-columns:1fr}.keeper-list{grid-template-columns:1fr 1fr}.spine{grid-template-columns:1fr 1fr}.spine-step:not(:last-child):after{display:none}.closing-head{display:block}.closing-head p{margin-top:18px}.foot{display:block;line-height:2}}
-@media(max-width:520px){.shell{width:calc(100% - 24px)}.hero{min-height:560px}.hero-inner{padding:92px 0 70px}.keeper-list,.spine{grid-template-columns:1fr}.chapter-no:after{width:38px}.closing-visual{padding-top:52px}.closing-visual figure{height:480px;margin-top:6px}.closing-visual img{position:absolute;left:50%;bottom:0;width:160%;max-width:none;transform:translateX(-50%)}.closing-visual figcaption{display:grid;gap:6px;bottom:14px}}
-</style>
+<meta property="og:type" content="website"><meta property="og:site_name" content="BLAQUE BAUX">
+<meta property="og:url" content="https://www.blaquebaux.com/start/">
+<meta property="og:title" content="Start Here | BLAQUE BAUX Research and Analysis">
+<meta property="og:description" content="Explore portfolio analysis, market data, derivatives and backtests. Search the research catalog or follow one worked example.">
+<meta property="og:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A geometric market model above a wave of data points">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Start Here | BLAQUE BAUX Research and Analysis">
+<meta name="twitter:description" content="Find an analysis tool, explore the research catalog or follow the BASE case study.">
+<meta name="twitter:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png">
+<meta name="twitter:image:alt" content="A geometric market model above a wave of data points">
+<link rel="stylesheet" href="/assets/type/research.css">
 <link rel="stylesheet" href="/assets/site-wide.css">
 <link rel="stylesheet" href="/assets/navigation.css">
 <script src="/assets/navigation.js" defer></script>
+<style>
+:root{color-scheme:dark;--bg:#080c0e;--ink:#f5f0e5;--muted:#b9c2c2;--gold:#ebc589;--line:#2a3437;--mono:"IBM Plex Mono",monospace;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);margin:0;font:17px/1.55 "Space Grotesk",system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #75dcbf;outline-offset:4px}
+.wrap{width:min(1220px,90%);margin:auto}
+.hero{background:#000;border-bottom:1px solid var(--line)}
+.intro{display:grid;grid-template-columns:44% 56%;align-items:center}
+.intro-copy{padding:clamp(48px,6vw,92px) 0;position:relative;z-index:1}
+.hero img{display:block;width:100%;height:auto}
+h1,h2,h3,p{margin:0}
+h1,h2,.question{font-family:var(--serif);font-weight:400;line-height:1.08}
+h1{font-size:clamp(66px,8.2vw,120px);letter-spacing:-.055em;margin:18px 0}
+h1 span,.label,.number,.link,.jump{color:var(--gold)}
+h2{font-size:clamp(36px,4vw,55px);letter-spacing:-.035em}
+.label,.number,label,footer,.status{font:500 12px/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+p{color:var(--muted);max-width:72ch}
+.hero .intro-copy p{max-width:46ch;font-size:clamp(17px,1.4vw,20px)!important;line-height:1.6!important}
+.actions{display:flex;align-items:center;gap:14px 24px;flex-wrap:wrap;margin-top:26px}
+.primary,.jump,.link,button{font-size:16px;font-family:inherit;font-weight:500}
+.primary,button{border:1px solid var(--gold);border-radius:3px;padding:12px 17px;color:#131a1d;background:var(--gold)}
+button{cursor:pointer}
+.primary:hover,button:hover{background:#fae3bb}
+.link,.jump{display:inline-block;padding:10px 0;text-decoration:underline;text-decoration-color:#8b7352;text-underline-offset:5px}
+.link:hover,.jump:hover,.destination:hover strong,.hit:hover strong{color:#fff0cf;text-decoration-color:currentColor}
+.section{padding:clamp(48px,5vw,76px) 0;border-bottom:1px solid var(--line)}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-bottom:32px}
+.topic,.chapter{display:grid;grid-template-columns:minmax(0,35fr) minmax(0,65fr);gap:6%;padding:28px 0;border-top:1px solid var(--line)}
+.question{font-size:clamp(25px,2.4vw,35px);letter-spacing:-.02em;max-width:23ch}
+.destinations{display:grid;gap:5px}
+.destination,.hit{display:grid;grid-template-columns:minmax(132px,1fr) minmax(0,2.1fr) auto;gap:20px;align-items:baseline;padding:12px 0}
+.destination:first-child{padding-top:3px}
+.destination+.destination,.hit{border-top:1px solid #20292c}
+.destination strong,.hit strong{color:var(--gold);font-weight:500;font-size:18px}
+.destination span,.hit span{color:var(--muted);font-size:16px;line-height:1.55}
+.destination i,.hit i{font-style:normal;color:var(--gold);align-self:center}
+.destination:hover strong,.hit:hover strong{text-decoration:underline;text-underline-offset:4px}
+.directory{padding-bottom:30px}
+.directory .label{margin-bottom:12px}
+.library{background:#0e1518}
+.library p,.case p{margin:14px 0 0}
+.library h2,.case h2{margin-top:12px}
+.search{max-width:810px;margin-top:26px}
+.fields{display:flex;gap:12px;margin:8px 0}
+input{background:#080d0f;color:var(--ink);font:inherit;padding:12px 14px;border:1px solid #6d7d80;min-width:0;width:100%;border-radius:3px}
+input::placeholder{color:#abb7b8}
+.status{letter-spacing:.02em;color:#c8d4d1;text-transform:none;display:block;min-height:22px}
+#matches{margin:16px 0;max-height:480px;overflow:auto;scroll-padding:8px}
+.hit{padding:15px 10px;overflow-wrap:anywhere}
+.hit small{display:block;font:12px/1.5 var(--mono);color:#99cfc0;margin-top:6px}
+#matches:empty{display:none}
+#matches a:focus-visible{outline-offset:-3px}
+.case-head{margin-bottom:35px}
+.chapter h3{font-size:24px;line-height:1.25;font-weight:500;margin:9px 0 0}
+.chapter p{margin:0 0 12px}
+.chapter p:last-child{margin-bottom:0}
+.chapter ol{margin:0;padding-left:24px;color:var(--muted)}
+.chapter li+li{margin-top:9px}
+.chapter li::marker{color:var(--gold);font-family:var(--mono)}
+.record{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:22px 0 15px}
+.record dt{font:14px/1.45 var(--mono);color:var(--muted)}
+.record dd{font:32px/1.3 var(--serif);color:var(--ink);margin:0 0 5px}
+.case .actions{margin-top:16px}
+.case .actions .link{font-size:15px}
+footer{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:28px 0;color:#b7c5c7}
+@media(max-width:950px){.intro{grid-template-columns:1fr 1fr}.topic,.chapter{grid-template-columns:1fr;gap:16px}.question{max-width:none}.intro-copy{padding:44px 0}.hero .actions{gap:8px 20px}.destination,.hit{grid-template-columns:1fr 2.5fr auto}.record{gap:14px}}
+@media(max-width:700px){.intro{display:block}.intro-copy{padding:35px 0 0}.hero img{width:min(100%,430px);margin:0 auto}.hero .intro-copy p{font-size:17px!important}.hero .actions{margin-top:18px}h1{margin:10px 0 14px}.section{padding:40px 0}.section-head{margin-bottom:19px}.topic,.chapter{padding:24px 0}.topic{gap:10px}.destination,.hit{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}.destination span,.hit span{grid-column:1}.destination i,.hit i{grid-column:2;grid-row:1}.destination strong{font-size:17px}.fields{flex-wrap:wrap}.fields button{padding:9px 14px}.record{grid-template-columns:1fr;gap:8px}.record div{display:flex;align-items:baseline;justify-content:space-between}.record dd{font-size:26px}.actions{gap:8px 16px}.label,.number{font-size:11px}footer{font-size:11px}.chapter .actions{align-items:start;flex-direction:column}.chapter .link{padding:7px 0}}
+</style>
 </head>
 <body>
 <nav class="bb-site-nav" aria-label="Site navigation"><div class="bb-nav-inner"><a class="bb-wordmark" href="/">BLAQUE BAUX</a><span class="bb-positioning">Quantitative Intelligence for Finance</span><details class="bb-menu"><summary>Explore</summary><div class="bb-menu-panel"><a href="/">Home</a><a href="/analysis/">Analysis</a><a href="/start/" aria-current="page">Start here</a><a href="/#system">System</a><a href="/corpus/">Corpus</a><a href="/labs/">Labs</a><a href="/capstone/">Capstone</a><a href="/block/">Block</a><a href="/tracker/">Tracker</a><a href="/toolkit/">Toolkit</a><a href="/bumble/">Bumble</a><a href="/about/">About</a><a href="/evidence/">Data & evidence</a><a href="/engage/">Engage</a><a href="https://github.com/blaquebaux" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></details></div></nav>
-
-<header class="hero"><div class="shell hero-inner"><div class="micro">Guided research tour / BASE 001</div><h1>One sleeve, end to end.</h1><p class="lead">If the full Corpus feels like arriving midway through a technical conversation, begin here. BASE shows how a question becomes a rejection, how a smaller mechanism survives, and how that survivor enters a governed system.</p><div class="hero-meta"><span>One research question</span><span>Two rejected assumptions</span><span>Five surviving mechanisms</span><span class="live">● Live spine</span></div></div></header>
-
-<div class="route"><div class="shell route-grid"><a href="#question"><b>01 / Thesis</b>What was tested</a><a href="#rejected"><b>02 / Rejection</b>What failed</a><a href="#survived"><b>03 / Survivor</b>What remained</a><a href="#spine"><b>04 / Governance</b>How it operates</a><a href="#now"><b>05 / Current role</b>Where it sits</a></div></div>
-
 <main>
-<section class="chapter" id="question"><div class="shell chapter-grid"><div class="chapter-no">01 / THESIS</div><div><div class="micro">The question before the result</div><h2>Can risk structure survive where prediction does not?</h2><p class="copy">BASE began with a practical problem: a portfolio still has to allocate capital when return forecasts are fragile. The test combined a diversified risk structure with time-series trend, sleeve-level volatility targeting, a deliberate blend, and a governed drawdown brake.</p><p class="copy">The aim was not to make uncertainty disappear. It was to determine which mechanisms remained useful after the predictive claims were removed.</p><div class="record"><span class="label">Research record / locked</span><p>The current repository reports an approximately 0.97 Sharpe ratio, 1.30 Sortino ratio, and −11% maximum drawdown for the production profile. These figures are part of the research record, not values generated by this tour.</p></div><div class="metrics"><div class="metric"><b>0.97</b><span>reported Sharpe</span></div><div class="metric"><b>1.30</b><span>reported Sortino</span></div><div class="metric"><b>−11%</b><span>reported maximum drawdown</span></div></div></div></div></section>
+<header class="hero"><div class="wrap intro">
+<div class="intro-copy"><div class="label">Research &amp; analysis</div>
+<h1>Start here<span>.</span></h1>
+<p>Explore a portfolio, test a strategy or look up a research finding. If you’re new to quantitative finance, follow the BASE example to see how a study works.</p>
+<div class="actions"><a href="#explore" class="primary">Find a tool ↓</a><a class="jump" href="#catalog">Search research</a><a class="jump" href="#base">Follow BASE</a></div></div>
+<img src="/assets/start-getting-started.jpg" alt="A researcher comparing market charts on a phone and laptop" width="1536" height="1024" fetchpriority="high">
+</div></header>
+<section id="explore" class="section directory wrap" aria-labelledby="directory-title">
+<div class="section-head"><h2 id="directory-title">What do you want to find out?</h2><a class="link" href="/about/">About BLAQUE BAUX ↗</a></div>
+<div class="topic"><h3 class="question">How much risk am I taking?</h3><div class="destinations">
+<a class="destination" href="/analysis/"><strong>Analysis</strong><span>Enter tickers and a goal to see which holdings move together and where risk is concentrated.</span><i aria-hidden="true">→</i></a>
+<a class="destination" href="/capstone/"><strong>Capstone</strong><span>Compare 14 portfolio designs and 18 derivatives studies. See how a different allocation changes the trade-offs.</span><i aria-hidden="true">→</i></a>
+<a class="destination" href="/tracker/"><strong>Tracker</strong><span>Compare 14 simulated portfolios with the S&amp;P 500 and the Dow over the same dates. Inspect drawdowns as well as returns.</span><i aria-hidden="true">→</i></a>
+</div></div>
 
-<section class="chapter" id="rejected"><div class="shell chapter-grid"><div class="chapter-no">02 / REJECTION</div><div><div class="micro">The result was narrower than the thesis</div><h2>The forecast failed. The structure did not.</h2><p class="copy">Direct predictive-return tests did not persist out of sample. That matters because a polished model can still be an unstable explanation of the past.</p><div class="verdicts"><article class="verdict reject"><span class="k">Rejected</span><h3>Prediction as the durable edge</h3><p>The tests did not justify treating point return forecasts as a dependable source of portfolio advantage.</p></article><article class="verdict reject"><span class="k">Rejected</span><h3>Complexity as proof</h3><p>More components did not earn authority by themselves. Each layer had to justify a distinct risk-management role.</p></article></div><div class="guardrail"><span class="label">Why the rejection stays visible</span><blockquote>A keeper is credible only when the claim it replaced remains on the record.</blockquote></div></div></div></section>
+<div class="topic"><h3 class="question">Would a strategy hold up?</h3><div class="destinations">
+<a class="destination" href="/toolkit/"><strong>Toolkit</strong><span>Choose a test for a specific concern, from lucky timing to hidden costs.</span><i aria-hidden="true">→</i></a>
+<a class="destination" href="/toolkit/audit/"><strong>Backtest Audit</strong><span>Change the trading costs or benchmark. See how much the strongest days contributed to the result.</span><i aria-hidden="true">→</i></a>
+<a class="destination" href="/toolkit/tests/"><strong>Validation tests</strong><span>Run 16 focused tests. Try BLIND to see if shifting your entry dates changes the outcome.</span><i aria-hidden="true">→</i></a>
+<a class="destination" href="/toolkit/replay/"><strong>Research Replay</strong><span>Explore 31 studies. Change one assumption and follow the effects on cash, risk or the next decision.</span><i aria-hidden="true">→</i></a>
+</div></div>
 
-<section class="chapter" id="survived"><div class="shell chapter-grid"><div class="chapter-no">03 / SURVIVOR</div><div><div class="micro">What the evidence kept</div><h2>Five mechanisms earned a place.</h2><p class="copy">The survivor was not a single signal. It was a sequence of bounded decisions that could still function without pretending to know the next return.</p><div class="keeper-list"><div class="keeper"><b>01</b><span>Inverse-volatility and equal-risk-contribution base</span></div><div class="keeper"><b>02</b><span>Twelve-month time-series trend</span></div><div class="keeper"><b>03</b><span>Volatility targeting at the sleeve level</span></div><div class="keeper"><b>04</b><span>A deliberate base and trend blend</span></div><div class="keeper"><b>05</b><span>A governed drawdown regime brake</span></div></div><div class="verdicts"><article class="verdict keep"><span class="k">Kept</span><h3>Diversification premium</h3><p>Risk allocation remained useful when precise return forecasts did not.</p></article><article class="verdict keep"><span class="k">Kept</span><h3>Trend and governed scaling</h3><p>Exposure management survived as a more durable function than prediction.</p></article></div></div></div></section>
+<div class="topic"><h3 class="question">How does a derivative work?</h3><div class="destinations">
+<a class="destination" href="/block/"><strong>BLOCK</strong><span>Look up 120 strategies across seven asset classes. Read the terms and trace who pays whom.</span><i aria-hidden="true">→</i></a>
+<a class="destination" href="/block/builder/"><strong>Strategy Builder</strong><span>Change the terms and compare payoff charts. Choose from 120 reference strategies, 22 additional options positions and 66 research examples.</span><i aria-hidden="true">→</i></a>
+<a class="destination" href="/block/derivatives-honesty.html"><strong>Where the Fee Lives</strong><span>Explore ten contract changes that can shift costs into rare losses, uncertain prices or funding needs.</span><i aria-hidden="true">→</i></a>
+</div></div>
 
-<section class="chapter" id="spine"><div class="shell chapter-grid"><div class="chapter-no">04 / GOVERNANCE</div><div><div class="micro">From research artifact to operating rail</div><h2>A result becomes real only when the full path closes.</h2><p class="copy">BASE completed the governed route from market data to reconciled positions. Research logic alone is not enough. The system must know what it intended, what it ordered, what actually filled, and whether the resulting position agrees with the record.</p><div class="spine"><div class="spine-step"><b>DATA</b><p>Acquire and validate the observable inputs.</p></div><div class="spine-step"><b>SIGNALS</b><p>Translate the surviving mechanisms into targets.</p></div><div class="spine-step"><b>TARGET RISK</b><p>Scale sleeves and apply the regime brake.</p></div><div class="spine-step"><b>ORDERS</b><p>Convert intended exposures into instructions.</p></div><div class="spine-step"><b>FILLS</b><p>Record what the market actually executed.</p></div><div class="spine-step"><b>RECONCILE</b><p>Compare positions, orders, and system state.</p></div></div></div></div></section>
+<div class="topic"><h3 class="question">What changed in the market?</h3><div class="destinations">
+<a class="destination" href="/bumble/"><strong>Bumble</strong><span>Read dated briefings and market events. Check the source and review label before interpreting a price move.</span><i aria-hidden="true">→</i></a>
+<a class="destination" href="/analysis/#intelligence-heading"><strong>Company filings</strong><span>See which customers, suppliers and other business relationships a company identifies in its filings.</span><i aria-hidden="true">→</i></a>
+<a class="destination" href="/tracker/#tab-chart"><strong>Market data</strong><span>Use the market tabs to explore a heatmap, screen investments, or inspect economic data and indicative options quotes.</span><i aria-hidden="true">→</i></a>
+</div></div>
 
-<section class="chapter" id="now"><div class="shell chapter-grid"><div class="chapter-no">05 / CURRENT ROLE</div><div><div class="micro">Where BASE sits now</div><h2>The survivor became the spine.</h2><p class="copy">BASE is the governed operational research rail around which the wider Corpus is organized. That status describes implementation maturity, not verified live performance. Other sleeves can remain in validation, research, concept, or null status without being dressed up as production systems.</p><p class="copy"><strong>The research record remains fixed.</strong> The Labs scenario explorer lets you supply hypothetical base and trend outcomes, change their blend, and apply a brake. Its arithmetic explains the mechanism; it does not rewrite the repository result.</p><div class="guardrail"><span class="label">The interaction contract</span><blockquote>This is the research record. That is a user-controlled scenario. Neither becomes a new claim without returning through the full research process.</blockquote></div><div class="actions"><a class="btn primary" href="/labs/#base-explorer">Open the BASE scenario explorer →</a><a class="btn" href="/corpus/">Enter the full Corpus →</a><a class="btn" href="/corpus/#research-base">Evidence record →</a></div></div></div></section>
+<div class="topic"><h3 class="question">What did the research find?</h3><div class="destinations">
+<a class="destination" href="/corpus/"><strong>Corpus</strong><span>Read the full research catalog, including 52 ideas whose standalone tests did not support the original claim.</span><i aria-hidden="true">→</i></a>
+<a class="destination" href="/labs/"><strong>Labs</strong><span>Experiment with 25 studies. Compare your scenario with the original finding, which stays fixed.</span><i aria-hidden="true">→</i></a>
+<a class="destination" href="/toolkit/#cross-study"><strong>Across studies</strong><span>See how repeated testing, overlapping holdings and portfolio hedges can change a conclusion.</span><i aria-hidden="true">→</i></a>
+<a class="destination" href="/about/#field-report"><strong>Research essays</strong><span>See what an early review of 61 strategies taught the team about AI and financial research.</span><i aria-hidden="true">→</i></a>
+<a class="destination" href="/about/#failure-postmortems"><strong>Unsuccessful tests</strong><span>See why promising ideas fell short and which assumptions the researchers changed.</span><i aria-hidden="true">→</i></a>
+<a class="destination" href="/evidence/"><strong>Data and evidence</strong><span>Check what a reported result, a simulation or a delayed quote can tell you.</span><i aria-hidden="true">→</i></a>
+</div></div>
+</section>
+<section class="section library" id="catalog" aria-labelledby="catalog-title"><div class="wrap">
+<div class="label">Research catalog / Corpus</div>
+<h2 id="catalog-title">Search the research</h2>
+<p>Search 133 projects and three notes comparing results across studies. Open a result to see the evidence, its limits and any interactive examples.</p>
+<form id="finder" class="search" role="search" hidden>
+<label for="query">Study name or topic</label>
+<div class="fields"><input type="search" id="query" autocomplete="off" placeholder="Try BASE, bonds or momentum" aria-controls="matches" maxlength="140">
+<button type="reset">Clear</button></div>
+<span class="status" role="status" id="count"></span>
+</form>
+<div id="matches"></div>
+<div class="actions"><a class="link" href="/corpus/">Browse all 133 entries →</a><a class="link" href="/corpus/#coverage">Why 142 repositories and 133 projects?</a></div>
+</div></section>
+<section class="section case wrap" id="base" aria-labelledby="base-title">
+<div class="case-head"><div class="label">A guided example / BASE</div>
+<h2 id="base-title">Can a portfolio work without a forecast?</h2>
+<p>BASE is the core portfolio model in the BLAQUE BAUX research system. Follow the study from the initial question to a scenario you can change yourself.</p></div>
+<section class="chapter" id="question"><div><span class="number">01 / Question</span><h3>How should the portfolio divide its risk?</h3></div>
+<div><p>Suppose a portfolio holds stocks and bonds. Equal amounts of money can still leave stocks responsible for most of the ups and downs. BASE tested whether a mix of risk limits and price trends could help when forecasts proved unreliable.</p>
+<p>A sleeve is one part of a portfolio with its own investment rule. BASE combines a diversified sleeve with another that follows price trends.</p></div></section>
+<section class="chapter" id="rejected"><div><span class="number">02 / Findings</span><h3>Which ideas failed the test?</h3></div>
+<div><p>Direct return forecasts lost their predictive power on data held back from the original analysis. Adding complexity alone did not make them more reliable.</p><p>The study continued with a narrower question. Could the rules still help control how much risk the portfolio took?</p></div></section>
+<section class="chapter" id="survived"><div><span class="number">03 / Portfolio rules</span><h3>What did the researchers keep?</h3></div>
+<ol><li>Give less weight to more volatile holdings and balance how much risk each contributes.</li><li>Use the past 12 months of price movements to identify trends.</li><li>Adjust each sleeve to its target level of volatility.</li><li>Combine the diversified and trend-following sleeves in chosen proportions.</li><li>Reduce exposure when a decline from the portfolio’s previous high triggers the risk limit.</li></ol></section>
+<section class="chapter" id="spine"><div><span class="number">04 / Checks</span><h3>How do the rules become positions?</h3></div>
+<div><p>The system checks market data, calculates target holdings and applies risk limits. It then compares the intended orders with the trades that were filled and the positions on record.</p>
+<p>These checks help reveal missed trades or unexpected exposures. A working implementation alone cannot establish what a client earned.</p></div></section>
+<section class="chapter" id="now"><div><span class="number">05 / Try it</span><h3>What changes when you adjust the mix?</h3></div>
+<div><p>The BASE study reports the historical figures below. They describe the study’s assumptions and period. They are not verified account returns.</p>
+<dl class="record"><div><dt>Sharpe ratio</dt><dd>0.97</dd></div><div><dt>Sortino ratio</dt><dd>1.30</dd></div><div><dt>Maximum drawdown</dt><dd>−11%</dd></div></dl>
+<p>Sharpe compares excess return with overall variability. Sortino focuses on downside variability. The drawdown means the largest decline from an earlier high was about 11%.</p>
+<p>In Labs, move the base sleeve from 55% to 56%. With the example settings, the hypothetical loss grows from 6.3% to 6.6%. The original study stays unchanged.</p>
+<div class="actions"><a class="primary" href="/labs/#base-explorer">Try the BASE example →</a><a class="link" href="/corpus/#research-base">Read the BASE evidence</a></div></div></section>
+<a class="jump" href="#explore">Back to the research guide ↑</a></section>
 </main>
-
-<section class="closing-visual" aria-labelledby="closing-title"><div class="shell closing-head"><div><div class="micro">The first interface is not the destination</div><h2 id="closing-title">You are just getting started.</h2></div><p>Phone, laptop, or source code: the point of entry can be simple. The rigor appears in what you ask next.</p></div><figure><img src="/assets/start-getting-started.jpg" alt="An engraved scene of a new researcher reviewing market information on a smartphone beside an open laptop" width="1536" height="1024" loading="lazy"><figcaption><span>Begin with one question</span><span>Follow the evidence wherever it goes</span></figcaption></figure></section>
-
 <aside class="site-contact" aria-label="Institutional engagement"><div class="site-contact-inner"><div><span class="site-contact-label">Institutional inquiries</span><span class="site-contact-title">Engage with BLAQUE BAUX</span></div><a class="site-contact-link" href="/engage/#inquiry"><span>Discuss an engagement</span><span>→</span></a></div></aside>
-<footer><div class="shell foot"><span>BLAQUE BAUX / START HERE</span><span>BASE 001 / LIVE SPINE</span><span>QUESTION → REJECT / KEEP → GOVERN → EXECUTE</span></div></footer>
-</body>
-</html>
+<footer class="wrap"><span>BLAQUE BAUX / Start here</span><a class="link" href="/engage/">Discuss a research question →</a></footer>
+<script>
+(() => {
+  const form = document.getElementById('finder');
+  const input = document.getElementById('query');
+  const count = document.getElementById('count');
+  const matches = document.getElementById('matches');
+  const normalize = text => text.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+  const label = (tag, text) => {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    return node;
+  };
+  fetch('/research-registry.json').then(response => {
+    if (!response.ok) throw Error('Catalog unavailable');
+    return response.json();
+  }).then(data => {
+    const records = [...data.entries, ...(data.research_notes || [])].map(entry => ({
+      ...entry, title:normalize(entry.name),
+      words:normalize([entry.name, entry.slug, entry.description, entry.finding, entry.category,
+                       ...(entry.related_products || []), entry.status_label, entry.status.startsWith('LIVE') ? 'in research use' : ''].join(' '))
+    }));
+    function search(){
+      const query = normalize(input.value);
+      matches.replaceChildren();
+      if (!query){
+        count.textContent = input.value.trim() ? 'Enter a word or study name.' : '';
+        return;
+      }
+      const terms = query.split(' ');
+      const score = entry => entry.title === query ? 0 : entry.title.startsWith(query) ? 1 : entry.status === 'NOTE' ? 2 : 3;
+      const rows = records.filter(entry => terms.every(term => entry.words.includes(term)))
+        .sort((a,b) => score(a)-score(b));
+      count.textContent = rows.length ? rows.length + (rows.length === 1 ? ' matching result' : ' matching results')
+        : 'No matching entries. Try a shorter term or browse the full catalog.';
+      for (const entry of rows){
+        const link = document.createElement('a');
+        link.className = 'hit';
+        link.href = entry.corpus_url;
+        const detail = label('span', entry.description);
+        detail.append(label('small', entry.status_label || 'See the study for details'));
+        const arrow = label('i','→');
+        arrow.setAttribute('aria-hidden','true');
+        link.append(label('strong',entry.name),detail,arrow);
+        matches.append(link);
+      }
+      matches.scrollTop = 0;
+    }
+    form.hidden = false;
+    form.addEventListener('submit',event => {
+      event.preventDefault();
+      search();
+      matches.firstElementChild?.focus();
+    });
+    input.addEventListener('input',search);
+    form.addEventListener('reset',() => { input.value = ''; search(); input.focus(); });
+    search();
+  }).catch(() => {
+    const notice = label('p','Search is temporarily unavailable. You can still browse the full catalog below.');
+    matches.replaceChildren(notice);
+  });
+})();
+</script>
+</body></html>

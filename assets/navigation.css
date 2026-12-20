@@ -1,4 +1,6 @@
-/* Shared compact navigation; isolated from each research page's theme. */
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+/* Keep links to research sections clear of the sticky navigation. */
+:is(#field-report,#failure-postmortems,#tab-chart,#base-explorer,.repo-explained[id^=research-]){scroll-margin-top:80px}
 .bb-site-nav{position:sticky;top:0;z-index:100;width:100%;background:#080c10;color:#edf2f0;border-bottom:1px solid #30373d;backdrop-filter:blur(14px)}
 .bb-site-nav .bb-nav-inner{width:min(1500px,calc(100% - 32px));height:64px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .bb-site-nav .bb-wordmark{font:500 13px/1.4 "Space Grotesk",system-ui,sans-serif;letter-spacing:.26em;color:#edf2f0;text-decoration:none;white-space:nowrap}

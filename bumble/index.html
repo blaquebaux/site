@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BUMBLE / BlaqueBerē : the signal terminal</title>
-<meta name="description" content="BUMBLE: a terminal of reviewed briefings and significant market events (insider clusters, activist stakes, tape movers) routed to the Blaque Baux sleeve library, in a BlaqueBerē handheld.">
+<title>Bumble | Market Events and Briefings | BLAQUE BAUX</title>
+<meta name="description" content="Read dated briefings on company filings, economic events and market moves. Check the sources, timing and review status of each item.">
 <link rel="canonical" href="https://www.blaquebaux.com/bumble/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="Carter Warrens">
-<meta property="og:title" content="BUMBLE / BlaqueBerē : the signal terminal">
-<meta property="og:description" content="Significant market events routed to the Blaque Baux sleeve library, in a BlaqueBerē handheld.">
+<meta property="og:title" content="Bumble | Market Events and Briefings | BLAQUE BAUX">
+<meta property="og:description" content="Read dated briefings on company filings, economic events and market moves. Check the sources, timing and review status of each item.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://www.blaquebaux.com/bumble/">
 <meta property="og:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png"><meta name="theme-color" content="#050608">
 <style>
@@ -56,6 +56,11 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#0d1016,#05060
 .fit .verb{flex:0 0 46px;font:7px "IBM Plex Mono";letter-spacing:.06em;text-transform:uppercase;padding:3px 0;text-align:center;border-radius:3px;border:1px solid;margin-top:1px}
 .fit.help .verb{color:var(--green);border-color:#204a37;background:#0a1a13}.fit.hurt .verb{color:var(--amber);border-color:#4a3a20;background:#1a140a}.fit.na .verb{color:#9aa0a6;border-color:#2a3138;background:#0e1216}
 .fit .ft{font:400 11px/1.5 "Space Grotesk";color:#c3d4cc}.fit .ft b{color:#eef3f0;font:600 11px "IBM Plex Mono";letter-spacing:.03em}
+.fit .ft{min-width:0;flex:1;overflow-wrap:anywhere}
+.fit .ft a,.fit .ft span{display:block;color:#c3d4cc;padding:5px 0;line-height:1.48}
+.fit .ft a{text-decoration-color:#709580;text-underline-offset:3px}
+.fit .ft a:focus-visible{outline:2px solid #9affc9;outline-offset:2px}
+.fit .verb{font-size:9px;margin-top:5px}
 .empty{padding:40px 16px;text-align:center;color:#5f8f78;font:9px "IBM Plex Mono";letter-spacing:.1em;line-height:2;text-transform:uppercase}
 .bb-controls{padding:12px 6px 4px}
 .navrow{display:grid;grid-template-columns:1fr 1fr 54px 1fr 1fr;gap:7px;align-items:center;margin-bottom:11px}
@@ -70,16 +75,17 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#0d1016,#05060
 </style>
 <link rel="stylesheet" href="/assets/navigation.css">
 <script src="/assets/navigation.js" defer></script>
+<link rel="stylesheet" href="/assets/reading.css">
 </head>
 <body class="bb-terminal-page">
 <nav class="bb-site-nav" aria-label="Site navigation"><div class="bb-nav-inner"><a class="bb-wordmark" href="/">BLAQUE BAUX</a><span class="bb-positioning">Quantitative Intelligence for Finance</span><details class="bb-menu"><summary>Explore</summary><div class="bb-menu-panel"><a href="/">Home</a><a href="/analysis/">Analysis</a><a href="/start/">Start here</a><a href="/#system">System</a><a href="/corpus/">Corpus</a><a href="/labs/">Labs</a><a href="/capstone/">Capstone</a><a href="/block/">Block</a><a href="/tracker/">Tracker</a><a href="/toolkit/">Toolkit</a><a href="/bumble/" aria-current="page">Bumble</a><a href="/about/">About</a><a href="/evidence/">Data & evidence</a><a href="/engage/">Engage</a><a href="https://github.com/blaquebaux" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></details></div></nav>
-<div class="caption">BUMBLE on <b>BlaqueBerē</b> : reviewed briefings and market signals. Each item shows its verification status; mock items are illustrative. Briefings are dated snapshots, not streaming quotes.</div>
+<div class="caption">BUMBLE on <b>BlaqueBerē</b> : reviewed briefings and market signals. Each item shows its verification status; items marked mock are examples. Briefings are dated snapshots, not streaming quotes.</div>
 <div class="bb">
   <div class="bb-top"><span class="speaker"></span><span class="brand"><b>Blaque</b>Berē</span></div>
   <div class="screen">
-    <div class="statusbar"><span class="sig">BAUX <b>&#9642;&#9642;&#9642;&#9642;</b>&#9642;</span><span>EDGAR &middot; NYSE &middot; the tape</span><span id="clock">--:-- &#9646;84%</span></div>
-    <div class="apphead" id="apphead"><span class="feed-status"></span>BUMBLE<span class="sub">// reviewed snapshots</span></div>
-    <div class="view" id="feed"><div class="empty">loading the tape&hellip;</div></div>
+    <div class="statusbar"><span class="sig">BAUX <b>&#9642;&#9642;&#9642;&#9642;</b>&#9642;</span><span>Filings &middot; Markets &middot; Prices</span><span id="clock">--:-- &#9646;84%</span></div>
+    <div class="apphead" id="apphead"><span class="feed-status"></span>BUMBLE<span class="sub">Dated briefings</span></div>
+    <div class="view" id="feed"><div class="empty">Loading market events&hellip;</div></div>
     <div class="view detail" id="detail"></div>
   </div>
   <div class="bb-controls">
@@ -90,11 +96,13 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#0d1016,#05060
     <div class="kbd" style="margin-top:5px;grid-template-columns:repeat(9,1fr);padding:0 16px"><div class="k">&#8679;</div><div class="k">Z</div><div class="k">X</div><div class="k">C</div><div class="k">V</div><div class="k">B</div><div class="k">N</div><div class="k">M</div><div class="k">&#9003;</div></div>
   </div>
 </div>
-<div class="legend"><span><i class="g"></i> buy / bullish</span><span><i class="r"></i> sell / risk</span><span><i class="a"></i> watch</span><span>EDGAR = filings</span><span>TAPE = price</span></div>
+<div class="legend"><span><i class="g"></i> buy / bullish</span><span><i class="r"></i> sell / risk</span><span><i class="a"></i> watch</span><span>EDGAR = SEC filings</span><span>TAPE = price</span></div>
+<details open class="bb-reading bb-brief"><summary>How to read a briefing</summary><div class="bb-columns"><div><strong>Check the date and label</strong>A verified item is a reviewed snapshot. An archived item may still need verification. A mock item is a fictional example.</div><div><strong>Read the signal</strong>Green, red and amber show how the item was classified. Check the reported move and its timing separately. A filing can be published well after the events it describes.</div><div class="bb-risk"><strong>Watch for</strong>A potential outcome is conditional. Follow the source and check what else changed before attributing a price move to one event.</div></div></details>
 <div class="hint" id="hint">tap an item to read it full-screen &middot; BACK returns</div>
 
 <script>
 let ITEMS = [];
+let studies = new Map();
 let articles = [];
 const feedEl = document.getElementById("feed"), detailEl = document.getElementById("detail"), apphead = document.getElementById("apphead");
 const chipClass = s => ({EDGAR:"edgar",TAPE:"tape",CHAIN:"chain",WIRE:"wire",PULSE:"brief",WEEKLY:"brief"}[s] || "edgar");
@@ -112,14 +120,21 @@ function render(){
   });
   feedEl.innerHTML = html;
 }
-function fitRow(verb, cls, arr){ return `<div class="fit ${cls}"><span class="verb">${verb}</span><span class="ft"><b>${arr.map(esc).join(" &middot; ")}</b></span></div>`; }
+function fitRow(verb, cls, arr){
+  const links = arr.map(id=>{
+    const study = studies.get(id);
+    if(!study) return `<span>${esc(id)} · Status unavailable</span>`;
+    return `<a href="/corpus/#research-${encodeURIComponent(id)}"><b>${esc(study.name)}</b> · ${esc(study.status_label)}</a>`;
+  });
+  return `<div class="fit ${cls}"><span class="verb">${verb}</span><span class="ft">${links.join("")}</span></div>`;
+}
 function openDetail(i){
   if (ITEMS[i].article) { location.hash = "brief/" + ITEMS[i].article.id; showArticle(ITEMS[i].article); return; }
   const e = ITEMS[i], d = e.detail || {};
   let h = `<div class="dt-kicker">${esc(d.kicker||e.chip)}</div><div class="dt-title">${esc(d.title||e.head)}</div><div class="dt-sub">${esc(d.sub||"")}</div><div class="dt">`;
   (d.sections||[]).forEach(s=>{ h += `<h4>${esc(s.h)}</h4>`; if(s.p) h += `<p>${esc(s.p)}</p>`; if(s.list) h += `<ul>${s.list.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`; });
   if(e.fit){
-    h += `<h4>Sleeve fit &middot; if you act on this</h4><p>${esc(e.fit.intro||"")}</p>`;
+    h += `<h4>Related research</h4><p>“With” means the move could help a strategy. “Against” means it could hurt. “N/A” means there is no clear link. These comparisons describe exposure only.</p><p>A null result means the original test did not support the idea. Open a study to check its evidence.</p>`;
     if(e.fit.with && e.fit.with.length) h += fitRow("with","help",e.fit.with);
     if(e.fit.against && e.fit.against.length) h += fitRow("against","hurt",e.fit.against);
     if(e.fit.na && e.fit.na.length) h += fitRow("n/a","na",e.fit.na.slice(0,6));
@@ -128,10 +143,10 @@ function openDetail(i){
   if(e.evi) h += `<div class="tag">${esc(e.evi)}</div>`;
   h += `</div>`;
   detailEl.innerHTML = h; feedEl.style.display = "none"; detailEl.style.display = "block"; detailEl.scrollTop = 0;
-  apphead.innerHTML = `<span class="back" onclick="goBack()">&lsaquo;</span> BUMBLE <span class="sub">// ${esc(e.tkr)}</span>`;
+  apphead.innerHTML = `<button class="back" onclick="goBack()" aria-label="Back to feed">&lsaquo;</button> BUMBLE <span class="sub">// ${esc(e.tkr)}</span>`;
 }
 function goBack(){
-  if(location.hash) history.replaceState(null, "", location.pathname + location.search); detailEl.style.display = "none"; feedEl.style.display = "block"; apphead.innerHTML = `<span class="feed-status"></span>BUMBLE<span class="sub">// reviewed snapshots</span>`; }
+  if(location.hash) history.replaceState(null, "", location.pathname + location.search); detailEl.style.display = "none"; feedEl.style.display = "block"; apphead.innerHTML = `<span class="feed-status"></span>BUMBLE<span class="sub">Dated briefings</span>`; }
 
 const editorialLabel = a => a.status === "verified" ? "VERIFIED EDITORIAL SNAPSHOT" : a.status === "archived-unverified" ? "ARCHIVED / VERIFICATION PENDING" : "MOCK / ILLUSTRATIVE";
 const et = t => new Date(t).toLocaleString("en-US", {timeZone:"America/New_York", dateStyle:"medium",timeStyle:"short"}) + " ET";
@@ -152,7 +167,19 @@ function route(){
   if(a) showArticle(a); else {goBack(); if(id) feedEl.insertAdjacentHTML("afterbegin", '<div class="empty">Article unavailable</div>');}
 }
 window.addEventListener("hashchange", route);
-Promise.allSettled([fetch("feed.json?t=" + Date.now(), {cache:"no-store"}).then(r=>{if(!r.ok)throw Error();return r.json();}),fetch("briefings.json?t=" + Date.now(), {cache:"no-store"}).then(r=>{if(!r.ok)throw Error();return r.json();})]).then(([signals,briefs])=>{
+async function readJSON(url){
+  const response = await fetch(url, {cache:"no-store"});
+  if(!response.ok) throw Error("Data unavailable");
+  return response.json();
+}
+Promise.allSettled([
+  readJSON("feed.json?t=" + Date.now()),
+  readJSON("briefings.json?t=" + Date.now()),
+  readJSON("/research-registry.json")
+]).then(([signals,briefs,catalog])=>{
+  if(catalog.status === "fulfilled" && Array.isArray(catalog.value?.entries)){
+    studies = new Map(catalog.value.entries.filter(e=>/^[a-z0-9-]+$/.test(e?.slug)).map(e=>[e.slug,e]));
+  }
   articles = briefs.status === "fulfilled" ? briefs.value.articles || [] : [];
   ITEMS = signals.status === "fulfilled" ? signals.value.events || [] : [];
   ITEMS = articles.map(a=>({article:a,sender:a.kind==="weekly"?"WEEKLY":"PULSE",chip:a.kind==="weekly"?"WEEKLY":"PULSE",tkr:a.kind==="weekly"?"WEEKLY BRIEF":"MARKET PULSE",cls:"brief",date:new Date(a.published_at).toLocaleDateString("en-US",{timeZone:"America/New_York",year:"numeric",month:"long",day:"numeric"}),ts:a.published_at,time:a.kind === "weekly" ? "WEEKLY" : new Date(a.published_at).toLocaleTimeString("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit"}) + " ET",head:a.title,note:a.summary})).concat(ITEMS);

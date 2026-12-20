@@ -3,19 +3,31 @@
 <head>
 <meta charset="utf-8">
 <title>Where the Fee Lives | BLAQUE BAUX BLOCK</title>
+<link rel="stylesheet" href="/assets/type/research.css">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="A BLAQUE BAUX BLOCK study of where derivative modification fees live: the tail, an unobservable mark, or the funding leg.">
+<meta name="description" content="Ten illustrated examples show how an apparent fee reduction can change the risk of rare losses, valuation or funding costs.">
 <link rel="canonical" href="https://www.blaquebaux.com/block/derivatives-honesty.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="BLAQUE BAUX">
+<meta property="og:url" content="https://www.blaquebaux.com/block/derivatives-honesty.html">
+<meta property="og:title" content="Where the Fee Lives | BLAQUE BAUX BLOCK">
+<meta property="og:description" content="Ten illustrated examples show how an apparent fee reduction can change the risk of rare losses, valuation or funding costs.">
+<meta property="og:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A geometric market model above a wave of data points">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Where the Fee Lives | BLAQUE BAUX BLOCK">
+<meta name="twitter:description" content="Ten illustrated examples show how an apparent fee reduction can change the risk of rare losses, valuation or funding costs.">
+<meta name="twitter:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png">
+<meta name="twitter:image:alt" content="A geometric market model above a wave of data points">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@300;400;500&display=swap">
 <style>
 :root{
-  --paper:#c4d1f2;--surface:#d5def5;--ink:#101521;--muted:#46536f;--faint:#657392;
+  --paper:#c4d1f2;--surface:#d5def5;--ink:#101521;--muted:#46536f;--faint:#384462;
   --line:#9caedb;--line-soft:#b3c1e4;--line-dark:#687eb7;
-  --tail:#b63d4b;--tail-soft:rgba(182,61,75,.08);--mark:#315aa3;--mark-soft:rgba(49,90,163,.08);
-  --fund:#9a6a18;--fund-soft:rgba(154,106,24,.08);--kept:#087a46;--kept-soft:rgba(8,122,70,.08);
+  --tail:#7f1c32;--tail-soft:rgba(182,61,75,.08);--mark:#203e78;--mark-soft:rgba(49,90,163,.08);
+  --fund:#60400e;--fund-soft:rgba(154,106,24,.08);--kept:#024830;--kept-soft:rgba(8,122,70,.08);
   --mono:'IBM Plex Mono',monospace;--measure:100%;
 }
 *{box-sizing:border-box}
@@ -110,24 +122,24 @@ em.term{font-style:normal; color:var(--ink)}
 .payoff-chart .good-point{fill:#008b50;stroke:#fff;stroke-width:2}
 .payoff-chart .bad-point{fill:#cf3347;stroke:#fff;stroke-width:2}
 .payoff-chart text{font:10px var(--mono);letter-spacing:.08em;fill:var(--muted);text-transform:uppercase}
-.payoff-chart .axis-title{font-size:9px;letter-spacing:.1em;fill:var(--ink);font-weight:500}
+.payoff-chart .axis-title{font-size:12px;letter-spacing:.1em;fill:var(--ink);font-weight:500}
 .payoff-chart .x-axis-title{paint-order:stroke;stroke:#fafaf8;stroke-width:5px;stroke-linejoin:round}
-.payoff-chart .accent-label{fill:#c5293e;font-weight:500}
-.payoff-chart .mark-label{fill:#007b46;font-weight:500}
+.payoff-chart .accent-label{fill:#7e1625;font-weight:500}
+.payoff-chart .mark-label{fill:#004427;font-weight:500}
 .payoff-states{display:grid;grid-template-columns:1fr 1fr}
 .payoff-state{padding:13px 15px 15px;min-width:0}
 .payoff-state+ .payoff-state{border-left:1px solid #d2d2ca}
 .payoff-state .state-k{display:block;margin-bottom:4px;font:500 10px/1.3 var(--mono);letter-spacing:.13em;text-transform:uppercase}
 .payoff-state.otm{background:rgba(0,139,80,.035)}
 .payoff-state.itm{background:rgba(207,51,71,.04)}
-.payoff-state.otm .state-k{color:#007b46}
-.payoff-state.itm .state-k{color:#c5293e}
+.payoff-state.otm .state-k{color:#004427}
+.payoff-state.itm .state-k{color:#7e1625}
 .payoff-viz[data-shape="diagonal"] .payoff-state.otm{background:rgba(207,51,71,.04)}
 .payoff-viz[data-shape="diagonal"] .payoff-state.itm{background:rgba(0,139,80,.035)}
-.payoff-viz[data-shape="diagonal"] .payoff-state.otm .state-k{color:#c5293e}
-.payoff-viz[data-shape="diagonal"] .payoff-state.itm .state-k{color:#007b46}
+.payoff-viz[data-shape="diagonal"] .payoff-state.otm .state-k{color:#7e1625}
+.payoff-viz[data-shape="diagonal"] .payoff-state.itm .state-k{color:#004427}
 .payoff-state p{margin:0;font-size:13.5px;line-height:1.45;color:var(--muted);max-width:none}
-.payoff-note{margin:0;padding:8px 15px;border-top:1px solid #d2d2ca;background:#f1f1eb;font:10px/1.45 var(--mono);letter-spacing:.04em;color:#6f716b}
+.payoff-note{margin:0;padding:8px 15px;border-top:1px solid #d2d2ca;background:#f1f1eb;font:10px/1.45 var(--mono);letter-spacing:.04em;color:#41443b}
 
 /* scorecard */
 .scroll{overflow-x:auto; margin:20px 0; border:1px solid var(--line-dark)}
@@ -170,7 +182,7 @@ footer .disc{margin-top:10px; font-style:normal}
 </style>
 <link rel="stylesheet" href="/assets/site-wide.css">
 <link rel="stylesheet" href="/assets/navigation.css">
-<script src="/assets/navigation.js" defer></script>
+<style>.meta,.eyebrow,.state-k,.tag,.payoff-note{font-size:12px!important}p a,footer a{text-decoration:underline}a:focus-visible{outline:3px solid #142e6a}</style><script src="/assets/navigation.js" defer></script>
 </head>
 <body>
 <nav class="bb-site-nav" aria-label="Site navigation"><div class="bb-nav-inner"><a class="bb-wordmark" href="/">BLAQUE BAUX</a><span class="bb-positioning">Quantitative Intelligence for Finance</span><details class="bb-menu"><summary>Explore</summary><div class="bb-menu-panel"><a href="/">Home</a><a href="/analysis/">Analysis</a><a href="/start/">Start here</a><a href="/#system">System</a><a href="/corpus/">Corpus</a><a href="/labs/">Labs</a><a href="/capstone/">Capstone</a><a href="/block/">Block</a><a href="/tracker/">Tracker</a><a href="/toolkit/">Toolkit</a><a href="/bumble/">Bumble</a><a href="/about/">About</a><a href="/evidence/">Data & evidence</a><a href="/engage/">Engage</a><a href="https://github.com/blaquebaux" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></details></div></nav>
@@ -180,36 +192,26 @@ footer .disc{margin-top:10px; font-style:normal}
 <header class="mast">
   <div class="eyebrow">Blaque Baux · Block · Derivatives Reference</div>
   <h1>Where the Fee Lives</h1>
-  <p class="stand">Ten catalogued derivatives, each modified to death — and a single law for where the money actually goes.</p>
+  <p class="stand">Ten examples of how a different contract can change a loss, a valuation or a funding need.</p>
   <div class="meta">
-    <span><b>v1.0</b> · August 2026</span>
+    <span>December 2026</span>
     <span>A <b>Carter Warrens</b> Company</span>
-    <span>10 variations · 6 catalog blocks</span>
+    <span>10 variations · 6 contract groups</span>
     <span>Not investment advice</span>
   </div>
 </header>
 
 <section>
-  <p class="lead">Finance earns a fee on every component bolted onto a bespoke instrument. The industry calls
-  these components innovation. The research question of the Blaque Baux Block program is narrower and more
-  useful: <em class="term">for each modification, does the added component pay the buyer, or the desk?</em></p>
-  <p>We took the catalog's signature structures and varied each one on real data or a market-standard model —
-  long against short, hedged against naked, plain against exotic — and scored every version with the same
-  fat-tail toolkit (P&amp;L, skew, drawdown, crisis-correlation, and Jensen's alpha). Across all ten
-  variations, one finding held without exception. A modification never conjures return. It <strong>relocates
-  risk onto an axis the buyer isn't watching</strong> — and the fee is the price of that relocation, collected
-  wherever the brochure isn't pointing.</p>
+  <p class="lead">A lower premium can leave a buyer exposed to a larger loss later. Compare what each contract pays, when it pays and how much cash it needs along the way.</p>
+  <p>These teaching diagrams use simplified shapes. They illustrate mechanisms and omit live prices, realized performance and trading costs unless stated. The straddle example uses the fictional premiums in <a href="/block/builder/?strategy=Short%20straddle">Strategy Builder</a>.</p>
 </section>
 
 <div class="law col">
-  <p><span class="k">The law.</span> A derivative modification does not create value; it moves risk to one of
-  three places — the <span class="k">tail</span>, an unobservable <span class="k">mark</span>, or the
-  <span class="k">funding</span> leg. The discount, the enhancement, the "cost saving" <em>is</em> that risk,
-  priced out and carried somewhere the buyer discounts.</p>
+  <p>Check the <span class="k">tail</span> for large moves, the <span class="k">mark</span> for assumptions that change a valuation and the <span class="k">funding</span> for cash due before maturity.</p>
 </div>
 
 <section>
-  <h2>The three axes a fee hides on</h2>
+<h2>Where the exposure changes</h2>
   <p>Every structure in the study resolves onto one of four outcomes. Three are places to hide risk; the
   fourth is the honest case, where a modification genuinely serves the buyer and is fairly priced.</p>
   <div class="axes">
@@ -241,12 +243,11 @@ footer .disc{margin-top:10px; font-style:normal}
       </ul>
     </div>
     <div class="axis kept">
-      <h3>Neither — honest</h3>
-      <p class="sub">The modification actually reduces risk, or is uncorrelated by construction. Fairly priced.</p>
+<h3>Risk reduction</h3>
+<p class="sub">Averaging can smooth exposure. The price still depends on the contract and market inputs.</p>
       <ul>
         <li><span class="t">#8</span>Asian / average-rate</li>
         <li><span class="t">#8</span>crack spread</li>
-        <li><span class="t">#10</span>weather derivative</li>
       </ul>
     </div>
   </div>
@@ -259,46 +260,37 @@ footer .disc{margin-top:10px; font-style:normal}
   <div class="var">
     <div class="id">01</div>
     <div><p class="name">Straddle variants <span class="tag tail">tail</span></p></div>
-    <p class="body">No edge at fair pricing — every variant is ±0.2 Sharpe noise; the entire return is
-    implied&gt;realized. The short strangle <b>"wins" +0.92 Sharpe in-sample — and that is the trap:</b> its
-    catastrophe simply isn't in the monthly bars, but SVXY lived it (<b>−95%</b>, 2018).</p>
-    <figure class="payoff-viz" data-shape="short-straddle" aria-label="Short straddle payoff, from premium kept near the strike to losses in either tail">
+    <p class="body">A short straddle sells a put and call at the same strike. The seller earns the full premium only when the underlying closes exactly at that strike. A short strangle uses two strikes and has a flat maximum between them.</p>
+    <figure class="payoff-viz" data-shape="short-straddle" aria-label="Short straddle with full premium at a single strike">
       <svg class="payoff-chart" viewBox="0 0 760 170" role="img" aria-hidden="true"></svg>
-      <figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">Options out of the money</span><p>The underlying finishes between the two breakevens. The short seller keeps the premium.</p></div><div class="payoff-state itm"><span class="state-k">Either option in the money</span><p>A large move breaches a wing. Losses grow as the market moves farther from strike.</p></div></figcaption>
+<figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">At the $100 strike</span><p>With $6.75 total premium per share the seller earns $675 on one 100-share pair before costs.</p></div><div class="payoff-state itm"><span class="state-k">Above or below</span><p>At $95 or $105 one option costs $5 to settle. Profit falls to $175. Losses begin outside $93.25 to $106.75.</p></div></figcaption>
     </figure>
   </div>
   <div class="var">
     <div class="id">02</div>
     <div><p class="name">Delta-hedged short straddle <span class="tag tail">tail</span></p></div>
-    <p class="body">The one modification that genuinely <b>improves</b> — stripping directional noise lifts the
-    Sharpe on the same premium (<b>+0.21 → +0.48</b>). But it cleans the harvest, it doesn't make selling vol
-    safe: the short-gamma tail is untouched.</p>
-    <figure class="payoff-viz" data-shape="short-straddle" aria-label="Delta-hedged short straddle payoff showing cleaner premium capture but unchanged tail losses">
+    <p class="body">The line shows the unhedged option component only. A delta hedge trades the underlying as exposure changes. The hedge result depends on the path, frequency and costs of rebalancing.</p>
+    <figure class="payoff-viz" data-shape="short-straddle" aria-label="Unhedged straddle component only. Hedge trades and costs excluded.">
       <svg class="payoff-chart" viewBox="0 0 760 170" role="img" aria-hidden="true"></svg>
-      <figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">Options out of the money</span><p>Delta hedging removes directional drift, leaving a cleaner volatility premium harvest.</p></div><div class="payoff-state itm"><span class="state-k">Either option in the money</span><p>Rebalancing cannot remove the short-gamma loss when the underlying moves sharply.</p></div></figcaption>
+<figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">Option component</span><p>Only at the strike do both options expire without intrinsic value.</p></div><div class="payoff-state itm"><span class="state-k">Hedge component</span><p>Two paths ending at the same price can produce different hedge cash flows. Those flows are excluded from the line.</p></div></figcaption>
     </figure>
   </div>
   <div class="var">
     <div class="id">03</div>
     <div><p class="name">Calendar &amp; diagonal — daily marks <span class="tag tail">tail</span></p></div>
-    <p class="body">On daily marks the far wings pay exactly in the crisis — COVID's <b>−21.6%</b> naked
-    drawdown becomes the diagonal's <b>+6.9%</b> gain. But full-sample the diagonal's carry grinds a
-    <b>−43%</b> drawdown vs the naked <b>−29%</b>: a ruin-aversion trade, not a free cap.</p>
-    <figure class="payoff-viz" data-shape="diagonal" aria-label="Calendar diagonal payoff showing carry cost near strike and protection in a far wing">
+    <p class="body">Different expiry dates leave a position open after the near leg settles. The later option still has time value. This sketch assumes a particular remaining mark.</p>
+    <figure class="payoff-viz" data-shape="diagonal" aria-label="Near expiry compared with large move">
       <svg class="payoff-chart" viewBox="0 0 760 170" role="img" aria-hidden="true"></svg>
-      <figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">Far wing out of the money</span><p>The long-dated protection is unused while repeated short-dated carry erodes the position.</p></div><div class="payoff-state itm"><span class="state-k">Far wing in the money</span><p>A crisis move activates the wing and caps the naked loss, as the COVID window demonstrated.</p></div></figcaption>
+<figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">Near expiry</span><p>A near option can expire while the other still carries volatility risk.</p></div><div class="payoff-state itm"><span class="state-k">Large move</span><p>A far wing can help, but protection depends on its strike, remaining time and implied volatility.</p></div></figcaption>
     </figure>
   </div>
   <div class="var">
     <div class="id">04</div>
     <div><p class="name">Variance vs vol swaps <span class="tag tail">tail</span></p></div>
-    <p class="body">"Fair" pricing is a loser (vol <b>−0.66</b>, var <b>−0.92</b> Sharpe) — trailing realized
-    under-forecasts the forward. And convexity is terminal: a spike costs the <b>variance</b> swap ~k² vs the
-    vol swap's ~k (worst month <b>−1779%</b> vs <b>−333%</b>). The vol swap dominates.</p>
-    <figure class="payoff-viz" data-shape="convex" aria-label="Variance and volatility swap comparison below and above the volatility strike">
+    <p class="body">A volatility swap settles on realized volatility. A variance swap settles on its square. Compare normalized exposures before interpreting the two lines.</p>
+    <figure class="payoff-viz" data-shape="convex" aria-label="Below the strike compared with above the strike">
       <svg class="payoff-chart" viewBox="0 0 760 170" role="img" aria-hidden="true"></svg>
-      <figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">OTM analogue: realized vol below strike</span><p>The short position collects the spread when realized volatility stays below the swap strike.</p></div><div class="payoff-state itm"><span class="state-k">ITM analogue: realized vol above strike</span><p>The vol swap loss rises roughly linearly. The variance swap loss accelerates quadratically.</p></div></figcaption>
-      <p class="payoff-note">Moneyness is shown as an option-style analogue; volatility and variance swaps are forwards on realized measures.</p>
+<figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">Below the strike</span><p>The short side benefits from a lower realized measure.</p></div><div class="payoff-state itm"><span class="state-k">Above the strike</span><p>The short variance loss can accelerate as volatility rises.</p></div></figcaption>
     </figure>
   </div>
 
@@ -306,24 +298,19 @@ footer .disc{margin-top:10px; font-style:normal}
   <div class="var">
     <div class="id">05</div>
     <div><p class="name">Swaptions <span class="tag tail">tail ×2</span></p></div>
-    <p class="body">A real rate vol-premium (short straddle <b>+0.17 → +0.89</b>), but rates have <b>two</b>
-    tails: the violent one is the receiver / rates-down side (worst <b>−16%</b>, the 2020 bond spike), the
-    payer / rates-up side a slow grind (2022 <b>−17%</b>). Tested against its own worst year, in-sample.</p>
-    <figure class="payoff-viz" data-shape="dual-tail" aria-label="Swaption straddle payoff showing receiver and payer tails around the strike">
+    <p class="body">A short swaption straddle sells exposure to moves in both directions. Large declines favor a receiver and large rises favor a payer.</p>
+    <figure class="payoff-viz" data-shape="dual-tail" aria-label="Near the strike compared with large rate change">
       <svg class="payoff-chart" viewBox="0 0 760 170" role="img" aria-hidden="true"></svg>
-      <figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">Both swaptions out of the money</span><p>The terminal swap rate stays near strike, so the short straddle keeps its premium.</p></div><div class="payoff-state itm"><span class="state-k">Receiver or payer in the money</span><p>Rates down activate the receiver tail. Rates up activate the payer tail.</p></div></figcaption>
+<figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">Near the strike</span><p>Premium cushions small rate moves.</p></div><div class="payoff-state itm"><span class="state-k">Large rate change</span><p>The annuity, settlement convention and volatility affect the dollar loss.</p></div></figcaption>
     </figure>
   </div>
   <div class="var">
     <div class="id">07</div>
     <div><p class="name">CMS — the convexity fee <span class="tag mark">mark · σ</span></p></div>
-    <p class="body">The convexity adjustment is <b>real</b> (Jensen; a 10y CMS carries ~25bp). But the margin
-    hides in the vol mark — the same 10y is <b>9bp at σ=15% and 49bp at σ=35%.</b> The CMS spread option tells
-    the same story on correlation (value swings <b>51%</b> across ρ). The fee is a mark, not a charge.</p>
-    <figure class="payoff-viz" data-shape="mark" aria-label="CMS valuation sensitivity showing a small and large convexity adjustment as the volatility mark changes">
+    <p class="body">A constant maturity swap rate depends on how rates move together. Changing the assumed volatility can change the adjustment built into a quote.</p>
+    <figure class="payoff-viz" data-shape="mark" aria-label="Lower assumption compared with higher assumption">
       <svg class="payoff-chart" viewBox="0 0 760 170" role="img" aria-hidden="true"></svg>
-      <figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">OTM analogue: low volatility mark</span><p>A low assumed σ produces a small convexity adjustment and a lower quoted value.</p></div><div class="payoff-state itm"><span class="state-k">ITM analogue: high volatility mark</span><p>A high assumed σ expands the adjustment. The economics move through an unobservable input.</p></div></figcaption>
-      <p class="payoff-note">A CMS itself has no formal ITM or OTM state. These panels show low-mark and high-mark valuation regimes.</p>
+<figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">Lower assumption</span><p>The example shows a smaller adjustment.</p></div><div class="payoff-state itm"><span class="state-k">Higher assumption</span><p>A larger mark reflects a model assumption. It is not a realized return.</p></div></figcaption>
     </figure>
   </div>
 
@@ -331,13 +318,10 @@ footer .disc{margin-top:10px; font-style:normal}
   <div class="var">
     <div class="id">06</div>
     <div><p class="name">CDS index tranches <span class="tag mark">mark · ρ</span></p></div>
-    <p class="body">Tranching <b>creates nothing</b> — Σ tranche loss = portfolio expected loss, exactly; it
-    only redistributes. The senior "AAA safety" is a correlation bet: the super-senior loses <b>0.0% at ρ=0.1
-    → 1.8–3.9% at ρ=0.9.</b> In 2008 ρ→1 and the impossible AAA losses simply happened.</p>
-    <figure class="payoff-viz" data-shape="tranche" aria-label="CDS tranche loss showing no loss below attachment and rapid loss through the tranche">
+    <p class="body">A tranche absorbs portfolio losses between two thresholds. Its estimated value can change with assumptions about defaults occurring together.</p>
+    <figure class="payoff-viz" data-shape="tranche" aria-label="Below attachment compared with after attachment">
       <svg class="payoff-chart" viewBox="0 0 760 170" role="img" aria-hidden="true"></svg>
-      <figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">OTM analogue: loss below attachment</span><p>Portfolio losses remain beneath the tranche attachment point, so the senior layer is untouched.</p></div><div class="payoff-state itm"><span class="state-k">ITM analogue: loss enters the tranche</span><p>Correlated defaults push loss through attachment. The tranche absorbs loss until detachment.</p></div></figcaption>
-      <p class="payoff-note">CDS tranches use attachment and detachment points, not conventional option moneyness.</p>
+<figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">Below attachment</span><p>No principal loss has reached this slice.</p></div><div class="payoff-state itm"><span class="state-k">After attachment</span><p>Additional losses consume the slice until the detachment point.</p></div></figcaption>
     </figure>
   </div>
 
@@ -345,14 +329,10 @@ footer .disc{margin-top:10px; font-style:normal}
   <div class="var">
     <div class="id">08</div>
     <div><p class="name">Crack · Asian · three-way collar <span class="tag kept">honest</span> <span class="tag tail">tail</span></p></div>
-    <p class="body">The full range in one block. The <b>crack spread</b> is honest exposure (equity-corr
-    <b>+0.05</b>, positive skew). The <b>Asian option</b> pays the buyer — averaging cuts vol, so it's <b>44%
-    cheaper</b> and the discount is fair. The <b>three-way collar</b> is the trap: re-selling a deep put reopens
-    the tail (worst <b>−61%</b> vs a plain collar's −10%).</p>
-    <figure class="payoff-viz" data-shape="collar" aria-label="Three-way collar payoff showing the protected range and the reopened downside below the short put">
+    <p class="body">A three-way collar can reduce the premium by selling a lower-strike put. That extra sale can reopen downside below its strike.</p>
+    <figure class="payoff-viz" data-shape="collar" aria-label="Protected range compared with beyond the lower put">
       <svg class="payoff-chart" viewBox="0 0 760 170" role="img" aria-hidden="true"></svg>
-      <figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">Short put out of the money</span><p>The underlying stays above the deep put strike. The collar appears protected and inexpensive.</p></div><div class="payoff-state itm"><span class="state-k">Short put in the money</span><p>The market falls through the lower strike. Protection ends and downside reopens.</p></div></figcaption>
-      <p class="payoff-note">The chart isolates the three-way collar. The crack spread is linear exposure; the Asian option uses average price versus strike.</p>
+<figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">Protected range</span><p>A purchased put cushions some losses.</p></div><div class="payoff-state itm"><span class="state-k">Beyond the lower put</span><p>Protection stops growing and further declines can hurt the holder.</p></div></figcaption>
     </figure>
   </div>
 
@@ -360,12 +340,10 @@ footer .disc{margin-top:10px; font-style:normal}
   <div class="var">
     <div class="id">09</div>
     <div><p class="name">Target-forward &amp; barrier put <span class="tag tail">tail</span></p></div>
-    <p class="body">The corporate-hedge killers. The <b>TARF</b> caps the gain at <b>+5%</b> and leverages the
-    loss to <b>−303%</b> (skew −1.56). The <b>down-and-out put</b> is 23% cheaper because the discount is the
-    coverage: in the windows that actually crashed, it paid <b>0.0%</b> where a vanilla put paid 6.9%.</p>
-    <figure class="payoff-viz" data-shape="barrier" aria-label="Target forward and down-and-out put payoff showing capped gain and vanished protection beyond the barrier">
+    <p class="body">A knock-out can cancel protection if the asset crosses a barrier. A target forward can also end early after a gain threshold. The sketch illustrates a possible path.</p>
+    <figure class="payoff-viz" data-shape="barrier" aria-label="Barrier reached compared with no trigger">
       <svg class="payoff-chart" viewBox="0 0 760 170" role="img" aria-hidden="true"></svg>
-      <figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">Put out of the money</span><p>The FX rate stays above strike. The hedge is unused and the TARF gain is capped.</p></div><div class="payoff-state itm"><span class="state-k">Put in the money, then knocked out</span><p>The rate falls, but crossing the barrier removes the discounted put exactly when protection matters.</p></div></figcaption>
+<figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">Barrier reached</span><p>The contract can terminate even if the price later recovers.</p></div><div class="payoff-state itm"><span class="state-k">No trigger</span><p>Exposure continues on the original terms until another trigger or maturity.</p></div></figcaption>
     </figure>
   </div>
 
@@ -373,65 +351,20 @@ footer .disc{margin-top:10px; font-style:normal}
   <div class="var">
     <div class="id">10</div>
     <div><p class="name">TRS &amp; cross-currency basis <span class="tag fund">funding</span></p></div>
-    <p class="body">No option tail — the risk is the financing. A <b>total return swap</b> costs ~0.4%/yr, but
-    the margin tail wipes 3× leverage in COVID and 5× in 2020 <i>and</i> 2022 (Archegos). The <b>cross-currency
-    basis</b> is a fee for balance-sheet scarcity that gaps to <b>−140bp</b> in stress — quiet premium, then a
-    gap. <span class="mono" style="color:var(--faint)">(Not ETF-observable; stated, not faked.)</span></p>
-    <figure class="payoff-viz" data-shape="funding" aria-label="Total return swap and cross-currency funding profile from normal carry to a margin and basis shock">
+    <p class="body">A total return swap exchanges an asset return for financing. Changing the spread or the cost of rolling a hedge can alter the net result.</p>
+    <figure class="payoff-viz" data-shape="funding" aria-label="Normal funding compared with stress">
       <svg class="payoff-chart" viewBox="0 0 760 170" role="img" aria-hidden="true"></svg>
-      <figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">OTM analogue: normal funding</span><p>Asset return exceeds financing and margin remains manageable. The position behaves nearly linearly.</p></div><div class="payoff-state itm"><span class="state-k">ITM analogue: funding stress activates</span><p>Asset loss triggers margin while the cross-currency basis gaps. Leverage forces nonlinear liquidation.</p></div></figcaption>
-      <p class="payoff-note">TRS and cross-currency basis positions are linear or funding-dependent, so ITM and OTM are scenario analogues only.</p>
+<figcaption class="payoff-states"><div class="payoff-state otm"><span class="state-k">Normal funding</span><p>Financing reduces what the holder keeps.</p></div><div class="payoff-state itm"><span class="state-k">Stress</span><p>Margin and basis moves can require cash even before the position closes.</p></div></figcaption>
     </figure>
   </div>
 </section>
 
-<section>
-  <h2>Scorecard</h2>
-  <div class="scroll">
-    <table>
-      <thead><tr><th>#</th><th>Structure</th><th>Block</th><th>Where the fee lives</th><th>The tell</th></tr></thead>
-      <tbody>
-        <tr><td>01</td><td>Straddle variants</td><td>Vol</td><td>tail</td><td class="figure">strangle +0.92 in-sample; SVXY −95%</td></tr>
-        <tr><td>02</td><td>Delta-hedged short</td><td>Vol</td><td>tail</td><td class="figure">+0.21 → +0.48 Sharpe (cleaner, not safe)</td></tr>
-        <tr><td>03</td><td>Calendar / diagonal</td><td>Vol</td><td>tail</td><td class="figure">COVID −21.6% → +6.9%; full −43%</td></tr>
-        <tr><td>04</td><td>Variance / vol swap</td><td>Vol</td><td>tail</td><td class="figure">var worst −1779% vs vol −333%</td></tr>
-        <tr><td>05</td><td>Swaptions</td><td>Rates</td><td>tail ×2</td><td class="figure">receiver −16% / payer grind −17%</td></tr>
-        <tr><td>06</td><td>CDS index tranche</td><td>Credit</td><td>mark · ρ</td><td class="figure">super-senior 0.0% → 3.9% on ρ</td></tr>
-        <tr><td>07</td><td>CMS</td><td>Rates</td><td>mark · σ</td><td class="figure">10y CMS 9bp → 49bp on σ</td></tr>
-        <tr><td>08</td><td>Crack / Asian / 3-way</td><td>Cmdty</td><td>honest · tail</td><td class="figure">Asian −44% fair; 3-way −61%</td></tr>
-        <tr><td>09</td><td>TARF / barrier put</td><td>FX</td><td>tail</td><td class="figure">TARF +5% cap / −303%; DO put 0.0%</td></tr>
-        <tr><td>10</td><td>TRS / xccy basis</td><td>Linear</td><td>funding</td><td class="figure">5× wiped 2020+2022; basis −140bp</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section>
-  <h2>The honest exceptions prove the rule</h2>
-  <div class="honest col">
-    <h3>When the modification serves the buyer</h3>
-    <p>Four structures broke the pattern — and each broke it for the same reason. The <b>Asian (average-rate)
-    option</b> and the <b>average-rate forward</b> genuinely reduce risk: averaging cuts the effective
-    volatility (≈ /√3), so the lower price is fair. The <b>crack spread</b> is honest exposure — near-zero
-    equity correlation and positive skew. The <b>weather derivative</b> has ~zero market beta by construction.
-    Where a modification truly lowers risk, or is uncorrelated by design, it is priced fairly and pays the
-    buyer. Everywhere else, the "saving" is the risk, relocated.</p>
-  </div>
-</section>
-
-<section class="rule">
-  <div class="eyebrow">The one rule the program earns</div>
-  <span class="k" style="color:var(--tail)">Read the payoff to the tail, the mark, and the funding — never the brochure.</span>
-</section>
+<section><h2>Before comparing premiums</h2><p>Use the same notional amount, expiry, underlying and settlement terms. Draw the worst case as well as the middle. For a barrier or a hedge, compare two paths that finish at the same price. Then add funding and fees to see who bears each cost.</p><p><a href="/block/builder/">Try a scenario in Strategy Builder</a></p></section>
 
 <aside class="site-contact" aria-label="Institutional engagement"><div class="site-contact-inner"><div><span class="site-contact-label">Institutional inquiries</span><span class="site-contact-title">Engage with BLAQUE BAUX</span></div><a class="site-contact-link" href="/engage/#inquiry"><span>Discuss an engagement</span><span>→</span></a></div></aside>
 
 <footer>
-  <div><b>Blaque Baux Block</b> — the derivatives reference layer. Every figure is reproducible from
-  <b>research/block_*.py</b> against Alpaca SIP data or a market-standard model; verdicts are written to the
-  data, not the prior.</div>
-  <div><b>Method:</b> ETF-proxy P&amp;L and Gaussian-copula / Black models · fat-tail toolkit (skew · maxDD ·
-  crisis-correlation · Jensen's α) · 2016–2026 sample.</div>
+<div>Method notes · Illustrative diagrams. For the two option structures see the Options Industry Council guides to the <a href="https://www.optionseducation.org/strategies/all-strategies/short-straddle">short straddle</a> and <a href="https://www.optionseducation.org/strategies/all-strategies/short-strangle">short strangle</a>.</div>
   <div class="disc">Educational and research software. Nothing here is investment advice, an offer, or a
   validated live strategy. © 2026 Carter Warrens.</div>
 </footer>
@@ -448,9 +381,10 @@ footer .disc{margin-top:10px; font-style:normal}
     <text class="axis-title y-axis-title" x="16" y="84" text-anchor="middle" transform="rotate(-90 16 84)">${y}</text>`;
   const charts = {
     "short-straddle": `
-      <rect class="zone-itm" x="0" y="0" width="240" height="170"/><rect class="zone-otm" x="240" y="0" width="280" height="170"/><rect class="zone-itm" x="520" y="0" width="240" height="170"/>
-      ${baseGrid}${axisLabels('UNDERLYING PRICE', 'SHORT POSITION P&L')}<path class="strike" d="M380 22V145"/><path class="payoff-line" d="M60 142L275 52H485L700 142"/><circle class="good-point" cx="380" cy="52" r="5"/><circle class="bad-point" cx="650" cy="121" r="5"/>
-      <text class="accent-label" x="64" y="19">PUT WING ITM</text><text class="mark-label" x="314" y="19">PREMIUM KEPT</text><text class="accent-label" x="594" y="19">CALL WING ITM</text><text x="392" y="158">STRIKE</text>`,
+      ${baseGrid}${axisLabels('UNDERLYING PRICE', 'OPTION PROFIT / LOSS')}
+      <path class="strike" d="M380 22V145"/><path class="payoff-line" d="M60 142L380 38L700 142"/>
+      <circle class="good-point" cx="380" cy="38" r="5"/><circle class="bad-point" cx="650" cy="125.75" r="5"/>
+      <text class="accent-label" x="70" y="19">PUT IN THE MONEY</text><text class="mark-label" x="300" y="19">MAXIMUM PROFIT</text><text class="accent-label" x="552" y="19">CALL IN THE MONEY</text><text x="352" y="158">STRIKE</text>`,
     "diagonal": `
       <rect class="zone-itm" x="0" y="0" width="500" height="170"/><rect class="zone-otm" x="500" y="0" width="260" height="170"/>
       ${baseGrid}${axisLabels('UNDERLYING PRICE', 'POSITION P&L', 109)}<path class="strike" d="M500 22V145"/><path class="secondary-line" d="M60 125L295 76L500 108L700 34"/><path class="payoff-line" d="M60 120L290 84L500 118L700 49"/><circle class="bad-point" cx="290" cy="84" r="5"/><circle class="good-point" cx="650" cy="66" r="5"/>

@@ -1,6 +1,7 @@
 import re
 import json
 import subprocess
+import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 from collections import Counter
@@ -57,6 +58,7 @@ class CorpusStatusParser(HTMLParser):
         classes = dict(attrs).get("class", "").split()
         if tag == "span" and "status" in classes:
             self.in_status = True
+            self.code = dict(attrs)["data-status"]
             self.current = ""
 
     def handle_data(self, data):
@@ -65,12 +67,49 @@ class CorpusStatusParser(HTMLParser):
 
     def handle_endtag(self, tag):
         if tag == "span" and self.in_status:
-            value = " ".join(self.current.split()).replace("● ", "")
-            self.statuses.append(value)
+            if not self.current.strip() or self.current.strip() == self.code:
+                raise ValueError(f"Missing visitor label for {self.code}")
+            self.statuses.append(self.code)
             self.in_status = False
 
 
 class SiteContractTests(unittest.TestCase):
+    def test_visitor_copy_excludes_internal_milestones(self):
+        files = (ROOT / "scripts/public-files.txt").read_text().splitlines()
+        terms = re.compile(r"\b(?:phase[ -]+(?:[ivx]+|\d+)|AN-\d{3}|MODULE_\d+|internal validation library|"
+                           r"release candidate|live spine|research graveyard|market_regime\.txt|paper / dry-run|v\d+\.\d+)\b", re.I)
+        for name in files:
+            if name.endswith((".html", ".mjs", ".js")) or name in {"llms.txt", "research-registry.json"}:
+                content = (ROOT / name).read_text()
+                self.assertNotRegex(content, terms, name)
+                self.assertNotIn('href="/docs/', content, name)
+
+    def test_start_guide_covers_research_and_preserves_bookmarks(self):
+        start = (ROOT / "start/index.html").read_text()
+        main = start.split("<main>", 1)[1].split("</main>", 1)[0]
+        links = set(re.findall(r'href="([^"]+)"', main))
+        required = {"/" + p.removesuffix("index.html") for p in PRIMARY_PAGES}
+        required -= {"/", "/start/", "/engage/"}
+        required.update({"/toolkit/audit/", "/toolkit/tests/", "/toolkit/replay/",
+                         "/block/builder/", "/block/derivatives-honesty.html",
+                         "/about/#field-report", "/about/#failure-postmortems",
+                         "/analysis/#intelligence-heading", "/tracker/#tab-chart",
+                         "/labs/#base-explorer", "/corpus/#research-base"})
+        self.assertFalse(required - links, required - links)
+        for slug in ("question", "rejected", "survived", "spine", "now", "catalog", "explore", "base"):
+            self.assertIn(f'id="{slug}"', main)
+        for url in links:
+            route, _, fragment = url.partition("#")
+            target = ROOT / route.lstrip("/") if route else ROOT / "start"
+            if target.is_dir():
+                target /= "index.html"
+            self.assertTrue(target.is_file(), url)
+            if fragment:
+                self.assertIn(f'id="{fragment}"', target.read_text(), url)
+        entries = json.loads((ROOT / "research-registry.json").read_text())["entries"]
+        self.assertIn(f"Browse all {len(entries)} entries", main)
+        self.assertIn(f"{sum(e['status'] == 'NULL' for e in entries)} ideas", main)
+
     def test_public_research_links_resolve_to_corpus_records(self):
         corpus = (ROOT / "corpus/index.html").read_text()
         for page in ROOT.rglob("*.html"):
@@ -134,10 +173,17 @@ class SiteContractTests(unittest.TestCase):
         self.assertEqual(9, counts["LIVE"] + counts["LIVE PATH"] + counts["LIVE DRIVER"])
         self.assertEqual(7, counts["GOVERNED"])
         self.assertEqual(19, counts["VALIDATION"])
-        self.assertEqual(33, counts["RESEARCH"])
+        self.assertEqual(32, counts["RESEARCH"])
         self.assertEqual(14, counts["CONCEPT"])
-        self.assertEqual(51, counts["NULL"])
-        for label in ("Active research / 25", "Meta-sleeves / 14", "Research / 29", "Concept / 14", "Null / graveyard / 51"):
+        self.assertEqual(52, counts["NULL"])
+        records = json.loads((ROOT / "research-registry.json").read_text())["entries"]
+        labels = {}
+        for record in records:
+            code = record["status"]
+            self.assertEqual(labels.setdefault(code, record["status_label"]), record["status_label"])
+            self.assertEqual(code, record["provenance"]["validation_stage"])
+        self.assertEqual(len(labels), len(set(labels.values())))
+        for label in ("Active research / 25", "Portfolio designs / 14", "Research / 28", "Concept / 14", "Null results / 52"):
             self.assertIn(label, corpus)
 
     def test_research_registry_is_current_and_complete(self):
@@ -147,7 +193,7 @@ class SiteContractTests(unittest.TestCase):
         self.assertEqual(133, len(entries))
         self.assertEqual(133, len({entry["id"] for entry in entries}))
         self.assertEqual(133, len({entry["slug"] for entry in entries}))
-        required = {"id", "slug", "name", "repository", "category", "status", "finding", "evidence_date", "methods", "provenance", "related_products", "corpus_url"}
+        required = {"id", "slug", "name", "repository", "category", "status", "status_label", "finding", "evidence_date", "methods", "provenance", "related_products", "corpus_url"}
         provenance_required = {"data_window", "benchmark", "costs", "validation_stage", "code_commit", "limitations"}
         corpus = (ROOT / "corpus/index.html").read_text()
         for entry in entries:
@@ -155,12 +201,77 @@ class SiteContractTests(unittest.TestCase):
             self.assertTrue(provenance_required.issubset(entry["provenance"]), entry["slug"])
             self.assertIn(f'id="research-{entry["slug"]}"', corpus)
 
+    def test_inventory_reconciles_and_keeps_private_code_private(self):
+        registry = json.loads((ROOT / "research-registry.json").read_text())
+        inv, entries = registry["inventory"], registry["entries"]
+        self.assertEqual(142, inv["repositories"])
+        self.assertEqual((1, 141), (inv["public"], inv["private"]))
+        self.assertEqual(inv["repositories"], inv["public"] + inv["private"])
+        self.assertEqual(len(entries), inv["research_projects"])
+        self.assertEqual(inv["repositories"], len(entries) + inv["supporting_repositories"])
+        self.assertEqual(Counter(e["category"] for e in entries), registry["category_counts"])
+        self.assertEqual(Counter(e["status"] for e in entries), registry["status_counts"])
+        self.assertTrue(all(e["repository"] is None and e["repository_visibility"] == "private" for e in entries))
+        self.assertEqual([f"{k:03d}" for k in range(1,134)], [e["id"] for e in entries])
+        for name in ("index.html","about/index.html","start/index.html","corpus/index.html","evidence/index.html","llms.txt"):
+            source = (ROOT / name).read_text()
+            self.assertIn(str(inv["repositories"]), source, name)
+            self.assertIn(str(len(entries)), source, name)
+        for name in ("labs/index.html","capstone/index.html","research-registry.json"):
+            self.assertNotIn("github.com/blaquebaux/", (ROOT / name).read_text())
+        notes = registry["research_notes"]
+        self.assertEqual(3, len(notes))
+        self.assertFalse({r["slug"] for r in notes} & {e["slug"] for e in entries})
+        self.assertTrue(all(r["related_studies"] for r in notes))
+        corpus = (ROOT / "corpus/index.html").read_text()
+        for category, count in registry["category_counts"].items():
+            self.assertRegex(corpus, rf'href="#group-{category}">[^<]+<span>{count}</span>')
+        home = (ROOT / "index.html").read_text()
+        self.assertIn(f'Including {registry["category_counts"]["null"]} null results',home)
+        discovery = (ROOT / "llms.txt").read_text()
+        for label, codes in (("Original claim unsupported", {"NULL"}), ("Research in progress", {"RESEARCH"})):
+            names = [e["name"] for e in entries if e["status"] in codes]
+            self.assertIn(f"{label} ({len(names)}). " + ", ".join(names) + ".", discovery)
+
+    def test_study_routes_are_exact_and_complete(self):
+        from urllib.parse import urlsplit
+        data = json.loads((ROOT / "research-registry.json").read_text())
+        entries = {e["slug"]:e for e in data["entries"]}
+        self.assertEqual(("040","null","NULL"), tuple(entries["bear"][key] for key in ("id","category","status")))
+        self.assertNotIn("labs", entries["bridge"]["related_products"])
+        self.assertNotIn("capstone", entries["bulk"]["related_products"])
+        projects = lambda product: {slug for slug,e in entries.items() if product in e["related_products"]}
+        self.assertEqual({s for s,e in entries.items() if e["category"]=="active"},projects("labs"))
+        portfolios = {s for s,e in entries.items() if e["category"]=="capstone"}
+        self.assertEqual(portfolios,projects("tracker"))
+        self.assertEqual(portfolios | {"block"},projects("capstone"))
+        meta = json.loads((ROOT / "analysis/data.json").read_text())["meta"]
+        observed = {slug for row in meta.values() for _,slug in row.get("sleeve", [])}
+        goals = set(re.findall(r'cap:"([a-z0-9_-]+)"',(ROOT/"analysis/index.html").read_text()))
+        self.assertEqual(observed | goals, projects("analysis"))
+        for entry in entries.values():
+            for link in entry["links"]:
+                u = urlsplit(link["href"])
+                self.assertFalse(u.scheme or u.netloc)
+                self.assertTrue(u.path.startswith("/"))
+                target = ROOT / u.path.lstrip("/")
+                if target.is_dir():
+                    target /= "index.html"
+                self.assertTrue(target.is_file(), link)
+                if u.fragment:
+                    self.assertIn(f'id="{u.fragment}"', target.read_text(), link)
+                if u.query:
+                    self.assertEqual(u.query, "study=" + entry["slug"])
+
     def test_generated_navigation_and_accessibility_contracts(self):
         subprocess.run(["python3", "scripts/build_navigation.py", "--check"], cwd=ROOT, check=True)
         subprocess.run(["python3", "scripts/audit_accessibility.py"], cwd=ROOT, check=True)
 
     def test_release_manifest_contract(self):
-        manifest = json.loads((ROOT / "release-manifest.json").read_text())
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "release-manifest.json"
+            subprocess.run(["python3", "scripts/build_release_manifest.py", "--output", str(output)], cwd=ROOT, check=True)
+            manifest = json.loads(output.read_text())
         self.assertRegex(manifest["site_commit"], r"^[0-9a-f]{40}$")
         self.assertEqual(133, manifest["registry"]["entries"])
         expected = {"research-registry.json", "evidence-readiness.json", "analysis/data.json", "analysis/public-source-network.json", "bumble/feed.json", "bumble/briefings.json", "tracker/performance.json", "tracker/macro.json", "tracker/options.json"}
@@ -175,8 +286,8 @@ class SiteContractTests(unittest.TestCase):
             gates = readiness[family]
             self.assertFalse(gates["approved_for_publication"])
         evidence_page = (ROOT / "evidence/index.html").read_text()
-        self.assertIn("CURRENT RELEASE / RESEARCH ONLY", evidence_page)
-        self.assertIn("No gate opens by implication.", evidence_page)
+        self.assertIn("RESEARCH ONLY", evidence_page)
+        self.assertIn("What does “LIVE” mean in a study?", evidence_page)
 
     def test_homepage_counts_match_registry_taxonomy(self):
         entries = json.loads((ROOT / "research-registry.json").read_text())["entries"]
@@ -196,6 +307,23 @@ class SiteContractTests(unittest.TestCase):
             for page in PRIMARY_PAGES
         }
         self.assertTrue(expected.issubset(urls))
+
+    def test_bumble_uses_catalog_studies_and_statuses(self):
+        entries = json.loads((ROOT / "research-registry.json").read_text())["entries"]
+        exposures = json.loads((ROOT / "bumble/sleeve_exposure.json").read_text())
+        self.assertEqual({e["slug"] for e in entries} - {"base", "block"}, set(exposures))
+        for study in entries:
+            if study["slug"] in exposures:
+                record = exposures[study["slug"]]
+                self.assertEqual(record["desc"], study["description"])
+                self.assertEqual(record["status_label"], study["status_label"])
+                self.assertEqual(record["status"], study["status"].lower())
+                self.assertIn(record["routing_priority"], (0, 2))
+        events = json.loads((ROOT / "bumble/feed.json").read_text())["events"]
+        for event in events:
+            for direction in ("with", "against", "na"):
+                for slug in event.get("fit", {}).get(direction, []):
+                    self.assertIn(slug, exposures)
 
     def test_bumble_editorial_files_have_no_em_dash(self):
         paths = [ROOT / "bumble/index.html", *sorted((ROOT / "bumble").glob("*.json")), *sorted((ROOT / "bumble/briefings").glob("*.json"))]
@@ -286,10 +414,10 @@ class SiteContractTests(unittest.TestCase):
         self.assertIn("mapped / filing pending", analysis)
         self.assertIn("classification_state", (ROOT / "analysis/build_data.py").read_text())
         self.assertTrue((ROOT / "analysis/universe.py").exists())
-        self.assertIn("PUBLIC-SOURCE SEC INTELLIGENCE", analysis)
+        self.assertIn("PUBLIC SEC FILINGS", analysis)
         self.assertIn("open EDGAR source", analysis)
         self.assertIn('fetch("public-source-network.json"+location.search)', analysis)
-        self.assertIn("AUTOMATED XBRL SNAPSHOT", analysis)
+        self.assertIn("FILING DATA ONLY / WRITTEN DISCLOSURES AWAIT REVIEW", analysis)
         self.assertIn("relationships not reviewed", analysis)
         self.assertIn("No relationship conclusion", analysis)
 

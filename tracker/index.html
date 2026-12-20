@@ -2,8 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Sleeve Tracker</title>
+<title>Tracker | Simulated Portfolio Comparisons | BLAQUE BAUX</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Compare 14 simulated portfolios with stock market benchmarks over the same period. Explore market charts, economic indicators and indicative options quotes.">
+<link rel="canonical" href="https://www.blaquebaux.com/tracker/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/navigation.css">
 <script src="/assets/navigation.js" defer></script>
@@ -199,20 +201,22 @@ footer{border-top:1px solid var(--line); padding:26px 0 40px}
 @media(max-width:900px){.evolution-head{grid-template-columns:1fr;gap:18px}.heatmap-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.crypto-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quote-layout,.macro-layout{grid-template-columns:1fr}.quote-primary,.macro-curve{border-right:0;border-bottom:1px solid #3a5544}.macro-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.macro-stat:nth-child(odd){border-right:1px solid #3a5544}}
 @media(max-width:680px){.links a:nth-child(-n+2){display:none}.stat{border-right:0}.workstation-head{grid-template-columns:1fr;padding:22px}.workstation-meta{text-align:left}.terminal-tabs{padding:0}.terminal-tab{flex:0 0 auto;padding:14px 16px}.terminal-panel{padding:20px}.heatmap-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:104px}.heat-tile.major{grid-column:span 1;grid-row:span 1}.crypto-grid{grid-template-columns:1fr}.heatmap-legend{align-items:flex-start;flex-direction:column}.crypto-head,.quote-controls,.screener-head,.data-panel-head,.option-controls{align-items:flex-start;flex-direction:column}.crypto-status,.data-status{text-align:left}.quote-controls .ctl,.quote-controls select,.screener-head .ctl,.screener-head select,.option-controls .ctl,.option-controls select{width:100%;min-width:0}.terminal-action{width:100%}.quote-primary{padding:22px}.quote-stats,.macro-stats{grid-template-columns:1fr}.quote-stat,.quote-stat:nth-child(even),.quote-stat:nth-last-child(-n+2){min-height:96px;border-right:0;border-bottom:1px solid #3a5544}.quote-stat:last-child{border-bottom:0}.macro-stat:nth-child(odd){border-right:0}.option-spot{margin-left:0;text-align:left}}
 </style>
+<link rel="stylesheet" href="/assets/reading.css">
+<style>#tab-chart{scroll-margin-top:84px}</style>
 </head>
 <body>
 
 <nav class="bb-site-nav" aria-label="Site navigation"><div class="bb-nav-inner"><a class="bb-wordmark" href="/">BLAQUE BAUX</a><span class="bb-positioning">Quantitative Intelligence for Finance</span><details class="bb-menu"><summary>Explore</summary><div class="bb-menu-panel"><a href="/">Home</a><a href="/analysis/">Analysis</a><a href="/start/">Start here</a><a href="/#system">System</a><a href="/corpus/">Corpus</a><a href="/labs/">Labs</a><a href="/capstone/">Capstone</a><a href="/block/">Block</a><a href="/tracker/" aria-current="page">Tracker</a><a href="/toolkit/">Toolkit</a><a href="/bumble/">Bumble</a><a href="/about/">About</a><a href="/evidence/">Data & evidence</a><a href="/engage/">Engage</a><a href="https://github.com/blaquebaux" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></details></div></nav>
 
 <div class="market-tape" aria-label="Delayed end-of-day research tape">
-  <div class="tape-track" id="tapeTrack"><div class="tape-group"><span class="tape-label">End-of-day research tape / loading</span></div></div>
+  <div class="tape-track" id="tapeTrack"><div class="tape-group"><span class="tape-label">Loading end-of-day comparisons</span></div></div>
 </div>
 
 <header class="hero"><div class="shell hero-inner">
-  <div class="micro">Sleeve performance / measured honestly</div>
+  <div class="micro">Simulated portfolio performance</div>
   <h1>TRACKER</h1>
-  <p>How each sleeve would have done this year — read the way it matters, against the S&amp;P 500 and the Dow.</p>
-  <div class="statusline"><span><i class="dot"></i>14 capstone sleeves</span><span><i class="dot"></i>vs S&amp;P 500 &amp; Dow</span><span>Simulated · end-of-day</span></div>
+  <p>Compare each portfolio strategy, also called a sleeve, with the S&amp;P 500 and the Dow over the same dates.</p>
+  <div class="statusline"><span><i class="dot"></i>14 portfolio strategies</span><span><i class="dot"></i>vs S&amp;P 500 &amp; Dow</span><span>Simulated · end-of-day</span></div>
 </div></header>
 
 <section class="market-evolution" aria-labelledby="evolution-title"><div class="shell evolution-head"><div><div class="micro">Market information / three eras</div><h2 id="evolution-title">The tools changed. The premise did not.</h2></div><p>From paper ticker tape to mobile portfolios, every generation faces the same task: separate signal from noise, understand the risk, and decide what deserves capital.</p></div><img class="evolution-art" src="/assets/tracker-market-timeline-v3.png" alt="An engraved timeline showing an early market professional reading ticker tape, a 1980s trader using a brick mobile phone, and a contemporary investor reviewing a portfolio on a smartphone."></section>
@@ -220,15 +224,13 @@ footer{border-top:1px solid var(--line); padding:26px 0 40px}
 <section class="section"><div class="shell">
   <div class="banner">
     <span class="ic">△</span>
-    <div><b>Simulated, not live.</b> Each line is the sleeve's rule run on real market data since Jan&nbsp;1,
-    rebased to $100,000 and gross of trading costs — a hypothetical research track, <b>not</b> an actual account
-    (paper accounts began only in late July). Simulated results do not predict future returns. Not investment advice.</div>
+    <div><b>Simulated, not live.</b> Each line starts with a hypothetical $100,000 and applies a strategy to historical market data before trading costs. It does not show an actual account. Simulated results do not predict future returns. Not investment advice.</div>
   </div>
 
   <div class="workstation">
     <div class="workstation-head">
-      <div><div class="workstation-kicker">Market workstation / research view</div><h2 class="workstation-title">Fourteen lenses. One research record.</h2></div>
-      <div class="workstation-meta">Chart sleeve behavior, scan the research universe, and keep crypto market context in view without confusing indicative data for execution data.</div>
+      <div><div class="workstation-kicker">Market workstation / research view</div><h2 class="workstation-title">Compare strategies and market conditions.</h2></div>
+      <div class="workstation-meta">Compare simulated results, explore economic indicators or check a quote. Indicative prices can differ from the prices available to trade.</div>
     </div>
     <div class="terminal-tabs" role="tablist" aria-label="Tracker views">
       <button class="terminal-tab" id="tab-chart" role="tab" aria-selected="true" aria-controls="panel-chart" data-panel="chart">Charting</button>
@@ -241,12 +243,15 @@ footer{border-top:1px solid var(--line); padding:26px 0 40px}
     </div>
 
     <div class="terminal-panel active" id="panel-chart" role="tabpanel" aria-labelledby="tab-chart">
-      <p class="terminal-note">Blaque Baux sleeve data / end-of-day / simulated research record</p>
+    <details open class="bb-reading"><summary>How to read this comparison</summary><div class="bb-columns"><div><strong>Start here</strong>Each line starts at a simulated $100,000. Follow the same date across lines. A higher ending value means a higher return over this window.</div><div><strong>Compare</strong><span id="bb-relative">Check the ending return against the S&amp;P 500 over the same dates.</span></div><div class="bb-risk"><strong>Watch for</strong><span id="bb-drawdown">Drawdown measures a fall from an earlier high. A profitable year can still include a painful loss.</span></div></div></details>
+      <p class="terminal-note">End-of-day portfolio simulations</p>
       <div class="controls">
         <div class="ctl"><label for="sel">Sleeve</label><select id="sel"></select></div>
         <div class="ctl"><label for="hf">Compare</label><label class="toggle"><input type="checkbox" id="hf"> vs hedge funds</label></div>
       </div>
 
+<div style="margin:16px 0;display:flex;align-items:center;flex-wrap:wrap;gap:12px"><button type="button" id="researchExport" disabled style="border:1px solid #a68957;border-radius:4px;padding:10px 14px;color:#ebd5a0;background:#142123;cursor:pointer;font:500 14px system-ui" data-help="Open in Research Replay. Uses consecutive closes of the selected sleeve and SPY. The first close anchors the series. No turnover is assumed.">Export simulated returns ↓</button><span style="max-width:640px;font:13px/1.55 system-ui" id="researchStatus" role="status">Open in Research Replay. Uses consecutive closes of the selected sleeve and SPY. The first close anchors the series. No turnover is assumed.</span></div>
+<script src="/assets/quant/export-research.js"></script>
       <div class="hero-val"><span class="v" id="heroVal">—</span><span class="r" id="heroRet">—</span></div>
       <p class="asof" id="asof">—</p>
 
@@ -259,17 +264,20 @@ footer{border-top:1px solid var(--line); padding:26px 0 40px}
     </div>
 
     <div class="terminal-panel" id="panel-heatmap" role="tabpanel" aria-labelledby="tab-heatmap" hidden>
+    <details open class="bb-reading"><summary>How to read the heatmap</summary><div class="bb-columns"><div><strong>Start here</strong>Each tile is a strategy or comparison index. Use the printed year-to-date percentage to compare results over the same dates.</div><div><strong>Compare</strong>Colors help locate stronger or weaker returns. The highest return may have come with a much larger temporary loss.</div><div class="bb-risk"><strong>Watch for</strong>Open the chart to check how the result developed. A single tile hides the path and any sudden reversals.</div></div></details>
       <p class="terminal-note">Relative movement / sleeves and benchmarks / same measurement window</p>
       <div class="heatmap-grid" id="heatmapGrid" aria-label="Research sleeve return heatmap"></div>
       <div class="heatmap-legend"><span>Tile color reflects year-to-date return</span><span class="heat-scale"><span>Lower</span><i></i><span>Higher</span></span></div>
     </div>
 
     <div class="terminal-panel" id="panel-crypto" role="tabpanel" aria-labelledby="tab-crypto" hidden>
+    <details open class="bb-reading"><summary>How to read the crypto board</summary><div class="bb-columns"><div><strong>Start here</strong>Check the time and the period attached to each move. A price describes one unit, so compare percentage changes across coins.</div><div><strong>Compare</strong>A high unit price can reflect the number of units in circulation. It tells you little about the size of the whole market.</div><div class="bb-risk"><strong>Watch for</strong>Quotes can lag and differ across venues. A missing observation means the feed has no usable value for that item.</div></div></details>
       <div class="crypto-head"><div><p class="terminal-note">Public market context / delayed and indicative</p><h3>Crypto board</h3></div><div class="crypto-status" id="cryptoStatus">Loading public feed</div></div>
       <div class="crypto-grid" id="cryptoGrid" aria-live="polite"></div>
     </div>
 
     <div class="terminal-panel" id="panel-quotes" role="tabpanel" aria-labelledby="tab-quotes" hidden>
+    <details open class="bb-reading"><summary>How to read a sleeve snapshot</summary><div class="bb-columns"><div><strong>Start here</strong>A sleeve is one part of a portfolio with a defined strategy. Check its observation date, latest move and year-to-date return together.</div><div><strong>Compare</strong>The S&amp;P comparison subtracts the index return. A positive gap can mean the strategy lost less money in a falling market.</div><div class="bb-risk"><strong>Watch for</strong>Max drawdown is the deepest fall from a previous peak. Open the chart to check whether the strategy recovered.</div></div></details>
       <p class="terminal-note">Selected sleeve / concise research snapshot / simulated</p>
       <div class="quote-controls"><div class="ctl"><label for="quoteSel">Sleeve</label><select id="quoteSel"></select></div><a class="terminal-action" id="quoteCorpus" href="/corpus/">Corpus entry →</a><button class="terminal-action" id="quoteToChart" type="button">Open in charting →</button></div>
       <div class="quote-layout">
@@ -279,18 +287,21 @@ footer{border-top:1px solid var(--line); padding:26px 0 40px}
     </div>
 
     <div class="terminal-panel" id="panel-screener" role="tabpanel" aria-labelledby="tab-screener" hidden>
+    <details open class="bb-reading"><summary>What does a high rank mean?</summary><div class="bb-columns"><div><strong>Start here</strong>Change the sort to see which simulated strategies led on return, the most recent move or the shallowest decline.</div><div><strong>Compare</strong>Compare two rankings. A strategy near the top on return may rank poorly on drawdown because it took a rougher path.</div><div class="bb-risk"><strong>Watch for</strong>One recent jump can change the order. Open a name to check the path, dates and benchmark before judging consistency.</div></div></details>
       <div class="screener-head"><div><p class="terminal-note">Capstone universe / fourteen sleeves / simulated</p><h3>Research screener</h3></div><div class="ctl"><label for="screenSort">Rank by</label><select id="screenSort"><option value="return">YTD return</option><option value="daily">Latest move</option><option value="drawdown">Shallowest drawdown</option><option value="spy">Edge vs S&amp;P 500</option></select></div></div>
       <div class="screener-wrap"><table class="screener-table"><thead><tr><th>Sleeve</th><th>YTD</th><th>Latest</th><th>Max drawdown</th><th>vs S&amp;P 500</th><th>Value</th></tr></thead><tbody id="screenerBody"></tbody></table></div>
       <p class="terminal-note screener-footnote">Select a sleeve name to open its full chart. Rankings use the same published end-of-day research file as the Tracker.</p>
     </div>
 
     <div class="terminal-panel" id="panel-macro" role="tabpanel" aria-labelledby="tab-macro" hidden>
+    <details open class="bb-reading"><summary>How to read the yield curve</summary><div class="bb-columns"><div><strong>Start here</strong>Read from shorter to longer borrowing periods. Height shows the annual yield for each maturity, so the line compares different loan lengths on one observation date.</div><div><strong>Compare</strong>A downward stretch means shorter borrowing costs more per year than longer borrowing for those maturities. Check both yields before interpreting the slope.</div><div class="bb-risk"><strong>Watch for</strong>Indicators can have different dates and can be revised. One curve shape cannot establish what the economy will do next.</div></div></details>
       <div class="data-panel-head"><div><p class="terminal-note">Rates and volatility / official public observations</p><h3>Macro dashboard</h3></div><div class="data-status" id="macroStatus">Loading FRED snapshot</div></div>
       <div class="macro-layout"><div class="macro-curve"><div class="panel-head"><h3>U.S. Treasury yield curve</h3><span class="data-status" id="macroDate">—</span></div><svg id="macroCurve" viewBox="0 0 700 280" role="img" aria-label="United States Treasury yield curve"></svg></div><div class="macro-stats" id="macroStats"></div></div>
       <p class="terminal-note data-footnote">Source: Federal Reserve Economic Data (FRED). Values are published observations, may be revised, and are not a streaming market feed.</p>
     </div>
 
     <div class="terminal-panel" id="panel-options" role="tabpanel" aria-labelledby="tab-options" hidden>
+    <details open class="bb-reading"><summary>How to read an options chain</summary><div class="bb-columns"><div><strong>Start here</strong>Choose the expiry date first. Each row pairs a call, the right to buy, with a put, the right to sell, at the same strike price.</div><div><strong>Compare</strong>Bid is what a buyer offers. Ask is what a seller requests. A wider gap can make a round trip more expensive. Open interest counts outstanding contracts.</div><div class="bb-risk"><strong>Watch for</strong>Open interest gives no direction by itself. Missing or delayed prices may be unusable. Check contract size before translating a quote into dollars.</div></div></details>
       <div class="data-panel-head"><div><p class="terminal-note">Instrument structure / routes to BLOCK</p><h3>Options chain</h3></div><a class="terminal-action" href="/block/">Open BLOCK →</a></div>
       <div class="option-controls"><div class="ctl"><label for="optionSymbol">Underlying</label><select id="optionSymbol"></select></div><div class="ctl"><label for="optionExpiry">Expiration</label><select id="optionExpiry"></select></div><div class="option-spot"><span id="optionSpot">—</span><small id="optionSource">Loading snapshot</small></div></div>
       <div class="option-wrap"><table class="option-table"><thead><tr><th colspan="3">Calls</th><th class="strike-head">Strike</th><th colspan="3">Puts</th></tr><tr><th>Bid</th><th>Ask</th><th>Open int.</th><th class="strike-head">Price</th><th>Bid</th><th>Ask</th><th>Open int.</th></tr></thead><tbody id="optionBody"></tbody></table></div>
@@ -458,7 +469,7 @@ footer{border-top:1px solid var(--line); padding:26px 0 40px}
     const e=S[k].equity, last=e[e.length-1], prev=e[e.length-2], change=(last/prev-1)*100;
     return `<span class="tape-item"><span class="tape-symbol">${tapeNames[k]}</span><span class="tape-value">$${Math.round(last).toLocaleString('en-US')}</span><span class="tape-change ${change>=0?'up':'down'}">${change>=0?'+':''}${change.toFixed(2)}%</span></span>`;
   }).join('');
-  const tapeLabel=`<span class="tape-label">End-of-day / ${D.asof} / rebased $100k / simulated</span>`;
+  const tapeLabel=`<span class="tape-label">End-of-day / ${D.asof} / $100k starting value / simulated</span>`;
   document.getElementById('tapeTrack').innerHTML=`<div class="tape-group">${tapeLabel}${tapeItems}</div><div class="tape-group" aria-hidden="true">${tapeLabel}${tapeItems}</div>`;
   const heatOrder=['SPY','DIA',...capstoneOrder,'QAI','DBMF','BRK.B'];
   const heatmap=document.getElementById('heatmapGrid');
@@ -523,6 +534,11 @@ footer{border-top:1px solid var(--line); padding:26px 0 40px}
   }
   function render(key){
     cur=key;
+    document.dispatchEvent(new CustomEvent('research-ready',{detail:()=>{
+      const change=(e,i)=>{if(!(e[i]>0&&e[i-1]>0))throw Error();return e[i]/e[i-1]-1;};
+      const records=dates.slice(1).map((date,i)=>({date,return:change(S[key].equity,i+1),benchmark:change(S.SPY.equity,i+1)}));
+      return {from:'Tracker',units:'simulated decimal returns vs SPY',asOf:dates.at(-1),label:key,records};
+    }}));
     const col={sleeve:C('--sleeve'),spy:C('--spy'),dia:C('--dia'),line:C('--line'),faint:C('--faint'),surface:C('--surface')};
     const showHF=document.getElementById('hf').checked;
     const lines=[{k:key,c:col.sleeve,w:3,dash:''},{k:'SPY',c:col.spy,w:2,dash:''},{k:'DIA',c:col.dia,w:2,dash:'5 4'}];
@@ -547,6 +563,11 @@ footer{border-top:1px solid var(--line); padding:26px 0 40px}
     const r=k=>(S[k].equity[N-1]/S[k].equity[0]-1)*100;
     const sr=r(key),spr=r('SPY'),dr=r('DIA'),hfr=r('QAI');
     document.getElementById('heroVal').textContent=fmt(S[key].equity[N-1]);
+    const gap=sr-spr,dd=Math.abs(maxDD(e0));
+    const relative=Math.abs(gap)<.005?'matched the S&P 500 to two decimal places':(Math.abs(gap).toFixed(2)+' percentage points '+(gap>0?'ahead of':'behind')+' the S&P 500');
+    document.getElementById('bb-relative').textContent='The sleeve returned '+sr.toFixed(2)+'% versus '+spr.toFixed(2)+'% for the S&P 500. '+(Math.abs(gap)<.005?'It '+relative+'.':'It finished '+relative+'.')+
+      (sr<0&&spr<0?' Both lost money.':sr>0&&spr>0?' Both gained.':'');
+    document.getElementById('bb-drawdown').textContent=(dd<.005?'There was no measurable decline from a peak in this sample.':'The largest fall from a previous high was '+dd.toFixed(2)+'%. That is about $'+(dd*10).toFixed(2)+' per $1,000 at that peak.')+' Figures are simulated before trading costs.';
     const hr=document.getElementById('heroRet'); hr.textContent=pct(sr)+' YTD'; hr.className='r '+(sr>=0?'up':'down');
     const ageDays=Math.floor((Date.now()-Date.parse(D.asof+'T23:59:59Z'))/86400000);
     document.getElementById('asof').textContent='Simulated · $100,000 base · Jan 1 → '+D.asof+' · '+(ageDays>3?'stale snapshot / '+ageDays+' days old':'updated end-of-day');
@@ -574,7 +595,9 @@ footer{border-top:1px solid var(--line); padding:26px 0 40px}
   document.getElementById('quoteToChart').addEventListener('click',()=>{sel.value=quoteSel.value;render(sel.value);activatePanel('chart');document.getElementById('tab-chart').focus();});
   document.getElementById('screenSort').addEventListener('change',event=>renderScreener(event.target.value));
   document.getElementById('hf').addEventListener('change',()=>render(cur));
-  const initial=order.find(k=>S[k])||Object.keys(S)[0];
+  const requestedStudy=new URLSearchParams(location.search).get('study');
+  const initial=order.includes(requestedStudy)&&S[requestedStudy]?requestedStudy:order.find(k=>S[k])||Object.keys(S)[0];
+  sel.value=quoteSel.value=initial;
   render(initial);renderQuote(initial);renderScreener('return');
   }).catch(e=>{document.getElementById('heroVal').textContent='data unavailable';document.getElementById('tapeTrack').innerHTML='<div class="tape-group"><span class="tape-label">End-of-day research tape / data unavailable</span></div>';console.error('tracker load failed',e);});
 })();

@@ -1,0 +1,51 @@
+/* Each guide is a native disclosure. The reading order matches its column order. */
+details.bb-reading{
+  box-sizing:border-box;width:100%;min-width:0;margin:18px 0;padding:14px 18px;
+  background:#101c1e;color:#f5f0e5;border:1px solid #334748;border-radius:6px;
+  text-align:left;font:400 14px/1.55 system-ui,sans-serif;letter-spacing:normal;
+  text-transform:none;overflow-wrap:anywhere;white-space:normal
+}
+details.bb-reading>summary{font:600 14px/1.5 system-ui,sans-serif;cursor:pointer;color:#ebcb91;letter-spacing:normal;text-transform:none;display:list-item}
+details.bb-reading>summary:focus-visible,.bb-reading a:focus-visible{outline:2px solid #ebcb91;outline-offset:4px}
+.bb-reading .bb-columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:14px 22px;margin-top:13px}
+.bb-reading .bb-columns>div{color:#e1e9e5;font:400 14px/1.55 system-ui,sans-serif;text-transform:none;letter-spacing:normal}
+.bb-reading .bb-columns strong{display:block;font-weight:600;color:#ebcb91;margin-bottom:3px}
+.bb-reading .bb-columns .bb-risk strong{color:#ffb6a4}
+.bb-reading a.bb-more{display:inline-block;margin-top:14px;color:#f6d092;text-decoration:underline;text-underline-offset:4px}
+.bb-reading.bb-brief{width:min(560px,93vw);margin:16px auto 0;flex-shrink:0}
+.bb-reading.bb-brief .bb-columns,.labcopy .bb-reading .bb-columns{grid-template-columns:1fr;gap:9px}
+.labcopy details.bb-reading{padding:12px 15px}
+.bb-layer{display:block;font:400 14px/1.55 system-ui,sans-serif;letter-spacing:normal;text-transform:none;color:#3b3326;border-left:2px solid #84601b;margin-top:9px;padding-left:12px}
+.bb-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;margin:12px 0;padding:10px 16px;gap:12px}
+.bb-steps li{border-top:2px solid #916d29;font:500 15px/1.45 system-ui,sans-serif;overflow-wrap:anywhere;padding:12px 3px 0}
+.bb-steps li::before{display:block;content:attr(data-number);font:13px/1.3 monospace;color:#71501a;margin-bottom:9px}
+@media(max-width:580px){
+  details.bb-reading{padding:13px;margin:14px 0}
+  .bb-steps{grid-template-columns:1fr;gap:9px}
+  .bb-steps li{display:flex;gap:14px;padding:9px 0 0;border-top-width:1px}
+  .bb-steps li::before{margin-top:2px}
+}
+
+/* Keep long instrument and study names inside their panels on narrow screens. */
+.workspace-grid .strategy-rail,.workspace-grid .strategy-view,.strategy-head>div,
+.strategy-view .strategy-body>*,.strategy-view .chart-panel,.strategy-view .structure,
+.strategy-view .scenario>*,.strategy-view .flow>*{min-width:0;overflow-wrap:anywhere}
+.terminal-panel .ctl,.terminal-panel .ctl select{min-width:0;max-width:100%}
+.study .study-top{flex-wrap:wrap}
+.study .study-top>div,.study-name{min-width:0;overflow-wrap:anywhere}
+@media(max-width:650px){
+  .workspace-grid .strategy-head h2{font-size:clamp(22px,6.9vw,36px);overflow-wrap:anywhere}
+  .workspace-grid .strategy-list button{min-width:0;white-space:normal;overflow-wrap:anywhere}
+  .workspace-grid .strategy-view .scenario{grid-template-columns:minmax(50px,26%) minmax(0,1fr)}
+  .terminal-panel .ctl,.terminal-panel .ctl select{width:100%}
+  .terminal-panel .quote-layout,.terminal-panel .quote-controls{min-width:0;grid-template-columns:minmax(0,1fr)}
+  .terminal-panel .quote-controls{flex-wrap:wrap}
+  .terminal-panel .quote-layout>*{min-width:0;overflow-wrap:anywhere}
+  .section .shell>.head>*{min-width:0}
+  .section .shell>.head h2{font-size:clamp(22px,5.65vw,36px);letter-spacing:.04em;overflow-wrap:anywhere}
+  .study .study-name{font-size:clamp(21px,6vw,34px);letter-spacing:.05em}
+}
+.bb-steps li:not(:last-child)::before{content:attr(data-number) '  →';white-space:pre}
+.bb-steps[hidden],.bb-reading a[hidden]{display:none!important}
+#catalog-review,#panel-chart,#validation-toolkit,#base-explorer{scroll-margin-top:76px}
+@media(max-width:580px){.bb-steps li:not(:last-child)::before{content:attr(data-number) ' ↓'}}

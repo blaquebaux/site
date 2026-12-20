@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review desk | BLAQUE BAUX</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div><strong>BLAQUE BAUX</strong><span>Quantitative Intelligence for Finance</span></div><span>Local service · Fictional records</span></header>
+<main>
+<div class="title"><div><p class="cap">Research operations &nbsp; / &nbsp; Phase III</p><h1>Review desk</h1></div><button id="logout" hidden>Leave workspace</button></div>
+<p class="intro">Freeze a calculation, ask another role to review it and verify the signed result. The service runs on this computer. Only the built-in illustrations are eligible.</p>
+<section id="login" hidden>
+<h2>Open a workspace</h2><p>Choose a credential file from the private directory printed at startup. For a first review, start with the Elm analyst. Use a different tab for each role or leave this workspace before switching.</p>
+<div class="actions"><label>Workspace<select id="tenant"><option>Elm</option><option>Bay</option></select></label><label>Local role file<input id="key" disabled type="file" accept=".txt"></label><button id="signIn" disabled class="gold">Open workspace</button></div>
+<p class="small">Credentials stay in memory in this tab. Reloading signs you out. Keep private role files separate from review exports. Never use client data here.</p>
+</section>
+<p id="feedback" role="status" aria-live="polite">Open the address printed by the local Review Desk service to sign in.</p>
+<div id="desk" hidden>
+<div class="actions"><h2 id="identity"></h2><button id="reload">Check status</button></div>
+<p id="clock"></p><div id="metrics"></div>
+<div class="layout">
+<section><p class="cap">Next step</p><h2 id="task"></h2><p id="lesson"></p>
+<div id="compose" hidden>
+<label>Illustrative study<select id="study"></select></label>
+<label>Optional Replay or BLOCK export<input id="file" type="file" accept=".json"></label>
+<p class="small">A file fills the form locally. Only the study ID and the approved set of numerical inputs go to the local service when you submit. Saved results are discarded.</p>
+<div class="fields" id="fields"></div><button class="gold" id="submit">Submit for risk review</button>
+</div>
+<div class="actions" id="steps"></div>
+<div id="archive" hidden><h3>Reproduce an earlier approval</h3><p>Compare a signed version against the matching model and the Python calculation. This leaves the current review unchanged.</p><label>Signed version<select id="version"></select></label><button id="reproduce">Recalculate version</button></div>
+<div id="deletion" hidden><details><summary>Erase this workspace’s reviews</summary><p>This clears the full approval history and the recovery copy. Downloaded files and the decision history are separate.</p><label id="eraseLabel" for="confirm"></label><input id="confirm" autocomplete="off"><button id="erase">Erase records</button></details></div>
+</section>
+<section><p class="cap">Review evidence</p><h2 id="reportTitle">No review selected</h2>
+<p id="state"></p><div id="report"></div><div id="download"></div>
+<details id="about"><summary>What does approval establish?</summary><p>The server calculates the result from the submitted assumptions and checks it with separate Python arithmetic. Risk then reviews the assumptions. Approval covers this exact version for internal review only. It gives no trading, investment or model-training permission.</p><p>A signed receipt can be checked against the original public key and the matching source release. A valid historical receipt cannot establish current access. A later withdrawal cannot erase a previously downloaded file.</p><a href="review.pub" download="review.pub">Save the public verification key</a></details>
+</section></div>
+<section id="history"><p class="cap">Decision history</p><h2>What happened and why</h2><p>Newest first. The log retains decisions after research records expire. Times use UTC.</p><div class="scroll" tabindex="0" role="region" aria-label="Workspace decisions"><table><thead><tr><th>UTC</th><th>Role</th><th>Action</th><th>Result</th><th>Explanation</th></tr></thead><tbody id="events"></tbody></table></div></section>
+</div>
+<details class="help"><summary>How to run the three exercises</summary><ol>
+<li><b>Approve a version.</b> Submit a study as analyst. Open the same workspace as risk, inspect the terms and sign. Return as analyst and download the receipt. Edit one input and resubmit. A new version needs a new approval.</li>
+<li><b>Test a conflict.</b> Request a redacted status as analyst. Risk can grant, decline or withdraw it. The affiliate can check status once within ten minutes. Portfolio use and training stay blocked.</li>
+<li><b>Recover a review.</b> As operations, create a backup of a signed version and open an outage. Risk clears the notice. Operations posts it inside this workspace and restores the copy. If the source is stale, first recheck availability before reading. Rollback requires two approved versions.</li></ol>
+<p>Both fictional workspaces are on one local host. A person holding several role files can play several roles. Institutional use requires separate credential custody and operational review.</p></details>
+<footer>Build. Validate. Integrate.</footer>
+</main><script type="module" src="desk.mjs"></script></body></html>

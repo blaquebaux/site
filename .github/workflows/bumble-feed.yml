@@ -7,10 +7,11 @@ on:
     - cron: "*/30 * * * *"
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -22,19 +23,12 @@ jobs:
           ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
       - name: Test feed transforms
         run: python3 tests/test_bumble_feed.py
-      - name: Commit updated feed
-        run: |
-          git config user.name "blaquebaux-data-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add bumble/feed.json
-          if git diff --cached --quiet; then
-            echo "no change"
-          else
-            git commit -m "Update Bumble feed"
-            for attempt in 1 2 3; do
-              git pull --rebase origin main
-              if git push origin HEAD:main; then break; fi
-              if [ "$attempt" = 3 ]; then exit 1; fi
-              sleep $((attempt * 5))
-            done
-          fi
+      - name: Check and stage bumble-feed
+        run: python3 scripts/review_refresh.py stage bumble-feed "$RUNNER_TEMP/bumble-feed"
+      - name: Save bumble-feed for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: refresh-bumble-feed
+          path: ${{ runner.temp }}/bumble-feed
+          if-no-files-found: error
+          retention-days: 7

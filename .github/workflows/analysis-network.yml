@@ -6,10 +6,11 @@ on:
     - cron: "40 12 * * 1-5"
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   monitor:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -20,15 +21,12 @@ jobs:
         run: python3 scripts/update_analysis_network.py
       - name: Validate feed contract
         run: python3 scripts/update_analysis_network.py --check
-      - name: Publish SEC intelligence refresh
-        run: |
-          git config user.name "blaquebaux-data-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add analysis/public-source-network.json
-          if git diff --cached --quiet; then
-            echo "no change"
-          else
-            git commit -m "analysis: refresh SEC filing intelligence"
-            git pull --rebase origin main
-            git push origin HEAD:main
-          fi
+      - name: Check and stage analysis-network
+        run: python3 scripts/review_refresh.py stage analysis-network "$RUNNER_TEMP/analysis-network"
+      - name: Save analysis-network for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: refresh-analysis-network
+          path: ${{ runner.temp }}/analysis-network
+          if-no-files-found: error
+          retention-days: 7

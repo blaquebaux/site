@@ -6,10 +6,10 @@
 <title>About BLAQUE BAUX</title>
 <link rel="canonical" href="https://www.blaquebaux.com/about/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="description" content="Blaque Baux is a Carter Warrens company providing Quantitative Intelligence for Finance through 133 cataloged research entries, governed implementations, and 51 transparent null results.">
+<meta name="description" content="Learn how BLAQUE BAUX, a Carter Warrens company, tests financial research and documents unsuccessful ideas. Read the original 61-strategy field report.">
 <meta name="author" content="Carter Warrens">
 <meta property="og:title" content="About BLAQUE BAUX">
-<meta property="og:description" content="Open systematic research, governed execution, and the discipline of publishing what didn't work.">
+<meta property="og:description" content="Learn how BLAQUE BAUX, a Carter Warrens company, tests financial research and documents unsuccessful ideas. Read the original 61-strategy field report.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.blaquebaux.com/about/">
 <meta property="og:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png">
@@ -31,8 +31,8 @@
     },
     {
       "@type": "Question",
-      "name": "What is the difference between Labs, Corpus, Block, Capstone, and Tracker?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Labs presents interactive studies. Corpus is the complete research record, including live, validation, active research, and null results. Block is the derivatives strategy reference. Capstone studies portfolio construction and variations above the individual sleeves. Tracker shows simulated sleeve performance against relevant benchmarks."}
+      "name": "Where should I start with the research tools?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Start Here links to portfolio analysis, market briefings, strategy tests and derivatives tools. It also lets you search the research catalog and try the BASE example."}
     },
     {
       "@type": "Question",
@@ -51,13 +51,13 @@
     },
     {
       "@type": "Question",
-      "name": "What do Live, Validation, Research, and Null mean?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Live is a retained repository label for work that has passed the project.s software and research governance requirements. It does not mean verified actual performance. Validation identifies candidates under further observation. Research identifies active investigations. Null is the public graveyard for ideas that failed, lacked sufficient evidence, or were rejected for risk or implementation reasons."}
+      "name": "How should I read the study labels?",
+      "acceptedAnswer": {"@type": "Answer", "text": "The core model, strategy components and portfolio models are in research use. Under evaluation means testing continues. A portfolio with defined rules has explicit controls. A null result means the test did not support the original claim. None of these labels establishes what a client earned."}
     },
     {
       "@type": "Question",
       "name": "How can researchers reproduce or extend the work?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Start with the linked repository and its documentation. Preserve the original assumptions and baseline before changing parameters, data, or portfolio rules. Record each change, test it out of sample where possible, and evaluate tail behavior, implementation costs, and failure conditions rather than relying on a single headline metric."}
+      "acceptedAnswer": {"@type": "Answer", "text": "Start with the study’s evidence record in the Corpus. Check which data, assumptions and code are available. Reproduce the original result before changing a rule, then test the change on new dates. Document costs, extreme losses and conditions under which the strategy failed. Full reproduction may require access to private code and licensed data."}
     },
     {
       "@type": "Question",
@@ -210,11 +210,9 @@ footer{padding:32px 0 46px}
   <div class="hero-grid">
     <h1>ABOUT</h1>
     <div class="hero-copy">
-      <p class="stand">Blaque Baux delivers <b>Quantitative Intelligence for Finance</b> and conducts systematic research <b>in the open</b>,
-      and puts most of it on the record as <em>rejected, with the reason</em>. What survives is governed, validated,
-      and only then called real.</p>
+      <p class="stand">BLAQUE BAUX provides <b>Quantitative Intelligence for Finance</b>. We publish the questions behind our studies, how we tested them and <em>what we ruled out</em>.</p>
       <div class="deployment-proof">
-        <strong>133 cataloged research entries. 9 governed operational implementations.</strong>
+        <strong>133 research projects, including nine models and components in research use.</strong>
         <span>Build. Validate. Integrate. Status labels describe research and software maturity. They do not represent verified live performance or client assets.</span>
       </div>
     </div>
@@ -224,25 +222,17 @@ footer{padding:32px 0 46px}
 <section class="section"><div class="shell section-grid">
   <div class="idx">01</div>
   <div class="body">
-    <h2>One engine, many directions, and a public trail of what failed.</h2>
-    <p class="lead">Blaque Baux is a financial technology and systematic-research company: a single governed engine
-    steered into a family of strategy sleeves, each pointed at a different corner of the market.</p>
-    <p>Every idea is tested against the same honest bar. Most do not clear it. Instead of hiding them, we
-    keep them public as a <strong>research graveyard</strong>: the failed thesis, the constraint, or the risk
-    finding stays visible so it can inform the next test. The handful that survive are built into governed
-    drivers and validated before they earn an operational label. The corpus is the whole record, kept open on
-    GitHub: operational implementations, work in validation, active research, and null results side by side.</p>
+    <h2>Why keep the unsuccessful studies?</h2>
+    <p class="lead">BLAQUE BAUX is a financial technology and quantitative research company. We test strategies that can form part of a portfolio. Each of these parts is called a sleeve.</p>
+    <p>A weak result can be as useful as a strong one. It can reveal an assumption that only worked in one market, a trading cost that erased the gain or a risk the original test missed. The <a href="/corpus/">Corpus</a> records those findings alongside the strategies still being studied.</p>
   </div>
 </div></section>
 
 <section class="section"><div class="shell section-grid">
   <div class="idx">02</div>
   <div class="body">
-    <h2>Governance is the product.</h2>
-    <p>The platform is built in Julia around a venue-agnostic execution controller and a <strong>Layer-3
-    execution safety gate</strong>: preflight checks, idempotency, reconciliation, a high-water-mark and a
-    kill switch. The research may use modern tooling, but <strong>no language model sits in the order path</strong>:
-    every allocator emits a target book, and reproducible code routes it through the gate.</p>
+    <h2>How are orders checked?</h2>
+    <p>Portfolio rules specify the positions the system should hold. Software written in Julia checks orders before submission, prevents duplicates and compares completed trades with the intended positions. It tracks declines from a previous high and can halt trading. <strong>No language model sends orders.</strong></p>
     <p>Performance is judged with a fat-tail toolkit, not a headline number: Jarque–Bera for normality before
     any mean-variance claim, <em>Jensen's alpha</em> and <em>M²</em> instead of Sharpe alone, and a
     crisis-correlation check, including how a stream behaves on the market's worst days and the 2008 tell, before anything
@@ -263,7 +253,7 @@ footer{padding:32px 0 46px}
       <div>
         <div class="micro">The master lesson / AI and markets</div>
         <h2 class="essay-title">What the Original 61-Strategy Audit Taught Me About AI and Markets.</h2>
-        <p class="essay-deck">The field report that began with 61 strategies remains a dated research snapshot. The public corpus has since grown to 133 repositories; its lesson about where AI adds value in markets, and where it does not, still holds.</p>
+        <p class="essay-deck">The field report that began with 61 strategies remains a dated research snapshot. The Corpus now lists 133 research entries. Read the essay as a record of what was known at the time.</p>
         <div class="essay-copy">
           <p>The title is deliberately blunt. Not every sleeve failed, but most original theses changed materially once they met real data, realistic costs, unstable correlations, and the market's tail. Several ideas survived only after the exciting story was removed. What remained was often smaller and less glamorous: a risk overlay, a sizing rule, a diversified ingredient, or a warning not to trade.</p>
 
@@ -279,7 +269,7 @@ footer{padding:32px 0 46px}
 
           <p class="master-lesson"><strong>The master lesson:</strong> AI is most valuable as an instrument for structured doubt. It can make research faster, broader, and more internally consistent. It becomes dangerous when speed is mistaken for understanding, confidence for causality, or generated output for accountable judgment.</p>
 
-          <p>That is why the graveyard stays public. The rejected sleeves show the framing process, not just the winners left after selection. They make the surviving system more credible because the record exposes what was tested, what broke, and why. Markets do not reward the appearance of intelligence for long. They reward decisions that remain coherent after the story fails.</p>
+          <p>That is why unsuccessful studies stay public. The rejected sleeves show the framing process, not just the winners left after selection. They make the surviving system more credible because the record exposes what was tested, what broke, and why. Markets do not reward the appearance of intelligence for long. They reward decisions that remain coherent after the story fails.</p>
         </div>
       </div>
     </div>
@@ -292,9 +282,9 @@ footer{padding:32px 0 46px}
     <div class="failure-standard">
       <div class="micro">The standard / failure before authority</div>
       <h2>Publishing the failures is the point.</h2>
-      <p>Anyone can point an AI at a market now. The edge is <strong>understanding what the data actually says and being willing to show your losses.</strong> This is the standard behind both the public research graveyard and the postmortems below:</p>
+      <p>Anyone can point an AI at a market now. The edge is <strong>understanding what the data actually says and being willing to show your losses.</strong> The same standard applies to the research catalog and these case studies.</p>
       <ul class="tenets">
-        <li><b>The red scorecard is the point</b><span>A rejected strategy, documented with its reason, is a result, not an embarrassment. Most of the corpus is exactly this.</span></li>
+        <li><b>Why rejected ideas matter</b><span>A rejected strategy, documented with its reason, is a result, not an embarrassment. Most of the corpus is exactly this.</span></li>
         <li><b>Validate before live</b><span>Nothing is called real on a backtest. It earns a governed paper track, then real money, or it stays research.</span></li>
         <li><b>The tail is the whole story</b><span>Returns are fat-tailed, so a bare Sharpe misleads. We test normality first and weight the crash as heavily as the average.</span></li>
         <li><b>Flag the gap, don't fake it</b><span>Where the data isn't there, we say so. No proxy is dressed up as the real thing.</span></li>
@@ -303,7 +293,7 @@ footer{padding:32px 0 46px}
 
     <div class="postmortem-intro">
       <div>
-        <div class="micro">Failure Postmortems / framing before tooling</div>
+        <div class="micro">Case studies / Lessons from AI projects</div>
         <h2>When the implementation worked and the decision system did not.</h2>
       </div>
       <p>Anonymized composite case studies of recurring AI implementation failures. Identifying details are removed. The purpose is to expose the hard framing question that should have been asked before scale.</p>
@@ -353,7 +343,7 @@ footer{padding:32px 0 46px}
     <p class="case-note">These are composite patterns intended to preserve confidentiality while making the operating failure visible. They do not identify or describe any single client engagement.</p>
 
     <div class="transparency">
-      <p>Full READMEs and source code for all 132 sleeves, plus the BLOCK derivatives reference, are available on GitHub. We believe in radical transparency. Review our work, then let's talk.</p>
+      <p>The <a href="/corpus/#coverage">Corpus</a> lists 133 research projects, including the BLOCK derivatives reference. Of the 142 repositories reviewed on 20 December 2026, the other nine support research methods, software and operations. The website is the only public repository. You can read each study’s summary and limitations without access to the private code.</p>
       <div class="transparency-actions">
         <a href="/corpus/">Review the corpus ↗</a>
         <a href="/engage/#inquiry">Discuss an engagement →</a>
@@ -367,7 +357,7 @@ footer{padding:32px 0 46px}
   <div class="body">
     <div class="capital-panel">
       <div class="micro">Capital &amp; deployment / conversations now open</div>
-      <h2>From validated research to governed capital.</h2>
+      <h2>Research and investment partnerships.</h2>
       <p class="capital-lead">Blaque Baux is building governed research and execution infrastructure. The public site currently presents simulated research results, not a verified live track record.</p>
       <div class="capital-grid">
         <div>
@@ -425,8 +415,8 @@ footer{padding:32px 0 46px}
         <div class="faq-answer">Use the site as a research map rather than a menu of trade recommendations. Begin with the thesis and assumptions, inspect the implementation and evidence, review the risk and failure conditions, and reproduce the result independently before adapting anything to your own constraints.</div>
       </details>
       <details>
-        <summary><span class="faq-num">03</span><span>What is the difference between Labs, Corpus, Block, Capstone, and Tracker?</span><span class="faq-mark">+</span></summary>
-        <div class="faq-answer"><strong>Labs</strong> presents interactive studies. <strong>Corpus</strong> is the complete research record, including live, validation, active research, and null results. <strong>Block</strong> is the derivatives strategy reference. <strong>Capstone</strong> studies portfolio construction and variations above the individual sleeves. <strong>Tracker</strong> shows simulated sleeve performance against relevant benchmarks.</div>
+        <summary><span class="faq-num">03</span><span>Where should I start with the research tools?</span><span class="faq-mark">+</span></summary>
+        <div class="faq-answer"><a href="/start/">Start Here</a> links to portfolio analysis, market briefings, strategy tests and derivatives tools. You can also <a href="/start/#catalog">search the research catalog</a> or <a href="/start/#base">try the BASE example</a>.</div>
       </details>
       <details>
         <summary><span class="faq-num">04</span><span>Which tools and languages does the platform use?</span><span class="faq-mark">+</span></summary>
@@ -441,12 +431,12 @@ footer{padding:32px 0 46px}
         <div class="faq-answer">No strategy on the site should be copied directly into a live portfolio. The material is educational research, not individualized investment advice. Users must independently validate data, assumptions, costs, liquidity, tax treatment, legal constraints, implementation details, and suitability for their own objectives and risk limits.</div>
       </details>
       <details>
-        <summary><span class="faq-num">07</span><span>What do Live, Validation, Research, and Null mean?</span><span class="faq-mark">+</span></summary>
-        <div class="faq-answer"><strong>Live</strong> identifies work that has passed the project&rsquo;s governance requirements and is being tracked under its stated operating conditions. <strong>Validation</strong> identifies candidates under further observation. <strong>Research</strong> identifies active investigations. <strong>Null</strong> is the public graveyard for ideas that failed, lacked sufficient evidence, or were rejected for risk or implementation reasons.</div>
+        <summary><span class="faq-num">07</span><span>How should I read the study labels?</span><span class="faq-mark">+</span></summary>
+        <div class="faq-answer">The core model, strategy components and portfolio models are in research use. Under evaluation means testing continues. A portfolio with defined rules has explicit controls. A null result means the test did not support the original claim. None of these labels establishes what a client earned.</div>
       </details>
       <details>
         <summary><span class="faq-num">08</span><span>How can researchers reproduce or extend the work?</span><span class="faq-mark">+</span></summary>
-        <div class="faq-answer">Start with the linked repository and its documentation. Preserve the original assumptions and baseline before changing parameters, data, or portfolio rules. Record each change, test it out of sample where possible, and evaluate tail behavior, implementation costs, and failure conditions rather than relying on a single headline metric.</div>
+        <div class="faq-answer">Start with the study’s evidence record in the Corpus. Check which data, assumptions and code are available. Reproduce the original result before changing a rule, then test the change on new dates. Document costs, extreme losses and conditions under which the strategy failed. Full reproduction may require access to private code and licensed data.</div>
       </details>
       <details>
         <summary><span class="faq-num">09</span><span>Is BLAQUE BAUX investment advice or an offering?</span><span class="faq-mark">+</span></summary>

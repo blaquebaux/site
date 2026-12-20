@@ -12,7 +12,6 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / "release-manifest.json"
 ARTIFACTS = ["research-registry.json", "evidence-readiness.json", "analysis/data.json", "analysis/public-source-network.json", "bumble/feed.json", "bumble/briefings.json", "tracker/performance.json", "tracker/macro.json", "tracker/options.json"]
 
 
@@ -34,7 +33,7 @@ def timestamp(path: Path) -> str | None:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--output", type=Path, default=OUTPUT)
+    parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     commit = os.environ.get("GITHUB_SHA") or subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     registry = json.loads((ROOT / "research-registry.json").read_text())
@@ -42,7 +41,8 @@ def main() -> None:
         "schema_version": 1,
         "generated_at": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
         "site_commit": commit,
-        "registry": {"schema_version": registry["schema_version"], "generated_at": registry["generated_at"], "entries": len(registry["entries"])},
+        "registry": {"schema_version": registry["schema_version"], "generated_at": registry["generated_at"], "entries": len(registry["entries"]),
+                     "inventory": registry["inventory"], "research_notes": len(registry["research_notes"])},
         "data_artifacts": {name: {"timestamp": timestamp(ROOT / name)} for name in ARTIFACTS},
         "performance_note": "Published research and simulated artifacts are not verified actual performance.",
     }
