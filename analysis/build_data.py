@@ -5,7 +5,7 @@
 # Pulls ~2y daily bars for the universe from Alpaca (equities SIP + crypto), regresses each ticker on a
 # factor basis for real factor loadings, computes trailing stats + a trend/momentum scorecard and a
 # global macro-regime read, and writes a same-origin data.json the static page consumes (no CORS, no
-# keys in the browser). Run daily (cron or GitHub Action with ALPACA_* secrets), then commit data.json.
+# keys in the browser). Run daily (cron or GitHub Action with ALPACA_* secrets), then stage for review.
 #   ALPACA_KEY_ID / ALPACA_SECRET_KEY in env.  python3 analysis/build_data.py
 # =============================================================================
 import os, json, math, urllib.request, urllib.parse, datetime, time
@@ -21,8 +21,13 @@ def fetch(u, tries=6):
             raise
 
 H={"APCA-API-KEY-ID":os.environ["ALPACA_KEY_ID"],"APCA-API-SECRET-KEY":os.environ["ALPACA_SECRET_KEY"],"User-Agent":"bb-analysis/1.0"}
-START=(datetime.date.today()-datetime.timedelta(days=760)).isoformat()
-END=(datetime.date.today()-datetime.timedelta(days=1)).isoformat()  # basic SIP plan blocks querying up to today
+from sessions import BASIS, METHOD, MIN_PAIRS, audit, clean, window
+
+cutoff = datetime.datetime.now(datetime.timezone.utc).date() - datetime.timedelta(days=1)
+probe = fetch("https://data.alpaca.markets/v2/stocks/bars?symbols=SPY&timeframe=1Day"
+              f"&start={cutoff - datetime.timedelta(days=14)}&end={cutoff}T23:59:59Z&adjustment=all&feed=sip")
+START, END = window([bar["t"][:10] for bar in probe["bars"]["SPY"] if bar.get("c", 0) > 0], cutoff)
+print("Completed session window", START, END)
 
 # ---- universe metadata (single source of truth; the page loads this) ----------------
 # T: (name, class, sector, [[sleeveLabel,repo]...], skewTag(-1/0/1), riskNote)
@@ -129,7 +134,7 @@ U={
  "DIVO":S("Covered-call income","Income ETF","Buy-write",[["bankroll","bankroll"]],-1,"income, caps upside"),
  "JEPI":S("Equity premium income","Income ETF","Buy-write",[["bankroll","bankroll"]],-1,"income, caps upside"),
  "JEPQ":S("Nasdaq premium income","Income ETF","Buy-write",[["bankroll","bankroll"]],-1,"income on growth, caps upside"),
- "PUTW":S("Put-write","Income ETF","Short-vol",[["bankroll","bankroll"],["bodega","bodega"]],-1,"sells vol, short convexity"),
+ "WTPI":S("Equity premium income (formerly PUTW)","Income ETF","Short-vol",[["bankroll","bankroll"],["bodega","bodega"]],-1,"sells vol, short convexity"),
  "QAI":S("HF multi-strategy","Liquid alt","Alt",[["bootstrap","bootstrap"]],0,"rentable HF beta, cash-like"),
  "DBMF":S("Managed futures","Liquid alt","Alt",[["bootstrap","bootstrap"],["boulder","boulder"]],1,"low-corr crisis diversifier"),
  "KMLM":S("Managed futures","Liquid alt","Alt",[["boulder","boulder"]],1,"trend diversifier"),
@@ -211,7 +216,6 @@ except Exception as e:
         raise
     print(f"universe discovery failed; preserving {len(SEC_META)} prior automated symbols:",e)
 
-EQ=[t for t in U if U[t][1]!="Crypto" or U[t][2]!="Crypto"]  # placeholder
 EQUITIES=[t for t in U if U[t][1] not in ("Crypto",) or t in ("IBIT","BITO","ETHA","COIN","MSTR","MARA","RIOT")]
 CRYPTO=["BTC","ETH","SOL"]
 EQUITIES=[t for t in EQUITIES if t not in CRYPTO]
@@ -221,7 +225,7 @@ def bars_eq(syms):
     for i in range(0,len(syms),30):
         chunk=",".join(syms[i:i+30]); tok=None
         while True:
-            u=f"https://data.alpaca.markets/v2/stocks/bars?symbols={urllib.parse.quote(chunk)}&timeframe=1Day&start={START}&end={END}&adjustment=all&feed=sip&limit=10000"+(f"&page_token={tok}" if tok else "")
+            u=f"https://data.alpaca.markets/v2/stocks/bars?symbols={urllib.parse.quote(chunk)}&timeframe=1Day&start={START}&end={END}T23:59:59Z&adjustment=all&feed=sip&limit=10000"+(f"&page_token={tok}" if tok else "")
             d=fetch(u)
             for s,b in d.get("bars",{}).items(): out.setdefault(s,{}).update({x["t"][:10]:x["c"] for x in b})
             tok=d.get("next_page_token")
@@ -231,7 +235,7 @@ def bars_eq(syms):
 def bars_cx(syms):
     out={}
     sl="/USD,".join(syms)+"/USD"
-    u=f"https://data.alpaca.markets/v1beta3/crypto/us/bars?symbols={urllib.parse.quote(sl)}&timeframe=1Day&start={START}&limit=10000"
+    u=f"https://data.alpaca.markets/v1beta3/crypto/us/bars?symbols={urllib.parse.quote(sl)}&timeframe=1Day&start={START}&end={END}T23:59:59Z&limit=10000"
     try:
         d=fetch(u)
         for s,b in d.get("bars",{}).items(): out[s.split("/")[0]]={x["t"][:10]:x["c"] for x in b}
@@ -240,40 +244,28 @@ def bars_cx(syms):
 
 print("pulling",len(EQUITIES),"equities +",len(CRYPTO),"crypto ...")
 PX=bars_eq(EQUITIES); PX.update(bars_cx(CRYPTO))
-# common date index from SPY
-spd=sorted(PX["SPY"]);
-def series(t):
-    if t not in PX or len(PX[t])<60: return None
-    d=sorted(PX[t]); px=np.array([PX[t][x] for x in d],float); return d,px
-def rets(px): return px[1:]/px[:-1]-1
-def align(t):
-    s=series(t);
-    if not s: return None
-    d,px=s; dd=set(d); common=[x for x in spd if x in dd]
-    if len(common)<60: return None
-    m={x:PX[t][x] for x in common}; p=np.array([m[x] for x in common],float); return common,p
+PX = {t: clean(p, START, END) for t, p in PX.items()}
+spd = sorted(PX["SPY"])
+if len(spd) < 480 or spd[-1] != END:
+    raise ValueError("Incomplete benchmark history")
 
-# factor basis (daily returns, aligned to SPY dates)
-def fret(t):
-    a=align(t); return (a[0],rets(a[1])) if a else None
-base={}
-for t in ["SPY","TLT","IEF","HYG","DBC","GLD","MTUM","VLUE","USMV","VNQ","EFA","VWO","BTC","VIXM"]:
-    base[t]=fret(t)
-spyd,spyr=base["SPY"]
-def fac_series():
-    idx={d:i for i,d in enumerate(spyd)}
-    def g(t):
-        if not base.get(t): return np.zeros(len(spyd))
-        d,r=base[t]; out=np.zeros(len(spyd))
-        for dd,rr in zip(d[ -len(r):] if len(d)>len(r) else d, r):
-            if dd in idx: out[idx[dd]]=rr
-        return out
-    MKT=g("SPY"); return {
-      "MKT":MKT,"RATES":g("TLT"),"CREDIT":g("HYG")-g("IEF"),"COMMOD":g("DBC"),"GOLD":g("GLD"),
-      "MOM":g("MTUM")-MKT,"VALUE":g("VLUE")-MKT,"LOWVOL":g("USMV")-MKT,"REALEST":g("VNQ")-MKT,
-      "INTL":g("EFA")-MKT,"EM":g("VWO")-MKT,"CRYPTO":g("BTC"),"VOL":g("VIXM")}
-FAC=fac_series(); FKEYS=list(FAC)
-Fmat=np.column_stack([FAC[k] for k in FKEYS])
+
+def levels(t):
+    prices = PX.get(t, {})
+    return np.array([prices.get(d, np.nan) for d in spd], dtype=float)
+
+
+def returns(p):
+    return p[1:] / p[:-1] - 1
+
+
+sources = {t: returns(levels(t)) for t in set().union(*BASIS.values())}
+FKEYS = list(BASIS)
+Fmat = np.column_stack([sources[v[0]] - (sources[v[1]] if len(v) == 2 else 0)
+                       for v in BASIS.values()])
+complete = np.isfinite(Fmat).all(axis=1)
+if not complete[-1] or complete.mean() < 0.95:
+    raise ValueError("Missing recent factor or insufficient common factor history")
 
 def ema(x,n):
     a=2/(n+1); e=x[0]; o=[e]
@@ -293,45 +285,46 @@ def mom_score(px):
     s+= 1 if r>55 else (-1 if r<45 else 0); s+= 1 if macd>sig else -1
     return int(max(-2,min(2,s)))
 
-def reg(y):
-    # per-factor CORRELATION: bounded [-1,1], comparable across factors (beta explodes on low-var spreads)
-    L=min(len(y),len(Fmat)); Y=y[-L:]; sy=np.std(Y); out={}
-    for i,k in enumerate(FKEYS):
-        f=Fmat[-L:,i]; sf=np.std(f)
-        out[k]=round(float(np.corrcoef(Y,f)[0,1]),3) if (sy>0 and sf>0) else 0.0
-    return out
-def beta_spy(y):
-    L=min(len(y),len(Fmat)); Y=y[-L:]; mkt=Fmat[-L:,FKEYS.index("MKT")]; v=np.var(mkt)
-    return round(float(np.cov(Y,mkt)[0,1]/v),2) if v>0 else 0.0
 
-tickers={}
-for t in list(EQUITIES)+CRYPTO:
-    a=align(t)
-    if not a: continue
-    d,p=a; r=rets(p)
-    # regress returns on factors (align r to spy dates)
-    idx={x:i for i,x in enumerate(spyd)}; yv=np.zeros(len(spyd))
-    for dd,rr in zip(d[1:],r):
-        if dd in idx: yv[idx[dd]]=rr
-    betas=reg(yv)
-    hi=p[-252:].max() if len(p)>=252 else p.max()
-    tickers[t]=dict(
-        px=round(float(p[-1]),2), asof=d[-1],
-        r1m=round(float(p[-1]/p[-22]-1),4) if len(p)>22 else None,
-        r3m=round(float(p[-1]/p[-64]-1),4) if len(p)>64 else None,
-        r1y=round(float(p[-1]/p[-253]-1),4) if len(p)>253 else None,
-        vol=round(float(np.std(r[-63:])*math.sqrt(252)),4) if len(r)>63 else None,
-        dd52=round(float(p[-1]/hi-1),4), rsi=round(float(rsi(p)),1),
-        trend=trend_score(p), mom=mom_score(p), betaSPY=beta_spy(yv), fx=betas)
+tickers, excluded = {}, {}
+for t in sorted(set(EQUITIES + CRYPTO)):
+    p = levels(t)
+    r = returns(p)
+    paired = np.isfinite(r) & complete
+    if not np.isfinite(p[-1]) or paired.sum() < MIN_PAIRS or np.ptp(r[paired]) == 0:
+        excluded[t] = max(PX.get(t, {}), default=None)
+        continue
+    # Same observations and same denominator for both terms of the OLS slope.
+    x, y = Fmat[paired], r[paired]
+    x = x - x.mean(axis=0)
+    y = y - y.mean()
+    cross, ss = y @ x, (x * x).sum(axis=0)
+    if (ss <= 0).any():
+        raise ValueError(f"Constant factor in {t} window")
+    fx = dict(zip(FKEYS, map(lambda v: round(float(v), 3), cross / np.sqrt(ss * (y @ y)))))
+    def trailing(n):
+        return round(float(p[-1]/p[-1-n]-1), 4) if np.isfinite(p[-1-n]) else None
+    # Technical indicators restart after a missing close.
+    gaps = np.flatnonzero(~np.isfinite(p))
+    tail = p[gaps[-1]+1:] if gaps.size else p
+    tickers[t] = dict(
+        px=round(float(p[-1]), 6 if p[-1] < 1 else 2), asof=END, pairs=int(paired.sum()),
+        r1m=trailing(21), r3m=trailing(63), r1y=trailing(252),
+        vol=round(float(np.std(r[-63:])*math.sqrt(252)), 4) if len(tail) >= 64 else None,
+        dd52=round(float(p[-1]/tail[-252:].max()-1), 4) if len(tail) >= 252 else None,
+        rsi=round(float(rsi(tail)), 1) if len(tail) >= 15 else None,
+        trend=trend_score(tail) if len(tail) >= 210 else None,
+        mom=mom_score(tail) if len(tail) >= 40 else None,
+        betaSPY=round(float(cross[0]/ss[0]), 2), fx=fx)
 
-# global macro regime from ratios (risk-on count -> -2..+2)
-def ratio_up(a,b,n=63):
-    A=align(a); B=align(b)
-    if not A or not B: return 0
-    da,pa=A; db,pb=B; m=set(da)&set(db); cm=sorted(m)[-n-1:]
-    if len(cm)<n: return 0
-    ra=PX[a][cm[-1]]/PX[a][cm[0]]; rb=PX[b][cm[-1]]/PX[b][cm[0]]
-    return 1 if ra>rb else -1
+audit(PX, tickers, spd)
+
+
+def ratio_up(a, b):
+    start = spd[-64]
+    return 1 if PX[a][END]/PX[a][start] > PX[b][END]/PX[b][start] else -1
+
+
 macro=sum([ratio_up("HYG","LQD"),ratio_up("SPY","TLT"),ratio_up("XLY","XLP"),ratio_up("IWM","SPY")])
 macro=int(max(-2,min(2,round(macro/2))))
 
@@ -343,8 +336,8 @@ for t in tickers:
         m.update(cik=SEC_META[t].get("cik"),exchange=SEC_META[t].get("exchange"),provider_symbol=SEC_META[t].get("provider_symbol",t))
     m["classification_state"]="curated" if U[t][3] else "automated_unclassified"
     meta[t]=m
-out=dict(asof=spd[-1], macro=macro, factors=FKEYS, meta=meta, stats=tickers,
+out=dict(method=METHOD, window_start=START, session_count=len(spd), excluded=excluded, asof=spd[-1], macro=macro, factors=FKEYS, meta=meta, stats=tickers,
          n=len(tickers), generated=datetime.datetime.utcnow().isoformat()+"Z",
          universe_note="Active SEC-mapped US equities with sufficient Alpaca price history, plus curated ETFs and crypto. Automated additions remain unclassified until research review.")
-json.dump(out, open(os.path.join(os.path.dirname(__file__),"data.json"),"w"), separators=(",",":"))
+json.dump(out, open(os.path.join(os.path.dirname(__file__),"data.json"),"w"), allow_nan=False, sort_keys=True, separators=(",",":"))
 print(f"wrote data.json: {len(tickers)} tickers, asof {spd[-1]}, macro {macro}")

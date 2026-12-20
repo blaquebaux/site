@@ -94,6 +94,13 @@ def read_snapshot(group, binary, head):
             check(path.resolve() == path and path.is_file(), 'Invalid target')
             check(sha256(raw).hexdigest() == manifest['files'][name], 'Incorrect snapshot digest')
             check(inspect(raw, schema) >= inspect(path.read_bytes(), schema), 'Older data refused')
+            if group == 'analysis-data':
+                old, new = json.loads(path.read_bytes()), json.loads(raw)
+                if old.get('method') and old['asof'] == new['asof']:
+                    old.pop('generated', None)
+                    new.pop('generated', None)
+                    check(old == new, 'Same-session Analysis revision requires separate review')
+                    raw = path.read_bytes()
             pending[name] = raw
         return pending
 
