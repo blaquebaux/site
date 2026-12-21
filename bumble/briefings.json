@@ -2,6 +2,183 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-21-morning",
+      "kind": "morning",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-21",
+      "title": "Market Pulse | Equity Relief Meets New Export and Power Constraints",
+      "summary": "US equity futures extend the recovery as Treasury yields approach 5%. Senate export-control legislation and a new nuclear power agreement sharpen the distinction between semiconductor demand and executable infrastructure capacity. Verification pending.",
+      "published_at": "2026-12-21T08:09:25-05:00",
+      "observed_at": "2026-12-21T07:23:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened: observed",
+          "paragraphs": [
+            "At 7:23 a.m. ET, Reuters reported Dow, S&P 500 and Nasdaq-100 futures up 0.40%, 0.49% and 0.40%, respectively. The Nasdaq-100 futures reached a five-week high. CME FedWatch pricing reported by Reuters implied approximately an 83% probability of a January quarter-point rate increase; this is market-implied pricing, not a BLAQUE BAUX forecast.",
+            "Early cross-asset readings show a ten-year Treasury yield near 5% (Reuters), VIX at 17.71 at 6:01 a.m. and the dollar index at 106.14 at 6:03 a.m. (Market Morning Brief, citing Yahoo Finance). At 7:11 a.m., Brent was $90.08 and the more-active February WTI contract was $81.05; January WTI expires today. Oil is balancing shipping disruption against expected supply surplus. FRED corporate credit observations still end December 17; Friday's response is unavailable.",
+            "The Senate passed a package of export-control measures Sunday, including proposed chip-tracking requirements and tighter equipment restrictions. House consideration is expected today; the package is not yet enacted.",
+            "Vistra disclosed a 20-year agreement to supply Amazon with 1,872 MW from its existing Beaver Valley nuclear plant, beginning January 2027 and fully ramping by January 2029. A separate 960 MW small modular reactor project is at the feasibility and development stage, not a final investment decision. The filing says the development agreements require minimal investment by Vistra.",
+            "Wolfspeed's December 17 SEC filing specifies a contemplated $723.7 million redemption of its 2030 senior secured notes today, using Micron-related proceeds and existing cash. Completion remains unconfirmed in the sources checked."
+          ]
+        },
+        {
+          "heading": "What Mattered: interpretation",
+          "paragraphs": [
+            "The change since Saturday's brief is a more concrete regulatory and power-supply dimension to AI capital expenditure. Existing contracted generation and proposed new capacity carry different execution and financing risks. The former can improve revenue visibility; the latter remains exposed to approvals, construction costs and funding. Contract terms do not establish future margins.",
+            "Positive futures after expiration are constructive but cannot establish cash-session breadth. The near-5% benchmark yield and prospective export restrictions could constrain valuation and revenue assumptions even if infrastructure demand remains resilient."
+          ]
+        },
+        {
+          "heading": "What We're Watching",
+          "list": [
+            "Today: House consideration of export-control legislation; assess implications for chip sales, equipment servicing and compliance costs if enacted.",
+            "Cash-session equal-weight participation, VIX and Treasury yields; Friday corporate spreads when released.",
+            "Wolfspeed: confirmation of cash receipts and actual note redemption; Vistra: power-contract economics and development milestones.",
+            "December 23, 8:30 a.m. ET: November personal income, outlays and PCE inflation; third estimate of Q3 GDP and corporate profits."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "A broader recovery becomes more plausible if post-expiration breadth persists and inflation data reduce tightening expectations. More restrictive export rules or higher financing costs would increase the probability of dispersion between chip vendors, power suppliers and infrastructure operators. Thin holiday liquidity may amplify either outcome; no calibrated scenario probabilities are asserted."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: Distinguish contracted power from speculative capacity and announced debt retirement from completed repayment. Equity momentum alone cannot resolve execution or funding risk.",
+      "verification_note": "Verification pending; archived-unverified. Automated source review of Reuters, SEC filings, FRED, BEA and Market Morning Brief; independent human editorial verification pending. Latest explicitly timed market snapshot 7:23 a.m. ET; oil 7:11 a.m.; VIX and dollar earlier. Treasury yield is an asynchronous morning indication, not a synchronized quote. Credit observations end December 17. Published_at records the preparation reference, not deployment.",
+      "tables": [
+        {
+          "title": "Premarket checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Dow futures",
+              "+0.40%",
+              "7:23 a.m. ET"
+            ],
+            [
+              "S&P 500 futures",
+              "+0.49%",
+              "7:23 a.m. ET"
+            ],
+            [
+              "Nasdaq-100 futures",
+              "+0.40%",
+              "7:23 a.m. ET"
+            ],
+            [
+              "VIX",
+              "17.71",
+              "6:01 a.m. ET; secondary source"
+            ],
+            [
+              "US 10-year Treasury",
+              "Near 5%",
+              "Reuters morning indication"
+            ],
+            [
+              "Dollar index",
+              "106.14",
+              "6:03 a.m. ET; secondary source"
+            ],
+            [
+              "Brent",
+              "$90.08",
+              "7:11 a.m. ET"
+            ],
+            [
+              "WTI February",
+              "$81.05",
+              "7:11 a.m. ET"
+            ],
+            [
+              "January Fed hike pricing",
+              "Approx. 83%",
+              "Reuters citing CME FedWatch"
+            ],
+            [
+              "Corporate credit",
+              "Through Dec. 17",
+              "FRED; Friday unavailable"
+            ]
+          ]
+        },
+        {
+          "title": "Infrastructure and credit milestones",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Vistra existing power contract",
+              "1,872 MW; 20 years",
+              "Begins Jan. 2027; full ramp Jan. 2029"
+            ],
+            [
+              "Proposed SMR development",
+              "960 MW",
+              "Feasibility stage"
+            ],
+            [
+              "Wolfspeed note redemption",
+              "Approx. $723.7M",
+              "Contemplated Dec. 21; unconfirmed"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reuters: 7:23 a.m. futures and FedWatch pricing",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
+        },
+        {
+          "label": "Reuters: Global markets and Treasury yields",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/"
+        },
+        {
+          "label": "Market Morning Brief: Timestamped VIX and dollar observations",
+          "url": "https://www.marketmorningbrief.com/brief"
+        },
+        {
+          "label": "Reuters: Oil prices and contract expiry",
+          "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/"
+        },
+        {
+          "label": "Reuters: Senate export-control package",
+          "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
+        },
+        {
+          "label": "SEC: Vistra December 21 Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
+        },
+        {
+          "label": "SEC: Wolfspeed December 17 Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/895419/000119312526500457/d77365d8k.htm"
+        },
+        {
+          "label": "FRED: Investment-grade corporate spreads",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "FRED: High-yield corporate spreads",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "BEA: Release schedule",
+          "url": "https://www.bea.gov/news/schedule"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-weekly",
       "kind": "weekly",
       "status": "archived-unverified",
