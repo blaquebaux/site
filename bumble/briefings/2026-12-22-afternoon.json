@@ -1,0 +1,218 @@
+{
+  "id": "2026-12-22-afternoon",
+  "kind": "afternoon",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-22",
+  "title": "Market Pulse | Nvidia Credit Downgrade Meets Consumer Confidence Slump",
+  "summary": "Semiconductor selling deepens despite positive constituent breadth; Nvidia receives a credit downgrade, consumer confidence falls sharply and crude extends its gains. Verification pending.",
+  "published_at": "2026-12-22T14:56:32-05:00",
+  "observed_at": "2026-12-22T13:39:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "At 12:47 p.m. ET the S&P 500 fell 0.77%, Nasdaq Composite 1.57% and Dow 0.27%. The semiconductor index lost 5.6%. At 12:10 p.m., 301 S&P 500 constituents were rising against 200 declining, with eight of eleven sectors higher and the equal-weight index down only 0.3%. Export-control legislation remains a major source of sector pressure; enactment is not confirmed.",
+        "S&P Global Ratings lowered Nvidia's long-term issuer rating from AA to AA- with a negative outlook, citing internal-control and governance concerns and investigations involving potential export-compliance issues. These investigations do not establish violations. Nvidia shares were down 4.9% in early afternoon. Its 2031 bond yield reportedly rose approximately 5 basis points to 5.69%; the secondary report attributes the bond quote to CNBC.",
+        "The Conference Board's December confidence index fell to 92.2 from a revised 102.4, below the Reuters consensus of 102.0. The expectations index fell to 73.8 and the present-situation index to 119.9. Its survey ran December 1-16, before today's equity selloff. Household income expectations held steady while job-market perceptions weakened.",
+        "Monday's newly available investment-grade and high-yield option-adjusted spreads narrowed by 1 and 8 basis points respectively from Friday; Tuesday's credit response is not available. The Reuters midday cross-asset snapshot put the ten-year Treasury at 5.007%, the dollar index at 106.11 and gold near $3,587. Brent and WTI extended their morning advances to $93.68 and $84.30 respectively at 1:39 p.m. ET amid reports of renewed Middle East energy and shipping disruptions. Monday's VIX close was 17.00; a current quote with an appropriate timestamp is omitted."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The material change since this morning is the issuer-specific credit downgrade and the downside surprise in consumer confidence. Broad index losses mask positive constituent breadth; Monday's tighter credit spreads precede today's shock and cannot establish current credit resilience.",
+        "Nvidia's rating action demonstrates how governance and regulatory exposure can affect credit quality even when operating fundamentals remain strong. Rising crude and weaker household confidence also raise the risk of discretionary spending pressure and weaker margins. Survey timing precludes attributing the confidence decline to today's chip selloff."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 23, 8:30 a.m. ET: November PCE inflation, personal income and outlays; Q3 GDP third estimate and corporate profits.",
+        "December 23, 10:30 a.m. ET: EIA crude inventories; physical export flows and freight costs.",
+        "Nvidia bond yields and issuer spreads, governance remediation, actual licensing requirements, closing equal-weight participation and Tuesday's corporate credit observations."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "If inflation moderates and today's equity weakness remains concentrated without broader credit deterioration, sector-specific repricing is more plausible than generalized liquidation. Persistent energy pressure alongside weakening household demand and wider borrower premiums would raise the likelihood of margin compression and further equity dispersion. No calibrated scenario probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: The Nvidia downgrade turns governance risk into a measurable credit event. Separate issuer-specific risk from broad credit conditions; watch household demand and energy costs.",
+  "verification_note": "Verification pending; archived-unverified. Automated review of Reuters, TheStreet, the Conference Board release, FRED, Cboe, BEA and secondary coverage of the rating action. S&P's direct article returned limited text; its rating action is corroborated by Reuters and Stock Analysis. No independent human review. Equity and cross-asset observations are asynchronous; latest explicitly timed market observation included is oil at 1:39 p.m. ET. VIX is Monday's close, not an intraday quote; corporate spreads end December 21. Published_at is the editorial preparation reference, not public deployment.",
+  "tables": [
+    {
+      "title": "Market checkpoints",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "S&P 500",
+          "-0.77%",
+          "12:47 p.m. ET"
+        ],
+        [
+          "Nasdaq Composite",
+          "-1.57%",
+          "12:47 p.m. ET"
+        ],
+        [
+          "Dow Jones",
+          "-0.27%",
+          "12:47 p.m. ET"
+        ],
+        [
+          "Semiconductor index",
+          "-5.6%",
+          "Reuters early afternoon"
+        ],
+        [
+          "S&P 500 constituents",
+          "301 up; 200 down",
+          "12:10 p.m. ET"
+        ],
+        [
+          "Equal-weight S&P 500",
+          "-0.3%",
+          "12:10 p.m. ET"
+        ],
+        [
+          "Nvidia",
+          "-4.9%",
+          "Reuters early afternoon"
+        ],
+        [
+          "Nvidia issuer rating",
+          "AA to AA-; negative outlook",
+          "S&P rating action"
+        ],
+        [
+          "Nvidia 2031 bond yield",
+          "Approx. 5.69%; +5 bp",
+          "Stock Analysis citing CNBC"
+        ],
+        [
+          "Investment-grade spreads",
+          "-1 bp",
+          "Dec. 18-21"
+        ],
+        [
+          "High-yield spreads",
+          "-8 bp",
+          "Dec. 18-21"
+        ],
+        [
+          "US 10-year Treasury",
+          "5.007%",
+          "Reuters midday"
+        ],
+        [
+          "Dollar index",
+          "106.11",
+          "Reuters midday"
+        ],
+        [
+          "Spot gold",
+          "Approx. $3,587",
+          "Reuters midday"
+        ],
+        [
+          "Brent crude",
+          "$93.68; +3.4%",
+          "1:39 p.m. ET"
+        ],
+        [
+          "WTI crude",
+          "$84.30; +3.2%",
+          "1:39 p.m. ET"
+        ],
+        [
+          "VIX",
+          "17.00",
+          "Dec. 21 close"
+        ]
+      ]
+    },
+    {
+      "title": "Consumer confidence",
+      "columns": [
+        "Indicator",
+        "December",
+        "Change or comparison"
+      ],
+      "rows": [
+        [
+          "Headline index",
+          "92.2",
+          "102.4 November revised; -10.2 points"
+        ],
+        [
+          "Expectations",
+          "73.8",
+          "-9.2 points"
+        ],
+        [
+          "Present situation",
+          "119.9",
+          "-11.4 points"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reuters: Equity market and semiconductor selloff",
+      "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+    },
+    {
+      "label": "TheStreet: Midday breadth and equal-weight performance",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+    },
+    {
+      "label": "S&P Global Ratings: Nvidia rating action (limited direct retrieval)",
+      "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
+    },
+    {
+      "label": "Stock Analysis: Nvidia downgrade and reported bond yield",
+      "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
+    },
+    {
+      "label": "Conference Board: December consumer confidence release",
+      "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+    },
+    {
+      "label": "Reuters: Consumer confidence and consensus",
+      "url": "https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579"
+    },
+    {
+      "label": "FRED: Investment-grade spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "Reuters: Global markets, rates, dollar and gold",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/"
+    },
+    {
+      "label": "Reuters: Oil and inventory release calendar",
+      "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+    },
+    {
+      "label": "Cboe: VIX previous close",
+      "url": "https://www.cboe.com/tradable-products/vix/?trk=article-ssr-frontend-pulse_little-text-block"
+    },
+    {
+      "label": "BEA: Release schedule",
+      "url": "https://www.bea.gov/news/schedule"
+    }
+  ]
+}
