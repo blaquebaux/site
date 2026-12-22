@@ -1,0 +1,174 @@
+{
+  "id": "2026-12-22-morning",
+  "kind": "morning",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-22",
+  "title": "Market Pulse | Chip Curbs Advance as Crude Extends Gains",
+  "summary": "Congress clears tighter semiconductor export legislation; chip shares retreat before the bell while oil rises and Treasury yields remain near 5%. Verification pending.",
+  "published_at": "2026-12-22T07:58:52-05:00",
+  "observed_at": "2026-12-22T07:14:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "Monday's fourth consecutive equity advance ended with the S&P 500 up 0.66%, Nasdaq Composite up 0.52% and Dow up 0.45%. By 6:43 a.m. ET Tuesday, Nasdaq-100 futures were down 1.19%, S&P 500 futures down 0.35% and Dow futures up 0.11%. Reuters reported premarket declines of 5.2% for Nvidia, 5.1% for AMD and 4.5% for the iShares Semiconductor ETF.",
+        "After Monday's cash close, the House passed S. 6088, the Export Controls Modernization Act, by 331 votes to zero at 4:33 p.m. ET. The Senate had already passed the package. Presidential signature remains unconfirmed. The proposal would tighten advanced chip export oversight, chip tracking and restrictions involving allied equipment suppliers.",
+        "At 7:14 a.m. ET, Brent rose 1.34% to $91.82 and WTI rose 1.27% to $82.71. Reuters attributed the move to persistent shipping disruptions despite higher Saudi crude exports. At 5:34 a.m. ET spot gold was down 0.8% to $3,589.66. The Reuters global-market report placed the ten-year Treasury yield at 5.0115%, the two-year at 4.856% and the dollar index at 106.04; market-implied January Fed hike odds remained around 85%. These readings are asynchronous.",
+        "FRED's investment-grade and high-yield corporate spread series still end December 18; Monday's credit response is not available. No fresh, adequately timestamped VIX observation is included."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The material change since Monday afternoon is that legislative passage is confirmed and equity weakness has spread from equipment suppliers to chip designers. The relative resilience of Dow futures suggests a concentrated initial repricing rather than a confirmed market-wide liquidation.",
+        "Restrictions may reduce addressable revenue and increase compliance costs; realized effects depend on the final rules, licensing, geographic sales exposure and customer substitution. Rising oil and a ten-year yield near 5% add a distinct macro risk ahead of inflation data. The futures divergence is not evidence of cash-session breadth."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 22, 10 a.m. ET: Conference Board consumer confidence.",
+        "December 23, 8:30 a.m. ET: November personal income and outlays, including PCE inflation; third estimate of Q3 GDP and corporate profits.",
+        "Presidential action on S. 6088, implementation timelines, chip revenue exposure, cash-session breadth and updated corporate credit spreads."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "If inflation moderates and credit spreads remain contained, a broader recovery becomes more plausible even with sector-specific regulatory pressure. If persistent oil strength or inflation reinforces tightening expectations and licensing restrictions reduce revenue visibility, further earnings dispersion becomes more likely. Thin holiday liquidity may amplify both outcomes; no calibrated scenario probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Congressional passage shifts chip export risk from anticipation toward implementation. Separate regulatory revenue exposure from benchmark funding and energy-cost pressure.",
+  "verification_note": "Verification pending; archived-unverified. Automated source retrieval and review of Reuters, House Clerk, FRED, Conference Board and BEA; no independent human editorial review. Latest explicitly timed market observation is crude at 7:14 a.m. ET; equities, rates, currencies and gold are asynchronous. Credit ends December 18. No current VIX quote included. Published_at denotes preparation reference, not public deployment.",
+  "tables": [
+    {
+      "title": "Market checkpoints",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "S&P 500 futures",
+          "-0.35%",
+          "6:43 a.m. ET"
+        ],
+        [
+          "Nasdaq-100 futures",
+          "-1.19%",
+          "6:43 a.m. ET"
+        ],
+        [
+          "Dow futures",
+          "+0.11%",
+          "6:43 a.m. ET"
+        ],
+        [
+          "Nvidia",
+          "-5.2%",
+          "Premarket"
+        ],
+        [
+          "AMD",
+          "-5.1%",
+          "Premarket"
+        ],
+        [
+          "Semiconductor ETF (SOXX)",
+          "-4.5%",
+          "Premarket"
+        ],
+        [
+          "US 10-year Treasury",
+          "5.0115%",
+          "Reuters morning"
+        ],
+        [
+          "US 2-year Treasury",
+          "4.856%",
+          "Reuters morning"
+        ],
+        [
+          "Dollar index",
+          "106.04",
+          "Reuters morning"
+        ],
+        [
+          "January Fed hike odds",
+          "Approximately 85%",
+          "Market implied"
+        ],
+        [
+          "Brent",
+          "$91.82; +1.34%",
+          "7:14 a.m. ET"
+        ],
+        [
+          "WTI",
+          "$82.71; +1.27%",
+          "7:14 a.m. ET"
+        ],
+        [
+          "Spot gold",
+          "$3,589.66; -0.8%",
+          "5:34 a.m. ET"
+        ],
+        [
+          "Corporate credit",
+          "Through December 18",
+          "FRED"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reuters: Monday closing markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/"
+    },
+    {
+      "label": "Reuters: Tuesday futures and semiconductor shares",
+      "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+    },
+    {
+      "label": "House Clerk: Roll call 382, S. 6088",
+      "url": "https://clerk.house.gov/Votes/2026382"
+    },
+    {
+      "label": "Reuters: Congressional export-control legislation",
+      "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/"
+    },
+    {
+      "label": "Reuters: Tuesday global markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/"
+    },
+    {
+      "label": "Reuters: Oil prices",
+      "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+    },
+    {
+      "label": "Reuters: Gold and Fed expectations",
+      "url": "https://www.reuters.com/world/india/gold-steadies-markets-await-us-inflation-data-rate-clues-2026-12-22/"
+    },
+    {
+      "label": "FRED: Investment-grade spread",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield spread",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "Conference Board: Consumer confidence",
+      "url": "https://www.conference-board.org/topics/consumer-confidence/"
+    },
+    {
+      "label": "BEA: Release calendar",
+      "url": "https://www.bea.gov/news/schedule"
+    }
+  ]
+}
