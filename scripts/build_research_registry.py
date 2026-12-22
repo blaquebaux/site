@@ -26,6 +26,7 @@ INVENTORY = {
     "research_projects": 133,
     "supporting_repositories": 9,
 }
+STUDIES = json.loads((ROOT / "scripts/study_evidence.json").read_text())
 GROUPS = ("active", "capstone", "research", "concept", "null")
 REVIEWED = {
     "bear", "bastion", "buffett", "block", "burdensome", "boulder", "bifurcate",
@@ -179,7 +180,15 @@ def build() -> dict:
     entries.sort(key=lambda entry: entry["id"])
     categories = {entry["slug"]: entry["category"] for entry in entries}
     links, notes = application_links(set(categories), categories)
+    if not set(STUDIES) <= {e["slug"] for e in entries if e["category"]=="null"}:
+        raise ValueError("Evidence must refer to a matching null study")
     for entry in entries:
+        if entry["slug"] in STUDIES:
+            detail = STUDIES[entry["slug"]]
+            if set(detail) != {"question","design","data_window","benchmark","costs","result","failure"} or not all(detail.values()):
+                raise ValueError("Incomplete study record")
+            entry["provenance"].update(detail)
+            entry["summary_reviewed_at"] = "2026-12-21"
         entry["links"] = links[entry["slug"]]
         entry["related_products"] = sorted({item["product"] for item in entry["links"] if item["product"] != "corpus"})
     return {

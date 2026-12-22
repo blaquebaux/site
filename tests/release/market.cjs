@@ -44,8 +44,8 @@ const fs=require('node:fs'), path=require('node:path');
       if([1440,320].includes(w))await shot('.transparency','corpus-'+w);
     }
     await page.goto(base+'/analysis/');
-    await page.waitForFunction(()=>document.querySelector('#asof').textContent.includes('priced instruments'));
-    assert.match(await $('#asof').innerText(),new RegExp(data.n+' priced instruments'));
+    await page.waitForFunction(()=>document.querySelector('#asof').textContent.includes('example tickers'));
+    assert.match(await $('#asof').innerText(),new RegExp(data.n+' example tickers'));
     async function analyze(text){await $('#tickers').fill(text);await $('#run').click();return $('#out').innerText();}
     for(const input of [stale,'AAPL '+stale]){
       const text=await analyze(input);
@@ -65,7 +65,7 @@ const fs=require('node:fs'), path=require('node:path');
     await analyze('SPCX');assert.match(await $('#out').innerText(),/1y\s+n\/a/i);
     delete data.stats[stale];delete data.meta[stale];
     await page.reload();
-    await page.waitForFunction(()=>document.querySelector('#asof').textContent.includes('priced instruments'));
+    await page.waitForFunction(()=>document.querySelector('#asof').textContent.includes('example tickers'));
     await analyze('SPY QQQ IWM');
     await shot('#holdings','analysis-holdings');
     await page.goto(base+'/tracker/');

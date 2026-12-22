@@ -55,7 +55,7 @@ export function readPortfolio(file){
  const bad='Invalid Analysis portfolio. Check the date, holdings, weights and units.';
  const hasScenario=file&&Object.hasOwn(file,'scenario');
  ensure(exact(file,'amount,asOf,basis,from,generatedUTC,goal,label,records,'+(hasScenario?'scenario,':'')+'units,version')&&file.version==='bb-transfer/1'&&file.from==='Analysis'&&file.units===units&&
-  file.label==='Recognized holdings'&&typeof file.goal==='string'&&Object.hasOwn(goals,file.goal)&&['equal','percent','value','scenario'].includes(file.basis),bad);
+  ['Recognized holdings','Illustrative market inputs'].includes(file.label)&&typeof file.goal==='string'&&Object.hasOwn(goals,file.goal)&&['equal','percent','value','scenario'].includes(file.basis),bad);
  const {records,amount,asOf,generatedUTC,basis}=file;
  const stamp=s=>typeof s==='string'&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString()===s;
  ensure(typeof asOf==='string'&&stamp(asOf+'T00:00:00.000Z')&&stamp(generatedUTC)&&asOf<=generatedUTC.slice(0,10)&&Date.parse(generatedUTC)<=Date.now()+300000,'Invalid portfolio dates. Use a dated Analysis export.');
@@ -73,7 +73,7 @@ export function readPortfolio(file){
   new Set(records.map(r=>r.ticker)).size===records.length&&Math.abs(sum(records.map(r=>r.weight))-1)<1e-9,bad);
  checkSecurities(records,asOf);
  const beta=sum(records.map(r=>r.beta*r.weight));
- const source='Analysis · '+records.length+' '+(basis==='equal'?'equal-weight':basis==='scenario'?(file.scenario?.edited?'edited scenario':'scenario'):'weighted')+' holdings · '+(file.scenario?'Labs '+file.scenario.asOf+' · '+(file.scenario.inputBasis==='unknown'?'original input convention unknown':'original '+file.scenario.inputBasis+' inputs')+' · ':'')+goals[file.goal]+' · SPY beta '+Number(beta.toFixed(6))+' · '+asOf+' · exported '+generatedUTC+' · unverified';
+ const source='Analysis · '+(file.label==='Illustrative market inputs'?'Illustrative market inputs · ':'')+records.length+' '+(basis==='equal'?'equal-weight':basis==='scenario'?(file.scenario?.edited?'edited scenario':'scenario'):'weighted')+' holdings · '+(file.scenario?'Labs '+file.scenario.asOf+' · '+(file.scenario.inputBasis==='unknown'?'original input convention unknown':'original '+file.scenario.inputBasis+' inputs')+' · ':'')+goals[file.goal]+' · SPY beta '+Number(beta.toFixed(6))+' · '+asOf+' · exported '+generatedUTC+' · unverified';
  return {records,beta,source,amount};
 }
 export function hedgeInput(file){

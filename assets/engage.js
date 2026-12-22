@@ -42,13 +42,21 @@
   }
 
   if (!form) return;
+  const clearDraft = () => result.replaceChildren();
+  form.addEventListener("input",clearDraft);
+  document.querySelectorAll("[data-tier]").forEach(link=>link.addEventListener("click",()=>{
+    form.elements.tier.value=link.dataset.tier;
+    form.elements.service.value="Quantitative Research Validation";
+    clearDraft();
+    form.elements.name.focus({preventScroll:true});
+  }));
   form.addEventListener("submit", event => {
     event.preventDefault();
     if (!form.reportValidity()) return;
     const data = new FormData(form);
     const fields = [
       ["Name", "name"], ["Organization", "organization"], ["Business email", "email"],
-      ["Role or title", "role"], ["Engagement interest", "service"], ["Timeline", "timeline"],
+      ["Role or title", "role"], ["Engagement interest", "service"], ["Service to quote", "tier"], ["Timeline", "timeline"],
       ["Jurisdiction", "jurisdiction"], ["Business objective", "objective"],
     ];
     const body = fields.map(([label, key]) => `${label}: ${data.get(key) || ""}`).join("\n");

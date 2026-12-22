@@ -1,6 +1,6 @@
 # Research release checks
 
-The workflow creates a preview on a pull request or a manual run. Publishing is off by default. Only a manual run from main with the publish option enabled can request publication. Both the upload and deployment require the same successful quality run. The deployment refuses an outdated main commit. Keep actual-performance and real-time publication gates closed.
+The workflow creates a preview on a pull request or a manual run. Publishing is off by default. A manual release requires an explicit main revision. A merged single new Bumble edition can also stage a release. Both paths require owner approval. Both the upload and deployment require the same successful quality run. The deployment refuses an outdated main commit. Keep actual-performance and real-time publication gates closed.
 
 ## Local check
 

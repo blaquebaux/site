@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate reviewed editorial inputs and atomically build the terminal archive."""
+"""Validate editorial inputs and atomically build the terminal archive."""
 import json, re, sys
 from pathlib import Path
 from datetime import datetime, timezone
@@ -37,9 +37,25 @@ def validate(a, now):
         return value
     return normalize(a)
 
+def check_edition(stem, article):
+    published = datetime.fromisoformat(article['published_at']).astimezone(ET)
+    day = article.get('edition_date', published.date().isoformat())[:10]
+    if article['id'] != stem or stem != day + '-' + article['kind']:
+        raise ValueError('Edition file, id, date and kind must agree')
+
+
 def build(root, now=None):
     now = now or datetime.now(timezone.utc)
-    articles = [validate(json.loads(f.read_text()), now) for f in sorted((root / "briefings").glob("*.json"))]
+    articles = []
+    for f in sorted((root / "briefings").glob("*.json")):
+        if f.is_symlink() or not f.is_file():
+            raise ValueError("Expected a regular article file")
+        article = validate(json.loads(f.read_text()), now)
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}-.+", f.stem):
+            check_edition(f.stem, article)
+        articles.append(article)
+    if not articles:
+        raise ValueError("Empty briefing archive")
     assert len({a["id"] for a in articles}) == len(articles), "duplicate article id"
     articles.sort(key=lambda a: datetime.fromisoformat(a["published_at"]), reverse=True)
     out = root / "briefings.json"
@@ -50,6 +66,6 @@ def build(root, now=None):
 
 if __name__ == "__main__":
     try:
-        print(f"Published {len(build(Path(sys.argv[1] if len(sys.argv)>1 else 'bumble')))} reviewed briefings")
+        print(f"Compiled {len(build(Path(sys.argv[1] if len(sys.argv)>1 else 'bumble')))} briefings")
     except (AssertionError, KeyError, ValueError, TypeError) as error:
         sys.exit(f"Briefing validation failed: {error}")

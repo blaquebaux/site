@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Idempotent import from a reviewed article prepared by the scheduled publisher.
+"""Idempotent import from an article prepared by the scheduled publisher.
 The source chat is read using the app's read_thread tool, never scraped by this script.
 Commit the input, compiled archive, and state together after this succeeds.
 """

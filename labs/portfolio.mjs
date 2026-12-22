@@ -24,12 +24,12 @@ function pair(changed){
  const i=+left.value,j=+right.value,{matrix,raw,observed,records}=model;
  const value=matrix[i][j],known=observed[i]&&observed[j];
  const fmt=x=>Math.abs(x)<.0005?'0.000':(x>0?'+':'')+x.toFixed(3);
- put('labPairValue',(known?'Observed ':'Illustrative ')+fmt(raw[i][j])+' · Used '+fmt(value));
+ put('labPairValue',(known?'Simulated ':'Illustrative proxy ')+fmt(raw[i][j])+' · Used '+fmt(value));
  $('labMarker').style.left=(value+1)*50+'%';
  const names=records[i].ticker+' and '+records[j].ticker;
  const strength=Math.abs(value)<.3?'weak':Math.abs(value)<.7?'moderate':'strong';
  const direction=Math.abs(value)<.1?'show little linear connection':'show a '+strength+(value>0?' tendency to move together':' tendency to move in opposite directions');
- put('labPairReading',names+' '+direction+(known?' in this sample.':' in this illustration. No joint history was used for this pair.')+
+ put('labPairReading',names+' '+direction+(known?' in this simulation.':' in this illustration. No joint history was used for this pair.')+
   ' The dot marks the value used after the 10% adjustment.');
 }
 function describe(){
@@ -37,9 +37,9 @@ function describe(){
  const gaps=records.filter((r,i)=>!observed[i]),missing=n-h;
  $('labPairs').hidden=!n;
  $('labBasis').parentElement.dataset.warning=String(missing>0);
- put('labBasis',!n?'One holding · No pair to estimate':!missing?'Historical correlations':h?'Historical and illustrative correlations':'Illustrative correlations only');
+ put('labBasis',!n?'One holding · No pair to estimate':!missing?'Simulated correlations':h?'Simulated correlations and proxies':'Illustrative correlations only');
  put('labDates',!n?'':observed.some(Boolean)?periods.length+' shared daily returns · '+periods[0][0]+' to '+periods.at(-1)[1]:'No measured holding pairs');
- const part=n?h+' of '+n+(n===1?' pair measured. ':' pairs measured. ')+(missing?missing+' illustrative. '+(issue||'See the holdings without a usable history.'):'All holdings share the same sample dates.'):'';
+ const part=n?h+' of '+n+(n===1?' pair from simulated returns. ':' pairs from simulated returns. ')+(missing?missing+' estimated by proxy. '+(issue||'See the holdings without a usable history.'):'All holdings share the same sample dates.'):'';
  const vol=records.every(r=>r.volatility>0)?'':' A holding lacks positive volatility. Only equal weights are available and portfolio volatility is unknown.';
  put('labCoverage',(part+vol).trim());
  $('labExceptions').hidden=!missing;
@@ -48,7 +48,7 @@ function describe(){
   $('labReasons').replaceChildren(...records.flatMap((r,i)=>observed[i]?[]:[node('li',r.ticker+' · '+reasons[i])]));
  }
  if(!n)return;
- put('labWindow',model.source==='published-closes'?'The sample uses rounded closes from published Analysis snapshots. Gaps, rounding and corporate actions can affect the result. Only consecutive trading sessions with both closes count.':model.source?'The sample uses adjusted closes from the latest Analysis refresh. Only consecutive trading sessions with both closes count.':'No matching history was available. Every pair uses the illustrative market model.');
+ put('labWindow',model.source?'Each sample uses computer-generated prices for real tickers. We use consecutive simulated returns only.':'The simulation is unavailable. Every pair uses an illustrative proxy.');
  for(const id of ['labLeft','labRight'])$(id).replaceChildren(...records.map((r,i)=>new Option(r.ticker,String(i))));
  $('labRight').selectedIndex=1;pair();
 }
@@ -114,6 +114,7 @@ function change(){
 }
 async function apply(file,signal){
  const {records,amount}=readPortfolio(file);
+ if(file.label!=='Illustrative market inputs')throw new SecurityNotice('This file predates the illustrative dataset. Re-enter the holdings in Analysis to avoid mixing sources.');
  clear();source=file;
  const ticket=serial;
  controller=new AbortController();
@@ -124,7 +125,7 @@ async function apply(file,signal){
  say(signal?'Receiving the portfolio and checking shared return dates…':'Checking shared return dates…');
  try{
   const response=await fetch('./history.json',{signal:controller.signal,credentials:'omit'});
-  if(response.ok)data=await response.json();
+  if(response.ok){const sample=await response.json();if(sample.source==='illustrative-v1')data=sample}
  }catch{/* A missing history must be visible as an illustrative estimate. */}
  finally{clearTimeout(timeout);signal?.removeEventListener('abort',cancel)}
  if(ticket!==serial||signal?.aborted)return 'superseded';
@@ -134,7 +135,7 @@ async function apply(file,signal){
  $('labMethod').value=canUseVol?'inverse':'equal';
  $('labCap').value=100;$('labBlend').value=100;$('labShock').value=-10;
  put('labMeta',records.length+' holding'+(records.length===1?'':'s')+' · '+goals[file.goal]+' · '+file.asOf+
-  (amount!==null?' · '+money(amount):'')+' · '+(file.basis==='scenario'?'Imported scenario':'Analysis snapshot')+' · Unverified');
+  (amount!==null?' · '+money(amount):'')+' · '+(file.basis==='scenario'?'Imported scenario':'Analysis snapshot')+' · Illustrative market inputs');
 
  $('labContent').hidden=false;change();
  if(!result)return 'failed';
@@ -161,7 +162,7 @@ $('labReport').onclick=()=>{
  download('portfolio-risk-'+source.asOf+'.json',JSON.stringify({
   version:'bb-risk-review/1',portfolio:source,settings,before,after,turnover,target,
   scenarioWeights:scenario.records.map(r=>r.weight),correlations,
-  methodology:'Fractional weights, annual volatility and decimal shocks. Rows and columns follow portfolio order. Raw is Pearson on shared intervals for two observed names, otherwise a product of SPY loadings. Missing histories use half beta bounded at ±0.8. Matrix retains 90% of off-diagonals. Minimum variance retains at least 5% of equal weight per name. Estimates are unverified.'
+  methodology:'Illustrative data only. Correlations come from synthetic returns or proxy estimates. Fractional weights, annual volatility and decimal shocks. Rows and columns follow portfolio order. Raw is Pearson on shared intervals for two simulated paths, otherwise a product of SPY loadings. Missing histories use half beta bounded at ±0.8. Matrix retains 90% of off-diagonals. Minimum variance retains at least 5% of equal weight per name. Estimates are unverified.'
  }));
 };
 $('labSave').onclick=()=>{if(result)download('portfolio-scenario-'+source.asOf+'.json',JSON.stringify(result.scenario))};

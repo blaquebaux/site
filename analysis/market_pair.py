@@ -52,9 +52,11 @@ def validate_pair(analysis, history):
     stats, meta, series, flagged = analysis['stats'], analysis['meta'], history['series'], history['flagged']
     if (not 21 <= len(days) <= 64 or days != sorted(set(days)) or days[-1] != day
             or history['asof'] != day or history['version'] != 'bb-correlation/1'
-            or history['source'] not in ('published-closes', 'adjusted-closes')
+            or history['source'] not in ('published-closes', 'adjusted-closes', 'illustrative-v1')
             or any(date.fromisoformat(d).isoformat() != d for d in days)):
         raise ValueError('Analysis and Labs require the same ordered session window')
+    if (analysis.get('source') == 'illustrative-v1') != (history['source'] == 'illustrative-v1'):
+        raise ValueError('Analysis and Labs cannot mix illustrative and observed inputs')
     if (not isinstance(stats, dict) or not isinstance(meta, dict) or analysis['n'] != len(stats)
             or stats.keys() != meta.keys() or stats.keys() & analysis['excluded'].keys()
             or any(row['asof'] != day for row in stats.values())):

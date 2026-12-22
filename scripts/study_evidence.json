@@ -1,0 +1,65 @@
+{
+  "bide": {
+    "question": "Did waiting in cash for a market decline beat a balanced portfolio?",
+    "design": "Compare a simulated portfolio that held Treasury bills while waiting to buy equities with a portfolio that stayed invested. Compare growth, risk-adjusted returns and the largest loss from a peak.",
+    "data_window": "January 2016 to July 2026, daily total returns.",
+    "benchmark": "60% US equities and 40% intermediate US Treasuries.",
+    "costs": "0.02% of the amount traded on each purchase or sale. This is $2 per $10,000 traded.",
+    "result": "Annualized growth was 5.5% versus 9.7% for the balanced portfolio. The worst decline was 22% versus 21%.",
+    "failure": "Holding cash meant missing much of the rally. Quick recoveries left few opportunities to catch up. The sample excludes the 2008 financial crisis."
+  },
+  "bloodhound": {
+    "question": "Did changes in corporate credit give stock investors a day of advance warning?",
+    "design": "Compare the relationship between credit and stocks on the same day and one day later. Then test whether changing equity exposure using only information available at the time helped.",
+    "data_window": "January 2016 to July 2026, daily total returns.",
+    "benchmark": "Buy and hold the S&P 500 ETF (SPY).",
+    "costs": "0.02% per side when switching positions, or $2 per $10,000 bought or sold.",
+    "result": "The same-day correlation was +0.72. The next-day correlation was −0.12. The timing strategies had Sharpe ratios of 0.46 to 0.67 versus 0.88 for buy and hold. Higher is better on this measure of return per unit of risk.",
+    "failure": "Credit and stocks tended to react together. By the time the portfolio could change, the apparent warning had mostly passed. This test used funds and cannot answer the question for individual issuers."
+  },
+  "boulevard": {
+    "question": "Did shifting between listed real estate sectors improve returns?",
+    "design": "Compare a simulated rotation among real estate funds with an equally weighted basket and two broad real estate funds. Each decision used information available before the trade.",
+    "data_window": "Monthly observations from approximately 2019 onward. The study summary does not specify exact endpoints.",
+    "benchmark": "Equal-weight sector basket and broad funds VNQ and XLRE.",
+    "costs": "0.05% per purchase or sale, or $5 per $10,000 traded.",
+    "result": "Annualized growth was 0.4% for rotation, 3.9% for the equal-weight basket, 5.5% for VNQ and 6.8% for XLRE.",
+    "failure": "Sector returns moved together, with an average correlation of +0.78. Turnover added costs, and the ranking often changed after prices had already moved."
+  },
+  "bear": {
+    "question": "Could selective short selling generate a standalone return?",
+    "design": "Compare a conditional short position with continuous short exposure and a long investment, using only information available before each decision.",
+    "data_window": "2016 to 2026. The summary does not specify the exact first and last dates.",
+    "benchmark": "Continuous short exposure to SPY and a long SPY reference.",
+    "costs": "The reported returns include costs. The summary does not give a rate or a breakdown of borrowing costs.",
+    "result": "The conditional short lost 7.7% annualized. The continuous short lost 15.7%. The long reference gained 14.8%.",
+    "failure": "Avoiding some losses improved the short position, but the gains on selloffs were too small to cover recurring losses. A hedge can be useful even when it fails as a standalone investment."
+  },
+  "bridge": {
+    "question": "Did trading related stocks against each other earn a return after costs?",
+    "design": "Simulate a market-neutral pairs portfolio using prior observations. Evaluate its growth and sensitivity to broad equity moves separately.",
+    "data_window": "2016 to 2026, US equities. Precise endpoints are absent from the study summary.",
+    "benchmark": "Zero net growth for profitability and SPY for market exposure.",
+    "costs": "Returns are reported after costs. The summary does not specify a cost rate.",
+    "result": "The portfolio had a market beta of +0.01 and a Sharpe ratio of 0.15. Annualized growth was close to zero.",
+    "failure": "Offsetting positions reduced market exposure, but the remaining price movements generated little return after trading costs. The study cannot establish what caused the weak returns."
+  },
+  "banyan": {
+    "question": "Could an investor reproduce an endowment’s diversification with traded funds?",
+    "design": "Compare a portfolio of liquid substitutes for endowment holdings with stock and balanced portfolios over the same period.",
+    "data_window": "January 2016 to July 2026, daily total returns.",
+    "benchmark": "SPY, a US 60/40 portfolio and a global 60/40 portfolio.",
+    "costs": "The study summary does not specify transaction costs. Net returns after additional trading expenses are unknown.",
+    "result": "The replica grew 7.7% annualized versus 15.0% for SPY. Its largest decline was 35%. Its correlation with SPY was +0.88.",
+    "failure": "Several funds shared the same equity risk. Public funds also could not reproduce access to private investments. The result applies only to the traded substitutes."
+  },
+  "bonfire": {
+    "question": "Could an investor use past seasonal patterns to time commodity funds?",
+    "design": "Compare a calendar chosen with the benefit of hindsight with annual tests using only earlier years to select the following year’s trades.",
+    "data_window": "Monthly observations. The study summary does not give start or end dates.",
+    "benchmark": "Continuous ownership of each commodity fund.",
+    "costs": "0.02% per side. Fund returns also reflect the effects of replacing expiring futures.",
+    "result": "For the natural gas fund the reported annualized return fell from +6.5% with hindsight to −18.5% in the forward test. Other commodities had mixed outcomes.",
+    "failure": "The strongest months looked clearer after seeing the results. They varied across years, and replacing futures contracts could erode gains even when a seasonal effect existed."
+  }
+}

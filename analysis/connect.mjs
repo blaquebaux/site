@@ -50,14 +50,14 @@ async function recent(tickers,ticket){
 export function connect(result,goal,asOf){
  const {known,unknown,weights,portfolio}=result;
  const records=known.map(([ticker,s])=>({ticker,beta:s.betaSPY,weight:weights[ticker],volatility:s.vol??null}));
- const file={version:'bb-transfer/1',from:'Analysis',asOf,label:'Recognized holdings',units,records,goal,
+ const file={version:'bb-transfer/1',from:'Analysis',asOf,label:'Illustrative market inputs',units,records,goal,
   basis:portfolio.scenario?'scenario':portfolio.basis,amount:portfolio.amount,generatedUTC:new Date().toISOString(),
   ...(portfolio.scenario?{scenario:portfolio.scenario}:{})};
  $('portfolioNext').hidden=false;
  const partial=unknown.length>0,listed=portfolio.positions.length;
  const beta=records.reduce((s,r)=>s+r.beta*r.weight,0);
  put('bridgeTitle',known.length+' of '+listed+' holdings covered');
- put('bridgeNote',(file.scenario?(file.scenario.edited?'Edited Labs scenario':'Labs scenario')+' from '+file.scenario.asOf+' · ':'')+(partial?'Covered portion only · ':portfolio.basis==='equal'?'Equal weights · ':portfolio.basis==='value'?portfolio.amount.toLocaleString('en-US',{style:'currency',currency:'USD'})+' · ':'Your weights · ')+
+ put('bridgeNote','Illustrative risk inputs · '+(file.scenario?(file.scenario.edited?'Edited Labs scenario':'Labs scenario')+' from '+file.scenario.asOf+' · ':'')+(partial?'Covered portion only · ':portfolio.basis==='equal'?'Equal weights · ':portfolio.basis==='value'?portfolio.amount.toLocaleString('en-US',{style:'currency',currency:'USD'})+' · ':'Your weights · ')+
    result.M.name+' · '+asOf+' · SPY beta '+beta.toFixed(3));
  const strip=$('weightStrip');
  for(const r of records.slice().sort((a,b)=>b.weight-a.weight).slice(0,6))strip.append(node('span',r.ticker+'  '+Number((r.weight*100).toPrecision(4))+'%'));

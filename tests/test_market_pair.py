@@ -61,7 +61,7 @@ class MarketPair(unittest.TestCase):
         h['flagged'] = ['FLAG']
         day = '2099-01-05'
         h['asof'] = h['sessions'][-1] = day
-        a = dict(asof=day,n=2,meta={'SPY':{},'FLAG':{}},excluded={},
+        a = dict(asof=day,source=h['source'],n=2,meta={'SPY':{},'FLAG':{}},excluded={},
                  stats={t:dict(asof=day) for t in ('SPY','FLAG')})
         validate_pair(a, h)
         for fault in ('measured', 'flagged', 'overlap', 'date', 'row', 'interval', 'duplicate', 'norm'):

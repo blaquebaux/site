@@ -13,6 +13,15 @@
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@300;400;500&display=swap');
 :root{--bg:#070a0d;--panel:#0d1217;--ink:#eef2ef;--muted:#89938e;--line:#293239;--green:#69d3a0;--amber:#e8cb62;--red:#d96a75}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Space Grotesk",sans-serif}.shell{width:min(1180px,calc(100% - 40px));margin:auto}.hero{padding:110px 0 76px;border-bottom:1px solid var(--line);background:radial-gradient(circle at 80% 20%,rgba(105,211,160,.08),transparent 36%)}.eyebrow,.label{font:9px "IBM Plex Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--green)}h1{max-width:900px;margin:22px 0;font-size:clamp(48px,8vw,104px);font-weight:500;line-height:.93;letter-spacing:.03em}.lead{max-width:760px;color:#a6b0ab;font-size:17px;line-height:1.7}.state{display:inline-flex;gap:10px;align-items:center;margin-top:26px;padding:11px 14px;border:1px solid var(--amber);color:var(--amber);font:10px "IBM Plex Mono",monospace;letter-spacing:.12em}.section{padding:70px 0;border-bottom:1px solid var(--line)}h2{margin:12px 0 34px;font-size:clamp(28px,4vw,48px);font-weight:400}.types,.gates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}.card{min-height:190px;padding:28px;background:var(--panel)}.card h3{margin:0 0 14px;font-size:21px;font-weight:500}.card p,.policy{margin:0;color:var(--muted);font-size:14px;line-height:1.7}.tag{display:inline-block;margin-top:22px;font:9px "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase}.allowed{color:var(--green)}.blocked{color:var(--red)}.gate{display:flex;justify-content:space-between;gap:22px;padding:18px 20px;background:var(--panel);font-size:14px}.gate span:last-child{color:var(--red);font:9px "IBM Plex Mono",monospace;letter-spacing:.1em}.policy{max-width:850px}.source{display:inline-block;margin-top:26px;color:var(--green);font:10px "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase}.foot{padding:30px 0;display:flex;justify-content:space-between;color:#69736e;font:8px "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase}@media(max-width:700px){.hero{padding:76px 0 54px}.types,.gates{grid-template-columns:1fr}.foot{display:grid;gap:10px}}
+#studies,#data-rights{scroll-margin-top:88px}
+.study-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(265px,100%),1fr));margin:24px 0;gap:1px;background:var(--line);border:1px solid var(--line)}
+.study-links a{padding:24px;background:var(--panel);color:var(--ink);text-decoration:none}
+.study-links span{font:11px/1.6 "IBM Plex Mono",monospace;letter-spacing:.1em;color:var(--amber)}
+.study-links strong{display:block;margin:15px 0;font-size:21px;line-height:1.25;font-weight:500}
+.study-links p{margin:0;color:#bdc7c1;font:16px/1.55 "Space Grotesk",sans-serif}
+.study-links a:after{content:"Read the study →";display:block;color:var(--green);margin-top:20px}
+.study-links a:hover strong,.study-links a:focus-visible strong{text-decoration:underline;text-underline-offset:4px}
+.more-studies{display:flex;flex-wrap:wrap;gap:10px 25px}.more-studies a{color:var(--green);padding:12px 0;text-decoration:underline;text-underline-offset:5px}
 </style>
 </head>
 <body>
@@ -25,6 +34,21 @@
 <article class="card"><h3>Public market context</h3><p>Delayed observations or indicative quotes with source, observation time, freshness state, and limitations.</p><span class="tag allowed">Dated observation</span></article>
 <article class="card"><h3>Actual performance</h3><p>Paper, proprietary, or client results require separate evidence, controls, review, and unmistakable labeling before publication.</p><span class="tag blocked">Not published</span></article>
 </div></div></section>
+<section id="studies" class="section"><div class="shell">
+<div class="label">Research findings / Seven examples</div><h2>What changed the conclusion?</h2>
+<p class="policy">These summaries describe the original simulations. We checked the study notes for the comparison, period and costs. We have not independently rerun the studies. Each record identifies gaps in the documentation. Code, trading rules and model settings remain private.</p>
+<div class="study-links">
+<a href="/corpus/#research-bide"><span>BIDE / Cash</span><strong>Did waiting for a dip pay off?</strong><p>Annualized growth was 5.5% versus 9.7% for a balanced portfolio. Waiting in cash missed much of the recovery.</p></a>
+<a href="/corpus/#research-bloodhound"><span>BLOODHOUND / Credit</span><strong>Did credit warn investors a day early?</strong><p>Credit and stocks moved together. Their correlation fell from +0.72 on the same day to −0.12 a day later.</p></a>
+<a href="/corpus/#research-boulevard"><span>BOULEVARD / Real estate</span><strong>Did sector rotation beat a simple basket?</strong><p>Annualized growth was 0.4% versus 3.9% for equal weights. Trading added costs across sectors that often moved together.</p></a>
+</div>
+<p class="policy">Open a study for its evidence record, or explore four more tests.</p>
+<div class="more-studies"><a href="/corpus/#research-bear">Short selling</a><a href="/corpus/#research-bridge">Pairs trading</a><a href="/corpus/#research-banyan">Endowment funds</a><a href="/corpus/#research-bonfire">Commodity seasonality</a></div>
+</div></section>
+<section id="data-rights" class="section"><div class="shell"><div class="label">Portfolio tools / Illustrative inputs</div><h2>Which figures are fictional?</h2>
+<p class="policy">Analysis and the Labs portfolio tool use simulated prices and returns for real ticker symbols. Tracker’s options examples use the same simulated inputs. The dates identify steps in a simulation. These figures cannot establish the value or past risk of a holding.</p>
+<p class="policy">We have no documented approval to distribute provider prices or the related return histories through these tools. Public display, downloads and derived data each need a rights review before we restore market inputs. The separate checks below cover actual performance and real-time data.</p>
+</div></section>
 <section class="section"><div class="shell"><div class="label">Actual returns and real-time data</div><h2>What still needs approval?</h2><div class="gates">
 <div class="gate"><span>Independent performance evidence</span><span>NOT APPROVED</span></div><div class="gate"><span>Checks on how results are recorded</span><span>NOT APPROVED</span></div><div class="gate"><span>Legal and compliance review</span><span>NOT APPROVED</span></div><div class="gate"><span>Licensed data source</span><span>NOT APPROVED</span></div><div class="gate"><span>Permission to access and share data</span><span>NOT APPROVED</span></div><div class="gate"><span>Monitoring and disclosure of data delays</span><span>NOT APPROVED</span></div>
 </div></div></section>

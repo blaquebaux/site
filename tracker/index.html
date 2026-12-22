@@ -483,7 +483,7 @@ footer{border-top:1px solid var(--line); padding:26px 0 40px}
       lastView=view;
     }
     const spot=quoted?q.underlyingPrice:m.spot;
-    optionSpot.textContent=chain.symbol+' / '+dollars(spot);
+    optionSpot.textContent=chain.symbol+(quoted?' / ':' / simulated spot ')+dollars(spot);
     const closest=rows=>rows.reduce((a,b)=>Math.abs(a.strike-spot)<=Math.abs(b.strike-spot)?a:b);
     document.querySelector('.option-table').classList.toggle('model',!quoted);
     if(quoted){
@@ -496,8 +496,8 @@ footer{border-top:1px solid var(--line); padding:26px 0 40px}
       e.calls.forEach((c,i)=>{const p=e.puts[i];row(optionBody,[dollars(c.bid),dollars(c.ask),oi(c),dollars(c.strike),dollars(p.bid),dollars(p.ask),oi(p)],c===atm);});
     }else{
       optionTitle.textContent='Illustrative model prices';
-      optionSource.textContent=(Date.now()-Date.parse(m.asOf+'T23:59:59Z')>3*86400000?'Historical inputs · ':'Close on ')+m.asOf;
-      optionNote.textContent='No verified quotes are available. These estimates use the '+m.asOf+' adjusted close and '+(m.vol*100).toFixed(2)+'% annualized volatility from 63 daily returns. The Black-Scholes model assumes European exercise, constant volatility, zero interest and no dividends. Actual ETF options can be exercised early. Strikes and time periods are hypothetical. These values cannot be traded.';
+      optionSource.textContent='Simulated inputs · '+m.asOf;
+      optionNote.textContent='These examples use a fictional price dated '+m.asOf+' and '+(m.vol*100).toFixed(2)+'% annualized volatility from 63 simulated returns. The Black-Scholes model assumes European exercise, constant volatility, zero interest and no dividends. Actual ETF options can be exercised early. Strikes and time periods are hypothetical. These values cannot be traded.';
       row(optionHead,['Call model','Strike','Put model']);
       const rows=m.scenarios[expirySelect.selectedIndex].rows,atm=closest(rows);
       rows.forEach(r=>row(optionBody,[value(r.call),dollars(r.strike),value(r.put)],r===atm));
