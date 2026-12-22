@@ -2,6 +2,201 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "2026-12-21-afternoon",
+      "kind": "afternoon",
+      "status": "archived-unverified",
+      "edition_date": "2026-12-21",
+      "title": "Market Pulse | Chip Equipment Sells Off as Credit Improves",
+      "summary": "US equities hold midday gains while chip-equipment suppliers sell off ahead of the House export-control vote. Friday's corporate credit spreads narrow again, but the ten-year Treasury crosses 5%. Verification pending.",
+      "published_at": "2026-12-21T15:04:46-05:00",
+      "observed_at": "2026-12-21T14:10:00-05:00",
+      "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+      "dash_replacement": ";",
+      "sections": [
+        {
+          "heading": "What Happened: observed",
+          "paragraphs": [
+            "Reuters reported midday gains across the major US equity indices, with the S&P 500 up 0.49%, Dow up 0.31% and Nasdaq Composite up 0.31%. VIX was 17.33 at 12:58:46 p.m. ET, slightly below Friday's 17.39 close. The ten-year Treasury reached 5.02%; market pricing implied an approximately 85% probability of a January Fed hike, versus approximately 83% in the morning pulse. These are asynchronous observations, not closing quotes.",
+            "At 10:04 a.m. ET, KLA fell 5.2%, Applied Materials and Lam Research each lost 5.1%, and ASML's US-listed shares declined 3.4%. The proposed export-control package includes potential restrictions on equipment servicing as well as new sales. The House vote was expected around 4 p.m. ET; enactment was not confirmed at the cutoff.",
+            "Newly available ICE BofA corporate spread data through December 18 confirm another 2 basis points of investment-grade compression and 6 basis points of high-yield compression versus December 17. Monday's credit response is not yet available.",
+            "At 1:29 p.m. ET Brent was $90.29 (+0.3%) and February WTI $81.37, up $0.68. Spot gold fell 1% to $3,619.62 at 2:10 p.m. ET, after reaching its lowest since December 2. Reuters reported the dollar index at 106.2 and USD/JPY at 161.64 in its midday global-market report. Shipping uncertainty supports crude while higher yields weigh on non-yielding gold."
+          ]
+        },
+        {
+          "heading": "What Mattered: interpretation",
+          "paragraphs": [
+            "The material change since this morning is realized equity weakness among chip-equipment suppliers alongside fresh confirmation of Friday's credit improvement. Export rules could affect recurring maintenance, spare-parts and service revenue from the installed equipment base, not merely new shipments. The earnings impact depends on final licensing rules, geographic revenue exposure and replacement demand.",
+            "Credit compression suggests lower perceived borrower risk, but benchmark Treasury yields above 5% may offset the benefit for new financing. Equity gains and lower implied volatility therefore coexist with elevated funding costs and sector-specific regulatory risk."
+          ]
+        },
+        {
+          "heading": "What We're Watching",
+          "list": [
+            "Today, around 4 p.m. ET: House export-control vote; final statutory language, licensing requirements and implementation timeline.",
+            "December 22, 10 a.m. ET: Conference Board consumer confidence.",
+            "December 23, 8:30 a.m. ET: November personal income and outlays, including PCE inflation; third estimate of Q3 GDP and corporate profits.",
+            "Monday's corporate credit spreads when released; supplier geographic service revenue, equipment backlog and closing equity breadth."
+          ]
+        },
+        {
+          "heading": "Where We See Things Going",
+          "paragraphs": [
+            "A broader recovery becomes more plausible if credit compression persists and incoming inflation readings ease pressure on benchmark yields. If equipment-service restrictions expand or inflation strengthens, the probability of sector earnings dispersion and refinancing pressure increases. Thin holiday liquidity can amplify either direction. Market-implied policy odds are not independently calibrated BLAQUE BAUX forecasts."
+          ]
+        }
+      ],
+      "signal": "BLAQUE BAUX Signal: Credit improves while equipment suppliers reprice. Model installed-base service exposure as well as new chip-equipment sales; monitor benchmark yields separately from borrower premiums.",
+      "verification_note": "Verification pending; archived-unverified. Automated review of Reuters, Investing.com, Yahoo Finance, FRED, the House Clerk, Conference Board and BEA; independent human editorial verification pending. Latest explicitly timed market reading is gold at 2:10 p.m. ET; equity, rates, currency and other readings are asynchronous. Credit changes are calculated from December 17 and 18 observations; absolute ICE index values omitted. Published_at is the preparation reference, not deployment.",
+      "tables": [
+        {
+          "title": "Market checkpoints",
+          "columns": [
+            "Indicator",
+            "Observation",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "S&P 500",
+              "+0.49%",
+              "Reuters midday"
+            ],
+            [
+              "Dow",
+              "+0.31%",
+              "Reuters midday"
+            ],
+            [
+              "Nasdaq Composite",
+              "+0.31%",
+              "Reuters midday"
+            ],
+            [
+              "VIX",
+              "17.33",
+              "12:58:46 p.m. ET"
+            ],
+            [
+              "US 10-year Treasury",
+              "5.02%",
+              "Reuters midday"
+            ],
+            [
+              "January Fed hike probability",
+              "Approximately 85%",
+              "Market implied"
+            ],
+            [
+              "Dollar index",
+              "106.2",
+              "Reuters midday"
+            ],
+            [
+              "USD/JPY",
+              "161.64",
+              "Reuters midday"
+            ],
+            [
+              "Brent",
+              "$90.29; +0.3%",
+              "1:29 p.m. ET"
+            ],
+            [
+              "February WTI",
+              "$81.37; +$0.68",
+              "1:29 p.m. ET"
+            ],
+            [
+              "Spot gold",
+              "$3,619.62; -1%",
+              "2:10 p.m. ET"
+            ],
+            [
+              "Investment-grade credit",
+              "-2 bp",
+              "Dec. 17 to 18"
+            ],
+            [
+              "High-yield credit",
+              "-6 bp",
+              "Dec. 17 to 18"
+            ]
+          ]
+        },
+        {
+          "title": "Chip-equipment repricing",
+          "columns": [
+            "Company",
+            "Change at 10:04 a.m. ET"
+          ],
+          "rows": [
+            [
+              "KLA",
+              "-5.2%"
+            ],
+            [
+              "Applied Materials",
+              "-5.1%"
+            ],
+            [
+              "Lam Research",
+              "-5.1%"
+            ],
+            [
+              "ASML (US listing)",
+              "-3.4%"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reuters: Midday global markets",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/"
+        },
+        {
+          "label": "Yahoo Finance: VIX observations",
+          "url": "https://finance.yahoo.com/quote/%5EVIX/history/?p=%5EVIX"
+        },
+        {
+          "label": "Investing.com: Chip equipment price reaction",
+          "url": "https://www.investing.com/news/stock-market-news/chipequipment-stocks-slide-as-house-readies-vote-on-senates-china-chip-bill-5098550"
+        },
+        {
+          "label": "Reuters: House export-control vote",
+          "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/"
+        },
+        {
+          "label": "House Clerk: Floor proceedings",
+          "url": "https://clerk.house.gov/Home/ViewBills"
+        },
+        {
+          "label": "FRED: Investment-grade corporate OAS",
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+        },
+        {
+          "label": "FRED: High-yield OAS",
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+        },
+        {
+          "label": "Reuters: Crude oil",
+          "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/"
+        },
+        {
+          "label": "Reuters: Gold",
+          "url": "https://www.reuters.com/world/india/gold-rises-softer-dollar-ahead-key-us-inflation-data-2026-12-21/"
+        },
+        {
+          "label": "Conference Board: Consumer confidence release",
+          "url": "https://www.conference-board.org/topics/consumer-confidence/"
+        },
+        {
+          "label": "BEA: Release calendar",
+          "url": "https://www.bea.gov/news/schedule"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-morning",
       "kind": "morning",
       "status": "archived-unverified",
