@@ -20,7 +20,7 @@ Production static site for **www.blaquebaux.com**.
 - `/capstone/` — interactive meta-sleeve and allocation research
 - `/tracker/` — simulated sleeve-performance tracker
 - `/toolkit/` — validation methods and audit record
-- `/bumble/` — reviewed market-event and briefing snapshots
+- `/bumble/` — dated market events and briefings with per-item verification labels
 - `/about/` — company, methodology, status definitions, and disclaimers
 - `/engage/` — institutional services, intake, and consultation qualification
 - `CNAME` — GitHub Pages custom domain
@@ -28,7 +28,7 @@ Production static site for **www.blaquebaux.com**.
 
 ## Deployment
 See the [release and data refresh procedure](docs/research-release-checks.md) before any change. Existing production DNS should be preserved.
-1. Build a new static directory with `python3 scripts/build_public.py /tmp/bb-preview`. Verify it with the quality workflow. Publish **only** the reviewed output using a GitHub Pages artifact deployment. Disable branch-root publishing before merging. Never publish the checkout, review desk, tests, role files or runtime state. Normal runs create a preview only. Deployment requires the manual publish option on main and a successful quality run.
+1. Build a new static directory with `python3 scripts/build_public.py /tmp/bb-preview`. Verify it with the quality workflow. Publish **only** the reviewed output using a GitHub Pages artifact deployment. Disable branch-root publishing before merging. Never publish the checkout, review desk, tests, role files or runtime state. Normal runs create a preview. A manual release or a single new Bumble edition on main stages a checked artifact for owner approval. The public portfolio tools use synthetic data. See [public data controls](docs/public-data-controls.md).
 2. Set the Pages custom domain to `www.blaquebaux.com`.
 3. Verify `blaquebaux.com` at the GitHub organization level before DNS cutover.
 4. In Namecheap, point `www` to `blaquebaux.github.io` with a CNAME.

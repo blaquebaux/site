@@ -300,7 +300,7 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
  <div class="pf-kicker">Portfolio experiment</div>
  <div class="pf-news-head"><h2 id="labTitle" tabindex="-1">What if you changed the weights?</h2>
  <div class="pf-tools"><a href="/analysis/#holdings">Start in Analysis ↗</a><button id="labOpen">Open portfolio JSON</button><input id="labFile" type="file" hidden accept=".json" aria-label="Open portfolio from Analysis"></div></div>
- <p class="pf-help">Bring your portfolio from Analysis to see which holdings move together and compare the risk of different allocations. This experiment is separate from the 25 research studies below.</p>
+ <p class="pf-help"><strong>Illustrative data only.</strong> Analysis uses fictional returns for real ticker symbols. Compare how weights change the modeled risk. These results cannot measure your actual portfolio risk. This experiment is separate from the 25 research studies below.</p>
  <div id="labContent" hidden>
   <div class="pf-news-head"><b id="labMeta"></b><div class="pf-tools"><button id="labReset">Reset settings</button><button id="labClear">Clear portfolio</button></div></div>
   <div class="pf-coverage">
@@ -342,7 +342,7 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
      <details id="labDetails"><summary>How Labs estimates correlations</summary>
       <p id="labWindow"></p>
       <p>Labs compares daily percentage changes using Pearson correlation, a measure of how closely two sets of returns move together. It starts with the most complete histories and keeps at least 20 shared daily returns with SPY. If a holding leaves too few shared dates or a constant series, Labs uses an illustration for that holding. A daily move of 50% or more puts that holding aside for review.</p>
-      <p>For a missing history, Labs uses half the holding’s SPY beta, limited to ±0.80, as an illustrative market sensitivity. For a covered holding, it uses the observed correlation with SPY. Multiplying these sensitivities gives an illustrative estimate for any pair missing a history.</p>
+      <p>For a missing history, Labs uses half the holding’s SPY beta, limited to ±0.80, as an illustrative market sensitivity. For a covered holding, it uses the correlation in the simulated sample. Multiplying these sensitivities gives an illustrative estimate for any pair missing a history.</p>
       <p>Labs reduces every pair estimate by 10% toward zero to limit the influence of a short sample. It combines these correlations with the annualized volatilities from Analysis to estimate the size of portfolio swings. The adjustment and the fallback are modeling choices. Neither predicts how markets will behave under stress.</p>
      </details>
     </div>
@@ -353,7 +353,7 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
    </div>
    <div class="pf-guide">
     <div><h3>How weights are chosen</h3><p id="labMethodNote"></p><p>The cap applies to the full target. A partial move can leave an existing holding above it. The other figures reflect the move you selected.</p></div>
-    <div><h3>What could change the result?</h3><p>Analysis measures each holding’s volatility over 63 daily returns. Correlations can change quickly, especially during selloffs. A lower estimate can still come with deeper losses.</p><p>The SPY scenario multiplies market beta by your chosen move. It leaves out company events, changes in beta, costs and taxes. It gives no probability of a loss.</p></div>
+    <div><h3>What could change the result?</h3><p>Analysis uses 63 simulated daily returns to calculate volatility. Correlations can change quickly, especially during selloffs. A lower estimate can still come with deeper losses.</p><p>The SPY scenario multiplies market beta by your chosen move. It leaves out company events, changes in beta, costs and taxes. It gives no probability of a loss.</p></div>
    </div>
    <div class="pf-tools">
     <button class="pf-accent" id="labAnalysis">Recheck in Analysis ↗</button>
@@ -362,7 +362,7 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:25px;
     <button id="labSave">Save scenario weights ↓</button>
     <button id="labReport">Save risk review ↓</button>
    </div>
-   <p class="pf-help">Each destination opens a new tab with the scenario weights, holdings, goal, market estimates and any supplied value. Analysis uses its current snapshot. Save the weights to reopen a scenario. The separate risk review includes your holdings, amounts, assumptions, settings, sample dates and pair estimates. Keep both files private.</p>
+   <p class="pf-help">Each destination opens a new tab with the scenario weights, holdings, goal, illustrative estimates and any supplied value. Analysis recalculates with simulated returns. Save the weights to reopen a scenario. The separate risk review includes your holdings, amounts, assumptions, settings, sample dates and pair estimates. Keep both files private.</p>
   </div>
  </div>
  <p id="labStatus" role="status"></p>

@@ -23,7 +23,7 @@ const {chromium}=require('playwright'),fs=require('node:fs'),path=require('node:
  const send=(id,data)=>get(id).setInputFiles({name:'transfer.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(data))});
  const shot=async name=>{if(process.env.PHASE2_SCREENSHOTS)await p.screenshot({path:path.join(process.env.PHASE2_SCREENSHOTS,name+'.png')});};
  await visit('analysis','Applications/analysis');
- await p.waitForFunction(()=>document.querySelector('#asof').textContent.includes('priced instruments'));
+ await p.waitForFunction(()=>document.querySelector('#asof').textContent.includes('example tickers'));
  await get('#tickers').fill('AAPL XYZFAIL');await get('#run').click();
  assert.ok(await get('#researchExport').isDisabled());
  await get('#tickers').fill('AAPL SPY');await get('#run').click();

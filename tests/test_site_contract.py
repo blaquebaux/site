@@ -336,7 +336,8 @@ class SiteContractTests(unittest.TestCase):
         self.assertNotIn("currently deploying proprietary capital", about)
         self.assertNotIn("attributable live track record now being established", about)
         self.assertIn("not a verified live track record", about)
-        self.assertIn("indicative spot", analysis)
+        self.assertIn("Illustrative data only", analysis)
+        self.assertNotIn("Prices are closing values", analysis)
         self.assertNotIn("crypto spot is live", analysis)
 
     def test_analysis_intelligence_contract_and_fixture(self):
@@ -410,7 +411,7 @@ class SiteContractTests(unittest.TestCase):
         analysis = (ROOT / "analysis/index.html").read_text()
         self.assertIn('fetch("data.json"+location.search)', analysis)
         self.assertIn("UNCLASSIFIED / REVIEW PENDING", analysis)
-        self.assertIn("Active SEC-mapped US equities enter automatically", analysis)
+        self.assertIn("None of these symbols are in the illustrative set", analysis)
         self.assertIn("SEC mapped &middot;", analysis)
         self.assertIn("mapped / filing pending", analysis)
         self.assertIn("classification_state", (ROOT / "analysis/build_data.py").read_text())

@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BLAQUE BAUX / ANALYSIS: Portfolio and Company Research</title>
-<meta name="description" content="Explore your holdings, estimated market exposure, diversification and business relationships disclosed in public company filings.">
+<meta name="description" content="Test portfolio weights with synthetic returns and explore separate company disclosures from SEC filings.">
 <link rel="canonical" href="https://www.blaquebaux.com/analysis/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="Carter Warrens">
 <meta property="og:title" content="BLAQUE BAUX / ANALYSIS: Portfolio and Company Research">
-<meta property="og:description" content="Explore your holdings, estimated market exposure, diversification and business relationships disclosed in public company filings.">
+<meta property="og:description" content="Test portfolio weights with synthetic returns and explore separate company disclosures from SEC filings.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.blaquebaux.com/analysis/">
 <meta property="og:site_name" content="BLAQUE BAUX">
@@ -20,11 +20,11 @@
 <meta property="og:image:alt" content="BLAQUE BAUX systematic research engine visualization">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="BLAQUE BAUX / ANALYSIS: Portfolio and Company Research">
-<meta name="twitter:description" content="Explore your holdings, estimated market exposure, diversification and business relationships disclosed in public company filings.">
+<meta name="twitter:description" content="Test portfolio weights with synthetic returns and explore separate company disclosures from SEC filings.">
 <meta name="twitter:image" content="https://www.blaquebaux.com/assets/blaque-baux-social.png">
 <meta name="twitter:image:alt" content="BLAQUE BAUX systematic research engine visualization">
 <meta name="theme-color" content="#e8e1ec">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","@id":"https://www.blaquebaux.com/analysis/#webapp","url":"https://www.blaquebaux.com/analysis/","name":"BLAQUE BAUX Analysis — Portfolio and Company Research","description":"Explore your holdings, estimated market exposure, diversification and business relationships disclosed in public company filings.","applicationCategory":"FinanceApplication","operatingSystem":"Web","isAccessibleForFree":true,"audience":{"@type":"Audience","audienceType":"Portfolio managers, family offices, hedge funds, asset managers, and institutional investors"},"isPartOf":{"@id":"https://www.blaquebaux.com/#website"},"about":{"@id":"https://www.blaquebaux.com/#organization"},"inLanguage":"en-US"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","@id":"https://www.blaquebaux.com/analysis/#webapp","url":"https://www.blaquebaux.com/analysis/","name":"BLAQUE BAUX Analysis — Portfolio and Company Research","description":"Test portfolio weights with synthetic returns and explore separate company disclosures from SEC filings.","applicationCategory":"FinanceApplication","operatingSystem":"Web","isAccessibleForFree":true,"audience":{"@type":"Audience","audienceType":"Portfolio managers, family offices, hedge funds, asset managers, and institutional investors"},"isPartOf":{"@id":"https://www.blaquebaux.com/#website"},"about":{"@id":"https://www.blaquebaux.com/#organization"},"inLanguage":"en-US"}</script>
 <style>
 :root{--bg:#e8e1ec;--panel:#f3eef5;--fg:#211a26;--muted:#675d6d;--line:#b9aebf;--green:#106346;--red:#a43e52;--gold:#76591a;--deep:#44304f}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font-family:"Space Grotesk",sans-serif}
@@ -87,15 +87,16 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;
 <header class="hero"><div class="shell">
 <div class="micro">Research / risk / diversification / goal alignment</div>
 <h1>ANALYSIS</h1>
-<p class="lead">Enter tickers or open a portfolio CSV and choose a goal. See how each investment has behaved, which holdings tend to move together and where your portfolio may be concentrated. A sleeve is a group of investments with a common strategy.</p>
-<div class="asof" id="asof">Loading market data ...</div>
+<p class="lead">Try different holdings and goals to see how portfolio weights affect risk. The tickers are real. The prices, returns and risk estimates are fictional. Your weights and amounts stay on this device.</p>
+<div class="asof" id="asof">Loading illustrative data…</div>
 </div></header>
 
 <section class="panel" id="holdings" style="scroll-margin-top:80px"><div class="shell">
 <div class="micro">Your holdings</div>
 <p id="coverageNote" class="snapshot-note"></p>
-<details class="snapshot-note"><summary>How these prices and estimates are calculated</summary>
-<p>Prices are closing values for the date above. Stocks and ETFs use adjusted closes. Crypto uses daily closes on the same calendar dates, so its closing time can differ. An indicative spot price seen elsewhere can move after the snapshot.</p>
+<details class="snapshot-note"><summary>See all example tickers</summary><p id="availableExamples"></p></details>
+<details class="snapshot-note"><summary>How this illustration works</summary>
+<p>Every example starts at 100 and follows a computer-generated path. Dates label simulated steps. The examples cannot tell you the value, performance or risk of an actual holding. Company filings and Bumble articles are separate sources.</p>
 <p>Beta measures how much a holding tended to move when SPY moved 1%. A beta of 1.2 means about 1.2% in the same direction on average. We compare at least 60 pairs of returns over roughly two years. We skip missing observations, so a shorter history can make an estimate less reliable.</p>
 <p>Returns compare closes 21, 63 and 252 trading sessions apart. Volatility uses the last 63 daily returns, scaled to a year. A missing or short history can leave a measure unavailable (n/a). A portfolio skew tag requires a research classification for every holding. An unclassified holding could still carry substantial risk.</p></details>
 <div class="pf-tools">
@@ -123,7 +124,7 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;
     <button type="button" data-ex="VNQ GLD TLT USMV MUB VIXM">a defensive portfolio</button>
   </span>
 </div>
-<div style="margin:16px 0;display:flex;align-items:center;flex-wrap:wrap;gap:12px"><button type="button" id="researchExport" disabled style="border:1px solid #a68957;border-radius:4px;padding:10px 14px;color:#ebd5a0;background:#142123;cursor:pointer;font:500 14px system-ui" data-help="Open in Labs, BLOCK or Research Replay. The private file includes tickers, weights, goal, market estimates and any total value supplied.">Export portfolio ↓</button><span style="max-width:640px;font:13px/1.55 system-ui" id="researchStatus" role="status">Run Analysis first. Open in Labs, BLOCK or Research Replay. The private file includes tickers, weights, goal, market estimates and any total value supplied.</span></div>
+<div style="margin:16px 0;display:flex;align-items:center;flex-wrap:wrap;gap:12px"><button type="button" id="researchExport" disabled style="border:1px solid #a68957;border-radius:4px;padding:10px 14px;color:#ebd5a0;background:#142123;cursor:pointer;font:500 14px system-ui" data-help="Open in Labs, BLOCK or Research Replay. The private file includes tickers, weights, goal, illustrative estimates and any total value supplied.">Export portfolio ↓</button><span style="max-width:640px;font:13px/1.55 system-ui" id="researchStatus" role="status">Run Analysis first. Open in Labs, BLOCK or Research Replay. The private file includes tickers, weights, goal, illustrative estimates and any total value supplied.</span></div>
 <script src="/assets/quant/export-research.js"></script>
 </div></section>
 
@@ -135,8 +136,8 @@ footer{padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;
  <div id="weightStrip"></div>
  <div class="pf-actions">
   <div><div class="pf-kicker">Labs / Allocation</div><h3>Compare weights</h3><p>Try a concentration cap or give less weight to volatile holdings. See which positions would change.</p><button id="tryWeights" disabled>Compare in Labs ↗</button></div>
-  <div><div class="pf-kicker">BLOCK / Strategy Builder</div><h3>Test a market hedge</h3><p>Start with your portfolio’s SPY beta. Change the hedge size and see what a market decline could still cost.</p><button id="tryHedge" disabled>Model in BLOCK ↗</button></div>
-  <div><div class="pf-kicker">Toolkit / Research Replay</div><h3>Find a loss threshold</h3><p>Use your beta to explore how far the market would have to fall to reach a loss limit, with and without a hedge.</p><button id="tryStress" disabled>Run a stress test ↗</button></div>
+  <div><div class="pf-kicker">BLOCK / Strategy Builder</div><h3>Test a market hedge</h3><p>Start with the illustrative SPY beta. Change the hedge size and see what a market decline could still cost.</p><button id="tryHedge" disabled>Model in BLOCK ↗</button></div>
+  <div><div class="pf-kicker">Toolkit / Research Replay</div><h3>Find a loss threshold</h3><p>Use the simulated beta to explore how far the market would have to fall to reach a loss limit, with and without a hedge.</p><button id="tryStress" disabled>Run a stress test ↗</button></div>
  </div>
  <p class="pf-help">Each button opens a new tab with a copy of your holdings, weights, goal, estimates and any portfolio value. Edits stay separate. Only an export saves a file.</p>
  <p id="bridgeStatus" role="status"></p>
@@ -205,7 +206,7 @@ function analyze(portfolio,goalKey){
  const tks=portfolio.positions.map(x=>x.ticker);
  const known=[],unknown=[];
  tks.forEach(t=>{const s=DATA.stats[t],m=DATA.meta[t]; (s&&m)?known.push([t,s,m]):unknown.push(t);});
- if(!known.length) return {err:"No priced ticker was recognized in the current snapshot. Active SEC-mapped US equities enter automatically when the market feed has sufficient price history; ETFs, foreign listings, OTC securities and crypto have separate coverage limits.",unknown};
+ if(!known.length) return {err:"None of these symbols are in the illustrative set. Try the example CSV or select a sample portfolio.",unknown};
  const fxv=t=>DATA.stats[t].fx;
  const raw=Object.fromEntries(portfolio.positions.map(p=>[p.ticker,p.weight]));
  const coverage=known.reduce((z,[t])=>z+raw[t],0);
@@ -264,10 +265,10 @@ function render(r){
   if(last&&last<DATA.asof)return t+" (last close "+last+")";
   return t+(last?" (insufficient paired history or incomplete data)":" (no coverage for this symbol)");
  });
- const warning=excluded.length?`<p class="snapshot-note" role="status"><b>Excluded from this analysis</b> · ${excluded.map(message=>message.replace(/\.$/,"")).join(". ")}. Only holdings with usable data through ${DATA.asof} count toward the results. ${r.coverage?'They represent '+(100*r.coverage).toFixed(2)+'% of the entered portfolio. The calculations rescale this portion to 100%.':''} Remove or correct excluded symbols to export.</p>`:"";
+ const warning=excluded.length?`<p class="snapshot-note" role="status"><b>Excluded from this analysis</b> · ${excluded.map(message=>message.replace(/\.$/,"")).join(". ")}. Only holdings with simulated data through ${DATA.asof} count toward the results. ${r.coverage?'They represent '+(100*r.coverage).toFixed(2)+'% of the entered portfolio. The calculations rescale this portion to 100%.':''} Remove or correct excluded symbols to export.</p>`:"";
  if(r.err){sh.innerHTML=warning+`<div class="card"><div class="why">${r.err}</div></div>`;out.scrollIntoView({behavior:"smooth"});return;}
  registerExposure(connect(r,r.goalKey,DATA.asof));
- let h=warning+`<div class="micro">Strategy, exposure, performance and signal by ticker</div><p class="note">Strategy links show which studies relate to a holding. Some ideas are still proposals. Others failed their original test. Open a study to check its status and what the researchers found.</p>`;
+ let h=warning+`<div class="micro">Illustrative returns and risk by ticker</div><p class="note">Strategy links show which studies relate to a holding. Some ideas are still proposals. Others failed their original test. Open a study to check its status and what the researchers found.</p>`;
  r.known.forEach(([t,s,m])=>{
   const fx=Object.entries(s.fx||{}).filter(([,v])=>Math.abs(v)>0.08).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,5);
   const sc=m.classification_state!=="curated"?["skew unclassified",""]:m.skew>0?["convex / positive skew","g"]:m.skew<0?["negative skew / crash-correlated","r"]:["neutral skew",""];
@@ -279,7 +280,7 @@ function render(r){
    <div class="sleeve">STRATEGY GROUP: ${slv(m.sleeve)}</div>
    <div class="stats">
      <span data-filing="${t}" class="pill ${filingReady?.review_state==='current'?'g':''}">SEC coverage <b>${filingLabel}</b></span>
-     <span class="pill">close <b>${s.px!=null?s.px.toLocaleString("en-US",{useGrouping:false,minimumFractionDigits:2,maximumFractionDigits:6}):"n/a"}</b></span>
+     <span class="pill">simulated price <b>${s.px!=null?s.px.toLocaleString("en-US",{useGrouping:false,minimumFractionDigits:2,maximumFractionDigits:6}):"n/a"}</b></span>
      <span class="pill ${s.betaSPY>=1.2?'r':''}">SPY beta <b>${s.betaSPY}x</b></span>
      <span class="pill">paired returns <b>${s.pairs??"n/a"}</b></span>
      <span class="pill ${s.r1y==null?'':s.r1y>=0?'g':'r'}">1y <b>${pct(s.r1y)}</b></span>
@@ -325,7 +326,7 @@ function render(r){
  }else h+=`<div class="gap">The portfolio already covers the main factors associated with this goal.</div>`;
 
  h+='<div id="filingResults">'+filingDetails(r)+'</div>';
- h+=`<div class="note">Factor exposures are estimated trailing correlations and betas from daily data to <b style="color:var(--gold)">${DATA.asof}</b> using only returns with both closing prices on consecutive SPY sessions. The estimates of independent positions and skew are illustrative. The rules come from the BLAQUE BAUX research catalog. Research only. Not investment advice. See the <a href="/corpus/">corpus</a> for each sleeve's evidence and the <a href="/capstone/">capstones</a> for the mandate books.</div>`;
+ h+=`<div class="note">Factor exposures use fictional daily returns through <b style="color:var(--gold)">${DATA.asof}</b> using only returns with both closing prices on consecutive SPY sessions. The estimates of independent positions and skew are illustrative. The rules come from the BLAQUE BAUX research catalog. Research only. Not investment advice. See the <a href="/corpus/">corpus</a> for each sleeve's evidence and the <a href="/capstone/">capstones</a> for the mandate books.</div>`;
  sh.innerHTML=h;
  // Patch filing information alone. Keep focus, input edits and pending handoffs intact.
  refreshFilings=()=>{
@@ -364,7 +365,7 @@ function renderPublicNetwork(e){
 
 function go(){
  invalidateResults();
- if(!DATA){problem('Wait for the dated market snapshot before running Analysis.');return}
+ if(!DATA){problem('Wait for the illustrative data before running Analysis.');return}
  try{
   const portfolio=parsePortfolio(input.value);
   if(scenario)portfolio.scenario={...scenario};
@@ -391,7 +392,7 @@ document.querySelector("#run-aapl").addEventListener("click",()=>{acceptLocalPor
 document.querySelectorAll("[data-ex]").forEach(b=>b.addEventListener("click",()=>{acceptLocalPortfolio();scenario=null;document.querySelector("#tickers").value=b.dataset.ex;go();}));
 
 const ready=fetch("data.json"+location.search).then(r=>r.json()).then(d=>{
- if(!d.stats||!d.excluded||!(Date.parse(d.asof)<=Date.now())||d.method!=="paired-sessions-v1")throw Error("Unrecognized market snapshot");
+ if(d.source!=="illustrative-v1"||!d.stats||!d.excluded||!(Date.parse(d.asof)<=Date.now())||d.method!=="paired-sessions-v1")throw Error("Unrecognized market snapshot");
  for(const [t,row] of Object.entries(d.stats)){
   if(securityNotice(t,d.asof) || row.asof!==d.asof || !(row.pairs>=60) || !(row.px>0) || !d.meta[t] ||
      !Number.isFinite(row.betaSPY) || !d.factors.every(f=>Number.isFinite(row.fx?.[f]))){
@@ -401,10 +402,10 @@ const ready=fetch("data.json"+location.search).then(r=>r.json()).then(d=>{
  }
  DATA=d;
  d.n=Object.keys(d.stats).length;
- const ageDays=Math.floor((Date.now()-Date.parse(d.asof+"T23:59:59Z"))/86400000),freshness=ageDays>3?`<b style="color:var(--red)">stale snapshot / ${ageDays} days old</b>`:"daily snapshot";
- document.querySelector("#asof").innerHTML=`Data as of <b>${d.asof}</b> &middot; ${freshness} &middot; ${d.n} priced instruments &middot; `+regimeTag(d.macro);
- const omitted=Object.values(d.excluded),older=omitted.filter(day=>day&&day<d.asof).length;
- document.querySelector("#coverageNote").textContent=`Plain ticker lists use equal weights and count each name once. Across the full list, ${older} symbols had an older close and ${omitted.length-older} lacked enough usable data. Both groups are excluded.`;
+ document.getElementById('availableExamples').textContent=Object.keys(d.stats).sort().join(' · ');
+ document.querySelector("#asof").innerHTML=`<b>Illustrative data only</b> &middot; ${d.n} example tickers &middot; Simulation ends ${d.asof}`;
+
+ document.querySelector("#coverageNote").textContent='Illustrative prices and risk estimates only. Plain ticker lists use equal weights. Unsupported symbols are excluded. Use an example portfolio to try the tools.';
 }).catch(e=>{document.querySelector("#asof").textContent="Data file unavailable; try again shortly.";});
 fetch("public-source-network.json"+location.search,{signal:AbortSignal.timeout(10000)}).then(r=>{
  if(!r.ok)throw Error();
@@ -423,7 +424,7 @@ receivePortfolio('analysis',async (file,signal)=>{
  parsePortfolio(text,true);
  scenario=file.basis==='scenario'?file.scenario||{inputBasis:'unknown',asOf:file.asOf,edited:false}:null;
  input.value=text;goal.value=file.goal;const result=go();
- if(file.asOf!==DATA.asof)document.getElementById('bridgeStatus').textContent+=(' The scenario used prices from '+file.asOf+'. Analysis recalculated it with the snapshot from '+DATA.asof+'.');
+ if(file.asOf!==DATA.asof)document.getElementById('bridgeStatus').textContent+=(' The scenario used inputs from '+file.asOf+'. Analysis recalculated it with fictional data dated '+DATA.asof+'.');
  return result||'failed';
 },problem);
 </script>

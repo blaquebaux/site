@@ -96,6 +96,10 @@ class Settings(unittest.TestCase):
                 self.assertIn("github.ref == 'refs/heads/main'", content)
         text = (workflows / 'site-quality.yml').read_text()
         self.assertEqual(text.count("github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish"), 2)
+        self.assertEqual(text.count("github.event_name == 'push' && github.ref == 'refs/heads/main'"), 2)
+        self.assertIn("paths: ['bumble/briefings/*.json']",text)
+        self.assertIn("run: python3 scripts/check_edition.py",text)
+        self.assertIn("python3 scripts/publish-briefings.py",text)
         for literal in ('default: false', 'needs: quality-gate', 'name: github-pages', 'actions/upload-pages-artifact@',
                         'pages_archive.py --verify', '"$RUNNER_TEMP/artifact.tar"',
                         'test "$APPROVED" = "$GITHUB_SHA"', '/commits/main', 'actions/deploy-pages@'):

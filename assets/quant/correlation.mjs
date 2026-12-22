@@ -15,7 +15,7 @@ function check(data,asOf){
  if(!data)return 'The history file is unavailable.';
  if(data.asof!==asOf)return 'The history date does not match this portfolio.';
  const d=data.sessions;
- if(data.version!=='bb-correlation/1'||!['published-closes','adjusted-closes'].includes(data.source)||
+ if(data.version!=='bb-correlation/1'||!['illustrative-v1','published-closes','adjusted-closes'].includes(data.source)||
   !Array.isArray(d)||d.length<MIN+1||d.length>64||d.at(-1)!==asOf||
   !d.every((x,i)=>date(x)&&(!i||x>d[i-1]))||!Array.isArray(data.flagged)||
   !rowOK(data.series?.SPY,d.length-1))return 'The history file failed its format checks.';
@@ -25,6 +25,7 @@ export function buildRisk(file,data){
  const {records,asOf}=file,n=records.length;
  let issue=check(data,asOf),days=[],anchor;
  const eligible=[],observed=new Set(),reasons=Array(n).fill(''),rows=[],vectors=[];
+ if(!issue && (data.source==='illustrative-v1')!==(file.label==='Illustrative market inputs'))issue='The portfolio and sample use different data sources.';
  if(!issue){
   const {sessions,series,flagged}=data,spy=series.SPY;
   days=spy.flatMap((v,i)=>v===null?[]:[i]);

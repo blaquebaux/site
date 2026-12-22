@@ -1,4 +1,4 @@
-// Estimates use the same reviewed close and realized volatility as Analysis.
+// Estimates use the same price and volatility inputs as Analysis.
 // Zero interest and dividend yields isolate the effects of time and volatility.
 function normal(x) {
   const t = 1 / (1 + 0.2316419 * Math.abs(x));

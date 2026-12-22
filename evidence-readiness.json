@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-20",
+  "reviewed_at": "2026-12-21",
   "release_state": "RESEARCH_ONLY",
   "public_result_types": [
     "simulated",
@@ -30,14 +30,23 @@
     "approved_for_publication": false
   },
   "current_surfaces": {
-    "analysis": "simulated and estimated research with indicative public spot context",
-    "labs": "interactive explanations of repository findings",
+    "analysis": "Illustrative prices, exposures and returns. SEC filings are separate.",
+    "labs": "Portfolio comparisons with synthetic return paths and illustrative proxies. Separate research summaries.",
     "capstone": "simulated allocation research",
     "tracker": "simulated sleeve history with delayed or indicative public context",
-    "bumble": "reviewed editorial and market context",
+    "bumble": "Dated briefings and market events with individual verification labels.",
     "corpus": "research record and provenance index",
     "toolkit": "Illustrative tests and replay, local user inputs, historical scope without actual performance claims",
     "block": "Reference diagrams and scenario models using hypothetical contract terms only"
   },
-  "authority_note": "This manifest records publication readiness only. False gates must not be interpreted as pending approval or evidence that approval will be granted."
+  "authority_note": "This manifest records publication readiness only. False gates must not be interpreted as pending approval or evidence that approval will be granted.",
+  "historical_data_rights": {
+    "provider_display_permission_documented": false,
+    "download_permission_documented": false,
+    "derived_data_permission_documented": false,
+    "legal_review_documented": false,
+    "approved_for_publication": false,
+    "scope": "Analysis and Labs portfolio inputs, including the related options model inputs",
+    "public_mode": "illustrative-v1"
+  }
 }

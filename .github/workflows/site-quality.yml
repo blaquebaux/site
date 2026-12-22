@@ -3,6 +3,9 @@ name: Site quality and preview artifact
 on:
   pull_request:
   merge_group:
+  push:
+    branches: [main]
+    paths: ['bumble/briefings/*.json']
   workflow_dispatch:
     inputs:
       approved_commit:
@@ -28,6 +31,16 @@ jobs:
           APPROVED: ${{ inputs.approved_commit }}
         run: test "$GITHUB_REF" = refs/heads/main && test "$APPROVED" = "$GITHUB_SHA"
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Require one new edition on an automatic release
+        if: github.event_name == 'push' || (github.event_name == 'pull_request' && startsWith(github.head_ref, 'bumble/'))
+        env:
+          BASE_SHA: ${{ github.event.before || github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.sha }}
+          EDITION_BRANCH: ${{ github.head_ref }}
+        run: python3 scripts/check_edition.py
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -40,6 +53,11 @@ jobs:
           echo "NODE_PATH=$RUNNER_TEMP/browser/node_modules" >> "$GITHUB_ENV"
           echo "CHROME_BIN=$(command -v google-chrome)" >> "$GITHUB_ENV"
           google-chrome --version
+      - name: Validate editorial files before the required check can pass
+        run: |
+          python3 tests/test_briefings.py
+          python3 tests/test_ingest.py
+          python3 scripts/publish-briefings.py
       - name: Check source, independent results and the staged public directory
         run: bash tests/release/quality.sh "$RUNNER_TEMP/candidate"
       - name: Package only the validated public files
@@ -51,8 +69,8 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
-      - name: Stage a Pages artifact only for an explicit main release
-        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish
+      - name: Stage a Pages artifact for the owner to review
+        if: (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish) || (github.event_name == 'push' && github.ref == 'refs/heads/main')
         id: pages
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
@@ -66,7 +84,7 @@ jobs:
         run: python3 scripts/pages_archive.py --verify "$RUNNER_TEMP/candidate/public" "$RUNNER_TEMP/artifact.tar"
 
   publish:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish
+    if: (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish) || (github.event_name == 'push' && github.ref == 'refs/heads/main')
     needs: quality-gate
     runs-on: ubuntu-latest
     permissions:

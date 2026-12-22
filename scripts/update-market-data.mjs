@@ -195,7 +195,9 @@ const offline = process.argv.includes("--model-only");
 const prior = JSON.parse(await readFile(resolve(outDir, "options.json"), "utf8"));
 // Never re-date a saved quote. The same quote-age and expiry tests apply to it.
 const saved = async symbol => prior.chains?.find(c=>c.symbol===symbol)?.quote;
-const options = await buildOptions(data, offline ? [saved] : [nasdaqOptions, yahooOptions, saved], now);
+const examples = data.source === 'illustrative-v1';
+const options = await buildOptions(data, examples ? [] : offline ? [saved] : [nasdaqOptions, yahooOptions, saved], now);
+if (examples) options.source = data.source;
 await mkdir(outDir, {recursive:true});
 if (!offline) {
   const macro = await buildMacro();

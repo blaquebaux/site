@@ -1,0 +1,7 @@
+# Public portfolio examples
+
+Analysis, the portfolio tool in Labs and the Tracker options model use reproducible fictional paths. The metadata is a small list of example labels. The generator reads no market prices. Run `python3 scripts/illustrations.py --write`, then `node scripts/update-market-data.mjs --model-only` to regenerate the examples. The build verifies these inputs and compiles Bumble from its individual sources. The scheduled Analysis workflow checks the examples without provider secrets. The provider builder remains separate and must not supply public files while these controls are in effect.
+
+Restoring market inputs requires a documented provider agreement covering each intended use, including unauthenticated display, downloadable JSON, derivatives of the data, retention and public repository history. Record counsel's review, any attribution and delay requirements, permitted instruments, expiry and an operational owner. Review past releases, repository history, public workflow artifacts and any other feeds separately. A new deployment cannot recall previous downloads. Keep any confidential agreements outside this repository.
+
+The briefings, filings, macroeconomic releases, simulated Tracker studies and research summaries have separate provenance. No approval for those sources follows from the portfolio demonstration. Check their permitted uses individually before marketing data access.

@@ -1,4 +1,4 @@
-name: Update Analysis data
+name: Check illustrative Analysis and Labs data
 
 on:
   workflow_dispatch:
@@ -6,6 +6,10 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/analysis-data.yml"
+      - "scripts/illustrations.py"
+      - "scripts/example-labels.json"
+      - "analysis/data.json"
+      - "labs/history.json"
       - "analysis/build_data.py"
       - "analysis/universe.py"
       - "analysis/sessions.py"
@@ -13,7 +17,7 @@ on:
       - "analysis/market_pair.py"
       - "scripts/review_refresh.py"
   schedule:
-    - cron: "25 9 * * 2-6"   # Tue-Sat 09:25 UTC: refreshes with each prior US close (data is T-1 on the basic SIP plan)
+    - cron: "25 9 * * 2-6"   # Check the public demonstration only.
 
 permissions:
   contents: read
@@ -27,12 +31,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install numpy==2.4.4
-      - name: Rebuild analysis/data.json
-        run: python analysis/build_data.py
-        env:
-          ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
-          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+      - name: Verify both synthetic files without provider credentials
+        run: python3 scripts/illustrations.py
       - name: Check and stage analysis-data
         run: python3 scripts/review_refresh.py stage analysis-data "$RUNNER_TEMP/analysis-data"
       - name: Save analysis-data for review

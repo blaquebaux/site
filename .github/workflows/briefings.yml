@@ -1,4 +1,4 @@
-name: Validate and package reviewed briefings
+name: Validate and package Bumble editions
 on:
   pull_request:
     paths: ['bumble/briefings/**', 'scripts/publish-briefings.py', 'scripts/ingest-briefing.py', 'tests/test_briefings.py', 'tests/test_ingest.py', '.github/workflows/briefings.yml']

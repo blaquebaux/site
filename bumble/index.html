@@ -79,7 +79,7 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#0d1016,#05060
 </head>
 <body class="bb-terminal-page">
 <nav class="bb-site-nav" aria-label="Site navigation"><div class="bb-nav-inner"><a class="bb-wordmark" href="/">BLAQUE BAUX</a><span class="bb-positioning">Quantitative Intelligence for Finance</span><details class="bb-menu"><summary>Explore</summary><div class="bb-menu-panel"><a href="/">Home</a><a href="/analysis/">Analysis</a><a href="/start/">Start here</a><a href="/#system">System</a><a href="/corpus/">Corpus</a><a href="/labs/">Labs</a><a href="/capstone/">Capstone</a><a href="/block/">Block</a><a href="/tracker/">Tracker</a><a href="/toolkit/">Toolkit</a><a href="/bumble/" aria-current="page">Bumble</a><a href="/about/">About</a><a href="/evidence/">Data & evidence</a><a href="/engage/">Engage</a><a href="https://github.com/blaquebaux" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></details></div></nav>
-<div class="caption">BUMBLE on <b>BlaqueBerē</b> : reviewed briefings and market signals. Each item shows its verification status; items marked mock are examples. Briefings are dated snapshots, not streaming quotes.</div>
+<div class="caption">BUMBLE on <b>BlaqueBerē</b> · Dated briefings and market signals. Check each item’s verification label and observation time.</div>
 <div class="bb">
   <div class="bb-top"><span class="speaker"></span><span class="brand"><b>Blaque</b>Berē</span></div>
   <div class="screen">
@@ -97,7 +97,7 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#0d1016,#05060
   </div>
 </div>
 <div class="legend"><span><i class="g"></i> buy / bullish</span><span><i class="r"></i> sell / risk</span><span><i class="a"></i> watch</span><span>EDGAR = SEC filings</span><span>TAPE = price</span></div>
-<details open class="bb-reading bb-brief"><summary>How to read a briefing</summary><div class="bb-columns"><div><strong>Check the date and label</strong>A verified item is a reviewed snapshot. An archived item may still need verification. A mock item is a fictional example.</div><div><strong>Read the signal</strong>Green, red and amber show how the item was classified. Check the reported move and its timing separately. A filing can be published well after the events it describes.</div><div class="bb-risk"><strong>Watch for</strong>A potential outcome is conditional. Follow the source and check what else changed before attributing a price move to one event.</div></div></details>
+<details open class="bb-reading bb-brief"><summary>How to read a briefing</summary><div class="bb-columns"><div><strong>Check the date and label</strong>Verification pending means the claims still need an editorial check. Verified means an editor checked the claims against their sources. Mock items are fictional examples.</div><div><strong>Read the signal</strong>Green, red and amber show how the item was classified. Check the reported move and its timing separately. A filing can be published well after the events it describes.</div><div class="bb-risk"><strong>Watch for</strong>A potential outcome is conditional. Follow the source and check what else changed before attributing a price move to one event.</div></div></details>
 <div class="hint" id="hint">tap an item to read it full-screen &middot; BACK returns</div>
 
 <script>
@@ -152,11 +152,11 @@ const editorialLabel = a => a.status === "verified" ? "VERIFIED EDITORIAL SNAPSH
 const et = t => new Date(t).toLocaleString("en-US", {timeZone:"America/New_York", dateStyle:"medium",timeStyle:"short"}) + " ET";
 function showArticle(a){
   const label = editorialLabel(a);
-  detailEl.innerHTML = `<div class="dt-kicker">${esc(a.kind)} · ${label}</div><div class="dt-title">${esc(a.title)}</div><div class="dt-sub">${a.original_edition_date ? "Original edition: " + esc(a.original_edition_date) : "Published " + esc(et(a.published_at))}<br>Observed ${esc(et(a.observed_at))}${a.archived_at ? "<br>Archived " + esc(et(a.archived_at)) : ""}</div><div class="dt">` + (a.source_note ? `<div class="pri">${esc(a.source_note)}</div>` : "") +
+  detailEl.innerHTML = `<div class="dt-kicker">${esc(a.kind)} · ${label}</div><div class="dt-title">${esc(a.title)}</div><div class="dt-sub">${a.original_edition_date ? "Original edition: " + esc(a.original_edition_date) : "Edition prepared " + esc(et(a.published_at))}<br>Observed ${esc(et(a.observed_at))}${a.archived_at ? "<br>Archived " + esc(et(a.archived_at)) : ""}</div><div class="dt">` + ((a.source_note || a.verification_note) ? `<div class="pri">${esc(a.source_note || a.verification_note)}</div>` : "") +
     a.sections.map(s=>`<h4>${esc(s.heading)}</h4>`+(s.paragraphs||[]).map(p=>`<p>${esc(p)}</p>`).join("")+(s.table ? `<div class="article-table"><table><thead><tr>${s.table.headers.map(x=>`<th scope="col">${esc(x)}</th>`).join("")}</tr></thead><tbody>${s.table.rows.map(row=>`<tr>${row.map(x=>`<td>${esc(x)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "")+(s.list ? `<ul>${s.list.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>` : "")).join("") +
     (a.signal ? `<div class="pri">${esc(a.signal)}</div>` : "") + `<h4>Sources</h4>` +
     a.sources.map(s=>`<a class="tag" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a> `).join("") +
-    `<p>Reviewed by ${esc(a.reviewed_by)}</p><a class="tag" href="#">All articles</a>` +
+    `<p>${a.status==='verified'?'Reviewed by':'Editorial record ·'} ${esc(a.reviewed_by)}</p><a class="tag" href="#">All articles</a>` +
     articles.filter(x=>x.id!==a.id).map(x=>`<a class="tag" href="#brief/${esc(x.id)}">${esc(x.title)} · ${esc(et(x.published_at))}</a>`).join(" ") + `</div>`;
   feedEl.style.display="none"; detailEl.style.display="block"; detailEl.scrollTop=0;
   apphead.innerHTML=`<button class="back" onclick="goBack()" aria-label="Back to feed">‹</button> BUMBLE<span class="sub">// ${esc(a.kind)} brief</span>`;
@@ -189,7 +189,7 @@ Promise.allSettled([
   ITEMS = signals.status === "fulfilled" ? signals.value.events || [] : [];
   ITEMS = articles.map(a=>({article:a,sender:a.kind==="weekly"?"WEEKLY":"PULSE",chip:a.kind==="weekly"?"WEEKLY":"PULSE",tkr:a.kind==="weekly"?"WEEKLY BRIEF":"MARKET PULSE",cls:"brief",date:new Date(a.published_at).toLocaleDateString("en-US",{timeZone:"America/New_York",year:"numeric",month:"long",day:"numeric"}),ts:a.published_at,time:a.kind === "weekly" ? "WEEKLY" : new Date(a.published_at).toLocaleTimeString("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit"}) + " ET",head:a.title,note:a.summary})).concat(ITEMS);
   ITEMS.sort((a,b)=>Date.parse(b.ts)-Date.parse(a.ts)); render();
-  feedEl.insertAdjacentHTML("afterbegin", `<div class="empty" style="padding:10px">${briefs.status === "rejected" ? "Briefings unavailable; retry later" : articles.length ? "Weekday morning / afternoon · Saturday weekly" : "No reviewed briefings published yet"}</div>`);
+  feedEl.insertAdjacentHTML("afterbegin", `<div class="empty" style="padding:10px">${briefs.status === "rejected" ? "Briefings unavailable; retry later" : articles.length ? "Weekday morning / afternoon · Saturday weekly" : "No briefings published yet"}</div>`);
   if(signals.status === "rejected") feedEl.insertAdjacentHTML("beforeend", '<div class="empty">Market signals unavailable</div>');
   const generated = signals.status === "fulfilled" && signals.value.generated_at;
   const signalAgeHours = generated ? (Date.now() - Date.parse(generated)) / 3600000 : Infinity;

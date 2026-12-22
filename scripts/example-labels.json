@@ -1,0 +1,2592 @@
+{
+  "AAPL": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Apple",
+    "risk": "single-name: mega-cap growth",
+    "sector": "Technology",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "ABBV": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "AbbVie",
+    "risk": "single-name: pharma income",
+    "sector": "Healthcare",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bio",
+        "bio"
+      ]
+    ]
+  },
+  "ABT": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Abbott",
+    "risk": "single-name: med devices",
+    "sector": "Healthcare",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bio",
+        "bio"
+      ]
+    ]
+  },
+  "ADBE": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Adobe",
+    "risk": "single-name: growth software",
+    "sector": "Technology",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "AGG": {
+    "classification_state": "curated",
+    "cls": "Bond ETF",
+    "n": "US aggregate",
+    "risk": "core bond beta",
+    "sector": "Core bonds",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bands",
+        "bands"
+      ]
+    ]
+  },
+  "AMD": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "AMD",
+    "risk": "single-name: high-beta semis",
+    "sector": "Technology",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "AMGN": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Amgen",
+    "risk": "single-name: biotech large cap",
+    "sector": "Healthcare",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bio",
+        "bio"
+      ]
+    ]
+  },
+  "AMZN": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Amazon",
+    "risk": "single-name: mega-cap growth",
+    "sector": "Discretionary",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "APO": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Apollo",
+    "risk": "single-name: listed PE / credit",
+    "sector": "Financials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "blackstone",
+        "blackstone"
+      ]
+    ]
+  },
+  "AVGO": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Broadcom",
+    "risk": "single-name: high-beta semis",
+    "sector": "Technology",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "AXP": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Amex",
+    "risk": "single-name: consumer credit",
+    "sector": "Financials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "basel",
+        "basel"
+      ]
+    ]
+  },
+  "BA": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Boeing",
+    "risk": "single-name: deep cyclical, idiosyncratic",
+    "sector": "Industrials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "battered",
+        "battered"
+      ]
+    ]
+  },
+  "BAC": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Bank of America",
+    "risk": "single-name: bank factor",
+    "sector": "Financials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "basel",
+        "basel"
+      ]
+    ]
+  },
+  "BALT": {
+    "classification_state": "curated",
+    "cls": "Defined outcome",
+    "n": "Buffered equity",
+    "risk": "symmetric beta-reduction + fee",
+    "sector": "Structure",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bezel",
+        "bezel"
+      ],
+      [
+        "buckler",
+        "buckler"
+      ]
+    ]
+  },
+  "BIL": {
+    "classification_state": "curated",
+    "cls": "Bond ETF",
+    "n": "T-bills",
+    "risk": "cash, no risk premium",
+    "sector": "Cash",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bide",
+        "bide"
+      ]
+    ]
+  },
+  "BITO": {
+    "classification_state": "curated",
+    "cls": "Crypto ETF",
+    "n": "Bitcoin futures ETF",
+    "risk": "BTC + roll",
+    "sector": "Crypto",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bitdollar",
+        "bitdollar"
+      ]
+    ]
+  },
+  "BKLN": {
+    "classification_state": "curated",
+    "cls": "Bond ETF",
+    "n": "Leveraged loans",
+    "risk": "floating-rate credit, liquidity tail",
+    "sector": "Private credit",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bedrock",
+        "bedrock"
+      ]
+    ]
+  },
+  "BLK": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "BlackRock",
+    "risk": "single-name: asset-manager beta",
+    "sector": "Financials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "blackstone",
+        "blackstone"
+      ]
+    ]
+  },
+  "BND": {
+    "classification_state": "curated",
+    "cls": "Bond ETF",
+    "n": "US total bond",
+    "risk": "core bond beta",
+    "sector": "Core bonds",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bands",
+        "bands"
+      ]
+    ]
+  },
+  "BRK.B": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Berkshire",
+    "risk": "single-name: quality/value conglomerate",
+    "sector": "Financials",
+    "skew": 0,
+    "sleeve": [
+      [
+        "buffett",
+        "buffett"
+      ]
+    ]
+  },
+  "BTC": {
+    "classification_state": "curated",
+    "cls": "Crypto",
+    "n": "Bitcoin",
+    "risk": "crypto beta, fat tails",
+    "sector": "Crypto",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bitdollar",
+        "bitdollar"
+      ]
+    ]
+  },
+  "BUFR": {
+    "classification_state": "curated",
+    "cls": "Defined outcome",
+    "n": "Laddered buffer",
+    "risk": "capped equity + fee",
+    "sector": "Structure",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bezel",
+        "bezel"
+      ]
+    ]
+  },
+  "BX": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Blackstone",
+    "risk": "single-name: listed PE, levered pro-cyclical",
+    "sector": "Financials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "blackstone",
+        "blackstone"
+      ]
+    ]
+  },
+  "C": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Citigroup",
+    "risk": "single-name: bank factor",
+    "sector": "Financials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "basel",
+        "basel"
+      ]
+    ]
+  },
+  "CAT": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Caterpillar",
+    "risk": "single-name: global cyclical",
+    "sector": "Industrials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bigbrother",
+        "bigbrother"
+      ]
+    ]
+  },
+  "COIN": {
+    "classification_state": "curated",
+    "cls": "Crypto equity",
+    "n": "Coinbase",
+    "risk": "levered crypto proxy",
+    "sector": "Crypto",
+    "skew": -1,
+    "sleeve": [
+      [
+        "byproduct",
+        "byproduct"
+      ]
+    ]
+  },
+  "COP": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "ConocoPhillips",
+    "risk": "single-name: E&P energy",
+    "sector": "Energy",
+    "skew": -1,
+    "sleeve": [
+      [
+        "barrel",
+        "barrel"
+      ]
+    ]
+  },
+  "COST": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Costco",
+    "risk": "single-name: defensive retail, high multiple",
+    "sector": "Staples",
+    "skew": 0,
+    "sleeve": [
+      [
+        "belt-tighteners",
+        "belt-tighteners"
+      ]
+    ]
+  },
+  "CRAC": {
+    "cik": "0002070887",
+    "classification_state": "automated_unclassified",
+    "cls": "Single stock",
+    "n": "Crown Reserve Acquisition Corp. I",
+    "provider_symbol": "CRAC",
+    "risk": "Unclassified example",
+    "sector": "Unclassified",
+    "skew": 0,
+    "sleeve": []
+  },
+  "CRM": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Salesforce",
+    "risk": "single-name: growth software",
+    "sector": "Technology",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "CSCO": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Cisco",
+    "risk": "single-name: mature tech",
+    "sector": "Technology",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "CVX": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Chevron",
+    "risk": "single-name: integrated energy",
+    "sector": "Energy",
+    "skew": -1,
+    "sleeve": [
+      [
+        "barrel",
+        "barrel"
+      ]
+    ]
+  },
+  "DBA": {
+    "classification_state": "curated",
+    "cls": "Commodity ETF",
+    "n": "Agriculture",
+    "risk": "ag commodity beta",
+    "sector": "Agriculture",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bonfire",
+        "bonfire"
+      ]
+    ]
+  },
+  "DBC": {
+    "classification_state": "curated",
+    "cls": "Commodity ETF",
+    "n": "Broad commodities",
+    "risk": "commodity beta",
+    "sector": "Commodity",
+    "skew": 0,
+    "sleeve": [
+      [
+        "barrel",
+        "barrel"
+      ],
+      [
+        "bounty",
+        "bounty"
+      ]
+    ]
+  },
+  "DBMF": {
+    "classification_state": "curated",
+    "cls": "Liquid alt",
+    "n": "Managed futures",
+    "risk": "low-corr crisis diversifier",
+    "sector": "Alt",
+    "skew": 1,
+    "sleeve": [
+      [
+        "bootstrap",
+        "bootstrap"
+      ],
+      [
+        "boulder",
+        "boulder"
+      ]
+    ]
+  },
+  "DE": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Deere",
+    "risk": "single-name: ag cyclical",
+    "sector": "Industrials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bonfire",
+        "bonfire"
+      ]
+    ]
+  },
+  "DIA": {
+    "classification_state": "curated",
+    "cls": "US index",
+    "n": "Dow 30",
+    "risk": "large-cap beta",
+    "sector": "Broad",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "DIS": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Disney",
+    "risk": "single-name: cyclical media",
+    "sector": "Communication",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "DIVO": {
+    "classification_state": "curated",
+    "cls": "Income ETF",
+    "n": "Covered-call income",
+    "risk": "income, caps upside",
+    "sector": "Buy-write",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bankroll",
+        "bankroll"
+      ]
+    ]
+  },
+  "EDV": {
+    "classification_state": "curated",
+    "cls": "Bond ETF",
+    "n": "Extended duration",
+    "risk": "very long duration",
+    "sector": "Long duration",
+    "skew": 1,
+    "sleeve": [
+      [
+        "binnacle",
+        "binnacle"
+      ]
+    ]
+  },
+  "EEM": {
+    "classification_state": "curated",
+    "cls": "Intl ETF",
+    "n": "Emerging markets",
+    "risk": "EM beta, short-dollar",
+    "sector": "EM",
+    "skew": -1,
+    "sleeve": [
+      [
+        "brics",
+        "brics"
+      ]
+    ]
+  },
+  "EFA": {
+    "classification_state": "curated",
+    "cls": "Intl ETF",
+    "n": "Developed ex-US",
+    "risk": "US beta wearing a flag",
+    "sector": "Developed",
+    "skew": -1,
+    "sleeve": [
+      [
+        "emea",
+        "emea"
+      ]
+    ]
+  },
+  "EMB": {
+    "classification_state": "curated",
+    "cls": "Bond ETF",
+    "n": "EM debt",
+    "risk": "short-dollar carry, crash tail",
+    "sector": "Credit / EM",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bazaar",
+        "bazaar"
+      ]
+    ]
+  },
+  "ETH": {
+    "classification_state": "curated",
+    "cls": "Crypto",
+    "n": "Ethereum",
+    "risk": "higher-beta crypto",
+    "sector": "Crypto",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bitdollar",
+        "bitdollar"
+      ],
+      [
+        "brash",
+        "brash"
+      ]
+    ]
+  },
+  "ETHA": {
+    "classification_state": "curated",
+    "cls": "Crypto ETF",
+    "n": "Ethereum ETF",
+    "risk": "spot ETH",
+    "sector": "Crypto",
+    "skew": -1,
+    "sleeve": [
+      [
+        "brash",
+        "brash"
+      ]
+    ]
+  },
+  "EWJ": {
+    "classification_state": "curated",
+    "cls": "Intl ETF",
+    "n": "Japan",
+    "risk": "Japan beta + FX",
+    "sector": "Japan",
+    "skew": -1,
+    "sleeve": [
+      [
+        "emea",
+        "emea"
+      ]
+    ]
+  },
+  "EWZ": {
+    "classification_state": "curated",
+    "cls": "Intl ETF",
+    "n": "Brazil",
+    "risk": "EM beta, commodity/FX tail",
+    "sector": "LatAm",
+    "skew": -1,
+    "sleeve": [
+      [
+        "latam",
+        "latam"
+      ]
+    ]
+  },
+  "F": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Ford",
+    "risk": "single-name: auto cyclical",
+    "sector": "Discretionary",
+    "skew": -1,
+    "sleeve": [
+      [
+        "battered",
+        "battered"
+      ]
+    ]
+  },
+  "FXI": {
+    "classification_state": "curated",
+    "cls": "Intl ETF",
+    "n": "China large-cap",
+    "risk": "China beta, policy tail",
+    "sector": "China",
+    "skew": -1,
+    "sleeve": [
+      [
+        "brics",
+        "brics"
+      ]
+    ]
+  },
+  "GDX": {
+    "classification_state": "curated",
+    "cls": "Commodity ETF",
+    "n": "Gold miners",
+    "risk": "1.9x-levered gold, drag",
+    "sector": "Gold",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bullion",
+        "bullion"
+      ]
+    ]
+  },
+  "GDXJ": {
+    "classification_state": "curated",
+    "cls": "Commodity ETF",
+    "n": "Junior gold miners",
+    "risk": "high-beta miners",
+    "sector": "Gold",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bullion",
+        "bullion"
+      ]
+    ]
+  },
+  "GE": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "GE Aerospace",
+    "risk": "single-name: aerospace cyclical",
+    "sector": "Industrials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bigbrother",
+        "bigbrother"
+      ]
+    ]
+  },
+  "GILD": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Gilead",
+    "risk": "single-name: biotech, income",
+    "sector": "Healthcare",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bio",
+        "bio"
+      ]
+    ]
+  },
+  "GLD": {
+    "classification_state": "curated",
+    "cls": "Commodity ETF",
+    "n": "Gold",
+    "risk": "hard-money diversifier",
+    "sector": "Gold",
+    "skew": 1,
+    "sleeve": [
+      [
+        "bullion",
+        "bullion"
+      ]
+    ]
+  },
+  "GM": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "General Motors",
+    "risk": "single-name: auto cyclical",
+    "sector": "Discretionary",
+    "skew": -1,
+    "sleeve": [
+      [
+        "battered",
+        "battered"
+      ]
+    ]
+  },
+  "GOOG": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Alphabet",
+    "risk": "single-name: mega-cap growth",
+    "sector": "Communication",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "GOOGL": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Alphabet",
+    "risk": "single-name: mega-cap growth",
+    "sector": "Communication",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "GOVT": {
+    "classification_state": "curated",
+    "cls": "Bond ETF",
+    "n": "US Treasuries",
+    "risk": "broad Treasury duration",
+    "sector": "Duration",
+    "skew": 1,
+    "sleeve": [
+      [
+        "binnacle",
+        "binnacle"
+      ]
+    ]
+  },
+  "GS": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Goldman Sachs",
+    "risk": "single-name: capital-markets bank",
+    "sector": "Financials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "basel",
+        "basel"
+      ]
+    ]
+  },
+  "HD": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Home Depot",
+    "risk": "single-name: housing cyclical",
+    "sector": "Discretionary",
+    "skew": -1,
+    "sleeve": [
+      [
+        "brownstone",
+        "brownstone"
+      ]
+    ]
+  },
+  "HON": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Honeywell",
+    "risk": "single-name: diversified industrial",
+    "sector": "Industrials",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bigbrother",
+        "bigbrother"
+      ]
+    ]
+  },
+  "HYG": {
+    "classification_state": "curated",
+    "cls": "Bond ETF",
+    "n": "High-yield credit",
+    "risk": "HY spread, equity-like tail",
+    "sector": "Credit",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bedrock",
+        "bedrock"
+      ],
+      [
+        "battered",
+        "battered"
+      ]
+    ]
+  },
+  "IAU": {
+    "classification_state": "curated",
+    "cls": "Commodity ETF",
+    "n": "Gold",
+    "risk": "hard-money diversifier",
+    "sector": "Gold",
+    "skew": 1,
+    "sleeve": [
+      [
+        "bullion",
+        "bullion"
+      ]
+    ]
+  },
+  "IBIT": {
+    "classification_state": "curated",
+    "cls": "Crypto ETF",
+    "n": "Bitcoin ETF",
+    "risk": "spot BTC",
+    "sector": "Crypto",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bitdollar",
+        "bitdollar"
+      ]
+    ]
+  },
+  "IBM": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "IBM",
+    "risk": "single-name: mature tech, income",
+    "sector": "Technology",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "IEF": {
+    "classification_state": "curated",
+    "cls": "Bond ETF",
+    "n": "7-10y Treasuries",
+    "risk": "intermediate duration",
+    "sector": "Duration",
+    "skew": 1,
+    "sleeve": [
+      [
+        "binnacle",
+        "binnacle"
+      ]
+    ]
+  },
+  "IGV": {
+    "classification_state": "curated",
+    "cls": "Industry ETF",
+    "n": "Software",
+    "risk": "high-beta software",
+    "sector": "Software",
+    "skew": -1,
+    "sleeve": [
+      [
+        "broad",
+        "broad"
+      ]
+    ]
+  },
+  "ILF": {
+    "classification_state": "curated",
+    "cls": "Intl ETF",
+    "n": "Latin America",
+    "risk": "EM beta",
+    "sector": "LatAm",
+    "skew": -1,
+    "sleeve": [
+      [
+        "latam",
+        "latam"
+      ]
+    ]
+  },
+  "INDA": {
+    "classification_state": "curated",
+    "cls": "Intl ETF",
+    "n": "India",
+    "risk": "EM growth beta",
+    "sector": "India",
+    "skew": -1,
+    "sleeve": [
+      [
+        "brics",
+        "brics"
+      ]
+    ]
+  },
+  "INTC": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Intel",
+    "risk": "single-name: semis, turnaround",
+    "sector": "Technology",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "ITB": {
+    "classification_state": "curated",
+    "cls": "Industry ETF",
+    "n": "Homebuilders",
+    "risk": "rate-sensitive cyclical",
+    "sector": "Homebuild",
+    "skew": -1,
+    "sleeve": [
+      [
+        "brownstone",
+        "brownstone"
+      ]
+    ]
+  },
+  "IWM": {
+    "classification_state": "curated",
+    "cls": "US index",
+    "n": "Russell 2000",
+    "risk": "small-cap beta, higher vol",
+    "sector": "Small cap",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "IYR": {
+    "classification_state": "curated",
+    "cls": "Real-estate ETF",
+    "n": "US REITs",
+    "risk": "equity+duration beta",
+    "sector": "Real estate",
+    "skew": -1,
+    "sleeve": [
+      [
+        "brownstone",
+        "brownstone"
+      ]
+    ]
+  },
+  "IYT": {
+    "classification_state": "curated",
+    "cls": "Industry ETF",
+    "n": "Transports",
+    "risk": "cyclical bellwether",
+    "sector": "Transport",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bellwether",
+        "bellwether"
+      ]
+    ]
+  },
+  "JEPI": {
+    "classification_state": "curated",
+    "cls": "Income ETF",
+    "n": "Equity premium income",
+    "risk": "income, caps upside",
+    "sector": "Buy-write",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bankroll",
+        "bankroll"
+      ]
+    ]
+  },
+  "JEPQ": {
+    "classification_state": "curated",
+    "cls": "Income ETF",
+    "n": "Nasdaq premium income",
+    "risk": "income on growth, caps upside",
+    "sector": "Buy-write",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bankroll",
+        "bankroll"
+      ]
+    ]
+  },
+  "JETS": {
+    "classification_state": "curated",
+    "cls": "Industry ETF",
+    "n": "Airlines",
+    "risk": "deep cyclical, crisis-fragile",
+    "sector": "Airlines",
+    "skew": -1,
+    "sleeve": [
+      [
+        "battered",
+        "battered"
+      ]
+    ]
+  },
+  "JNJ": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "J&J",
+    "risk": "single-name: defensive large cap",
+    "sector": "Healthcare",
+    "skew": 1,
+    "sleeve": [
+      [
+        "bio",
+        "bio"
+      ]
+    ]
+  },
+  "JNK": {
+    "classification_state": "curated",
+    "cls": "Bond ETF",
+    "n": "High-yield credit",
+    "risk": "HY spread tail",
+    "sector": "Credit",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bedrock",
+        "bedrock"
+      ]
+    ]
+  },
+  "JPM": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "JPMorgan",
+    "risk": "single-name: bank: economy + duration",
+    "sector": "Financials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "basel",
+        "basel"
+      ]
+    ]
+  },
+  "KKR": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "KKR",
+    "risk": "single-name: listed PE",
+    "sector": "Financials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "blackstone",
+        "blackstone"
+      ]
+    ]
+  },
+  "KMLM": {
+    "classification_state": "curated",
+    "cls": "Liquid alt",
+    "n": "Managed futures",
+    "risk": "trend diversifier",
+    "sector": "Alt",
+    "skew": 1,
+    "sleeve": [
+      [
+        "boulder",
+        "boulder"
+      ]
+    ]
+  },
+  "KO": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Coca-Cola",
+    "risk": "single-name: defensive staple",
+    "sector": "Staples",
+    "skew": 1,
+    "sleeve": [
+      [
+        "belt-tighteners",
+        "belt-tighteners"
+      ]
+    ]
+  },
+  "KRE": {
+    "classification_state": "curated",
+    "cls": "Industry ETF",
+    "n": "Regional banks",
+    "risk": "rate/credit-sensitive banks",
+    "sector": "Banks",
+    "skew": -1,
+    "sleeve": [
+      [
+        "basel",
+        "basel"
+      ]
+    ]
+  },
+  "LLY": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Eli Lilly",
+    "risk": "single-name: growth pharma, high multiple",
+    "sector": "Healthcare",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bio",
+        "bio"
+      ]
+    ]
+  },
+  "LMT": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Lockheed",
+    "risk": "single-name: defense, low-beta",
+    "sector": "Industrials",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bulk",
+        "bulk"
+      ]
+    ]
+  },
+  "LOW": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Lowe's",
+    "risk": "single-name: housing cyclical",
+    "sector": "Discretionary",
+    "skew": -1,
+    "sleeve": [
+      [
+        "brownstone",
+        "brownstone"
+      ]
+    ]
+  },
+  "LQD": {
+    "classification_state": "curated",
+    "cls": "Bond ETF",
+    "n": "IG credit",
+    "risk": "credit spread, crash-correlated",
+    "sector": "Credit",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bedrock",
+        "bedrock"
+      ]
+    ]
+  },
+  "MA": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Mastercard",
+    "risk": "single-name: payments network",
+    "sector": "Financials",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "MARA": {
+    "classification_state": "curated",
+    "cls": "Crypto equity",
+    "n": "Marathon",
+    "risk": "BTC miner, extreme beta",
+    "sector": "Crypto",
+    "skew": -1,
+    "sleeve": [
+      [
+        "byproduct",
+        "byproduct"
+      ]
+    ]
+  },
+  "MCD": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "McDonald's",
+    "risk": "single-name: defensive consumer",
+    "sector": "Discretionary",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "MDY": {
+    "classification_state": "curated",
+    "cls": "US index",
+    "n": "S&P MidCap 400",
+    "risk": "mid-cap beta",
+    "sector": "Mid cap",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "META": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Meta",
+    "risk": "single-name: mega-cap growth",
+    "sector": "Communication",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "MRK": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Merck",
+    "risk": "single-name: pharma",
+    "sector": "Healthcare",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bio",
+        "bio"
+      ]
+    ]
+  },
+  "MS": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Morgan Stanley",
+    "risk": "single-name: capital-markets bank",
+    "sector": "Financials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "basel",
+        "basel"
+      ]
+    ]
+  },
+  "MSFT": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Microsoft",
+    "risk": "single-name: mega-cap growth",
+    "sector": "Technology",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "MSTR": {
+    "classification_state": "curated",
+    "cls": "Crypto equity",
+    "n": "MicroStrategy",
+    "risk": "levered BTC proxy, extreme tail",
+    "sector": "Crypto",
+    "skew": -1,
+    "sleeve": [
+      [
+        "byproduct",
+        "byproduct"
+      ]
+    ]
+  },
+  "MTUM": {
+    "classification_state": "curated",
+    "cls": "Factor ETF",
+    "n": "Momentum factor",
+    "risk": "momentum, crash-prone",
+    "sector": "Momentum",
+    "skew": -1,
+    "sleeve": [
+      [
+        "boom",
+        "boom"
+      ],
+      [
+        "bulwark",
+        "bulwark"
+      ]
+    ]
+  },
+  "MUB": {
+    "classification_state": "curated",
+    "cls": "Bond ETF",
+    "n": "Municipals",
+    "risk": "tax-advantaged carry",
+    "sector": "Muni",
+    "skew": 0,
+    "sleeve": [
+      [
+        "borough",
+        "borough"
+      ]
+    ]
+  },
+  "NFLX": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Netflix",
+    "risk": "single-name: growth media",
+    "sector": "Communication",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "NKE": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Nike",
+    "risk": "single-name: consumer cyclical",
+    "sector": "Discretionary",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "NOW": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "ServiceNow",
+    "risk": "single-name: growth software",
+    "sector": "Technology",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "NVDA": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Nvidia",
+    "risk": "single-name: high-beta growth, fat tails",
+    "sector": "Technology",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "OMSW": {
+    "cik": "0001944902",
+    "classification_state": "automated_unclassified",
+    "cls": "Single stock",
+    "n": "Ohmyswift Ltd",
+    "provider_symbol": "OMSW",
+    "risk": "Unclassified example",
+    "sector": "Unclassified",
+    "skew": 0,
+    "sleeve": []
+  },
+  "ORCL": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Oracle",
+    "risk": "single-name: large-cap tech",
+    "sector": "Technology",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "OXY": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Occidental",
+    "risk": "single-name: high-beta E&P",
+    "sector": "Energy",
+    "skew": -1,
+    "sleeve": [
+      [
+        "barrel",
+        "barrel"
+      ]
+    ]
+  },
+  "PEP": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "PepsiCo",
+    "risk": "single-name: defensive staple",
+    "sector": "Staples",
+    "skew": 1,
+    "sleeve": [
+      [
+        "belt-tighteners",
+        "belt-tighteners"
+      ]
+    ]
+  },
+  "PFE": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Pfizer",
+    "risk": "single-name: pharma, value",
+    "sector": "Healthcare",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bio",
+        "bio"
+      ]
+    ]
+  },
+  "PFF": {
+    "classification_state": "curated",
+    "cls": "Bond ETF",
+    "n": "Preferreds",
+    "risk": "levered credit+duration tail",
+    "sector": "Hybrids",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bowed",
+        "bowed"
+      ]
+    ]
+  },
+  "PG": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "P&G",
+    "risk": "single-name: defensive staple",
+    "sector": "Staples",
+    "skew": 1,
+    "sleeve": [
+      [
+        "belt-tighteners",
+        "belt-tighteners"
+      ]
+    ]
+  },
+  "PLTR": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Palantir",
+    "risk": "single-name: high-beta growth, extreme multiple",
+    "sector": "Technology",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "PM": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Philip Morris",
+    "risk": "single-name: defensive, income",
+    "sector": "Staples",
+    "skew": 0,
+    "sleeve": [
+      [
+        "belt-tighteners",
+        "belt-tighteners"
+      ]
+    ]
+  },
+  "QAI": {
+    "classification_state": "curated",
+    "cls": "Liquid alt",
+    "n": "HF multi-strategy",
+    "risk": "rentable HF beta, cash-like",
+    "sector": "Alt",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bootstrap",
+        "bootstrap"
+      ]
+    ]
+  },
+  "QCOM": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Qualcomm",
+    "risk": "single-name: semis",
+    "sector": "Technology",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "QQQ": {
+    "classification_state": "curated",
+    "cls": "US index",
+    "n": "Nasdaq 100",
+    "risk": "growth beta, deeper drawdowns",
+    "sector": "Growth",
+    "skew": -1,
+    "sleeve": [
+      [
+        "broad",
+        "broad"
+      ],
+      [
+        "bull",
+        "bull"
+      ]
+    ]
+  },
+  "QUAL": {
+    "classification_state": "curated",
+    "cls": "Factor ETF",
+    "n": "Quality factor",
+    "risk": "quality ~ SPY-like",
+    "sector": "Quality",
+    "skew": 0,
+    "sleeve": [
+      [
+        "buffett",
+        "buffett"
+      ],
+      [
+        "blemish",
+        "blemish"
+      ]
+    ]
+  },
+  "REM": {
+    "classification_state": "curated",
+    "cls": "Real-estate ETF",
+    "n": "Mortgage REITs",
+    "risk": "-70% drawdown yield landmine",
+    "sector": "Real estate",
+    "skew": -1,
+    "sleeve": [
+      [
+        "brownstone",
+        "brownstone"
+      ]
+    ]
+  },
+  "REZ": {
+    "classification_state": "curated",
+    "cls": "Real-estate ETF",
+    "n": "Residential REITs",
+    "risk": "REIT sub-sector",
+    "sector": "Real estate",
+    "skew": -1,
+    "sleeve": [
+      [
+        "boulevard",
+        "boulevard"
+      ]
+    ]
+  },
+  "RIOT": {
+    "classification_state": "curated",
+    "cls": "Crypto equity",
+    "n": "Riot",
+    "risk": "BTC miner, extreme beta",
+    "sector": "Crypto",
+    "skew": -1,
+    "sleeve": [
+      [
+        "byproduct",
+        "byproduct"
+      ]
+    ]
+  },
+  "RIVN": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Rivian",
+    "risk": "single-name: EV, cash-burn tail",
+    "sector": "Discretionary",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "RSP": {
+    "classification_state": "curated",
+    "cls": "US index",
+    "n": "S&P equal weight",
+    "risk": "equal-weight beta",
+    "sector": "Broad",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "RTX": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "RTX",
+    "risk": "single-name: defense",
+    "sector": "Industrials",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bulk",
+        "bulk"
+      ]
+    ]
+  },
+  "SBUX": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Starbucks",
+    "risk": "single-name: consumer cyclical",
+    "sector": "Discretionary",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "SCHH": {
+    "classification_state": "curated",
+    "cls": "Real-estate ETF",
+    "n": "US REITs",
+    "risk": "equity+duration beta",
+    "sector": "Real estate",
+    "skew": -1,
+    "sleeve": [
+      [
+        "brownstone",
+        "brownstone"
+      ]
+    ]
+  },
+  "SCHW": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Schwab",
+    "risk": "single-name: broker, rate-sensitive",
+    "sector": "Financials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "basel",
+        "basel"
+      ]
+    ]
+  },
+  "SHY": {
+    "classification_state": "curated",
+    "cls": "Bond ETF",
+    "n": "1-3y Treasuries",
+    "risk": "near-cash",
+    "sector": "Short duration",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bide",
+        "bide"
+      ]
+    ]
+  },
+  "SIZE": {
+    "classification_state": "curated",
+    "cls": "Factor ETF",
+    "n": "Size factor",
+    "risk": "size tilt",
+    "sector": "Size",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "SLB": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Schlumberger",
+    "risk": "single-name: oil services",
+    "sector": "Energy",
+    "skew": -1,
+    "sleeve": [
+      [
+        "barrel",
+        "barrel"
+      ]
+    ]
+  },
+  "SLV": {
+    "classification_state": "curated",
+    "cls": "Commodity ETF",
+    "n": "Silver",
+    "risk": "higher-beta precious",
+    "sector": "Precious",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bullion",
+        "bullion"
+      ]
+    ]
+  },
+  "SMH": {
+    "classification_state": "curated",
+    "cls": "Industry ETF",
+    "n": "Semiconductors",
+    "risk": "high-beta semis",
+    "sector": "Semis",
+    "skew": -1,
+    "sleeve": [
+      [
+        "broad",
+        "broad"
+      ]
+    ]
+  },
+  "SOL": {
+    "classification_state": "curated",
+    "cls": "Crypto",
+    "n": "Solana",
+    "risk": "high-beta crypto",
+    "sector": "Crypto",
+    "skew": -1,
+    "sleeve": [
+      [
+        "brash",
+        "brash"
+      ]
+    ]
+  },
+  "SOXX": {
+    "classification_state": "curated",
+    "cls": "Industry ETF",
+    "n": "Semiconductors",
+    "risk": "high-beta semis",
+    "sector": "Semis",
+    "skew": -1,
+    "sleeve": [
+      [
+        "broad",
+        "broad"
+      ]
+    ]
+  },
+  "SPCX": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "SpaceX",
+    "risk": "single-name: newly listed aerospace, connectivity and AI; limited trading history",
+    "sector": "Technology",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "SPLV": {
+    "classification_state": "curated",
+    "cls": "Factor ETF",
+    "n": "Low volatility",
+    "risk": "low-vol defensive",
+    "sector": "Low-vol",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bunker",
+        "bunker"
+      ]
+    ]
+  },
+  "SPY": {
+    "classification_state": "curated",
+    "cls": "US index",
+    "n": "S&P 500",
+    "risk": "market beta",
+    "sector": "Broad",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "SQQQ": {
+    "classification_state": "curated",
+    "cls": "Leveraged",
+    "n": "-3x Nasdaq",
+    "risk": "inverse, structural bleed",
+    "sector": "Leverage",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bear",
+        "bear"
+      ]
+    ]
+  },
+  "SVXY": {
+    "classification_state": "curated",
+    "cls": "Volatility ETF",
+    "n": "Short VIX",
+    "risk": "short-vol ruin shape",
+    "sector": "Short-vol",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bravado",
+        "bravado"
+      ],
+      [
+        "bushel",
+        "bushel"
+      ]
+    ]
+  },
+  "T": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "AT&T",
+    "risk": "single-name: telecom income",
+    "sector": "Communication",
+    "skew": 0,
+    "sleeve": [
+      [
+        "belt-tighteners",
+        "belt-tighteners"
+      ]
+    ]
+  },
+  "TIP": {
+    "classification_state": "curated",
+    "cls": "Bond ETF",
+    "n": "TIPS",
+    "risk": "real-rate / inflation",
+    "sector": "Inflation",
+    "skew": 0,
+    "sleeve": [
+      [
+        "belt-tighteners",
+        "belt-tighteners"
+      ]
+    ]
+  },
+  "TLT": {
+    "classification_state": "curated",
+    "cls": "Bond ETF",
+    "n": "20y+ Treasuries",
+    "risk": "long duration, rate bet",
+    "sector": "Long duration",
+    "skew": 1,
+    "sleeve": [
+      [
+        "binnacle",
+        "binnacle"
+      ],
+      [
+        "backstop",
+        "backstop"
+      ]
+    ]
+  },
+  "TMO": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Thermo Fisher",
+    "risk": "single-name: life-science tools",
+    "sector": "Healthcare",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bio",
+        "bio"
+      ]
+    ]
+  },
+  "TMUS": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "T-Mobile",
+    "risk": "single-name: telecom",
+    "sector": "Communication",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "TQQQ": {
+    "classification_state": "curated",
+    "cls": "Leveraged",
+    "n": "3x Nasdaq",
+    "risk": "3x growth, ruin-shaped",
+    "sector": "Leverage",
+    "skew": -1,
+    "sleeve": [
+      [
+        "belligerent",
+        "belligerent"
+      ]
+    ]
+  },
+  "TSLA": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Tesla",
+    "risk": "single-name: high-beta growth/EV, extreme tail",
+    "sector": "Discretionary",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "TXN": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Texas Instruments",
+    "risk": "single-name: analog semis",
+    "sector": "Technology",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "UNG": {
+    "classification_state": "curated",
+    "cls": "Commodity ETF",
+    "n": "Natural gas",
+    "risk": "heavy contango bleed",
+    "sector": "Energy",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bonfire",
+        "bonfire"
+      ]
+    ]
+  },
+  "UNH": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "UnitedHealth",
+    "risk": "single-name: managed care",
+    "sector": "Healthcare",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bio",
+        "bio"
+      ]
+    ]
+  },
+  "UNP": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Union Pacific",
+    "risk": "single-name: rail bellwether",
+    "sector": "Industrials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bellwether",
+        "bellwether"
+      ]
+    ]
+  },
+  "UPRO": {
+    "classification_state": "curated",
+    "cls": "Leveraged",
+    "n": "3x S&P 500",
+    "risk": "3x beta, ruin-shaped",
+    "sector": "Leverage",
+    "skew": -1,
+    "sleeve": [
+      [
+        "belligerent",
+        "belligerent"
+      ],
+      [
+        "beaming",
+        "beaming"
+      ]
+    ]
+  },
+  "UPS": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "UPS",
+    "risk": "single-name: logistics bellwether",
+    "sector": "Industrials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bellwether",
+        "bellwether"
+      ]
+    ]
+  },
+  "URA": {
+    "classification_state": "curated",
+    "cls": "Commodity ETF",
+    "n": "Uranium",
+    "risk": "thematic energy, high vol",
+    "sector": "Energy",
+    "skew": -1,
+    "sleeve": [
+      [
+        "barrel",
+        "barrel"
+      ]
+    ]
+  },
+  "USMV": {
+    "classification_state": "curated",
+    "cls": "Factor ETF",
+    "n": "Min-volatility",
+    "risk": "low-vol defensive",
+    "sector": "Low-vol",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bunker",
+        "bunker"
+      ]
+    ]
+  },
+  "USO": {
+    "classification_state": "curated",
+    "cls": "Commodity ETF",
+    "n": "Crude oil",
+    "risk": "contango bleed",
+    "sector": "Energy",
+    "skew": -1,
+    "sleeve": [
+      [
+        "barrel",
+        "barrel"
+      ]
+    ]
+  },
+  "UVXY": {
+    "classification_state": "curated",
+    "cls": "Volatility ETF",
+    "n": "1.5x VIX",
+    "risk": "levered vol, severe bleed",
+    "sector": "Long-vol",
+    "skew": 1,
+    "sleeve": [
+      [
+        "bleed",
+        "bleed"
+      ]
+    ]
+  },
+  "V": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Visa",
+    "risk": "single-name: payments network",
+    "sector": "Financials",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "VEA": {
+    "classification_state": "curated",
+    "cls": "Intl ETF",
+    "n": "Developed ex-US",
+    "risk": "US beta + FX drag",
+    "sector": "Developed",
+    "skew": -1,
+    "sleeve": [
+      [
+        "emea",
+        "emea"
+      ]
+    ]
+  },
+  "VIXM": {
+    "classification_state": "curated",
+    "cls": "Volatility ETF",
+    "n": "Mid-term VIX",
+    "risk": "convex tail hedge, bleeds",
+    "sector": "Long-vol",
+    "skew": 1,
+    "sleeve": [
+      [
+        "bleed",
+        "bleed"
+      ]
+    ]
+  },
+  "VLUE": {
+    "classification_state": "curated",
+    "cls": "Factor ETF",
+    "n": "Value factor",
+    "risk": "value, regime-dependent",
+    "sector": "Value",
+    "skew": 0,
+    "sleeve": [
+      [
+        "balanced",
+        "balanced"
+      ]
+    ]
+  },
+  "VNQ": {
+    "classification_state": "curated",
+    "cls": "Real-estate ETF",
+    "n": "US REITs",
+    "risk": "equity+duration, not a diversifier",
+    "sector": "Real estate",
+    "skew": -1,
+    "sleeve": [
+      [
+        "brownstone",
+        "brownstone"
+      ]
+    ]
+  },
+  "VTI": {
+    "classification_state": "curated",
+    "cls": "US index",
+    "n": "US total market",
+    "risk": "market beta",
+    "sector": "Broad",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bogle",
+        "bogle"
+      ]
+    ]
+  },
+  "VWO": {
+    "classification_state": "curated",
+    "cls": "Intl ETF",
+    "n": "Emerging markets",
+    "risk": "EM beta",
+    "sector": "EM",
+    "skew": -1,
+    "sleeve": [
+      [
+        "brics",
+        "brics"
+      ]
+    ]
+  },
+  "VXX": {
+    "classification_state": "curated",
+    "cls": "Volatility ETF",
+    "n": "Short-term VIX",
+    "risk": "convex, heavy bleed",
+    "sector": "Long-vol",
+    "skew": 1,
+    "sleeve": [
+      [
+        "bleed",
+        "bleed"
+      ]
+    ]
+  },
+  "VXZ": {
+    "classification_state": "curated",
+    "cls": "Volatility ETF",
+    "n": "Mid-term VIX",
+    "risk": "convex tail hedge",
+    "sector": "Long-vol",
+    "skew": 1,
+    "sleeve": [
+      [
+        "bleed",
+        "bleed"
+      ]
+    ]
+  },
+  "VZ": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Verizon",
+    "risk": "single-name: telecom income",
+    "sector": "Communication",
+    "skew": 0,
+    "sleeve": [
+      [
+        "belt-tighteners",
+        "belt-tighteners"
+      ]
+    ]
+  },
+  "WFC": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Wells Fargo",
+    "risk": "single-name: bank factor",
+    "sector": "Financials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "basel",
+        "basel"
+      ]
+    ]
+  },
+  "WMT": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Walmart",
+    "risk": "single-name: defensive retail",
+    "sector": "Staples",
+    "skew": 0,
+    "sleeve": [
+      [
+        "belt-tighteners",
+        "belt-tighteners"
+      ]
+    ]
+  },
+  "WTPI": {
+    "classification_state": "curated",
+    "cls": "Income ETF",
+    "n": "Equity premium income (formerly PUTW)",
+    "risk": "sells vol, short convexity",
+    "sector": "Short-vol",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bankroll",
+        "bankroll"
+      ],
+      [
+        "bodega",
+        "bodega"
+      ]
+    ]
+  },
+  "XBI": {
+    "classification_state": "curated",
+    "cls": "Industry ETF",
+    "n": "Biotech",
+    "risk": "idiosyncratic, high dispersion",
+    "sector": "Biotech",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bio",
+        "bio"
+      ]
+    ]
+  },
+  "XLB": {
+    "classification_state": "curated",
+    "cls": "Sector ETF",
+    "n": "Materials",
+    "risk": "cyclical / commodity",
+    "sector": "Materials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "barrel",
+        "barrel"
+      ]
+    ]
+  },
+  "XLC": {
+    "classification_state": "curated",
+    "cls": "Sector ETF",
+    "n": "Communication",
+    "risk": "growth/comm beta",
+    "sector": "Communication",
+    "skew": -1,
+    "sleeve": [
+      [
+        "broad",
+        "broad"
+      ]
+    ]
+  },
+  "XLE": {
+    "classification_state": "curated",
+    "cls": "Sector ETF",
+    "n": "Energy",
+    "risk": "commodity/energy beta",
+    "sector": "Energy",
+    "skew": -1,
+    "sleeve": [
+      [
+        "barrel",
+        "barrel"
+      ]
+    ]
+  },
+  "XLF": {
+    "classification_state": "curated",
+    "cls": "Sector ETF",
+    "n": "Financials",
+    "risk": "banks ~ one rate factor",
+    "sector": "Financials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "basel",
+        "basel"
+      ]
+    ]
+  },
+  "XLI": {
+    "classification_state": "curated",
+    "cls": "Sector ETF",
+    "n": "Industrials",
+    "risk": "cyclical beta",
+    "sector": "Industrials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "bigbrother",
+        "bigbrother"
+      ]
+    ]
+  },
+  "XLK": {
+    "classification_state": "curated",
+    "cls": "Sector ETF",
+    "n": "Technology",
+    "risk": "growth/tech beta",
+    "sector": "Technology",
+    "skew": -1,
+    "sleeve": [
+      [
+        "broad",
+        "broad"
+      ]
+    ]
+  },
+  "XLP": {
+    "classification_state": "curated",
+    "cls": "Sector ETF",
+    "n": "Staples",
+    "risk": "defensive, holds in stress",
+    "sector": "Staples",
+    "skew": 1,
+    "sleeve": [
+      [
+        "belt-tighteners",
+        "belt-tighteners"
+      ]
+    ]
+  },
+  "XLRE": {
+    "classification_state": "curated",
+    "cls": "Sector ETF",
+    "n": "Real estate",
+    "risk": "equity + duration beta",
+    "sector": "Real estate",
+    "skew": -1,
+    "sleeve": [
+      [
+        "brownstone",
+        "brownstone"
+      ]
+    ]
+  },
+  "XLU": {
+    "classification_state": "curated",
+    "cls": "Sector ETF",
+    "n": "Utilities",
+    "risk": "rate-sensitive defensive",
+    "sector": "Utilities",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bunker",
+        "bunker"
+      ]
+    ]
+  },
+  "XLV": {
+    "classification_state": "curated",
+    "cls": "Sector ETF",
+    "n": "Healthcare",
+    "risk": "defensive-ish sector",
+    "sector": "Healthcare",
+    "skew": 0,
+    "sleeve": [
+      [
+        "bio",
+        "bio"
+      ]
+    ]
+  },
+  "XLY": {
+    "classification_state": "curated",
+    "cls": "Sector ETF",
+    "n": "Discretionary",
+    "risk": "cyclical beta",
+    "sector": "Discretionary",
+    "skew": -1,
+    "sleeve": [
+      [
+        "broad",
+        "broad"
+      ]
+    ]
+  },
+  "XME": {
+    "classification_state": "curated",
+    "cls": "Industry ETF",
+    "n": "Metals & mining",
+    "risk": "commodity cyclical",
+    "sector": "Materials",
+    "skew": -1,
+    "sleeve": [
+      [
+        "barrel",
+        "barrel"
+      ]
+    ]
+  },
+  "XOM": {
+    "classification_state": "curated",
+    "cls": "Single stock",
+    "n": "Exxon",
+    "risk": "single-name: integrated energy",
+    "sector": "Energy",
+    "skew": -1,
+    "sleeve": [
+      [
+        "barrel",
+        "barrel"
+      ]
+    ]
+  },
+  "XOP": {
+    "classification_state": "curated",
+    "cls": "Industry ETF",
+    "n": "Oil & gas E&P",
+    "risk": "high-beta energy",
+    "sector": "Energy",
+    "skew": -1,
+    "sleeve": [
+      [
+        "barrel",
+        "barrel"
+      ]
+    ]
+  }
+}

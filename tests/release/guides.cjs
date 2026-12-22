@@ -94,7 +94,7 @@ const path=require('node:path');
   for (const [a,n] of Object.entries({tracker:7,analysis:2,corpus:1,labs:25,capstone:2,toolkit:1,bumble:1})){
     await visit(a);
     if(a==='analysis'){
-      await page.waitForFunction(()=>document.querySelector('#asof').textContent.includes('priced instruments'));
+      await page.waitForFunction(()=>document.querySelector('#asof').textContent.includes('example tickers'));
       await $('#tickers').fill('AAPL SPY UNKNOWNXYZ');await $('#run').click();
       assert.match(await $('#out').innerText(),/Missing tickers are excluded/);
     }

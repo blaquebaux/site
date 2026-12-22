@@ -11,6 +11,8 @@ def stage(dest):
     dest=dest.resolve()
     if dest.exists():
         raise ValueError("Use a new directory for each release")
+    subprocess.run([sys.executable,ROOT/'scripts/illustrations.py'],check=True)
+    subprocess.run([sys.executable,ROOT/'scripts/publish-briefings.py'],cwd=ROOT,check=True)
     names=PUBLIC.read_text().splitlines()
     files=[]
     for name in names:

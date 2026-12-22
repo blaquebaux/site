@@ -32,9 +32,11 @@
         drawer.append(element('summary', 'Evidence record / ' + entry.name));
         const info = element('dl');
         const fields = [
+          ['Research question', p.question], ['Test design', p.design],
           ['Evidence snapshot', entry.evidence_date],
           ['Summary reviewed', entry.summary_reviewed_at],
           ['Study period', p.data_window], ['Benchmark', p.benchmark], ['Costs', p.costs],
+          ['Reported result', p.result], ['Why the test failed', p.failure],
           ['Research status', entry.status_label], ['Source code', 'Private'],
           ['Limitations', p.limitations],
         ];
