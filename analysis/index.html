@@ -298,7 +298,7 @@ function render(r){
  const conc=r.shares[0],small=Math.abs(conc[1])<=.05;
  const leaders=r.shares.filter(([,v])=>Math.abs(v)===Math.abs(conc[1]));
  const topLabel=small?'No factor exceeds ±0.05':leaders.length>1?'Tied by magnitude · '+leaders.map(([f])=>FNAME[f]||f).join(', '):'exposure to '+(FNAME[conc[0]]||conc[0])+', the top factor';
- h+=`<div class="micro" style="margin-top:38px">Portfolio: diversification, skew, mandate fit</div>
+ h+=`<div class="micro" style="margin-top:38px">Illustrative portfolio / diversification, skew and goal fit</div>
   <h2>${r.known.length} ${r.known.length===1?"holding":"holdings"} &middot; ${r.eff.toFixed(1)} effective ${r.eff.toFixed(1)==="1.0"?"bet":"bets"}</h2>
   <div class="strip">
    <div class="tile"><b class="${r.eff<2?'red':r.eff>=3?'good':''}">${r.eff.toFixed(1)}</b><span>effective bets (of ${r.known.length} names)</span></div>
@@ -419,7 +419,7 @@ fetch("public-source-network.json"+location.search,{signal:AbortSignal.timeout(1
 receivePortfolio('analysis',async (file,signal)=>{
  const ticket=readId;await ready;
  if(ticket!==readId||signal.aborted)return 'superseded';
- if(!DATA)throw Error('Market data unavailable. Try again later.');
+ if(!DATA)throw Error('Illustrative data unavailable. Try again later.');
  const text=portfolioText(file);
  parsePortfolio(text,true);
  scenario=file.basis==='scenario'?file.scenario||{inputBasis:'unknown',asOf:file.asOf,edited:false}:null;

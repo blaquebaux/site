@@ -56,12 +56,21 @@ def generate():
 
 
 def verify(root=ROOT):
-    for name, expected in generate().items():
+    files = generate()
+    expected_analysis = files['analysis/data.json']
+    for name, expected in files.items():
         if json.loads((root/name).read_bytes()) != expected:
             raise ValueError('Only the generated illustrative dataset may be published: '+name)
     options = json.loads((root/'tracker/options.json').read_bytes())
     if options.get('source') != MODE or any('quote' in c for c in options['chains']):
         raise ValueError('Expected model-only illustrative options')
+    if [c.get('symbol') for c in options['chains']] != ['SPY','QQQ','IWM']:
+        raise ValueError('Unexpected options examples')
+    for chain in options['chains']:
+        row = expected_analysis['stats'][chain['symbol']]
+        model = chain['model']
+        if (model['asOf'],model['spot'],model['vol']) != (row['asof'],row['px'],row['vol']):
+            raise ValueError('Option inputs must match the simulated portfolio data')
 
 
 if __name__=='__main__':

@@ -150,7 +150,7 @@
  "banyan": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Endowment model / Yale, in liquid form",
+  "desc": "An endowment portfolio built with traded funds",
   "role": "capstone/allocator",
   "routing_priority": 0,
   "status": "null",
@@ -537,7 +537,7 @@
  "bide": {
   "asset_class": "rates",
   "curated": true,
-  "desc": "Cash as a position / wait for the fat pitch",
+  "desc": "Waiting in cash to buy a market decline",
   "role": "carry/income",
   "routing_priority": 0,
   "status": "null",
@@ -761,7 +761,7 @@
  "bloodhound": {
   "asset_class": "credit",
   "curated": false,
-  "desc": "Credit-to-equity lead-lag / the bond knows first",
+  "desc": "Can credit markets predict stock returns?",
   "role": "long-beta",
   "routing_priority": 0,
   "status": "null",
@@ -873,7 +873,7 @@
  "bonfire": {
   "asset_class": "commodity",
   "curated": false,
-  "desc": "Commodity seasonality / calendar premium",
+  "desc": "Seasonal patterns in commodity funds",
   "role": "carry/income",
   "routing_priority": 0,
   "status": "null",
@@ -973,7 +973,7 @@
  "boulevard": {
   "asset_class": "equity",
   "curated": false,
-  "desc": "REIT sub-sector rotation",
+  "desc": "Rotating among real estate sectors",
   "role": "long-beta",
   "routing_priority": 0,
   "status": "null",
@@ -1166,7 +1166,7 @@
  "bridge": {
   "asset_class": "equity",
   "curated": true,
-  "desc": "Stat-arb / pairs / ideal vehicle, no alpha to carry",
+  "desc": "Market-neutral stock pairs",
   "role": "market-neutral",
   "routing_priority": 0,
   "status": "null",
