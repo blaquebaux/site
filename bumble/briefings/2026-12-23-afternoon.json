@@ -1,0 +1,231 @@
+{
+  "id": "2026-12-23-afternoon",
+  "kind": "afternoon",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-23",
+  "title": "Market Pulse: Sticky inflation meets softer investment orders",
+  "summary": "Equities rebound and implied volatility falls, but annual core PCE accelerates, equipment orders contract and Treasury yields remain above 5%. Corporate credit spreads widen only slightly following Tuesday's selloff.",
+  "published_at": "2026-12-23T15:01:23-05:00",
+  "observed_at": "2026-12-23T14:38:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "The November BEA release showed headline PCE inflation of 3.8% year over year, above the Reuters consensus of 3.7%, while core PCE reached 3.4%, matching that consensus but rising from 3.3% in October. Monthly headline and core inflation slowed to 0.1% and 0.2%, respectively. Gasoline prices fell 7.9%; real consumer spending rose 0.3% and the saving rate slipped to 4.2%.",
+        "Third-quarter GDP growth was confirmed at 4.3% annualized. In contrast, November nondefense capital goods orders excluding aircraft fell 1.5% versus a Reuters forecast of a 0.7% gain; related shipments were flat. New home sales fell 11.1% month over month to a 562,000 annualized pace.",
+        "At 2 p.m. ET the major equity indices were positive; Nvidia and Broadcom recovered ground after Tuesday's chip selloff. The VIX fell to 15.85 at 2:38 p.m. ET, according to InsiderFinance using Cboe data. The 10-year Treasury yield remained above 5%, and futures implied roughly an 85% probability of a January quarter-point Fed hike.",
+        "New FRED credit observations show both investment-grade and high-yield spreads widened just 1 basis point on December 22, after narrowing on December 21. Wednesday's credit response is not yet available. EIA data confirmed a US crude inventory build of 828,000 barrels against expectations of a 764,000-barrel draw; oil remained lower."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The key change since this morning is the combination of persistent underlying inflation and weaker forward indicators of equipment investment and housing. Strong prior-quarter GDP is not evidence that current investment momentum is intact.",
+        "Falling oil and volatility may ease near-term risk premiums, but the benchmark funding rate remains elevated. The small credit-spread response to Tuesday's selloff does not show broad credit stress at that close; it cannot confirm today's conditions. An aggregate capital-goods contraction is not by itself evidence of a collapse in AI expenditure."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 24: NYSE equities close at 1 p.m. ET; December 25: closed. Treat holiday price moves cautiously.",
+        "Monitor equipment orders versus shipments, corporate capital-expenditure guidance, housing affordability and household savings.",
+        "Watch Wednesday credit spreads when released, benchmark yields and actual semiconductor export-control decisions."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "If energy relief persists and corporate credit remains contained, a continued equity recovery is plausible. If underlying inflation stays elevated while equipment orders and housing weaken, the likelihood of margin and refinancing pressure rises. One monthly data point does not establish a trend; no calibrated scenario probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Lower volatility is not lower financing cost. Track capital-goods orders against realized shipments and benchmark yields against borrower spreads.",
+  "verification_note": "Verification pending. Automated source retrieval and editorial synthesis; independent human factual and citation review not completed. Market observations are asynchronous. Published_at records editorial preparation, not Pages deployment.",
+  "tables": [
+    {
+      "title": "Macroeconomic releases",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Comparison"
+      ],
+      "rows": [
+        [
+          "Headline PCE YoY",
+          "3.8%",
+          "3.9% October; 3.7% Reuters consensus"
+        ],
+        [
+          "Core PCE YoY",
+          "3.4%",
+          "3.3% October; 3.4% Reuters consensus"
+        ],
+        [
+          "Headline / core PCE MoM",
+          "0.1% / 0.2%",
+          "0.3% / 0.3% October"
+        ],
+        [
+          "Real consumer spending MoM",
+          "+0.3%",
+          "-0.1% October"
+        ],
+        [
+          "Personal saving rate",
+          "4.2%",
+          "4.3% October"
+        ],
+        [
+          "Q3 real GDP annualized",
+          "+4.3%",
+          "Unrevised"
+        ],
+        [
+          "Core capital goods orders MoM",
+          "-1.5%",
+          "+0.7% Reuters consensus"
+        ],
+        [
+          "Core capital goods shipments MoM",
+          "0.0%",
+          "+0.5% October"
+        ],
+        [
+          "New home sales",
+          "562,000 annualized",
+          "-11.1% MoM"
+        ]
+      ]
+    },
+    {
+      "title": "Cross-asset checkpoints",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "S&P 500",
+          "+0.59%",
+          "2 p.m. ET Reuters"
+        ],
+        [
+          "Nasdaq Composite",
+          "+0.83%",
+          "2 p.m. ET Reuters"
+        ],
+        [
+          "Dow Jones",
+          "+0.52%",
+          "2 p.m. ET Reuters"
+        ],
+        [
+          "Nvidia / Broadcom",
+          "+3.0% / +1.8%",
+          "Reuters afternoon"
+        ],
+        [
+          "VIX",
+          "15.85; -1.50 points",
+          "2:38 p.m. ET; InsiderFinance/Cboe"
+        ],
+        [
+          "US 10-year Treasury",
+          "5.026%",
+          "Reuters midday"
+        ],
+        [
+          "Dollar index",
+          "106.3",
+          "Reuters midday"
+        ],
+        [
+          "January Fed hike probability",
+          "Approximately 85%",
+          "CME FedWatch via Reuters"
+        ],
+        [
+          "Brent crude",
+          "$91.17; -2.91%",
+          "12:05 p.m. ET"
+        ],
+        [
+          "WTI crude",
+          "$81.61; -3.24%",
+          "12:05 p.m. ET"
+        ],
+        [
+          "US crude inventories",
+          "+828,000 barrels",
+          "EIA week ended Dec. 18"
+        ],
+        [
+          "Investment-grade / high-yield OAS",
+          "+1 bp / +1 bp",
+          "Dec. 21 to Dec. 22; FRED"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "BEA: Personal income and outlays, November",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    {
+      "label": "Reuters: PCE details, savings and rate expectations",
+      "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/"
+    },
+    {
+      "label": "Reuters via MarketScreener: PCE consensus",
+      "url": "https://ca.marketscreener.com/news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-ce7959dadd80fe26"
+    },
+    {
+      "label": "Reuters: GDP third estimate",
+      "url": "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/"
+    },
+    {
+      "label": "Reuters: Capital goods orders",
+      "url": "https://www.reuters.com/business/aerospace-defense/us-core-capital-goods-unexpectedly-fall-november-2026-12-23/"
+    },
+    {
+      "label": "Reuters: New home sales",
+      "url": "https://www.reuters.com/world/us/us-new-home-sales-drop-more-than-four-year-low-november-2026-12-23/"
+    },
+    {
+      "label": "Reuters: Afternoon equity markets",
+      "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+    },
+    {
+      "label": "Reuters: Global markets, rates and dollar",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/"
+    },
+    {
+      "label": "InsiderFinance: Intraday VIX, Cboe data",
+      "url": "https://www.insiderfinance.io/vix"
+    },
+    {
+      "label": "Reuters: Crude prices",
+      "url": "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/"
+    },
+    {
+      "label": "Reuters: EIA inventory release",
+      "url": "https://www.reuters.com/business/energy/us-crude-stocks-gasoline-distillate-inventories-rise-eia-says-2026-12-23/"
+    },
+    {
+      "label": "FRED: Investment-grade OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "NYSE: Trading hours and holidays",
+      "url": "https://www.nyse.com/trade/hours-calendars?os=a"
+    }
+  ]
+}
