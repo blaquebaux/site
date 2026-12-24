@@ -1,0 +1,178 @@
+{
+  "id": "2026-12-24-morning",
+  "kind": "morning",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-24",
+  "title": "Market Pulse: Trade truce extended; mineral risk remains",
+  "summary": "US-China tariff relief supports Christmas Eve futures, but the semiconductor and rare earth restrictions remain unresolved. Holiday liquidity limits the strength of the signal.",
+  "published_at": "2026-12-24T08:00:24-05:00",
+  "observed_at": "2026-12-24T07:04:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "The United States and China agreed to extend their trade truce from January 10 to July 10, 2027. China confirmed the extension Thursday. Whether critical mineral export waivers will persist amid proposed retaliatory measures remains unclear; semiconductor export restrictions are a separate unresolved issue.",
+        "Wednesday's equity recovery strengthened into the close. All four major US indices gained; VIX closed at 15.68 versus 17.35 Tuesday. Thursday's futures were modestly positive at 6:50 a.m. ET, while rare earth shares reversed direction in premarket trading. The Philadelphia semiconductor index remained down more than 3% for the week through Wednesday.",
+        "Brent and WTI were slightly lower at 7:04 a.m. ET after both fell more than 3% Wednesday. Reuters reported continuing tanker and infrastructure security risks. The US 10-year yield remained near 5.02% and the dollar index near 106.3 in morning reporting. Wednesday's CME FedWatch estimate was approximately 85% for a January hike of at least 25 basis points. FRED corporate spread observations still end December 22; Wednesday's credit response is unavailable."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The new trade extension reduces near-term tariff escalation risk, but does not resolve mineral licensing or advanced chip access. The reversal in rare earth equities suggests some scarcity premium is being unwound; it does not establish additional physical supply.",
+        "Improved risk appetite and lower implied volatility coexist with elevated benchmark yields. Model tariff exposure separately from export licensing, inventory buffers and financing needs. Thin holiday trading makes price movements less informative about durable demand."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 24: NYSE early close at 1 p.m. ET; SIFMA recommends US fixed-income close at 2 p.m. ET. Both observe Christmas Day closure.",
+        "Actual critical mineral licensing terms, semiconductor legislation and alternative sourcing lead times.",
+        "Wednesday corporate credit observations when available; post-holiday breadth and liquidity on December 28; physical crude export flows."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "If the truce preserves critical mineral access and credit remains contained, broader stabilization becomes more plausible. If technology restrictions expand or energy disruptions affect physical supply, the likelihood of sector-specific margin and working-capital pressure rises. Holiday price action is insufficient to establish a durable trend; no calibrated scenario probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Tariff relief is not supply-chain clearance. Separate licensing risk and physical availability from equity sentiment and funding costs.",
+  "verification_note": "Verification pending; automated source retrieval and synthesis, no independent human review. Observations are asynchronous; cutoff is latest explicitly timed quote (7:04 a.m. ET). Published_at identifies the scheduled editorial run start, not Pages deployment. VIX is a secondary-source prior close.",
+  "tables": [
+    {
+      "title": "Equity and volatility checkpoints",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "S&P 500",
+          "7,378.44; +0.8%",
+          "Dec. 23 close"
+        ],
+        [
+          "Dow Jones",
+          "50,106.46; +0.7%",
+          "Dec. 23 close"
+        ],
+        [
+          "Nasdaq Composite",
+          "25,028.96; +1.1%",
+          "Dec. 23 close"
+        ],
+        [
+          "Russell 2000",
+          "2,688.78; +0.5%",
+          "Dec. 23 close"
+        ],
+        [
+          "VIX",
+          "15.68; -9.63%",
+          "Dec. 23 close"
+        ],
+        [
+          "Dow / S&P / Nasdaq-100 futures",
+          "+0.26% / +0.27% / +0.36%",
+          "Dec. 24, 6:50 a.m. ET"
+        ],
+        [
+          "MP Materials / USA Rare Earth / Critical Metals",
+          "-6.4% / -10.2% / -6.9%",
+          "Dec. 24 premarket"
+        ]
+      ]
+    },
+    {
+      "title": "Cross-asset checkpoints",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "US 10-year Treasury",
+          "~5.02%",
+          "Dec. 24 morning; asynchronous"
+        ],
+        [
+          "Dollar index",
+          "106.3",
+          "Dec. 24 morning; asynchronous"
+        ],
+        [
+          "January Fed hike probability",
+          "~85%",
+          "Dec. 23; CME FedWatch via Reuters"
+        ],
+        [
+          "Brent crude",
+          "$90.59; -$0.06",
+          "Dec. 24, 7:04 a.m. ET"
+        ],
+        [
+          "WTI crude",
+          "$81.13; -$0.16",
+          "Dec. 24, 7:04 a.m. ET"
+        ],
+        [
+          "Corporate OAS data",
+          "Through Dec. 22",
+          "FRED; no fresh observation"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "AP: Trade truce extension",
+      "url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061"
+    },
+    {
+      "label": "Reuters: Futures and rare earth shares",
+      "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+    },
+    {
+      "label": "AP via ABC: Wednesday closing indices",
+      "url": "https://abcnews.com/amp/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+    },
+    {
+      "label": "AD HOC News: VIX closing observation",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-9-63-prozent-lower-at-15-68-as-u-s-stocks-rise/70698245"
+    },
+    {
+      "label": "Reuters: Global markets, mineral policy, rates and dollar",
+      "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
+    },
+    {
+      "label": "Reuters via AOL: Oil at 7:04 a.m. ET",
+      "url": "https://www.aol.co.uk/articles/oil-prices-drop-supply-fears-014338000.html"
+    },
+    {
+      "label": "Reuters via Mint: Fed rate expectations",
+      "url": "https://www.livemint.com/market/us-treasury-yields-advance-as-inflation-data-keeps-hike-bets-intact-11798054599061.html"
+    },
+    {
+      "label": "FRED: Investment-grade spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "NYSE: Holiday hours",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    },
+    {
+      "label": "SIFMA: Fixed income holiday recommendations",
+      "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-the-christmas-day-and-u-k-boxing-day-holidays-2026"
+    }
+  ]
+}
