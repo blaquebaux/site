@@ -1,0 +1,177 @@
+{
+  "id": "2026-12-24-afternoon",
+  "kind": "afternoon",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-24",
+  "title": "Market Pulse: Holiday rally broadens as growth nowcast slips",
+  "summary": "Equities finish higher with broad participation and newly reported credit compression. The Atlanta Fed's Q4 growth nowcast falls below 1%, while the President signals he will sign tighter AI chip export controls.",
+  "published_at": "2026-12-24T15:04:15-05:00",
+  "observed_at": "2026-12-24T13:00:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "The shortened Christmas Eve cash session ended higher, with the Dow, S&P 500, Nasdaq and Russell 2000 all advancing. Reuters reported NYSE advancers outnumbering decliners 3.97 to 1, while VIX touched its lowest level in more than two months. Semiconductor shares remained mixed; the Philadelphia Semiconductor Index lost 4.4% over the holiday-shortened week. Trading volume was subdued, with the shorter session limiting comparison with normal daily volume.",
+        "President Trump said he intends to sign legislation tightening advanced AI chip export restrictions on China, Reuters reported. Actual signature and implementation remain unconfirmed; the six-month tariff truce does not settle mineral licensing.",
+        "Fresh FRED observations released today show investment-grade spreads narrowed 1 basis point and high-yield spreads narrowed 3 basis points between December 22 and 23. Thursday's credit observations remain unavailable. Reuters reported the 10-year Treasury yield at 5.03%, the dollar index at 106.07 and crude slightly lower; those quotes are asynchronous, not synchronized closing marks.",
+        "The Atlanta Fed's December 23 GDPNow revision, newly highlighted in this edition, lowered estimated annualized Q4 real GDP growth to 0.8% from 1.5% on December 17. Its consumption and private investment growth nowcasts both declined. These are model estimates, not official GDP results or policy forecasts."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The key change since the morning pulse is the stated intention to sign the chip bill, alongside realized broad equity gains and confirmation of Wednesday's credit improvement. The tariff extension may reduce near-term trade anxiety, but semiconductor-specific revenue and sourcing risk remain.",
+        "The growth nowcast downgrade reinforces the distinction between improving market risk appetite and weakening expected economic momentum. With benchmark yields above 5%, narrower credit spreads do not necessarily imply meaningfully lower borrowing costs. The shortened session limits the strength of the breadth signal."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 25: NYSE closed for Christmas; December 28: regular trading resumes. Monitor post-holiday breadth and liquidity, and Thursday corporate credit observations when available.",
+        "December 28-29: Treasury auction demand; December 30: scheduled FOMC minutes, per Schwab's December 24 calendar.",
+        "January 4, 2027: next Atlanta Fed GDPNow update; monitor consumption and investment revisions.",
+        "Actual presidential signature, final export licensing and Chinese critical mineral policy."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "If credit remains contained and post-holiday participation persists, a broader recovery becomes more plausible. If growth estimates weaken further while financing costs remain elevated or export restrictions disrupt revenue and supply, the probability of margin and refinancing pressure rises. No calibrated numerical scenario probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Broad equity gains and narrower borrower premiums coexist with a sub-1% growth nowcast and a 5% benchmark yield. Monitor demand and financing separately.",
+  "verification_note": "Verification pending; automated source retrieval and synthesis, no independent human review. Observed_at is the December 24 1 p.m. ET equity close; cross-asset quotes and prior-day credit are asynchronous. Published_at is the editorial run start, not public deployment. AP equity closes rounded to one decimal percent; exact S&P close differs by one cent between AP and Reuters; AP level retained. No exact current VIX close used.",
+  "tables": [
+    {
+      "title": "Christmas Eve equity and volatility observations",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "S&P 500",
+          "7,430.93; +0.7%",
+          "Dec. 24 close; AP"
+        ],
+        [
+          "Dow Jones",
+          "50,539.15; +0.9%",
+          "Dec. 24 close; AP"
+        ],
+        [
+          "Nasdaq Composite",
+          "25,187.15; +0.6%",
+          "Dec. 24 close; AP"
+        ],
+        [
+          "Russell 2000",
+          "2,701.40; +0.5%",
+          "Dec. 24 close; AP"
+        ],
+        [
+          "NYSE advance/decline ratio",
+          "3.97:1",
+          "Dec. 24; Reuters"
+        ],
+        [
+          "Philadelphia Semiconductor Index",
+          "-4.4%",
+          "Week ended Dec. 24; Reuters"
+        ],
+        [
+          "VIX",
+          "Intraday low in more than two months",
+          "Dec. 24; Reuters"
+        ]
+      ]
+    },
+    {
+      "title": "Credit, rates, commodities and growth",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "Investment-grade OAS change",
+          "-1 bp",
+          "Dec. 22 to 23; FRED"
+        ],
+        [
+          "High-yield OAS change",
+          "-3 bp",
+          "Dec. 22 to 23; FRED"
+        ],
+        [
+          "US 10-year Treasury",
+          "5.03%",
+          "Dec. 24; Reuters snapshot"
+        ],
+        [
+          "Dollar index",
+          "106.07; -0.26%",
+          "Dec. 24; Reuters snapshot"
+        ],
+        [
+          "Brent crude",
+          "$90.59",
+          "Dec. 24; Reuters snapshot"
+        ],
+        [
+          "WTI crude",
+          "$80.63",
+          "Dec. 24; Reuters snapshot"
+        ],
+        [
+          "Atlanta Fed Q4 GDPNow",
+          "0.8% vs. 1.5%",
+          "Dec. 23 vs. Dec. 17; annualized model estimate"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Associated Press: December 24 closing indices",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-dcbd87ad2f33878336d558458af1d023"
+    },
+    {
+      "label": "Reuters: Closing equity markets, breadth and volatility",
+      "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+    },
+    {
+      "label": "Reuters: Trump intends to sign chip export bill",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+    },
+    {
+      "label": "Reuters: Global markets, yields, currencies and oil",
+      "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
+    },
+    {
+      "label": "FRED: Investment-grade credit spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield credit spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "Atlanta Fed: GDPNow commentaries and next update",
+      "url": "https://www.atlantafed.org/research-and-data/data/gdpnow/current-and-past-gdpnow-commentaries"
+    },
+    {
+      "label": "NYSE: Holiday trading hours",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    },
+    {
+      "label": "Charles Schwab: Market update and upcoming calendar",
+      "url": "https://www.schwab.com/learn/story/stock-market-update-open?cmp=em-YQT"
+    }
+  ]
+}
