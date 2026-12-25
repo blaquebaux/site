@@ -1,0 +1,153 @@
+{
+  "id": "2026-12-25-afternoon",
+  "kind": "afternoon",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-25",
+  "title": "Market Pulse: Bitcoin rebounds as exchange risk resurfaces",
+  "summary": "Verification pending. Bitcoin briefly clears $50,600 during Christmas trading, while US spot ETF flows reverse earlier weekly losses. Coinbase confirms a corporate cash theft; the amount remains undisclosed.",
+  "published_at": "2026-12-25T15:18:44-05:00",
+  "observed_at": "2026-12-25T06:15:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "US cash equities are closed for Christmas and SIFMA recommends a full US fixed-income closure. FRED investment-grade and high-yield spread series still end December 23; there is no fresh US credit or VIX mark in this edition.",
+        "CoinDesk reported Bitcoin reaching above $50,600, a two-week high, with an approximately 5% 24-hour advance in its morning price update. Bloomberg had estimated about $9 billion of Deribit Bitcoin options due to expire at 3 a.m. ET, roughly 41% of the venue's outstanding Bitcoin options. Cointelegraph subsequently reported a $9.5 billion expiry. Notional estimates differ and are not realized losses or cash flows.",
+        "Farside Investors reports $281.7 million in December 24 US spot Bitcoin ETF net inflows. After $293.9 million in Monday-Tuesday withdrawals and $19.8 million in Wednesday inflows, the shortened week ended with only $7.6 million net inflows.",
+        "In a development not covered in the morning pulse, Coinbase said a deposit-processing defect enabled theft of corporate cash; the company says it fixed the issue and that operations and customer assets were unaffected. Cointelegraph reported approximately $80 million in withdrawals flagged by an onchain analyst, but Coinbase did not confirm the amount or the link between those withdrawals and the exploit. There is no new cash-equity price response today."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The newly highlighted digital-asset rebound contrasts with this morning's Asian equity weakness. Renewed ETF demand and options settlement may have supported prices, but thin trading and changing dealer hedges complicate attribution. The ETF flow reversal is modest on a weekly basis; one strong day does not establish sustained demand.",
+        "Coinbase's disclosure introduces issuer-specific operational risk. Separate confirmed corporate loss exposure from unconfirmed withdrawal estimates, customer-asset exposure and broader market risk."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "Through December 27: monitor Bitcoin spot liquidity, options implied volatility, funding rates and any Coinbase loss or recovery disclosure.",
+        "December 28: US cash equities and spot Bitcoin ETF trading resume; compare exchange equities, ETF flows and refreshed credit and volatility marks."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "If spot demand persists after ETF trading resumes and liquidity normalizes, a more durable recovery becomes more plausible. If the rebound fades as hedging flows unwind or new operational losses emerge, renewed price weakness and issuer-specific repricing become more likely. No calibrated scenario probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Holiday price recovery is not confirmed capital recovery. Separate spot demand, derivatives positioning and exchange operational exposure.",
+  "verification_note": "Verification pending; automated source retrieval and synthesis, no independent human review. Observed_at is the 11:15 UTC CoinDesk morning market update, not an exact trade timestamp or a 3 p.m. quote. Later Coinbase reporting is included separately. ETF flows refer to December 21-24; expiry notional is a reported estimate. No fresh US VIX or credit marks, independently verified afternoon Bitcoin tick, or confirmed Coinbase loss amount are represented. Published_at is the editorial preparation timestamp, not public deployment.",
+  "tables": [
+    {
+      "title": "Holiday market observations",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "Bitcoin",
+          "Above $50,600; approximately +5%",
+          "Dec. 25 morning; 24-hour move, CoinDesk"
+        ],
+        [
+          "Deribit Bitcoin options expiry",
+          "Approximately $9-9.5 billion",
+          "Reported estimates; 3 a.m. ET"
+        ],
+        [
+          "US cash equities",
+          "Closed",
+          "NYSE holiday"
+        ],
+        [
+          "US fixed income",
+          "Full closure recommended",
+          "SIFMA"
+        ],
+        [
+          "US corporate credit spreads",
+          "Through Dec. 23",
+          "FRED"
+        ]
+      ]
+    },
+    {
+      "title": "US spot Bitcoin ETF net flows",
+      "columns": [
+        "Date",
+        "USD millions"
+      ],
+      "rows": [
+        [
+          "Dec. 21",
+          "-216.6"
+        ],
+        [
+          "Dec. 22",
+          "-77.3"
+        ],
+        [
+          "Dec. 23",
+          "+19.8"
+        ],
+        [
+          "Dec. 24",
+          "+281.7"
+        ],
+        [
+          "Week total",
+          "+7.6"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "CoinDesk: Christmas Bitcoin price rebound",
+      "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+    },
+    {
+      "label": "Bloomberg via Moneyweb: Deribit Christmas expiry estimate",
+      "url": "https://www.moneyweb.co.za/moneyweb-crypto/bitcoin/battered-bitcoin-braces-for-9bn-christmas-options-expiry/"
+    },
+    {
+      "label": "Cointelegraph: Post-expiry Bitcoin price and derivatives",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in"
+    },
+    {
+      "label": "Farside Investors: Daily US Bitcoin ETF flows",
+      "url": "https://farside.co.uk/btc/"
+    },
+    {
+      "label": "Cointelegraph: Coinbase confirmation and unconfirmed withdrawals",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+    },
+    {
+      "label": "TheStreet: Coinbase response, updated 12:39 p.m. ET",
+      "url": "https://www.thestreet.com/crypto/markets/coinbase-gets-hacked-on-christmas"
+    },
+    {
+      "label": "NYSE: Trading hours and holidays",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    },
+    {
+      "label": "SIFMA: Christmas fixed-income closure recommendation",
+      "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-the-christmas-day-and-u-k-boxing-day-holidays-2026"
+    },
+    {
+      "label": "FRED: Investment-grade spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    }
+  ]
+}
