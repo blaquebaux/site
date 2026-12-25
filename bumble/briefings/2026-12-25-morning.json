@@ -1,0 +1,178 @@
+{
+  "id": "2026-12-25-morning",
+  "kind": "morning",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-25",
+  "title": "Market Pulse: Tokyo inflation rises as Asian equities retreat",
+  "summary": "Verification pending. US markets are closed for Christmas; Japanese and Chinese equities decline. Tokyo underlying inflation accelerates as Japan approves a record budget and China signals fiscal and liquidity support.",
+  "published_at": "2026-12-25T08:08:52-05:00",
+  "observed_at": "2026-12-25T02:00:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "US equities are closed for Christmas, and SIFMA recommends a full US fixed-income market closure. There is no new US cash session. In Asia, the Nikkei 225 fell 0.6% and Shanghai Composite fell 0.8% in Friday trading, according to AP, as concerns over US chip restrictions tempered trade-truce optimism. AP reported the dollar at 161.82 yen early Friday. US 10-year Treasury yields were 5.03% in Thursday trading; FRED corporate spread series still end December 23.",
+        "Tokyo December CPI excluding fresh food rose 3.1% year over year, below the 3.2% consensus but above the revised November 2.8%. Excluding fresh food and energy, inflation rose to 2.6% from 2.5%. Energy costs increased 12.9% annually. The BOJ policy rate is 1.5%, according to Reuters.",
+        "Japan's cabinet approved a 151.7 trillion yen fiscal 2027 budget proposal, with projected tax revenue of 99.8 trillion yen, new bond issuance of 39.5 trillion yen and debt-servicing costs of 34.7 trillion yen, according to Reuters. These are budget projections, not realized flows. China's finance ministry signaled higher 2027 spending; its central bank also pledged ample liquidity in a statement released Friday. No new stimulus amount or rate change was specified in those reports."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The new development since Thursday's pulse is accelerating Tokyo inflation alongside an expansionary Japanese budget proposal. The inflation reading is below consensus but still signals underlying price pressure. Higher nominal tax receipts can cushion near-term borrowing while refinancing at higher yields raises future debt-service costs.",
+        "Chinese and Japanese equity weakness suggests trade-policy risk remains relevant despite Thursday's US rally. Holiday liquidity limits the strength of this signal. Chinese fiscal and liquidity commitments do not establish realized demand or a new monetary easing decision."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 27, 6:50 p.m. ET (December 28, 8:50 a.m. JST): BOJ summary of opinions from its December meeting.",
+        "December 28: regular US cash trading resumes; monitor breadth, VIX, Treasury yields and the next available corporate credit observations.",
+        "January 21-22: BOJ policy meeting and updated outlook. Track Japanese government bond yields, yen funding conditions, budget execution and concrete Chinese stimulus measures."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "If Japanese inflation persists and sovereign borrowing costs rise, further monetary tightening and yen-funded positioning adjustments become more plausible. If inflation cools or growth weakens, the BOJ may proceed more slowly. A broader global risk assessment requires normal liquidity and fresh US credit and volatility observations. No calibrated scenario probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Japan's inflation dividend may precede its refinancing burden. Monitor yen funding, sovereign yields and actual fiscal execution rather than treating holiday equity moves as a global risk signal.",
+  "verification_note": "Verification pending; automated source retrieval and synthesis, no independent human review. Observed_at is the Shanghai regular closing auction at 15:00 China time (02:00 ET); Tokyo and FX snapshots are asynchronous. Policy news after the market cutoff is included, including the PBOC statement reported at 06:06 ET. Published_at is editorial run start, not public deployment. The updated Reuters November Tokyo core CPI baseline is 2.8%; an earlier version reported 2.9%. No fresh US VIX or credit marks or conflicting oil quotations are represented.",
+  "tables": [
+    {
+      "title": "Christmas market observations",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "Nikkei 225",
+          "-0.6%",
+          "Dec. 25; AP"
+        ],
+        [
+          "Shanghai Composite",
+          "-0.8%",
+          "Dec. 25; AP"
+        ],
+        [
+          "USD/JPY",
+          "161.82",
+          "Early Dec. 25; AP"
+        ],
+        [
+          "US 10-year Treasury",
+          "5.03%",
+          "Dec. 24; AP"
+        ],
+        [
+          "Corporate credit",
+          "Through Dec. 23",
+          "FRED"
+        ]
+      ]
+    },
+    {
+      "title": "Japan inflation and fiscal outlook",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "Tokyo CPI ex fresh food",
+          "3.1% vs 2.8%",
+          "Dec. vs revised Nov.; YoY"
+        ],
+        [
+          "Tokyo CPI ex fresh food and energy",
+          "2.6% vs 2.5%",
+          "Dec. vs Nov.; YoY"
+        ],
+        [
+          "Tokyo energy prices",
+          "+12.9%",
+          "Dec.; YoY"
+        ],
+        [
+          "BOJ policy rate",
+          "1.5%",
+          "Reuters"
+        ],
+        [
+          "FY2027 budget",
+          "JPY 151.7 trillion",
+          "Cabinet-approved proposal"
+        ],
+        [
+          "Projected tax revenue",
+          "JPY 99.8 trillion",
+          "FY2027"
+        ],
+        [
+          "New bond issuance",
+          "JPY 39.5 trillion",
+          "FY2027 plan"
+        ],
+        [
+          "Debt servicing",
+          "JPY 34.7 trillion",
+          "FY2027 projection"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "AP: Christmas Asian equities and cross-asset observations",
+      "url": "https://apnews.com/article/stocks-markets-trade-japan-china-christmas-trump-479c58d8cc02b7e8fdba1d3caa8e09d1"
+    },
+    {
+      "label": "Reuters: Tokyo CPI and BOJ outlook",
+      "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/"
+    },
+    {
+      "label": "Reuters: Japanese fiscal 2027 budget",
+      "url": "https://www.reuters.com/world/japans-cabinet-approves-record-budget-raising-sustainability-questions-2026-12-25/"
+    },
+    {
+      "label": "Reuters: China fiscal spending plans",
+      "url": "https://www.reuters.com/markets/asia/china-plans-boost-spending-next-year-prop-up-economy-2026-12-25/"
+    },
+    {
+      "label": "Reuters: China central bank liquidity statement",
+      "url": "https://www.reuters.com/world/chinas-central-bank-vows-maintain-financial-market-stability-2026-12-25/"
+    },
+    {
+      "label": "FRED: Investment-grade spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield spreads",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "NYSE: Holidays and trading hours",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    },
+    {
+      "label": "SIFMA: Christmas fixed-income closure recommendation",
+      "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-the-christmas-day-and-u-k-boxing-day-holidays-2026"
+    },
+    {
+      "label": "BOJ: Release calendar and policy meetings",
+      "url": "https://www.boj.or.jp/en/about/calendar/"
+    },
+    {
+      "label": "Shanghai Stock Exchange: Trading hours",
+      "url": "https://english.sse.com.cn/start/trading/schedule/"
+    }
+  ]
+}
