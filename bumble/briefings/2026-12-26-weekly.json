@@ -1,0 +1,252 @@
+{
+  "id": "2026-12-26-weekly",
+  "kind": "weekly",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-26",
+  "title": "Weekly Brief: Risk premiums ease as growth momentum weakens (December 21-25, 2026)",
+  "summary": "Verification pending. US equities rose and corporate credit spreads narrowed, but semiconductor shares fell and the fourth-quarter growth nowcast weakened as core inflation remained elevated. The year-end rally is not evidence of a renewed investment cycle.",
+  "published_at": "2026-12-26T08:08:20-05:00",
+  "observed_at": "2026-12-24T13:00:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed, December 21-25",
+      "paragraphs": [
+        "US cash equities finished the shortened week on December 24. The S&P 500 gained 1.8%, Dow 1.9%, Nasdaq Composite 1.2% and Russell 2000 0.5%, according to AP. Reuters reported a 4.4% weekly decline in the Philadelphia Semiconductor Index, despite the broader recovery. Thursday exchange volume was 10.42 billion shares against a 20-session average of 18.6 billion; the early close limits comparability.",
+        "FRED data through December 23 show investment-grade option-adjusted spreads falling from 97 to 96 basis points and high-yield spreads from 365 to 355 basis points versus December 18. VIX fell from 17.39 to 15.68 over the same dates. The 10-year Treasury constant-maturity yield rose from 4.98% on December 18 to 5.02% on December 22; Reuters reported 5.03% on Thursday, alongside a dollar index of 106.07, Brent at $90.59 and WTI at $80.63. The marks are asynchronous.",
+        "On December 23, BEA reported November headline and core PCE inflation at 3.8% and 3.4% year over year, respectively, with real consumption rising 0.3% month over month. Third-quarter GDP growth remained 4.3% annualized. Core capital goods orders fell 1.5% monthly, against a Reuters consensus of +0.7%, while shipments were flat; orders were still up 11.5% year over year. Atlanta Fed GDPNow lowered its Q4 annualized growth estimate from 1.5% on December 17 to 0.8% on December 23. This is a model estimate, not an official GDP release.",
+        "The US-China tariff truce was extended by six months, but on Thursday the US president announced his intention to sign tighter advanced-chip export legislation. China warned on Friday of countermeasures if it became law. Actual signature, implementation and any rare earth curbs were not confirmed in the sources checked.",
+        "On December 25, Reuters reported Tokyo core inflation at 3.1% year over year versus 2.8% in November. Japan's cabinet approved a fiscal 2027 budget proposal of ¥151.7 trillion, including projected debt servicing of ¥34.7 trillion. Farside's December 21-24 US spot Bitcoin ETF flows summed to just $7.6 million net inflows despite $281.7 million on Thursday."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The main divergence is between market risk appetite and forward economic momentum. Semiconductor shares underperformed the S&P 500 by approximately 6.2 percentage points this week. Narrower aggregate credit spreads and lower equity volatility suggest less immediate systemic stress, but neither eliminates a higher risk-free financing cost or issuer-specific exposures.",
+        "The 4.3% Q3 GDP result is backward-looking. A weaker Q4 nowcast and softer equipment orders warrant testing AI-related capital expenditure assumptions against shipments, utilization, operating cash flow and refinancing schedules. A single monthly contraction does not establish a collapse in AI investment; the year-over-year order growth remains positive.",
+        "Trade relief may reduce one risk premium while export licensing and upstream material constraints create another. Japan's projected tax windfall may support near-term public finances, but debt rollover at higher yields could erode the benefit. Together, these are reasons to model funding costs separately from equity sentiment."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 28: November trade balance and wholesale and retail inventories; monitor post-holiday breadth, credit and VIX.",
+        "December 29: October Case-Shiller home prices; assess housing sensitivity to borrowing costs.",
+        "December 30, 2 p.m. ET: FOMC minutes from December 8-9; examine the degree of agreement over further tightening, inflation and labor risks. Chicago Business Barometer is also scheduled.",
+        "December 31: weekly unemployment claims; monitor year-end funding and liquidity distortions. January 1: NYSE closed.",
+        "Into January: actual semiconductor legislation and licensing, rare earth availability, AI capital spending and funding, earnings guidance, yen funding conditions and Japanese sovereign yields."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "Near term: a continuation of the equity recovery becomes more plausible if broader participation survives normal trading volumes and credit spreads remain contained. Holiday liquidity and year-end positioning reduce confidence in any single price move.",
+        "Into 2027: if inflation remains elevated while demand and equipment investment weaken, slower earnings growth and refinancing pressure become more likely. A material easing in energy and underlying inflation could reduce the need for additional tightening; enacted technology restrictions or renewed physical energy disruptions could instead amplify margin dispersion. No calibrated numerical scenario probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: A recovery in risk appetite is not a recovery in growth momentum. Separate discount rates, credit premiums and realized cash flows; track investment orders against shipments and financing capacity.",
+  "verification_note": "Verification pending; automated source retrieval and synthesis, no independent human review. Observed_at is the December 24 US cash-equity closing snapshot; individual rates, volatility, spreads and commodity marks are asynchronous, and December 25 policy developments are included separately. Credit and VIX series end December 23; FRED Treasury series ends December 22. AP rounded equity returns and closing levels are used consistently; the semiconductor comparison is approximate. Published_at is the editorial preparation timestamp, not public deployment.",
+  "tables": [
+    {
+      "title": "US weekly markets, December 21-25",
+      "columns": [
+        "Indicator",
+        "Latest observation",
+        "Weekly comparison or basis"
+      ],
+      "rows": [
+        [
+          "S&P 500",
+          "7,430.93",
+          "+1.8%; Dec. 24 close"
+        ],
+        [
+          "Dow Jones",
+          "50,539.15",
+          "+1.9%; Dec. 24 close"
+        ],
+        [
+          "Nasdaq Composite",
+          "25,187.15",
+          "+1.2%; Dec. 24 close"
+        ],
+        [
+          "Russell 2000",
+          "2,701.40",
+          "+0.5%; Dec. 24 close"
+        ],
+        [
+          "Philadelphia Semiconductor Index",
+          "-4.4%",
+          "Weekly return; Reuters"
+        ],
+        [
+          "VIX",
+          "15.68",
+          "-1.71 points; Dec. 18-23"
+        ],
+        [
+          "Investment-grade OAS",
+          "96 bp",
+          "-1 bp; Dec. 18-23"
+        ],
+        [
+          "High-yield OAS",
+          "355 bp",
+          "-10 bp; Dec. 18-23"
+        ],
+        [
+          "10-year Treasury constant maturity",
+          "5.02%",
+          "+4 bp; Dec. 18-22"
+        ],
+        [
+          "10-year Treasury, reported",
+          "5.03%",
+          "Dec. 24; Reuters"
+        ],
+        [
+          "Dollar index",
+          "106.07",
+          "Dec. 24; Reuters"
+        ],
+        [
+          "Brent / WTI",
+          "$90.59 / $80.63",
+          "Dec. 24; Reuters"
+        ]
+      ]
+    },
+    {
+      "title": "Growth and inflation dashboard",
+      "columns": [
+        "Indicator",
+        "Latest",
+        "Comparison or basis"
+      ],
+      "rows": [
+        [
+          "Headline PCE inflation",
+          "3.8% YoY",
+          "November; +0.1% MoM"
+        ],
+        [
+          "Core PCE inflation",
+          "3.4% YoY",
+          "November; +0.2% MoM"
+        ],
+        [
+          "Real consumption",
+          "+0.3% MoM",
+          "November"
+        ],
+        [
+          "Q3 real GDP",
+          "+4.3% annualized",
+          "Unrevised"
+        ],
+        [
+          "Q4 GDPNow",
+          "+0.8% annualized",
+          "Dec. 23; previous +1.5%"
+        ],
+        [
+          "Core capital goods orders",
+          "-1.5% MoM",
+          "+11.5% YoY; November"
+        ],
+        [
+          "Core capital goods shipments",
+          "Flat MoM",
+          "November"
+        ],
+        [
+          "Tokyo core CPI",
+          "3.1% YoY",
+          "December; November 2.8%"
+        ],
+        [
+          "US spot Bitcoin ETF flows",
+          "+$7.6M",
+          "Dec. 21-24 total"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "AP: Weekly US index returns and closes",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-dcbd87ad2f33878336d558458af1d023"
+    },
+    {
+      "label": "Reuters: Semiconductor returns, trade truce and exchange volume",
+      "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+    },
+    {
+      "label": "Reuters: Rates, currencies and oil",
+      "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
+    },
+    {
+      "label": "FRED: Investment-grade OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "FRED: Cboe VIX",
+      "url": "https://fred.stlouisfed.org/data/VIXCLS"
+    },
+    {
+      "label": "FRED: 10-year Treasury constant maturity",
+      "url": "https://fred.stlouisfed.org/data/DGS10"
+    },
+    {
+      "label": "BEA: November personal income and outlays",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    {
+      "label": "Reuters: Q3 GDP third estimate",
+      "url": "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/"
+    },
+    {
+      "label": "Reuters: November core capital goods",
+      "url": "https://www.reuters.com/business/aerospace-defense/us-core-capital-goods-unexpectedly-fall-november-2026-12-23/"
+    },
+    {
+      "label": "Atlanta Fed: GDPNow commentaries",
+      "url": "https://www.atlantafed.org/research-and-data/data/gdpnow/current-and-past-gdpnow-commentaries"
+    },
+    {
+      "label": "Reuters: Advanced-chip export bill and Chinese response",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+    },
+    {
+      "label": "Reuters: Tokyo inflation",
+      "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/"
+    },
+    {
+      "label": "Reuters: Japan fiscal 2027 budget",
+      "url": "https://www.reuters.com/world/japans-cabinet-approves-record-budget-raising-sustainability-questions-2026-12-25/"
+    },
+    {
+      "label": "Farside Investors: Bitcoin ETF flows",
+      "url": "https://farside.co.uk/btc/"
+    },
+    {
+      "label": "Kiplinger: December 28-January 1 calendar",
+      "url": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
+    },
+    {
+      "label": "Federal Reserve: FOMC calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "label": "NYSE: Holiday calendar",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    }
+  ]
+}
