@@ -1,0 +1,179 @@
+{
+  "id": "2026-12-28-morning",
+  "kind": "morning",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-28",
+  "title": "Market Pulse: Chip risk returns as dollar strengthens",
+  "summary": "Verification pending. Nasdaq futures underperform as new US chip restrictions draw closer and US strikes on Cuba add geopolitical uncertainty. Crude relinquishes its initial spike; credit data remain lagged.",
+  "published_at": "2026-12-28T07:59:13-05:00",
+  "observed_at": "2026-12-28T06:41:00-05:00",
+  "reviewed_by": "ChatGPT automated research and source synthesis; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "US equity futures weakened before the first cash session since Christmas Eve. At 6:41 a.m. ET, Nasdaq 100 futures fell 1.01%, S&P 500 futures 0.55% and Dow futures 0.39%. Nvidia and Intel were each down 2.7% in premarket trading; Micron fell 3.3%, while MP Materials rose 3.1% and USA Rare Earth rose 9.1% (Reuters).",
+        "On Sunday President Trump said he would let the advanced-chip export bill become law without signing it, reversing his stated intention to sign it. Chinese rare earth retaliation remains a reported possibility, not a confirmed new licensing regime. On Monday he announced US strikes on Cuba; Cuba condemned the action (Reuters).",
+        "The dollar index rose 0.2% to 106.37; the yen touched 162.89 per dollar, its weakest since July (Reuters). Benzinga's 5:15 a.m. report put the US 10-year yield at 5.02% and the 2-year at 4.84%. At 6:09 a.m. ET, Brent was $90.63 and WTI $80.97, near prior settlement after an initial roughly $1 rise. Iran rejected talks unless sanctions and blockade conditions were addressed, and tanker disruptions persist (Reuters). FRED's credit and VIX series still end December 23; there is no fresh cash-session credit or VIX mark here."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The new development since Friday is renewed technology-policy repricing alongside geopolitical uncertainty. Nasdaq futures lag the Dow by 0.62 percentage points, and the opposite direction of chip and rare earth shares is consistent with differentiated exposure to trade restrictions, not proof of economy-wide liquidation.",
+        "Oil's reversal suggests the initial Cuba-related risk premium was limited; physical Gulf supply and shipping disruptions remain a more direct energy transmission channel. Dollar strength and elevated Treasury yields warrant monitoring funding costs and yen intervention risk separately from equity sentiment. Holiday liquidity and stale credit marks limit confidence in the breadth of the move."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 28, 8:30 a.m. ET: advance goods trade and inventory data; 10:30 a.m. ET: Dallas Fed manufacturing survey (Market Sunrise calendar).",
+        "December 28: two- and five-year Treasury auction demand; cash-session semiconductor breadth, VIX and updated corporate credit spreads.",
+        "December 30, 2 p.m. ET: FOMC minutes; also track actual chip-law effectiveness, Chinese licensing decisions, yen intervention signals and physical oil flows."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "If chip losses remain concentrated and credit spreads stay contained after reopening, sector-specific repricing is more plausible than systemic stress. If technology weakness broadens alongside higher funding costs or wider spreads, the likelihood of a more durable risk-off move increases. Energy escalation could add inflation pressure, but the current oil reaction does not establish a new supply shock. No calibrated numerical probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Track the transmission from chip policy to cash flow and credit; distinguish geopolitical headlines from physical supply disruption.",
+  "verification_note": "Verification pending; automated source retrieval and synthesis, no independent human editorial review. Observed_at is Reuters' 6:41 a.m. ET equity-futures snapshot, not a synchronized cross-asset tick. Rates, FX and oil are asynchronous earlier reported observations; FRED credit and VIX end December 23. Published_at is the observed editorial preparation timestamp, not public deployment. AP and Reuters reported differing oil marks; use the explicitly timed Reuters futures pair.",
+  "tables": [
+    {
+      "title": "Premarket equities and sector dispersion",
+      "columns": [
+        "Indicator",
+        "Change",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "Nasdaq 100 futures",
+          "-1.01%",
+          "6:41 a.m. ET"
+        ],
+        [
+          "S&P 500 futures",
+          "-0.55%",
+          "6:41 a.m. ET"
+        ],
+        [
+          "Dow futures",
+          "-0.39%",
+          "6:41 a.m. ET"
+        ],
+        [
+          "Nvidia / Intel",
+          "-2.7% each",
+          "Reuters premarket"
+        ],
+        [
+          "Micron",
+          "-3.3%",
+          "Reuters premarket"
+        ],
+        [
+          "MP Materials",
+          "+3.1%",
+          "Reuters premarket"
+        ],
+        [
+          "USA Rare Earth",
+          "+9.1%",
+          "Reuters premarket"
+        ]
+      ]
+    },
+    {
+      "title": "Cross-asset snapshot",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "US 10-year / 2-year Treasury",
+          "5.02% / 4.84%",
+          "Benzinga 5:15 a.m. report"
+        ],
+        [
+          "Dollar index",
+          "106.37; +0.2%",
+          "Reuters morning"
+        ],
+        [
+          "USD/JPY",
+          "162.89 intraday high",
+          "Reuters morning"
+        ],
+        [
+          "Brent",
+          "$90.63; -0.19%",
+          "6:09 a.m. ET"
+        ],
+        [
+          "WTI",
+          "$80.97; +0.05%",
+          "6:09 a.m. ET"
+        ],
+        [
+          "Investment-grade / high-yield OAS",
+          "96 / 355 bp",
+          "December 23, FRED"
+        ],
+        [
+          "VIX",
+          "15.68",
+          "December 23, FRED"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reuters: US futures and chip policy",
+      "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+    },
+    {
+      "label": "Reuters: Global markets and FX",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/"
+    },
+    {
+      "label": "Reuters: Oil futures and Middle East supply risks",
+      "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
+    },
+    {
+      "label": "Benzinga: Morning Treasury yields",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64444563/stock-market-today-dow-jones-sp-500-futures-fall-after-trump-announces-us-strike-on-cuba-smci-rklb-nvda-in-focus"
+    },
+    {
+      "label": "FRED: Investment-grade OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "FRED: VIX",
+      "url": "https://fred.stlouisfed.org/data/VIXCLS"
+    },
+    {
+      "label": "Market Sunrise: Economic calendar",
+      "url": "https://marketsunrise.com/economic-calendar/"
+    },
+    {
+      "label": "Kiplinger: Economic calendar",
+      "url": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
+    },
+    {
+      "label": "Federal Reserve: FOMC calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+  ]
+}
