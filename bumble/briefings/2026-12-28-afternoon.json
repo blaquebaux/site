@@ -1,0 +1,190 @@
+{
+  "id": "2026-12-28-afternoon",
+  "kind": "afternoon",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-28",
+  "title": "Market Pulse: Trade deficit widens as Treasury demand softens",
+  "summary": "Verification pending. Equity losses moderate relative to morning futures, but the goods deficit widens, Texas factory output accelerates despite weaker business sentiment, and Treasury note auctions attract below-average demand.",
+  "published_at": "2026-12-28T14:57:38-05:00",
+  "observed_at": "2026-12-28T14:25:00-05:00",
+  "reviewed_by": "ChatGPT automated research and source synthesis; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "At 2:25 p.m. ET, the S&P 500 was down 0.2%, Nasdaq Composite down 0.4% and Dow nearly flat. Nvidia fell 0.5% and Micron 2%; Norwegian Cruise Line fell 3.6% as Cuba severed remaining diplomatic ties with the US. Dollar Tree rose 4.2% (AP). Cash-session losses are milder than this morning's futures declines, although the Nasdaq instruments differ.",
+        "The Census Bureau's November advance goods deficit widened $13.0 billion to $162.7 billion from $149.7 billion. Exports fell $6.6 billion and imports rose $6.5 billion. Wholesale inventories rose 0.2% and retail inventories fell 0.1% month over month; neither inventory change is statistically distinguishable from zero at the reported 90% confidence level.",
+        "Dallas Fed December production rose from 4.4 to 20.2 while general business activity fell from 6.8 to -1.9. Raw-material price pressure increased from 41.7 to 45.8 while finished-goods prices received eased from 29.4 to 25.7; these are regional diffusion indices, not inflation rates.",
+        "Today's $69 billion two-year and $70 billion five-year Treasury note auctions drew yields of 4.864% and 4.888%, respectively. Bid-to-cover ratios of 2.47 and 2.26 were below their preceding ten-auction averages of 2.61 and 2.32 (RTTNews via Nasdaq). The 10-year yield was 5.03% in AP's afternoon report.",
+        "At 11:30 a.m. ET, Brent futures were $89.73 (-1.2%) and WTI $79.56 (-1.7%); spot gold was $3,592.88 (-1.3%) at 9:02 a.m. ET as the dollar index rose 0.3% (Reuters). Newly available December 24 FRED closes show investment-grade OAS unchanged at 96 bp, high-yield OAS down 2 bp to 353 bp, and VIX down 0.86 points to 14.82. These are not Monday credit or volatility observations."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The material changes since morning are the realized trade and manufacturing releases, below-average Treasury auction demand and smaller cash-equity losses. The wider nominal goods deficit is a potential drag on growth, but the real net-export contribution requires price-adjusted goods and services data. Stronger Texas output alongside softer broad conditions and a widening input-versus-selling-price diffusion gap raises a margin question, not proof that margins have contracted.",
+        "Weak auction demand at elevated yields deserves attention, although holiday positioning and supply timing can affect bid-to-cover. Falling crude and gold alongside limited equity losses do not suggest a uniform flight to safety."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 29: seven-year Treasury auction; October Case-Shiller home prices at 9 a.m. ET.",
+        "December 30, 2 p.m. ET: FOMC minutes; December 31, 8:30 a.m. ET: weekly jobless claims.",
+        "Monday closing credit and volatility, full trade release and real net exports, industrial order conversion, auction demand, and actual semiconductor licensing decisions."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "If auction demand improves and credit remains contained, the equity pullback is more likely to stay concentrated. If further auction weakness coincides with wider spreads and weaker demand, financing and margin pressure become more plausible. A wider nominal goods deficit alone does not establish recession risk. No calibrated numerical scenario probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Factory output can accelerate while business confidence falls; track real net exports, input-cost pass-through and sovereign funding demand separately.",
+  "verification_note": "Verification pending; automated source retrieval and synthesis, no independent human editorial review. The observation cutoff is AP's 2:25 p.m. ET equity snapshot. Cross-asset marks are asynchronous; credit and VIX are December 24 closes. Reuters' explicitly timed oil futures pair is retained over AP's differing Brent quote. Auction results are sourced through secondary reporting. Publication timestamp records editorial preparation, not public deployment.",
+  "tables": [
+    {
+      "title": "Cross-asset observations",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "S&P 500 / Nasdaq Composite",
+          "-0.2% / -0.4%",
+          "AP 2:25 p.m. ET"
+        ],
+        [
+          "Dow Jones",
+          "Less than -0.1%",
+          "AP 2:25 p.m. ET"
+        ],
+        [
+          "US 10-year Treasury",
+          "5.03%",
+          "AP afternoon"
+        ],
+        [
+          "Brent / WTI futures",
+          "$89.73 / $79.56",
+          "Reuters 11:30 a.m. ET"
+        ],
+        [
+          "Spot gold",
+          "$3,592.88; -1.3%",
+          "Reuters 9:02 a.m. ET"
+        ],
+        [
+          "Dollar index",
+          "+0.3%",
+          "Reuters morning"
+        ],
+        [
+          "Investment-grade / high-yield OAS",
+          "96 / 353 bp",
+          "FRED Dec. 24"
+        ],
+        [
+          "VIX",
+          "14.82",
+          "FRED Dec. 24"
+        ]
+      ]
+    },
+    {
+      "title": "Economic releases and Treasury demand",
+      "columns": [
+        "Indicator",
+        "Latest",
+        "Previous or comparison"
+      ],
+      "rows": [
+        [
+          "Goods deficit",
+          "$162.7B",
+          "$149.7B October"
+        ],
+        [
+          "Wholesale / retail inventories",
+          "+0.2% / -0.1% MoM",
+          "Not statistically significant"
+        ],
+        [
+          "Dallas Fed production",
+          "20.2",
+          "4.4 November"
+        ],
+        [
+          "Dallas Fed general business activity",
+          "-1.9",
+          "6.8 November"
+        ],
+        [
+          "Dallas Fed prices paid / received",
+          "45.8 / 25.7",
+          "41.7 / 29.4 November"
+        ],
+        [
+          "2-year auction yield / bid-to-cover",
+          "4.864% / 2.47",
+          "2.61 prior ten-auction average cover"
+        ],
+        [
+          "5-year auction yield / bid-to-cover",
+          "4.888% / 2.26",
+          "2.32 prior ten-auction average cover"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Associated Press: Afternoon equity markets and Treasury yield",
+      "url": "https://apnews.com/article/stocks-markets-ai-trump-oil-a810c9f2147ee8a8e9b1cfc45771f3fe"
+    },
+    {
+      "label": "US Census Bureau: November advance economic indicators",
+      "url": "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf"
+    },
+    {
+      "label": "Dallas Fed: December Texas Manufacturing Outlook Survey",
+      "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612"
+    },
+    {
+      "label": "RTTNews via Nasdaq: Treasury note auction results",
+      "url": "https://www.nasdaq.com/articles/two-five-five-year-note-auctions-attract-below-average-demand"
+    },
+    {
+      "label": "Reuters: Oil futures",
+      "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
+    },
+    {
+      "label": "Reuters: Gold and dollar",
+      "url": "https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/"
+    },
+    {
+      "label": "FRED: Investment-grade OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "FRED: VIX",
+      "url": "https://fred.stlouisfed.org/data/VIXCLS"
+    },
+    {
+      "label": "Kiplinger: Economic calendar",
+      "url": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
+    },
+    {
+      "label": "Federal Reserve: FOMC calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+  ]
+}
