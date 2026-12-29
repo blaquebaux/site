@@ -1,0 +1,178 @@
+{
+  "id": "2026-12-29-morning",
+  "kind": "morning",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-29",
+  "title": "Market Pulse: Treasury yields jump as auction demand faces another test",
+  "summary": "Verification pending. The 10-year Treasury yield approaches 5.10% after Monday's subdued auctions, while US equity futures slip and Asian technology shares rebound. Renewed Hormuz shipping risks have not produced a sustained morning oil rally.",
+  "published_at": "2026-12-29T07:58:56-05:00",
+  "observed_at": "2026-12-29T06:52:00-05:00",
+  "reviewed_by": "ChatGPT automated source retrieval and research synthesis; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "The US 10-year Treasury yield reached 5.099% at 6:52 a.m. ET versus 5.036% at Monday's close, an increase of 6.3 basis points (Stock Titan citing CNBC market data). Reuters separately reported a yield near 5.10%. Today's $44 billion seven-year note auction follows Monday's below-average two- and five-year auction demand.",
+        "At 5:45 a.m. ET, S&P 500, Nasdaq-100 and Dow futures were lower by 0.12%, 0.23% and 0.21%, respectively (Reuters). Monday's Nasdaq Composite closed down 0.4%, recovering from an earlier 1.2% loss (AP). In contrast, South Korea's Kospi gained 1.9%, with SK Hynix up 2% following its announcement of early HBM4E memory production.",
+        "Reuters reported that two tankers were struck near Oman on Monday, citing UK Maritime Trade Operations. Brent and WTI initially gained more than 1% Tuesday but retraced to $90.07 (-0.1%) and $79.90 (+0.01%) by 6:38 a.m. ET. Spot gold rose 0.3% to $3,605.02 at 5:22 a.m. ET. The dollar index was 106.35 and USD/JPY 162.65 in Reuters' morning global markets report.",
+        "FRED's available corporate spread and cash VIX series still end December 24; investment-grade OAS was 96 bp, high-yield OAS 353 bp and VIX 14.82. No fresh Monday closing credit or cash volatility observation is represented."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The material change since yesterday afternoon is the additional rise in benchmark yields despite limited US equity losses and an Asian technology rebound. The yield move after soft auctions is consistent with concern over duration supply and monetary tightening, but auction demand alone does not establish the cause. Higher benchmark yields increase discount-rate and refinancing sensitivity even if borrower spreads remain unchanged.",
+        "Hormuz incidents present a more direct physical supply risk than the Cuba headlines, but the fading oil rally does not demonstrate a new sustained supply shortfall. Asian technology strength alongside weaker US futures argues against interpreting every semiconductor move as a uniform global demand shock."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 29, 9 a.m. ET: October Case-Shiller and FHFA house price indices.",
+        "December 29, 1 p.m. ET: $44 billion seven-year Treasury auction; monitor auction tail, bid-to-cover and dealer absorption.",
+        "December 30, 2 p.m. ET: FOMC minutes; December 31: weekly jobless claims.",
+        "Fresh corporate OAS and cash VIX, physical Hormuz shipping flows and actual semiconductor export licensing decisions."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "If seven-year auction demand improves and benchmark yields stabilize, concentrated equity weakness is more plausible than broad risk deterioration. If yields continue climbing alongside wider borrower spreads or sustained energy disruptions, the probability of tighter financial conditions and margin pressure increases. Holiday liquidity limits inference; no calibrated numerical scenario probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: A modest equity pullback can conceal a material funding-cost shock. Watch duration demand, credit transmission and physical energy flows separately.",
+  "verification_note": "Verification pending; automated research with no independent human editorial review. Cutoff is the latest explicitly timed market mark retained, the 6:52 a.m. ET Treasury yield. Cross-asset observations are asynchronous. Stock Titan reports CNBC's yield data; Reuters corroborates the approximate level. Timed Reuters oil quotes take precedence over earlier differing reports. Credit and cash VIX are lagged December 24 observations. Editorial timestamp records preparation, not public deployment.",
+  "tables": [
+    {
+      "title": "Market observations",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "US 10-year Treasury",
+          "5.099%; +6.3 bp",
+          "Stock Titan citing CNBC, 6:52 a.m. ET"
+        ],
+        [
+          "S&P 500 / Nasdaq-100 / Dow futures",
+          "-0.12% / -0.23% / -0.21%",
+          "Reuters, 5:45 a.m. ET"
+        ],
+        [
+          "Kospi / SK Hynix",
+          "+1.9% / +2.0%",
+          "AP Asian session"
+        ],
+        [
+          "Brent / WTI futures",
+          "$90.07 / $79.90",
+          "Reuters, 6:38 a.m. ET"
+        ],
+        [
+          "Spot gold",
+          "$3,605.02; +0.3%",
+          "Reuters, 5:22 a.m. ET"
+        ],
+        [
+          "Dollar index / USD/JPY",
+          "106.35 / 162.65",
+          "Reuters morning report"
+        ],
+        [
+          "Investment-grade / high-yield OAS",
+          "96 / 353 bp",
+          "FRED December 24 close"
+        ],
+        [
+          "VIX",
+          "14.82",
+          "FRED December 24 close"
+        ]
+      ]
+    },
+    {
+      "title": "Upcoming catalysts",
+      "columns": [
+        "Date and time ET",
+        "Event"
+      ],
+      "rows": [
+        [
+          "Dec. 29, 9 a.m.",
+          "Case-Shiller and FHFA house prices"
+        ],
+        [
+          "Dec. 29, 1 p.m.",
+          "$44B seven-year Treasury auction"
+        ],
+        [
+          "Dec. 30, 2 p.m.",
+          "FOMC minutes"
+        ],
+        [
+          "Dec. 31",
+          "Weekly jobless claims"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Stock Titan: Timed Treasury yield and Monday close",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+      "label": "Reuters: US equity futures",
+      "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+    },
+    {
+      "label": "Associated Press: Asian equities and Monday US close",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-cuba-8073a570b4d5bb0bf674b10c9cfafad6"
+    },
+    {
+      "label": "Reuters: Oil and shipping risks",
+      "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
+    },
+    {
+      "label": "Reuters: Gold",
+      "url": "https://www.reuters.com/world/india/gold-inches-higher-investors-await-fed-minutes-rate-clues-2026-12-29/"
+    },
+    {
+      "label": "Reuters: Global markets and currencies",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/"
+    },
+    {
+      "label": "FRED: Investment-grade OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "FRED: VIX",
+      "url": "https://fred.stlouisfed.org/data/VIXCLS"
+    },
+    {
+      "label": "Wrightson: Auction and housing calendar",
+      "url": "https://www.wrightson.com/category/asset-markets/8"
+    },
+    {
+      "label": "Kiplinger: Weekly economic calendar",
+      "url": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
+    },
+    {
+      "label": "Federal Reserve: FOMC calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "label": "RTTNews via Nasdaq: Monday auction demand",
+      "url": "https://www.nasdaq.com/articles/two-five-five-year-note-auctions-attract-below-average-demand"
+    }
+  ]
+}
