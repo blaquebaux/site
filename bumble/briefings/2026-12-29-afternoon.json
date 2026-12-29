@@ -1,0 +1,186 @@
+{
+  "id": "2026-12-29-afternoon",
+  "kind": "afternoon",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-29",
+  "title": "Market Pulse: Weak Treasury demand meets softer housing prices",
+  "summary": "Verification pending. A weak seven-year Treasury auction completes a run of subdued coupon sales. US stock losses broaden while October housing prices show muted nominal appreciation and continuing real declines.",
+  "published_at": "2026-12-29T14:58:14-05:00",
+  "observed_at": "2026-12-29T14:16:00-05:00",
+  "reviewed_by": "ChatGPT automated source retrieval and research synthesis; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "The $44 billion seven-year Treasury offering cleared at 4.985%, versus 4.971% when issued, a 1.4 bp tail calculated from Dow Jones Newswires' reported yields. Bid coverage fell to 2.30 from 2.43 and indirect bidders took 50.5% versus 58.2% previously. The 10-year yield retreated from its morning high near 5.10% to 5.06% in AP's afternoon report, still above Monday's rounded 5.03%. Reuters reported a roughly 85% market-implied probability of a January quarter-point Fed hike.",
+        "At 2:16 p.m. ET, the S&P 500 was down 0.5%, Nasdaq Composite 0.7% and Dow 0.1%; roughly 68% of S&P constituents declined. Micron lost 4.5% and Nvidia 1.6% amid concerns over AI valuations and impending chip export restrictions (AP).",
+        "October FHFA house prices fell 0.6% month over month after seasonal adjustment and rose 1.5% year over year. The separate Case-Shiller national index rose 1.9% annually versus 2.1% in September; S&P reported the seventeenth consecutive month of annual inflation-adjusted declines. Its seasonally adjusted monthly index rose 0.1%. The indices use different methodologies.",
+        "Newly available December 28 FRED closes show investment-grade OAS at 96 bp, unchanged from December 24; high-yield OAS at 352 bp, down 1 bp; VIX rose from 14.82 to 15.43. Reuters separately reported dollar index 106.79 (+0.4%), USD/JPY 162.7 and spot gold near $3,591 (-0.1%)."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The changes since the morning pulse are weak realized seven-year auction demand, softer housing data and broader equity losses. Higher Treasury borrowing costs and slowing real housing appreciation reinforce the need to track interest-rate transmission into household balance sheets and equity discount rates. The auction tail does not by itself establish structural buyer withdrawal; year-end liquidity may distort results.",
+        "Monday's stable corporate spreads and modest volatility rise do not yet confirm broad credit stress. These are lagged observations, not evidence that Tuesday's selling has spared credit. Chip-policy exposure and rate sensitivity may both contribute to equity weakness; their individual effects cannot be isolated from these marks."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 30, 9:45 a.m. ET: Chicago Business Barometer.",
+        "December 30, 2 p.m. ET: FOMC minutes; assess inflation persistence and the breadth of support for further hikes.",
+        "December 31, 8:30 a.m. ET: weekly jobless claims.",
+        "Tuesday closing credit spreads and VIX; mortgage rates, duration demand and semiconductor licensing."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "If yields stabilize and fresh credit spreads remain contained, a valuation-led adjustment is more plausible than a broad funding crisis. If sustained higher rates coincide with widening credit spreads and weaker household or labor indicators, the likelihood of a more durable tightening in financial conditions rises. No calibrated numerical scenario probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Weak sovereign auction demand and falling real housing values point to rate transmission; corporate credit has yet to confirm a broad stress regime.",
+  "verification_note": "Verification pending; automated research with no independent human editorial review. Cutoff is AP's explicitly timed 2:16 p.m. ET equity snapshot; other marks are asynchronous. Credit and VIX are December 28 closes. Auction figures are from Dow Jones and Crypto Briefing; direct Treasury results PDF could not be retrieved. Tail calculated from Dow Jones rounded yields. Conflicting oil quotations excluded. Editorial timestamp records preparation, not deployment.",
+  "tables": [
+    {
+      "title": "Market observations",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "S&P 500 / Nasdaq Composite / Dow",
+          "-0.5% / -0.7% / -0.1%",
+          "AP, 2:16 p.m. ET"
+        ],
+        [
+          "S&P 500 decliners",
+          "~68%",
+          "AP afternoon"
+        ],
+        [
+          "10-year Treasury",
+          "5.06%; Monday 5.03%",
+          "AP afternoon"
+        ],
+        [
+          "Seven-year Treasury auction",
+          "$44B; 4.985%; 1.4 bp tail",
+          "Dow Jones, 1:42 p.m. ET report; calculated tail"
+        ],
+        [
+          "Bid-to-cover",
+          "2.30 vs 2.43 previous",
+          "Dow Jones"
+        ],
+        [
+          "Indirect bidder allocation",
+          "50.5% vs 58.2% previous",
+          "Dow Jones"
+        ],
+        [
+          "FHFA HPI",
+          "-0.6% MoM SA; +1.5% YoY",
+          "October, released Dec. 29"
+        ],
+        [
+          "Case-Shiller national HPI",
+          "+0.1% MoM SA; +1.9% YoY",
+          "October, released Dec. 29"
+        ],
+        [
+          "IG / HY OAS",
+          "96 / 352 bp",
+          "FRED Dec. 28 close"
+        ],
+        [
+          "VIX",
+          "15.43 vs 14.82",
+          "FRED Dec. 28 vs Dec. 24"
+        ],
+        [
+          "Dollar index / USD/JPY",
+          "106.79 / 162.7",
+          "Reuters separate Dec. 29 report"
+        ],
+        [
+          "Spot gold",
+          "$3,591; -0.1%",
+          "Reuters separate Dec. 29 report"
+        ]
+      ]
+    },
+    {
+      "title": "Upcoming catalysts",
+      "columns": [
+        "Date and time ET",
+        "Event"
+      ],
+      "rows": [
+        [
+          "Dec. 30, 9:45 a.m.",
+          "Chicago Business Barometer"
+        ],
+        [
+          "Dec. 30, 2 p.m.",
+          "FOMC minutes"
+        ],
+        [
+          "Dec. 31, 8:30 a.m.",
+          "Weekly jobless claims"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "AP: Afternoon equity breadth and Treasury yields",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-cuba-8073a570b4d5bb0bf674b10c9cfafad6"
+    },
+    {
+      "label": "Dow Jones via MarketScreener: Seven-year auction results",
+      "url": "https://uk.marketscreener.com/news/u-s-7-year-treasury-auction-draws-weaker-than-expected-demand-ce7959d8dd8af422"
+    },
+    {
+      "label": "Crypto Briefing: Seven-year auction corroboration",
+      "url": "https://cryptobriefing.com/treasury-7-year-note-auction-weak-demand/"
+    },
+    {
+      "label": "Reuters via Mint: Treasury yields and Fed pricing",
+      "url": "https://www.livemint.com/market/us-10-year-yield-highest-in-nearly-a-month-7-year-note-auction-sees-lukewarm-demand-11798569218318.html"
+    },
+    {
+      "label": "FHFA: October house price index",
+      "url": "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year"
+    },
+    {
+      "label": "S&P DJI: October Case-Shiller indices",
+      "url": "https://www.spglobal.com/spdji/en/index-announcements/article/sp-cotality-case-shiller-index-reports-annual-gains-in-october-2026/"
+    },
+    {
+      "label": "FRED: Investment-grade OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "FRED: VIX",
+      "url": "https://fred.stlouisfed.org/data/VIXCLS"
+    },
+    {
+      "label": "Reuters: Global markets and currencies",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/"
+    },
+    {
+      "label": "Kiplinger: Weekly calendar",
+      "url": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
+    }
+  ]
+}
