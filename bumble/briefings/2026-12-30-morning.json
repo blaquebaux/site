@@ -1,0 +1,180 @@
+{
+  "id": "2026-12-30-morning",
+  "kind": "morning",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-30",
+  "title": "Market Pulse: Oil falls as cyber risk reprices AI exposure",
+  "summary": "Verification pending. US equity futures recover modestly, cybersecurity shares outperform after Google's code-theft disclosure, and oil falls on a reported inventory build ahead of Fed minutes.",
+  "published_at": "2026-12-30T08:04:55-05:00",
+  "observed_at": "2026-12-30T07:25:00-05:00",
+  "reviewed_by": "ChatGPT automated source retrieval and research synthesis; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "US stocks closed lower Tuesday: S&P 500 -0.3%, Nasdaq Composite -0.6%, Dow -0.1%; approximately 58% of S&P constituents declined, versus roughly 68% at yesterday's afternoon snapshot (AP). At 7:25 a.m. ET Wednesday, Nasdaq-100 futures gained 0.50%, S&P 500 futures 0.13% and Dow futures 0.07% (InsiderFinance, citing CME data).",
+        "Google disclosed Tuesday that code from two publicly available Gemini models was taken from a testing environment on December 24 and 25. Google reports normal operations and no evidence of customer or training data access or model tampering. Reuters reported premarket gains above 3% for CrowdStrike, Palo Alto Networks and Fortinet. Financial losses have not been quantified in the company statement.",
+        "At 4:56 a.m. ET, Brent and WTI futures both fell 2.3%, to $87.36 and $77.13 respectively (Reuters). Industry sources citing American Petroleum Institute data reported an 8.5 million barrel US crude stock build versus a Reuters poll anticipating a 525,000 barrel draw. Official EIA confirmation is pending.",
+        "Tuesday's 10-year Treasury yield exceeded 5.07%, according to FXStreet. Its early Wednesday report cited CME FedWatch pricing of roughly 84% for a January quarter-point hike and 62% for a follow-up March move. December 29 credit and VIX closes were not yet available in the FRED series reviewed; the latest December 28 marks remain 96 bp investment-grade OAS, 352 bp high-yield OAS and VIX 15.43."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "Since yesterday's afternoon pulse, the new drivers are the reported crude inventory build and AI intellectual-property risk. Falling oil despite supply threats is consistent with inventory and supply expectations outweighing immediate geopolitical premiums. An industry estimate does not establish the official stock change.",
+        "Cybersecurity outperformance suggests investors are differentiating protection spending from AI platform exposure. Potential remediation costs and competitive leakage deserve separate treatment from discount-rate risk; a single incident cannot establish industry-wide margin deterioration."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 30, 9:45 a.m. ET: Chicago Business Barometer.",
+        "December 30, 10:30 a.m. ET: EIA crude inventories; test the industry estimate.",
+        "December 30, 2 p.m. ET: FOMC minutes; assess support for further tightening beyond January.",
+        "December 31, 8:30 a.m. ET: weekly jobless claims.",
+        "Fresh credit and VIX closes; AI incident cost disclosures and security spending evidence."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "If official inventories corroborate the build and shipping flows hold up, softer energy prices become more plausible, but one inventory print is insufficient to establish durable disinflation. If Fed minutes reinforce a tightening path beyond January, elevated duration sensitivity may limit the equity rebound. If the minutes show less support for continued hikes, some rate pressure could ease. No calibrated numerical scenario probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Separate AI intellectual-property exposure from funding risk; test oil's inventory-driven repricing against official data.",
+  "verification_note": "Verification pending; automated research with no independent human editorial review. Cutoff is the explicitly timed 7:25 a.m. ET equity futures snapshot. Oil and other marks are asynchronous; conflicting untimed oil quotes omitted. Credit and VIX remain dated December 28. Fed probabilities are attributed secondary reporting, not forecasts. Editorial timestamp records preparation, not deployment.",
+  "tables": [
+    {
+      "title": "Market observations",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "S&P 500 / Nasdaq-100 / Dow futures",
+          "+0.13% / +0.50% / +0.07%",
+          "InsiderFinance, 7:25 a.m. ET"
+        ],
+        [
+          "S&P 500 / Nasdaq Composite / Dow",
+          "-0.3% / -0.6% / -0.1%",
+          "AP, Dec. 29 close"
+        ],
+        [
+          "CrowdStrike / Palo Alto / Fortinet",
+          ">3% each",
+          "Reuters premarket"
+        ],
+        [
+          "Brent / WTI futures",
+          "$87.36 / $77.13; both -2.3%",
+          "Reuters, 4:56 a.m. ET"
+        ],
+        [
+          "US crude stocks",
+          "+8.5M barrels vs -0.525M expected",
+          "Industry estimate / Reuters poll"
+        ],
+        [
+          "10-year Treasury",
+          ">5.07%",
+          "Tuesday; FXStreet"
+        ],
+        [
+          "January / March hike pricing",
+          "~84% / ~62%",
+          "FXStreet citing CME FedWatch"
+        ],
+        [
+          "IG / HY OAS",
+          "96 / 352 bp",
+          "FRED, Dec. 28 close"
+        ],
+        [
+          "VIX",
+          "15.43",
+          "FRED, Dec. 28 close"
+        ]
+      ]
+    },
+    {
+      "title": "Upcoming catalysts",
+      "columns": [
+        "Date and time ET",
+        "Event"
+      ],
+      "rows": [
+        [
+          "Dec. 30, 9:45 a.m.",
+          "Chicago Business Barometer"
+        ],
+        [
+          "Dec. 30, 10:30 a.m.",
+          "EIA crude inventories"
+        ],
+        [
+          "Dec. 30, 2 p.m.",
+          "FOMC minutes"
+        ],
+        [
+          "Dec. 31, 8:30 a.m.",
+          "Weekly jobless claims"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "InsiderFinance: Timed equity futures",
+      "url": "https://www.insiderfinance.io/stock-futures"
+    },
+    {
+      "label": "AP: Tuesday equity closes and breadth",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-0251181728131a5f5d53b2f2fbecf9ad"
+    },
+    {
+      "label": "Google: Incident disclosure",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+      "label": "Reuters via StreetInsider: Cybersecurity shares and futures",
+      "url": "https://www.streetinsider.com/Reuters/Wall%2BSt%2Bfutures%2Bsubdued%2Bas%2BAI%2Bjitters%2Bpersist;%2BFed%2Bminutes%2Bon%2Btap/27525025.html"
+    },
+    {
+      "label": "Reuters: Oil and inventory estimate",
+      "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+    },
+    {
+      "label": "FXStreet: Treasury yield and Fed pricing",
+      "url": "https://www.fxstreet.com/news/dow-jones-futures-steady-as-traders-await-fomc-meeting-minutes-202612300832"
+    },
+    {
+      "label": "FRED: Investment-grade OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "FRED: VIX",
+      "url": "https://fred.stlouisfed.org/data/VIXCLS"
+    },
+    {
+      "label": "Kiplinger: Weekly calendar",
+      "url": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
+    },
+    {
+      "label": "Investing.com: EIA and Fed release times",
+      "url": "https://www.investing.com/news/stock-market-news/fomc-minutes-and-oil-inventories-among-key-data-due-wednesday-93CH-5106393"
+    },
+    {
+      "label": "Federal Reserve: FOMC calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+  ]
+}
