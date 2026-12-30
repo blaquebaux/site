@@ -1,0 +1,182 @@
+{
+  "id": "2026-12-30-afternoon",
+  "kind": "afternoon",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-30",
+  "title": "Market Pulse: Fed sees AI investment as an inflation risk",
+  "summary": "Verification pending. Equity gains reverse as Fed minutes point to further tightening, while official crude inventories rise and Chicago business expansion slows.",
+  "published_at": "2026-12-30T14:59:26-05:00",
+  "observed_at": "2026-12-30T14:39:48-05:00",
+  "reviewed_by": "ChatGPT automated source retrieval and research synthesis; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "The morning futures rebound reversed. Reuters' 2:31 p.m. ET report put the Dow down 0.94%, S&P 500 down 0.96% and Nasdaq Composite down 1.11%; NYSE decliners outnumbered advancers 3.4 to 1. A separate MarketScreener S&P 500 quote at 2:39:48 p.m. ET showed 7,302.29, down 1.23%. AP's earlier afternoon report put the 10-year Treasury at 5.06%, versus 5.07% late Tuesday. Cybersecurity remained an exception: Reuters reported CrowdStrike up 4.1% and Palo Alto Networks up 3.3%.",
+        "At 2 p.m. ET, the Fed released its December 8-9 minutes. Nearly all participants anticipated further increases under their central outlooks; most judged that progress toward 2% inflation had stalled. Several raised neutral-rate estimates in light of strong investment and productivity growth. Data center spending was identified as an upside inflation risk. A couple of participants considered future increases exceeding 25 basis points possible if inflation fails to improve. The current target remains 4.00%-4.25%; no new rate decision occurred today.",
+        "EIA commercial crude stocks rose from 423.309 to 428.269 million barrels in the week ended December 25, an increase of 4.960 million, confirming the direction but not the magnitude of the morning's reported 8.5 million barrel API estimate. FXStreet reported WTI near $76.80, down more than 2%, at 1:15 p.m. ET.",
+        "Chicago's December Business Barometer fell to 53.9 from 57.4, below the WSJ survey expectation of 56.4. Production weakened while new orders and backlogs improved; the prices-paid index fell 11 points. Activity remains expansionary by the headline diffusion index.",
+        "Newly available December 29 FRED closes show investment-grade OAS unchanged at 96 bp, high-yield OAS down 1 bp to 351 bp, and VIX up 0.12 to 15.55. These are prior-session observations, not today's credit or volatility response."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The key change since the morning is the realized Fed discussion and the reversal of the equity rebound, alongside confirmation of a crude stock build and softer regional activity. The Fed's recognition that AI investment can add to near-term price pressure introduces a second valuation channel alongside expected technology earnings: the cost of capital. Falling crude can ease energy inflation without eliminating demand-driven inflation.",
+        "Equity breadth is weak, but the slight decline in the earlier benchmark Treasury yield and contained prior-day credit spreads do not confirm a fresh systemic funding shock. Holiday liquidity, policy expectations and AI-specific repricing overlap; the minutes alone cannot explain the full session."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 31, 8:30 a.m. ET: weekly initial jobless claims.",
+        "December 30 close and December 31: credit spreads, VIX, Treasury curve and equity breadth; distinguish year-end flows from persistent stress.",
+        "January 1: US stock and bond markets closed; assess liquidity on reopening January 4.",
+        "January 6: next EIA weekly crude stock release; track AI infrastructure spending, input costs and rate expectations."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "If inflation persists alongside resilient investment, further tightening becomes more plausible even if energy prices ease. If demand slows, labor weakens or investment pressures moderate, the scope for a slower rate path increases. A durable risk-off regime would be more credible if fresh credit spreads widen after normal liquidity returns. No calibrated numerical scenario probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: AI capital spending can support earnings expectations while increasing the policy-rate hurdle; separate energy disinflation, demand pressure and credit transmission.",
+  "verification_note": "Verification pending; automated research, no independent human editorial review. Cutoff is the explicitly timestamped S&P 500 quote at 2:39:48 p.m. ET. Other equity observations are from the 2:31 p.m. Reuters report, and Treasury and oil marks are earlier; not synchronized or closing prices. EIA stock levels were checked directly; Chicago survey is secondary reporting. Credit and VIX are December 29 closes. Editorial timestamp records preparation, not public deployment.",
+  "tables": [
+    {
+      "title": "Market observations",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "Dow / S&P 500 / Nasdaq Composite",
+          "-0.94% / -0.96% / -1.11%",
+          "Reuters report, 2:31 p.m. ET"
+        ],
+        [
+          "S&P 500",
+          "7,302.29; -1.23%",
+          "MarketScreener, 2:39:48 p.m. ET"
+        ],
+        [
+          "NYSE decliners to advancers",
+          "3.4:1",
+          "Reuters report, 2:31 p.m. ET"
+        ],
+        [
+          "CrowdStrike / Palo Alto Networks",
+          "+4.1% / +3.3%",
+          "Reuters report, 2:31 p.m. ET"
+        ],
+        [
+          "10-year Treasury",
+          "5.06% vs 5.07% Tuesday",
+          "AP earlier afternoon"
+        ],
+        [
+          "Fed target",
+          "4.00%-4.25%",
+          "Fed minutes, released 2 p.m. ET"
+        ],
+        [
+          "Commercial crude stocks",
+          "+4.960M barrels; 428.269M total",
+          "EIA, week ended Dec. 25"
+        ],
+        [
+          "WTI",
+          "~$76.80; down over 2%",
+          "FXStreet report, 1:15 p.m. ET"
+        ],
+        [
+          "Chicago Business Barometer",
+          "53.9 vs 57.4 prior; 56.4 expected",
+          "MNI via Dow Jones / WSJ survey"
+        ],
+        [
+          "IG / HY OAS",
+          "96 / 351 bp; 0 / -1 bp",
+          "FRED, Dec. 29 close"
+        ],
+        [
+          "VIX",
+          "15.55; +0.12",
+          "FRED, Dec. 29 close"
+        ]
+      ]
+    },
+    {
+      "title": "Upcoming catalysts",
+      "columns": [
+        "Date ET",
+        "Event"
+      ],
+      "rows": [
+        [
+          "Dec. 31, 8:30 a.m.",
+          "Weekly initial jobless claims"
+        ],
+        [
+          "Jan. 1",
+          "US stock and bond markets closed"
+        ],
+        [
+          "Jan. 6",
+          "Next EIA weekly crude stock release"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reuters via MarketScreener: Afternoon equities and breadth",
+      "url": "https://www.marketscreener.com/news/wall-street-slumps-as-ai-uncertainty-flares-ce7959d8d08ff723"
+    },
+    {
+      "label": "AP: Earlier afternoon Treasury yield",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-0251181728131a5f5d53b2f2fbecf9ad"
+    },
+    {
+      "label": "Federal Reserve: December 8-9 minutes",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    },
+    {
+      "label": "Federal Reserve: Release timestamp",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+    },
+    {
+      "label": "EIA: Commercial crude oil stocks",
+      "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_a_EPC0_SAX_mbbl_w.htm"
+    },
+    {
+      "label": "FXStreet: WTI and inventory comparison",
+      "url": "https://www.fxstreet.com/news/wti-falls-for-fifth-straight-day-as-us-crude-stockpiles-surge-202612301815"
+    },
+    {
+      "label": "Dow Jones via MarketScreener: Chicago Business Barometer",
+      "url": "https://www.marketscreener.com/news/chicago-business-activity-rose-at-slower-pace-in-december-ce7959d8d18ef62d"
+    },
+    {
+      "label": "FRED: Investment-grade OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "FRED: VIX",
+      "url": "https://fred.stlouisfed.org/data/VIXCLS"
+    },
+    {
+      "label": "Kiplinger: Weekly economic calendar",
+      "url": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
+    }
+  ]
+}
