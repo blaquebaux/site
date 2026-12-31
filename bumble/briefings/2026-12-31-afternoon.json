@@ -1,0 +1,164 @@
+{
+  "id": "2026-12-31-afternoon",
+  "kind": "afternoon",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-31",
+  "title": "Market Pulse: Year-end selloff broadens as labor data lose clarity",
+  "summary": "Verification pending. Equities sell off broadly as Treasury yields and oil extend their morning rise; unemployment claims edge higher but cyber disruptions complicate the labor signal.",
+  "published_at": "2026-12-31T14:55:44-05:00",
+  "observed_at": "2026-12-31T14:19:00-05:00",
+  "reviewed_by": "ChatGPT automated source retrieval and research synthesis; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "AP reported broad equity losses in its afternoon update: S&P 500 down 1.2%, Dow down 1.1% and Nasdaq Composite down 1.4%, with approximately 95% of S&P 500 constituents lower. The Dow observation was timed at 2:19 p.m. ET. These are not year-end closing returns.",
+        "AP also reported the 10-year Treasury yield at 5.21% versus 5.06% late Wednesday and the two-year at 4.99% versus 4.83%. Brent crude reached $90.17 (+6.9%) amid reports of possible renewed US military action against Iran; copper rose about 10%. The commodity and yield marks are asynchronous and no new physical supply loss is established.",
+        "The Labor Department reported initial claims of 188,000 for the week ending December 26, up 6,000 from the revised prior week. The four-week average rose to 186,250; continuing claims fell to 1.637 million for the week ending December 19. Reuters reports that cyber disruptions to state unemployment systems have constrained claims processing, potentially understating filings.",
+        "Newly available December 30 FRED closes show investment-grade OAS unchanged at 96 bp, high-yield OAS up 5 bp to 356 bp and VIX up 1.27 points to 16.82 versus December 29. These are prior-session observations, not Thursday credit or volatility readings."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "Since the morning pulse, equity weakness has broadened and benchmark yields have risen further. The prior-session increase in high-yield spreads and volatility adds evidence of risk repricing, but does not establish systemic funding stress. With oil and yields rising together, the selloff is consistent with inflation and discount-rate pressure rather than a conventional flight to duration.",
+        "Claims data now warrant a measurement-risk adjustment: delayed filings can make labor conditions appear stronger than they are. Subsequent backlog clearance could raise reported claims without an equivalent increase in layoffs. Year-end liquidity further limits attribution."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 31, 4 p.m. ET: final equity close; SIFMA recommended a 2 p.m. fixed-income close.",
+        "January 1: US equity holiday and recommended fixed-income closure; January 4: reopening liquidity, fresh spreads and volatility, oil and copper premiums.",
+        "January 5, 10 a.m. ET: November JOLTS; January 8, 8:30 a.m. ET: December employment report.",
+        "Track state claims-processing recovery and backlog, wage growth, physical energy flows and whether credit deterioration persists."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "If energy premiums and benchmark yields remain elevated after reopening and borrower spreads widen, a more durable tightening in financial conditions becomes more plausible. If prices and spreads normalize, holiday positioning may explain more of the selloff. Treat any claims rebound alongside service restoration and payroll evidence rather than as an automatic recession signal. No calibrated numerical scenario probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Risk repricing is broadening, but labor data are impaired; distinguish funding stress from benchmark repricing and delayed filings from genuine layoffs.",
+  "verification_note": "Verification pending; automated research, no independent human editorial review. Observation cutoff is the latest explicitly timed equity observation (2:19 p.m. ET) in the AP update. Other marks are asynchronous; credit and VIX are December 30 closes. Editorial timestamp records preparation, not public deployment. The official claims release and FRED series were checked directly; market quotes and cyber disruption details are secondary reporting.",
+  "tables": [
+    {
+      "title": "Cross-asset observations",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "S&P 500 / Dow / Nasdaq Composite",
+          "-1.2% / -1.1% / -1.4%",
+          "AP afternoon; Dow at 2:19 p.m. ET"
+        ],
+        [
+          "S&P 500 constituents lower",
+          "Approximately 95%",
+          "AP afternoon"
+        ],
+        [
+          "10-year / 2-year Treasury",
+          "5.21% / 4.99%",
+          "AP; +15 / +16 bp vs Wednesday late marks"
+        ],
+        [
+          "Brent crude / copper",
+          "$90.17 (+6.9%) / approximately +10%",
+          "AP afternoon; asynchronous"
+        ],
+        [
+          "IG / HY OAS",
+          "96 / 356 bp",
+          "FRED Dec. 30; 0 / +5 bp"
+        ],
+        [
+          "VIX",
+          "16.82",
+          "FRED Dec. 30; +1.27 points"
+        ]
+      ]
+    },
+    {
+      "title": "Labor and upcoming catalysts",
+      "columns": [
+        "Indicator or date",
+        "Observation or event"
+      ],
+      "rows": [
+        [
+          "Initial claims, week ended Dec. 26",
+          "188,000; +6,000"
+        ],
+        [
+          "Four-week initial claims average",
+          "186,250; +1,750"
+        ],
+        [
+          "Continuing claims, week ended Dec. 19",
+          "1.637 million; -1,000"
+        ],
+        [
+          "Dec. 31, 4 p.m. ET",
+          "Regular equity close"
+        ],
+        [
+          "Jan. 1 / Jan. 4",
+          "US market holiday / reopening"
+        ],
+        [
+          "Jan. 5, 10 a.m. ET",
+          "JOLTS"
+        ],
+        [
+          "Jan. 8, 8:30 a.m. ET",
+          "Employment situation"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Associated Press: Afternoon equities, yields and commodities",
+      "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2"
+    },
+    {
+      "label": "US Department of Labor: December 31 unemployment insurance weekly claims",
+      "url": "https://oui.doleta.gov/press/2026/123126.pdf"
+    },
+    {
+      "label": "Reuters via Investing.com: Claims processing disruptions",
+      "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-edged-up-last-week-5108778"
+    },
+    {
+      "label": "FRED: Investment-grade OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "FRED: VIX",
+      "url": "https://fred.stlouisfed.org/data/VIXCLS"
+    },
+    {
+      "label": "SIFMA: New Year fixed-income recommendations",
+      "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-new-years-day-holiday-2026"
+    },
+    {
+      "label": "NYSE: Trading hours and holidays",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    },
+    {
+      "label": "BLS: January 2027 release calendar",
+      "url": "https://www.bls.gov/schedule/2027/01_sched.htm"
+    }
+  ]
+}
