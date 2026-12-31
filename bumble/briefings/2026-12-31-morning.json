@@ -1,0 +1,170 @@
+{
+  "id": "2026-12-31-morning",
+  "kind": "morning",
+  "status": "archived-unverified",
+  "edition_date": "2026-12-31",
+  "title": "Market Pulse: Copper tariffs and oil rebound raise the cost hurdle",
+  "summary": "Verification pending. Refined copper tariffs take effect January 1 as oil rebounds on geopolitical concerns, Treasury yields rise and equity futures weaken.",
+  "published_at": "2026-12-31T08:04:34-05:00",
+  "observed_at": "2026-12-31T07:09:00-05:00",
+  "reviewed_by": "ChatGPT automated source retrieval and research synthesis; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "US equity futures are lower after three declining sessions. Reuters reported Dow, S&P 500 and Nasdaq-100 futures down 0.46%, 0.37% and 0.38%, respectively, at 6:03 a.m. ET. Copper miners bucked the weakness; Reuters reported Freeport-McMoRan up 11.6% and Southern Copper up 7.3% in premarket trading.",
+        "The December 30 White House proclamation imposes a 15% duty on covered refined copper imports from January 1, 2027, rising to 30% on January 1, 2028 unless modified. Reuters reported LME copper at $12,321 per metric ton, up 2.6% at 5 a.m. ET after an earlier gain of as much as 9%. StockTitan's AI-generated market report put March COMEX copper at $5.9665/lb, up 8.89% at 6:59 a.m. ET; these are asynchronous marks.",
+        "Oil reversed yesterday's decline. Reuters reported Brent at $89.46 (+6.1%) and WTI at $81.12 (+6.2%) at 6:30 a.m. ET following reports of possible renewed US military action against Iran. A new strike decision or incremental physical supply loss is not established by these reports.",
+        "StockTitan, citing CNBC data, put the 10-year Treasury yield at 5.134% at 7:09 a.m. ET versus 5.056% at Wednesday's close (+7.8 bp); Benzinga separately reported 5.14%. FRED credit and VIX series still end December 29: IG OAS 96 bp, HY OAS 351 bp, VIX 15.55. These are not Wednesday or Thursday stress readings."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The change since yesterday afternoon is the simultaneous rebound in energy prices, confirmation of refined copper duties and renewed increase in benchmark yields. Higher material and financing costs could jointly raise the hurdle for data center, grid and industrial projects. Copper's tariff-driven price move is not evidence of stronger end demand. Domestic refining exposure and importer cost pass-through differ across issuers.",
+        "The oil rebound can reflect geopolitical risk premiums despite yesterday's inventory build; actual physical supply and sustained prices matter more for inflation. Thin year-end liquidity reduces confidence in the magnitude of market moves. Lagged credit data cannot establish broad funding stress."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "December 31, 8:30 a.m. ET: weekly initial jobless claims; not yet released at the editorial timestamp.",
+        "December 31, 2 p.m. ET: SIFMA recommended fixed-income early close; NYSE regular close at 4 p.m. ET.",
+        "January 1: copper duty takes effect; US equity markets closed and SIFMA recommends a full fixed-income closure. January 4: monitor reopening liquidity.",
+        "Track matched-tenor COMEX/LME basis, import costs, copper inventories, physical oil flows, fresh credit spreads and VIX."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "If copper and oil price increases persist while yields stay elevated, additional input-cost and discount-rate pressure becomes more plausible. If commodity premiums reverse after normal liquidity returns, the inflation impulse may be smaller. Wider fresh credit spreads would strengthen evidence of broad financial tightening; no calibrated numerical scenario probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Copper tariffs and oil risk raise the cost hurdle; distinguish regional commodity premiums from end demand, and benchmark yields from credit stress.",
+  "verification_note": "Verification pending; automated research, no independent human editorial review. Observation cutoff is the latest included explicitly timed Treasury quote at 7:09 a.m. ET. Market marks are asynchronous; StockTitan is AI-generated secondary reporting, with Treasury direction corroborated by Benzinga. Credit and VIX end December 29. Editorial timestamp records preparation, not public deployment.",
+  "tables": [
+    {
+      "title": "Market observations",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "Dow / S&P 500 / Nasdaq-100 futures",
+          "-0.46% / -0.37% / -0.38%",
+          "Reuters, 6:03 a.m. ET"
+        ],
+        [
+          "Freeport-McMoRan / Southern Copper",
+          "+11.6% / +7.3%",
+          "Reuters premarket report"
+        ],
+        [
+          "LME copper",
+          "$12,321/t; +2.6%",
+          "Reuters, 5 a.m. ET"
+        ],
+        [
+          "COMEX March copper",
+          "$5.9665/lb; +8.89%",
+          "StockTitan AI report, 6:59 a.m. ET"
+        ],
+        [
+          "Brent / WTI",
+          "$89.46 / $81.12; +6.1% / +6.2%",
+          "Reuters, 6:30 a.m. ET"
+        ],
+        [
+          "10-year Treasury",
+          "5.134%; +7.8 bp vs Wednesday close",
+          "StockTitan citing CNBC, 7:09 a.m. ET"
+        ],
+        [
+          "IG / HY OAS",
+          "96 / 351 bp",
+          "FRED, Dec. 29 close"
+        ],
+        [
+          "VIX",
+          "15.55",
+          "FRED, Dec. 29 close"
+        ]
+      ]
+    },
+    {
+      "title": "Upcoming catalysts",
+      "columns": [
+        "Date ET",
+        "Event"
+      ],
+      "rows": [
+        [
+          "Dec. 31, 8:30 a.m.",
+          "Initial jobless claims"
+        ],
+        [
+          "Dec. 31, 2 / 4 p.m.",
+          "Recommended bond close / regular NYSE close"
+        ],
+        [
+          "Jan. 1",
+          "Copper duty effective; US stock and recommended bond closure"
+        ],
+        [
+          "Jan. 4",
+          "Post-holiday reopening"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reuters: Equity futures and premarket miners",
+      "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+    },
+    {
+      "label": "White House: Refined copper proclamation",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+    },
+    {
+      "label": "Reuters: LME copper and tariff scope",
+      "url": "https://www.reuters.com/world/china/copper-miners-rise-trump-announces-tariffs-refined-copper-imports-2026-12-31/"
+    },
+    {
+      "label": "Reuters: Oil futures and geopolitical risks",
+      "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+    },
+    {
+      "label": "StockTitan AI market report: Timed COMEX and Treasury marks; claims schedule",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+      "label": "Benzinga: Treasury yield corroboration",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64523881/stock-market-today-dow-jones-sp-500-futures-fall-after-fed-minutes-hint-at-further-rate-hikes-fcx-net-cai-in-focus"
+    },
+    {
+      "label": "FRED: Investment-grade OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "FRED: VIX",
+      "url": "https://fred.stlouisfed.org/data/VIXCLS"
+    },
+    {
+      "label": "SIFMA: New Year fixed-income recommendations",
+      "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-new-years-day-holiday-2026"
+    },
+    {
+      "label": "NYSE: Trading hours and holidays",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    }
+  ]
+}
