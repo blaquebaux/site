@@ -1,0 +1,176 @@
+{
+  "id": "2027-01-01-morning",
+  "kind": "morning",
+  "status": "archived-unverified",
+  "edition_date": "2027-01-01",
+  "title": "Market Pulse: Year-end funding holds up despite cross-asset losses",
+  "summary": "Verification pending. US cash equity markets are closed for New Year's Day. Final 2026 marks confirm broad equity weakness and higher oil and volatility, but standing repo usage does not indicate an accelerating funding squeeze.",
+  "published_at": "2027-01-01T08:16:18-05:00",
+  "observed_at": "2026-12-31T16:15:01-05:00",
+  "reviewed_by": "ChatGPT automated source retrieval and research synthesis; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "US equities are closed today; SIFMA recommends a full US dollar fixed-income market closure. The final December 31 cash equity session saw the S&P 500 lose 0.9%, Nasdaq Composite 1.0%, Dow 0.9% and Russell 2000 0.9%, per AP. About 88% of S&P 500 constituents declined, compared with about 95% in the prior pulse's afternoon snapshot. Losses moderated before the bell but remained widespread.",
+        "Brent settled at $90.33 (+7.1%); WTI finished at $80.87 (+5.9%), per Reuters. AP reported the 10-year Treasury at 5.21% and the two-year at 4.99%, up 15 and 16 bp respectively from Wednesday's late marks. Reuters reported futures pricing favoring January and March rate increases, with a June increase becoming more likely. Cboe's indexed delayed quote shows VIX at 17.69, up 0.87 points. FRED credit spreads still end December 30.",
+        "New York Fed standing repo operations accepted $20.5 billion at 4.25% on December 31, with zero take-up at the second operation. Reuters reports roughly $42 billion of usage on November 30. The December 31 loans mature January 4. Separately, the 15% duty on covered refined copper imports took effect at 12:01 a.m. ET today under the December 30 proclamation, subject to its provisions."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The important incremental evidence is the less severe closing equity breadth alongside a higher volatility mark and contained year-end repo demand relative to November. Oil and policy-rate repricing are consistent with discount-rate and input-cost pressure, rather than proof of a systemic cash shortage. Repo take-up alone cannot rule out borrower stress; fresh credit data remain necessary.",
+        "The copper tariff is now effective, but the holiday prevents an ordinary US cash-session test of cost pass-through."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "January 4: US equity reopening; year-end repo maturity, SOFR relative to policy rates, fresh credit spreads, energy and matched-tenor copper premiums.",
+        "January 5, 10 a.m. ET: November JOLTS.",
+        "January 8, 8:30 a.m. ET: December employment report; January 13, 8:30 a.m. ET: December CPI."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "If repo usage recedes and corporate spreads remain contained on reopening, a valuation and inflation-driven adjustment is more plausible than a generalized funding squeeze. Persistent oil premiums, higher short-term rates and widening spreads would raise the likelihood of sustained tightening. No calibrated numerical scenario probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Equity and inflation risk remain elevated; test funding stress against actual repo usage and refreshed credit spreads after the holiday.",
+  "verification_note": "Verification pending; automated research without independent human review. Holiday edition uses prior-session marks rather than live cash prices. Market cutoff is the indexed Cboe delayed VIX time; the tariff effective time is separately identified. Cboe and New York Fed dynamic tables were available in indexed source results but not in full-page retrieval; Reuters corroborates repo figures. Credit observations lag. Editorial timestamp records preparation, not public deployment.",
+  "tables": [
+    {
+      "title": "December 31 final session and latest available marks",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "S&P 500",
+          "7,265.61 (-0.9%)",
+          "Cash close"
+        ],
+        [
+          "Nasdaq Composite",
+          "24,493.17 (-1.0%)",
+          "Cash close"
+        ],
+        [
+          "Dow / Russell 2000",
+          "49,520.78 / 2,621.44 (both -0.9%)",
+          "Cash close"
+        ],
+        [
+          "Brent / WTI",
+          "$90.33 (+7.1%) / $80.87 (+5.9%)",
+          "Reuters final session"
+        ],
+        [
+          "10-year / 2-year Treasury",
+          "5.21% / 4.99%",
+          "AP late marks; +15 / +16 bp"
+        ],
+        [
+          "VIX",
+          "17.69 (+0.87 points)",
+          "Cboe indexed quote, 4:15:01 p.m. ET"
+        ],
+        [
+          "IG / HY OAS",
+          "96 / 356 bp",
+          "FRED December 30"
+        ],
+        [
+          "Standing repo",
+          "$20.5bn; second operation $0",
+          "NY Fed December 31; matures January 4"
+        ]
+      ]
+    },
+    {
+      "title": "Upcoming catalysts",
+      "columns": [
+        "Date",
+        "Event"
+      ],
+      "rows": [
+        [
+          "Jan. 4",
+          "Market reopening; repo maturity"
+        ],
+        [
+          "Jan. 5, 10 a.m. ET",
+          "JOLTS"
+        ],
+        [
+          "Jan. 8, 8:30 a.m. ET",
+          "Employment situation"
+        ],
+        [
+          "Jan. 13, 8:30 a.m. ET",
+          "CPI"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "AP: Final index closes",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-5100e06c7dfd3bae4fc2b18021c0b273"
+    },
+    {
+      "label": "AP: Closing breadth and Treasury yields",
+      "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2"
+    },
+    {
+      "label": "Reuters: Final oil prices",
+      "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+    },
+    {
+      "label": "Reuters: Rate futures",
+      "url": "https://www.reuters.com/business/traders-expect-three-fed-rate-hikes-by-june-inflation-risks-rise-2026-12-31/"
+    },
+    {
+      "label": "Cboe: VIX quote dashboard",
+      "url": "https://www.cboe.com/data/quotes/vix/metrics"
+    },
+    {
+      "label": "FRED: Investment-grade OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "New York Fed: Repo operations",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/repo"
+    },
+    {
+      "label": "Reuters: Repo usage and prior comparison",
+      "url": "https://www.reuters.com/legal/transactional/fed-injects-205b-repo-facility-ahead-year-end-2026-12-31/"
+    },
+    {
+      "label": "White House: Copper proclamation",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+    },
+    {
+      "label": "NYSE: Holiday calendar",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    },
+    {
+      "label": "SIFMA: New Year close recommendations",
+      "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-new-years-day-holiday-2026"
+    },
+    {
+      "label": "BLS: January release calendar",
+      "url": "https://www.bls.gov/schedule/2027/01_sched.htm"
+    }
+  ]
+}
