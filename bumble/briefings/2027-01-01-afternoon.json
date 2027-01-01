@@ -1,0 +1,176 @@
+{
+  "id": "2027-01-01-afternoon",
+  "kind": "afternoon",
+  "status": "archived-unverified",
+  "edition_date": "2027-01-01",
+  "title": "Market Pulse: Auto trade friction builds as oil risk remains unresolved",
+  "summary": "Verification pending. US markets are closed. New information since the morning briefing centers on automotive trade restrictions and diplomatic developments around Iran, rather than fresh US cash-market pricing.",
+  "published_at": "2027-01-01T15:20:54-05:00",
+  "observed_at": "2027-01-01T15:20:40-05:00",
+  "reviewed_by": "ChatGPT automated source retrieval and research synthesis; independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed",
+      "paragraphs": [
+        "US cash equities are closed for New Year's Day; SIFMA recommends a full US dollar fixed-income market closure. No new US cash-session return can be inferred today. The incremental information since the morning briefing is policy and geopolitical evidence, not a new trading session.",
+        "The December 31 US proclamation raises the tariff on covered Canadian passenger vehicles from 25% to 35% and sets a 35% tariff on covered Canadian core auto parts. For USMCA-qualifying imports, the duty applies to non-US content. Implementation is tied to a forthcoming Commerce Department Federal Register notice, with effectiveness no later than one week after its publication; the exact effective date was not confirmed in this review.",
+        "China's Commerce Ministry stated January 1 that it would respond to the US Connected Vehicle Security Act, signed December 30. Reuters reports that the law excludes Chinese cars until at least 2042. Specific Chinese countermeasures have not been announced. These policy developments were not covered in the morning pulse.",
+        "The UK Foreign Office confirmed today that it temporarily withdrew staff from Iran. Axios reports further US deliberations and prospective regional diplomatic talks in Tehran on Sunday. Reuters reported that President Trump indicated on Thursday evening that fresh strikes were not imminent. No new strike decision or incremental physical oil supply loss was established in the sources reviewed. Brent's $90.33 and WTI's $80.87 remain December 31 settlements, not new holiday prices. A December 31 Reuters poll of 29 analysts projected 2027 average prices of $82.33 for Brent and $76.90 for WTI, conditional on recovering supply. These are survey forecasts, not market quotes.",
+        "FRED corporate spread data still end December 30 at 96 bp for investment-grade and 356 bp for high-yield. SOFR was 4.20% on December 30; year-end SOFR is not yet shown in the series."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "Trade protection can support selected domestic producers while raising costs for manufacturers with integrated cross-border supply chains. Exposure depends on non-US content, sourcing flexibility, pricing power and any retaliation, rather than corporate domicile alone. The oil forecast and last settlement illustrate the distinction between an expected annual supply recovery and immediate disruption risk. Holiday closures prevent a clean market test of these developments."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "January 3: reported prospective regional talks in Tehran; confirm whether they occur and whether shipping conditions change.",
+        "January 4: US market reopening; auto and supplier equity dispersion, USD/CAD, oil, fresh credit spreads and year-end SOFR.",
+        "Commerce Department implementation notice and specific Chinese countermeasures; do not assume immediate tariff collection or retaliation.",
+        "January 5 at 10 a.m. ET: November JOLTS; January 8 at 8:30 a.m. ET: December employment report."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "If diplomacy reduces physical supply risk, an easing of oil's risk premium becomes more plausible. Escalation or disrupted shipping would increase the likelihood of persistent energy inflation. If tariff costs are passed through and retaliation broadens, auto-sector margin and demand pressure become more likely. The market response remains unobserved; no calibrated numerical probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: Holiday policy risk is accumulating; distinguish tariff exposure from corporate domicile and actual oil supply losses from geopolitical premiums.",
+  "verification_note": "Verification pending; automated research without independent human review. Observation cutoff is the holiday news review cutoff; market marks retain their actual prior-session dates. Editorial publication timestamp denotes preparation for submission, not public deployment. No new US cash-market observations, confirmed tariff implementation date or December 31 FRED credit/SOFR observations were available in the reviewed sources.",
+  "tables": [
+    {
+      "title": "Policy and cross-asset reference points",
+      "columns": [
+        "Indicator",
+        "Observation",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "Canadian passenger vehicle tariff",
+          "25% to 35%",
+          "Dec. 31 proclamation; implementation notice pending confirmation"
+        ],
+        [
+          "Covered Canadian core auto parts",
+          "35%",
+          "Dec. 31 proclamation; USMCA non-US-content rule"
+        ],
+        [
+          "Brent / WTI",
+          "$90.33 / $80.87",
+          "Dec. 31 settlements; unchanged reference marks"
+        ],
+        [
+          "Brent / WTI 2027 survey averages",
+          "$82.33 / $76.90",
+          "Dec. 31 Reuters poll; forecasts, not quotes"
+        ],
+        [
+          "IG / HY OAS",
+          "96 / 356 bp",
+          "FRED Dec. 30; no newer data"
+        ],
+        [
+          "SOFR",
+          "4.20%",
+          "FRED Dec. 30; no year-end observation yet"
+        ]
+      ]
+    },
+    {
+      "title": "Upcoming catalysts",
+      "columns": [
+        "Date",
+        "Event"
+      ],
+      "rows": [
+        [
+          "Jan. 3",
+          "Prospective regional talks in Tehran"
+        ],
+        [
+          "Jan. 4",
+          "US market reopening"
+        ],
+        [
+          "Jan. 5, 10 a.m. ET",
+          "JOLTS"
+        ],
+        [
+          "Jan. 8, 8:30 a.m. ET",
+          "Employment situation"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "NYSE: Trading holidays",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    },
+    {
+      "label": "SIFMA: New Year fixed-income closure recommendations",
+      "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-new-years-day-holiday-2026"
+    },
+    {
+      "label": "White House: Canadian automobile tariff proclamation",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/"
+    },
+    {
+      "label": "White House: Connected Vehicle Security Act signing",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+    },
+    {
+      "label": "China Commerce Ministry: January 1 response",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2027/art_94ee7dc4d6f640798f0ec2aea00ad7bf.html"
+    },
+    {
+      "label": "Reuters via Investing.com: China's response and scope of US law",
+      "url": "https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638"
+    },
+    {
+      "label": "UK Foreign Office: Iran advisory updated January 1",
+      "url": "https://www.gov.uk/foreign-travel-advice/iran"
+    },
+    {
+      "label": "Axios: US deliberations and prospective regional talks",
+      "url": "https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes"
+    },
+    {
+      "label": "Reuters: Iran strike decision and diplomacy",
+      "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+    },
+    {
+      "label": "AP: Holiday market closure and prior oil settlements",
+      "url": "https://apnews.com/article/stock-markets-holiday-trump-dollar-inflation-336451e25b4884a601ec0e85366b7543"
+    },
+    {
+      "label": "Reuters via Investing.com: December oil price survey",
+      "url": "https://www.investing.com/news/commodities-news/oil-prices-seen-easing-in-2027-as-supply-set-to-grow--reuters-poll-5108631"
+    },
+    {
+      "label": "FRED: Investment-grade OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: High-yield OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "FRED: SOFR",
+      "url": "https://fred.stlouisfed.org/data/SOFR"
+    },
+    {
+      "label": "BLS: January release calendar",
+      "url": "https://www.bls.gov/schedule/2027/01_sched.htm"
+    }
+  ]
+}
