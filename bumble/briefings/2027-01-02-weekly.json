@@ -1,0 +1,210 @@
+{
+  "id": "2027-01-02-weekly",
+  "kind": "weekly",
+  "status": "archived-unverified",
+  "edition_date": "2027-01-02",
+  "title": "Weekly Brief: An inflation repricing meets a renewed energy supply shock (December 28, 2026-January 1, 2027)",
+  "summary": "Verification pending. US equities fell, Treasury yields rose and high-yield spreads edged wider into year-end. Renewed strikes on Iran and Gulf port suspensions after the final trading session introduce a new physical supply risk before Monday's reopening.",
+  "published_at": "2027-01-02T08:21:19-05:00",
+  "observed_at": "2026-12-31T16:00:00-05:00",
+  "reviewed_by": "BLAQUE BAUX automated research desk (ChatGPT); independent human editorial verification pending",
+  "dash_replacement": ";",
+  "sections": [
+    {
+      "heading": "What Happened: observed, December 28-January 1",
+      "paragraphs": [
+        "All four US equity benchmarks fell in the four-session holiday week. The S&P 500 lost 2.2%, the Dow 2.0%, Nasdaq Composite 2.8% and Russell 2000 3.0%, reversing the prior week's equity advance. The S&P 500 finished 2026 up 6.1% on a price-return basis. Energy was the only advancing S&P 500 sector, according to T. Rowe Price.",
+        "The 10-year Treasury yield rose approximately 18 basis points to 5.21% from 5.03% the previous week. Weak auctions and inflation concerns accompanied the move. FRED observations through December 30 show investment-grade spreads unchanged at 96 bp, high-yield spreads up 3 bp to 356 bp and VIX up 2.00 points to 16.82 versus December 24. The New York Fed's December 31 standing repo utilization was $20.5 billion versus approximately $42 billion on November 30, according to Reuters; the year-end loans mature January 4.",
+        "December 30 FOMC minutes reinforced expectations of further rate increases from the 4.00%-4.25% target range. Reuters reported broad concern that disinflation had stalled and that AI investment was adding demand pressure. October FHFA house prices fell 0.6% month on month and rose 1.5% annually. Chicago's December business barometer fell from 57.4 to 53.9, still above 50. Initial claims increased to 188,000 in the week ending December 26; Reuters reported cyber-related filing disruptions across roughly 15 states.",
+        "Brent settled at $90.33 and WTI at $80.87 on December 31, up 7.1% and 5.9% on the day. The dollar reached a 22-month high against the euro on December 30, according to Reuters. The December 30 copper proclamation imposes a 15% duty on covered refined copper imports from January 1, rising to 30% in 2028 unless modified.",
+        "Weekend update, January 2: Reuters reported renewed US-Israeli strikes on Iran, QatarEnergy's suspension of port operations and instructions for vessels to depart, and related disruptions in Oman. Global benchmark futures markets were closed; the December 31 oil settlements do not incorporate the new developments. The scale and duration of incremental supply losses are not yet established."
+      ]
+    },
+    {
+      "heading": "What Mattered: interpretation",
+      "paragraphs": [
+        "The week marks a reversal from the previous equity recovery, with higher discount rates and weaker risk appetite but only modest observed credit spread deterioration. Adding the 18 bp Treasury move to the 3 bp high-yield spread move illustrates approximately 21 bp of combined benchmark and spread pressure, not a measured change in index yield; maturities and dates differ. Repo demand does not establish a generalized liquidity crisis.",
+        "The weekend developments shift energy risk from anticipated escalation toward observed operational disruption. The principal macro transmission channels are physical export volumes, shipping and insurance costs, inflation expectations and corporate margins. Higher oil does not automatically imply higher long-term yields if growth expectations deteriorate.",
+        "AI infrastructure spending creates a two-sided valuation problem: future cash-flow potential versus current demand for power, copper and capital. Housing weakness and uncertain labor data warrant caution about the resilience of non-AI demand. Claims backlog clearance could mimic a deterioration in labor conditions without equivalent new layoffs."
+      ]
+    },
+    {
+      "heading": "What We're Watching",
+      "list": [
+        "January 4: market reopening and repo maturity; monitor Brent/WTI curves, physical oil and LNG loadings, shipping costs, Treasury curve, SOFR, corporate OAS and VIX.",
+        "January 5, 10 a.m. ET: November JOLTS; compare vacancies, quits and hiring with claims-processing recovery.",
+        "January 8, 8:30 a.m. ET: December employment report; Reuters/LSEG consensus was +67,000 payrolls and 4.1% unemployment, following November's reported 6,000 payroll decline.",
+        "January 13, 8:30 a.m. ET: December CPI; January 26-27: next FOMC meeting. Assess energy pass-through and underlying demand separately.",
+        "Into earnings season: AI project utilization, free cash flow, interest coverage, debt maturities and copper import-cost pass-through."
+      ]
+    },
+    {
+      "heading": "Where We See Things Going",
+      "paragraphs": [
+        "Near term: the probability of higher energy risk premiums at reopening has increased after the port suspensions. Persistent loading disruptions would make a sustained supply shock more plausible; rapid restoration of flows would favor a smaller and shorter-lived premium. Neither outcome is yet reflected in a regular-session benchmark price.",
+        "Beyond next week: if inflation stays elevated and labor demand holds, further monetary tightening remains plausible. If energy-driven inflation coincides with weaker employment and widening credit spreads, stagflationary pressure becomes more likely and policy choices more difficult. A benign path requires evidence of improving supply, moderating underlying inflation and contained borrower spreads.",
+        "No calibrated numerical scenario probabilities are implied."
+      ]
+    }
+  ],
+  "signal": "BLAQUE BAUX Signal: The year-end discount-rate repricing now faces a physical energy supply test. Distinguish actual export losses from risk premiums, benchmark yields from borrower spreads, and liquidity support from solvency.",
+  "verification_note": "Verification pending; automated source retrieval and synthesis, no independent human review. Observed_at denotes the December 31 US cash-equity closing snapshot; rates, spreads and energy marks are asynchronous. Credit and VIX observations end December 30. Weekend news review cutoff and editorial preparation timestamp: 2027-01-02T08:21:19-05:00; not public deployment. Fed minutes and repo results are attributed to Reuters because direct primary retrieval was not confirmed. Weekly equity changes are rounded AP price returns; oil changes are daily settlement moves, not weekly returns.",
+  "tables": [
+    {
+      "title": "US markets, December 28-31",
+      "columns": [
+        "Indicator",
+        "Latest observation",
+        "Comparison or basis"
+      ],
+      "rows": [
+        [
+          "S&P 500",
+          "7,265.61",
+          "-2.2% weekly; +6.1% 2026"
+        ],
+        [
+          "Dow Jones",
+          "49,520.78",
+          "-2.0% weekly; +3.0% 2026"
+        ],
+        [
+          "Nasdaq Composite",
+          "24,493.17",
+          "-2.8% weekly; +5.4% 2026"
+        ],
+        [
+          "Russell 2000",
+          "2,621.44",
+          "-3.0% weekly; +5.6% 2026"
+        ],
+        [
+          "10-year Treasury",
+          "5.21%",
+          "+18 bp vs prior week; Dec. 31"
+        ],
+        [
+          "Investment-grade OAS",
+          "96 bp",
+          "Unchanged; Dec. 24-30"
+        ],
+        [
+          "High-yield OAS",
+          "356 bp",
+          "+3 bp; Dec. 24-30"
+        ],
+        [
+          "VIX",
+          "16.82",
+          "+2.00 points; Dec. 24-30"
+        ],
+        [
+          "Brent",
+          "$90.33/bbl",
+          "+7.1% daily; Dec. 31 settlement"
+        ],
+        [
+          "WTI",
+          "$80.87/bbl",
+          "+5.9% daily; Dec. 31 settlement"
+        ],
+        [
+          "Standing repo",
+          "$20.5bn",
+          "Dec. 31; vs ~$42bn Nov. 30"
+        ]
+      ]
+    },
+    {
+      "title": "Upcoming catalysts (ET)",
+      "columns": [
+        "Date",
+        "Event"
+      ],
+      "rows": [
+        [
+          "Jan. 4",
+          "Market reopening; repo maturity"
+        ],
+        [
+          "Jan. 5, 10 a.m.",
+          "November JOLTS"
+        ],
+        [
+          "Jan. 8, 8:30 a.m.",
+          "December employment"
+        ],
+        [
+          "Jan. 13, 8:30 a.m.",
+          "December CPI"
+        ],
+        [
+          "Jan. 26-27",
+          "FOMC meeting"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "AP: December 31 final index closes and returns",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-5100e06c7dfd3bae4fc2b18021c0b273"
+    },
+    {
+      "label": "T. Rowe Price: December 31 global weekly markets",
+      "url": "https://www.troweprice.com/en/us/insights/global-markets-weekly-update?hss_meta=eyJvcmdhbml6YXRpb25faWQiOiA5MjgsICJncm91cF9pZCI6IDg4MDMyMCwgImFzc2V0X2lkIjogMTk3NjY3NywgImdyb3VwX2NvbnRlbnRfaWQiOiAxMzI4NzkwMjIsICJncm91cF9uZXR3b3JrX2NvbnRlbnRfaWQiOiAyMDM1ODQ4NTd9&placementGUID=SM_LinkedIn-EMP"
+    },
+    {
+      "label": "FRED: ICE investment-grade OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "label": "FRED: ICE high-yield OAS",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "label": "FRED: Cboe VIX",
+      "url": "https://fred.stlouisfed.org/data/VIXCLS"
+    },
+    {
+      "label": "Reuters via Investing.com: year-end repo utilization",
+      "url": "https://www.investing.com/news/economy-news/fed-injects-205b-in-repo-facility-ahead-of-yearend-5108922"
+    },
+    {
+      "label": "Reuters: FOMC minutes",
+      "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/"
+    },
+    {
+      "label": "FHFA: October housing prices",
+      "url": "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year"
+    },
+    {
+      "label": "Reuters: claims and cyber disruptions",
+      "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-edged-up-last-week-2026-12-31/"
+    },
+    {
+      "label": "Reuters via Investing.com: December 30 dollar",
+      "url": "https://www.investing.com/news/economy-news/dollar-gains-before-fed-meeting-minutes-5107528"
+    },
+    {
+      "label": "White House: copper proclamation",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+    },
+    {
+      "label": "Reuters: oil settlements and weekend supply risk",
+      "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/"
+    },
+    {
+      "label": "Reuters: Gulf port suspensions",
+      "url": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/"
+    },
+    {
+      "label": "Reuters: employment consensus and week ahead",
+      "url": "https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-us-stocks-2026-12-31/"
+    },
+    {
+      "label": "BLS: January 2027 calendar",
+      "url": "https://www.bls.gov/schedule/2027/01_sched.htm"
+    }
+  ]
+}
